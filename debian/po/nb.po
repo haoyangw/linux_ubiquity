@@ -1,101 +1,90 @@
-# translation of nb.po to Norwegian bokmål
-#
-#    Translators, if you are not familiar with the PO format, gettext
-#    documentation is worth reading, especially sections dedicated to
-#    this format, e.g. by running:
-#         info -n '(gettext)PO Files'
-#         info -n '(gettext)Header Entry'#    Some information specific to po-debconf are available at
-#            /usr/share/doc/po-debconf/README-trans
-#         or http://www.debian.org/intl/l10n/po-debconf/README-trans#    Developers do not need to manually edit POT or PO files.
-# Steinar H. Gunderson <sgunderson@bigfoot.com>, 2004.
+# translation of debian-installer.po to Norwegian bokmål
+# translation of debian-installer.po to Norwegian Bokmål
+# Norwegian Bokmal messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+# Axel Bojer <axelb@skolelinux.no>, 2004.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: nb\n"
+"Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2004-04-10 13:16-0400\n"
-"PO-Revision-Date: 2004-03-14 18:40+0100\n"
-"Last-Translator: Steinar H. Gunderson <sgunderson@bigfoot.com>\n"
+"PO-Revision-Date: 2004-04-20 08:16+0200\n"
+"Last-Translator: Bjørn Steensrud <bjornst@powertech.no>\n"
 "Language-Team: Norwegian bokmål <i18n-nb@lister.ping.uio.no>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.3.1\n"
+"X-Generator: KBabel 1.3\n"
 
 #. Type: text
 #. Description
 #: ../templates:3
 msgid "Use the partition as a physical volume for LVM"
-msgstr "Bruk denne partisjonen som et fysisk volum for LVM"
+msgstr "Bruk denne partisjonen som et fysisk dataområde for LVM"
 
 #. Type: text
 #. Description
 #: ../templates:7
 msgid "Configure the Logical Volume Manager"
-msgstr "Konfigurer den logiske volumbehandleren (LVM)"
+msgstr "Sett opp logiske dataområder (LVM)"
 
 #. Type: boolean
 #. Description
 #: ../templates:12
 msgid "Write the changes to the storage devices and configure LVM?"
-msgstr "Skriv endringer til lagringsenhetene og konfigurer LVM?"
+msgstr "Vil du skrive endringene til lagringsenhetene og sette opp LVM?"
 
 #. Type: boolean
 #. Description
 #: ../templates:12
-#, fuzzy
 msgid ""
 "Before the Logical Volume Manager can be configured, the current paritioning "
 "scheme has to be written to disk. These changes cannot be undone."
 msgstr ""
-"Før den logiske volumbehandleren (LVM) kan konfigureres, må endringene "
+"Før håndtereren av logiske dataområder (LVM) kan settes opp må endringene "
 "skrives til lagringsenhetene.  Disse endringene kan ikke gjøres om."
 
 #. Type: boolean
 #. Description
 #: ../templates:12
-#, fuzzy
 msgid ""
 "After the Logical Volume Manager is configured, no additional changes to the "
 "partitions in the disks containing physical volumes are allowed. Please "
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"Når den logiske volumhåndtereren er satt opp, kan man ikke gjøre ytterligere "
-"endringer til partisjonene på enhetene som inneholder fysiske volumer. Sjekk "
-"at du er fornøyd med partisjonsoppsettet på diss enhetene."
+"Når håndtereren av logiske dataområder er satt opp, kan man ikke gjøre flere "
+"endringer på partisjonene på enhetene som inneholder fysiske dataområder. "
+"Sjekk at du er fornøyd med partisjonsoppsettet på disse enhetene."
 
 #. Type: error
 #. Description
 #: ../templates:24
 msgid "LVM configuration failure"
-msgstr "LVM-oppsett feilet"
+msgstr "LVM-oppsett mislyktes"
 
 #. Type: error
 #. Description
 #: ../templates:24
 msgid "An error occurred while writing the changes to the storage devices."
-msgstr "En feil oppsto under skriving av endringer til lagringsenhetene."
+msgstr "Det oppsto en feil når endringene ble skrevet til lagringsenhetene."
 
 #. Type: error
 #. Description
 #: ../templates:24
 msgid "The configuration of the Logical Volume Manager is aborted."
-msgstr "Konfigurasjonen av den logiske volumhåndtereren ble avbrutt."
+msgstr "Oppsettet av håndtereren av logiske dataområder ble avbrutt."
 
 #. Type: text
 #. Description
 #: ../templates:31
 msgid "physical volume for LVM"
-msgstr "fysisk volum for LVM"
+msgstr "fysisk dataområde for LVM"
 
 #. Type: text
 #. Description
 #: ../templates:35
 msgid "lvm"
 msgstr "lvm"
-
-#~ msgid ""
-#~ "Confirm whether you are ready to configure the Logical Volume Manager."
-#~ msgstr ""
-#~ "Bekreft at du er klar til å konfigurere den logiske volumhåndtereren."
