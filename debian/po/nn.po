@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: partman\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2004-02-29 13:43-0500\n"
-"PO-Revision-Date: 2004-02-28 16:02+0100\n"
+"PO-Revision-Date: 2004-03-01 22:07+0100\n"
 "Last-Translator: Håvard Korsvoll <korsvoll@skulelinux.no>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
 "MIME-Version: 1.0\n"
@@ -30,14 +30,12 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../templates:3
-#, fuzzy
 msgid "Starting up the partitioner"
-msgstr "Innstillingar for partisjonen:"
+msgstr "Startar program for partisjonering"
 
 #. Type: text
 #. Description
 #: ../templates:7
-#, fuzzy
 msgid "Please wait ..."
 msgstr "Vent litt ..."
 
@@ -45,14 +43,13 @@ msgstr "Vent litt ..."
 #. Description
 #: ../templates:11
 msgid "Scanning disks ..."
-msgstr ""
+msgstr "Skannar harddiskar ..."
 
 #. Type: select
 #. Description
 #: ../templates:27
-#, fuzzy
 msgid "Partition table overview:"
-msgstr "Partisjoner lagringseiningane"
+msgstr "Oversikt over partisjonstabell:"
 
 #. Type: select
 #. Description
@@ -62,6 +59,9 @@ msgid ""
 "points. Select a partition or device to modify its settings, or select free "
 "space to add a new partition."
 msgstr ""
+"Dette er ei oversikt over partisjonar og monteringspunkt. "
+"Vel ein partisjon eller ei eining for å endra innstillingane, eller vel eit ledig "
+"område for å leggja til ein partisjon."
 
 #. Type: boolean
 #. Description
@@ -69,13 +69,13 @@ msgstr ""
 #. partconf package.
 #: ../templates:37
 msgid "Ready to create file systems and mount partitions?"
-msgstr ""
+msgstr "Er du klar for å laga filsystem og montera partisjonar?"
 
 #. Type: boolean
 #. Description
 #: ../templates:37
 msgid "File systems will be created and partitions mounted."
-msgstr ""
+msgstr "Filsystem vil bli oppretta og partisjonar vil bli montert."
 
 #. Type: boolean
 #. Description
@@ -84,6 +84,8 @@ msgid ""
 "WARNING: This will destroy all data on the partitions you have assigned file "
 "systems to."
 msgstr ""
+"ÅTVARING: Dette vil øydeleggja alle data på partisjonar du har tilordna eit "
+"filsystem."
 
 #. Type: select
 #. Description
@@ -101,7 +103,7 @@ msgstr "Handling på det ledige området:"
 #. Description
 #: ../templates:56
 msgid "Partition settings:"
-msgstr ""
+msgstr "Partisjonsinnstillingar:"
 
 #. Type: note
 #. Description
@@ -130,23 +132,20 @@ msgstr "Handsamar ..."
 #. Type: text
 #. Description
 #: ../templates:84
-#, fuzzy
 msgid "Finished setting up partition"
-msgstr "Ferdig med denne partisjonen"
+msgstr "Ferdig med å setja opp partisjon"
 
 #. Type: text
 #. Description
 #: ../templates:88
-#, fuzzy
 msgid "Finish partitioning and write changes to disk"
-msgstr "Avbryt partisjoneringa (ikkje skriv endringane til disk)"
+msgstr "Gjer ferdig partisjoneringa og skriv endringar til harddisk"
 
 #. Type: text
 #. Description
 #: ../templates:92
-#, fuzzy
 msgid "Undo changes to partitions"
-msgstr "Slutt parisjoneringa"
+msgstr "Angra endringar på partisjonar"
 
 #. Type: text
 #. Description
@@ -256,3 +255,4 @@ msgstr "Partisjoner harddiskar (partman)"
 
 #~ msgid "Abort the partitioning"
 #~ msgstr "Avbryt partisjoneringa"
+
