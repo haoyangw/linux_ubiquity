@@ -1,4 +1,4 @@
-Source: partman-auto-lvm
+Source: partman-auto-crypto
 Section: debian-installer
 Priority: standard
 Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
@@ -6,8 +6,8 @@ Uploaders: Anton Zinoviev <zinoviev@debian.org>, Joey Hess <joeyh@debian.org>, F
 Build-Depends: debhelper (>= 4.2.0), po-debconf (>= 0.5.0)
 Standards-Version: 3.5.6
 
-Package: partman-auto-lvm
+Package: partman-auto-crypto
 XC-Package-Type: udeb
 Architecture: all
-Depends: partman-base (>= 73), partman-auto (>= 51), partman-lvm (>= 36), di-utils (>= 1.15), lvm2-udeb
-Description: Automatically partition storage devices using LVM
+Depends: partman-auto-lvm
+Description: Automatically partition storage devices using crypto and LVM
