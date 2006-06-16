@@ -4,6 +4,7 @@
 . /lib/partman/recipes.sh
 . /lib/partman/lvm_tools.sh
 . /lib/partman/auto-shared.sh
+. /lib/partman/crypto_tools.sh
 
 bail_out() {
 	db_input critical partman-auto-lvm/$1 || true
@@ -71,7 +72,7 @@ if ! echo "$normalscheme" | grep -q "[[:space:]]/boot[[:space:]]"; then
 fi
 
 # Creating envelope
-scheme="$normalscheme${NL}100 1000 1000000000 ext3 method{ lvm }"
+scheme="$normalscheme${NL}100 1000 1000000000 ext3 method{ crypto }"
 
 expand_scheme
 
@@ -83,7 +84,6 @@ create_primary_partitions
 # by create_partitions; zero it to be sure it's not cluttered.
 # It will be used later to provide real paths to partitions to LVM.
 # (still one atm)
-devfspv_devices=''
 
 create_partitions
 
@@ -96,11 +96,58 @@ close_dialog
 update_all
 
 #### Now we have the container! yeppa!!! ####
+found="no"
+for dev in $DEVICES/*; do
 
-# lvm doesn't like devfs paths
-for pv in $devfspv_devices; do
-	realpath="$(mapdevfs "$pv")"
-	pv_devices="$pv_devices $realpath"
+	[ -d "$dev" ] || continue
+	cd $dev
+	partitions=
+	open_dialog PARTITIONS
+	while { read_line num id size type fs path name; [ "$id" ]; }; do
+		if [ "$fs" != free ]; then
+			partitions="$partitions $id:$num:$size:$path"
+		fi
+	done
+        close_dialog
+
+	for p in $partitions; do
+		set -- $(IFS=: && echo $p)
+		id=$1
+		num=$2
+		size=$3
+		path=$4
+
+		[ -f $id/method ] || continue
+		method=$(cat $id/method)
+		[ $method = crypto ] || continue
+
+		echo "dm-crypt" > $id/crypto_type
+		crypto_set_defaults "$dev/$id" "dm-crypt"
+		found="yes"
+		break
+	done
+	[ $found = yes ] && break
+done
+
+#FIXME: Split the goodies out of do_option and into crypto_tools.sh
+/lib/partman/choose_partition/35crypto/do_option
+
+# The crypto device is now setup, prepare it for LVM
+for dev in $DEVICES/*; do
+	[ -d "$dev" ] || continue
+	[ -f "$dev/crypt_realdev" ] || continue
+	[ -f "$dev/device" ] || continue
+
+	# Found it
+	pv_devices=$(cat $dev/device)
+	# This is a cludge to workaround parted's refusal to allow dm devices to be used for LVM
+	pvcreate -ff "$pv_devices"
+	for s in /lib/partman/init.d/*; do
+		if [ -x $s ]; then
+			$s || exit 255
+		fi
+	done
+	break
 done
 
 # Choose name, create VG and attach each partition as a physical volume
