@@ -48,7 +48,7 @@ free_size=$(expr 0000000"$free_size" : '0*\(..*\)......$') # convert to megabyte
 decode_recipe $recipe lvm
 
 # Check if the recipe contains lvmok tags otherwise fail
-if [ -z "$(echo "$scheme" | grep "lvmok")" ]; then
+if [ -z "$(echo "$scheme" | grep "lvmok\|linux-swap")" ]; then
 	bail_out unusable_recipe
 fi
 
@@ -129,8 +129,8 @@ for dev in $DEVICES/*; do
 	[ $found = yes ] && break
 done
 
-#FIXME: Split the goodies out of do_option and into crypto_tools.sh
-/lib/partman/choose_partition/35crypto/do_option
+crypto_check_setup || exit 1
+crypto_setup no || exit 1
 
 # The crypto device is now setup, prepare it for LVM
 for dev in $DEVICES/*; do
@@ -167,7 +167,7 @@ while true; do
 done
 
 if vg_create "$VG_name" $pv_devices; then
-	perform_recipe_by_lvm $VG_name $recipe
+	perform_recipe_by_crypto $VG_name $recipe
 else
 	bail_out vg_create_error
 fi

@@ -9,7 +9,8 @@ recipe=$2
 
 decode_recipe $recipe lvm
 
-scheme=$(echo "$scheme" | grep "lvmok")
+# Use linux-swap as well...this is the only change from perform_recipe_by_lvm
+scheme=$(echo "$scheme" | grep "lvmok\|linux-swap")
 
 partstep=$(echo "$scheme" | wc -l)
 partstep=$(expr $partstep + 3)
