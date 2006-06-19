@@ -9,5 +9,5 @@ Standards-Version: 3.5.6
 Package: partman-auto-crypto
 XC-Package-Type: udeb
 Architecture: all
-Depends: partman-auto-lvm
+Depends: partman-auto-lvm, partman-crypto (>= 6), partman-base (>= 73)
 Description: Automatically partition storage devices using crypto and LVM

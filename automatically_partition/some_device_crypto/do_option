@@ -48,7 +48,7 @@ free_size=$(expr 0000000"$free_size" : '0*\(..*\)......$') # convert to megabyte
 decode_recipe $recipe lvm
 
 # Check if the recipe contains lvmok tags otherwise fail
-if [ -z "$(echo "$scheme" | grep "lvmok\|linux-swap")" ]; then
+if [ -z "$(echo "$scheme" | grep "lvmok")" ]; then
 	bail_out unusable_recipe
 fi
 
@@ -61,7 +61,7 @@ fi
 ### - recipe 2 everything that can go on lvm and it's calculated in perform_recipe_by_lvm.
 
 # Get the scheme of partitions that must be created outside LVM
-normalscheme=$(echo "$scheme" | grep -v "lvmok")
+normalscheme=$(echo "$scheme" | grep -v "lvmok\|linux-swap")
 
 # Check if the scheme contains a boot partition; if not warn the user
 if ! echo "$normalscheme" | grep -q "[[:space:]]/boot[[:space:]]"; then
@@ -132,7 +132,7 @@ done
 crypto_check_setup || exit 1
 crypto_setup no || exit 1
 
-# The crypto device is now setup, prepare it for LVM
+# This is a cludge to workaround parted's refusal to allow dm devices to be used for LVM
 for dev in $DEVICES/*; do
 	[ -d "$dev" ] || continue
 	[ -f "$dev/crypt_realdev" ] || continue
@@ -140,17 +140,28 @@ for dev in $DEVICES/*; do
 
 	# Found it
 	pv_devices=$(cat $dev/device)
-	# This is a cludge to workaround parted's refusal to allow dm devices to be used for LVM
-	pvcreate -ff "$pv_devices"
-	for s in /lib/partman/init.d/*; do
-		if [ -x $s ]; then
-			$s || exit 255
-		fi
+
+	# We should have only one partition, but lets be thorough
+	cd $dev
+        partitions=
+	open_dialog PARTITIONS
+	while { read_line num id size type fs path name; [ "$id" ]; }; do
+		[ "$fs" != free ] || continue
+		partitions="$partitions $id,$path"
 	done
-	break
+	close_dialog
+
+	for part in $partitions; do
+		id=${part%,*}
+		path=${part#*,}
+		for file in acting_filesystem filesystem format formatable use_filesystem; do
+			rm -f $id/$file
+		done
+		echo -n "lvm" > $id/method
+	done
 done
 
-# Choose name, create VG and attach each partition as a physical volume
+# The crypto device is now setup, create VG and attach each partition as a physical volume
 noninteractive=true
 while true; do
 	db_input medium partman-auto-lvm/new_vg_name || eval $noninteractive
@@ -174,3 +185,10 @@ fi
 
 # Default to accepting the autopartitioning
 menudir_default_choice /lib/partman/choose_partition finish finish || true
+
+# partman likes to believe that the virtual devices have a changed partition table
+for dev in $DEVICES/*; do
+	cd $dev
+	open_dialog DISK_UNCHANGED
+	close_dialog
+done
