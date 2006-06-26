@@ -132,7 +132,8 @@ done
 crypto_check_setup || exit 1
 crypto_setup no || exit 1
 
-# This is a cludge to workaround parted's refusal to allow dm devices to be used for LVM
+# This is a cludge to workaround parted's refusal to allow dm devices
+# to be used for LVM
 for dev in $DEVICES/*; do
 	[ -d "$dev" ] || continue
 	[ -f "$dev/crypt_realdev" ] || continue
@@ -161,7 +162,8 @@ for dev in $DEVICES/*; do
 	done
 done
 
-# The crypto device is now setup, create VG and attach each partition as a physical volume
+# The crypto device is now setup, create VG and attach each partition
+# as a physical volume
 noninteractive=true
 while true; do
 	db_input medium partman-auto-lvm/new_vg_name || eval $noninteractive
@@ -186,7 +188,8 @@ fi
 # Default to accepting the autopartitioning
 menudir_default_choice /lib/partman/choose_partition finish finish || true
 
-# partman likes to believe that the virtual devices have a changed partition table
+# partman likes to believe that the virtual devices have a changed
+# partition table
 for dev in $DEVICES/*; do
 	cd $dev
 	open_dialog DISK_UNCHANGED
