@@ -121,6 +121,7 @@ package KeyboardNames;
 );
 
 %layouts = (
+    'Afghanistan' => 'af',
     'Albania' => 'al',
     'Andorra' => 'ad',
     'Arabic' => 'ara',
@@ -186,7 +187,7 @@ package KeyboardNames;
     'Syria' => 'sy',
     'Tajikistan' => 'tj',
     'Thailand' => 'th',
-    'Turkish' => 'tr',
+    'Turkey' => 'tr',
     'U.S. English' => 'us',
     'Ukraine' => 'ua',
     'United Kingdom' => 'gb',
@@ -195,6 +196,10 @@ package KeyboardNames;
 );
 
 %variants = (
+    'af' => {
+	'Pashto' => 'ps',
+	'Southern Uzbek' => 'uz',
+    },
     'am' => {
 	'Phonetic' => 'phonetic',
     },
@@ -268,6 +273,7 @@ package KeyboardNames;
 	'Eliminate dead keys' => 'nodeadkeys',
 	'Romanian keyboard with German letters' => 'ro',
 	'Romanian keyboard with German letters, eliminate dead keys' => 'ro_nodeadkeys',
+	'Sun dead keys' => 'sundeadkeys',
     },
     'dk' => {
 	'Eliminate dead keys' => 'nodeadkeys',
@@ -277,6 +283,7 @@ package KeyboardNames;
 	'Eliminate dead keys' => 'nodeadkeys',
     },
     'es' => {
+	'Catalan variant with middle-dot L' => 'cat',
 	'Dvorak' => 'dvorak',
 	'Eliminate dead keys' => 'nodeadkeys',
 	'Sun dead keys' => 'sundeadkeys',
@@ -408,6 +415,9 @@ package KeyboardNames;
     'mt' => {
 	'US keyboard with Maltian letters' => 'us',
     },
+    'nl' => {
+	'Sun dead keys' => 'sundeadkeys',
+    },
     'no' => {
 	'Dvorak' => 'dvorak',
 	'Eliminate dead keys' => 'nodeadkeys',
@@ -463,6 +473,7 @@ package KeyboardNames;
     'tr' => {
 	'(F)' => 'f',
 	'Alt-Q' => 'alt',
+	'Sun dead keys' => 'sundeadkeys',
     },
     'ua' => {
 	'Phonetic' => 'phonetic',
@@ -475,6 +486,8 @@ package KeyboardNames;
 	'Alternative international (former us_intl)' => 'alt-intl',
 	'Dvorak' => 'dvorak',
 	'International (with dead keys)' => 'intl',
+	'Left handed Dvorak' => 'dvorak-l',
+	'Right handed Dvorak' => 'dvorak-r',
 	'Russian phonetic' => 'rus',
     },
 );

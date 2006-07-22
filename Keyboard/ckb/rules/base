@@ -10,9 +10,9 @@
 
 // If you want non-latin layouts implicitly include the en_US layout
 // uncomment lines below
-//! $nonlatin = am ara ben bg by deva ge gr guj guru il \
-//              ir iku kan lao mk mm mal ori ru scc syr tel th\
-//              tj tam ua
+//! $nonlatin = am ara ben bd bg bt by cs deva ge gh gr guj guru il \
+//              in ir iku jp kan kh la lao lk mk mm mn mv mal ori pk \
+//              ru scc sy syr tel th tj tam ua uz
 
 ! $pcmodels = pc101 pc102 pc104 pc105
 ! $maclaptop = ibook powerbook
@@ -85,6 +85,7 @@
   pc98		=	xfree98(pc98)
   abnt2		=	xfree86(abnt2)
   jp106		=	xfree86(jp106)
+  evdev		=	evdev
   *		=	xfree86
 
 ! layout[1]	=	keycodes
@@ -206,6 +207,8 @@
   *		ben			=	pc(pc105)+in(ben)
   $pcmodels	bs			=	pc(%m)+ba
   *		bs			=	pc(pc105)+ba
+  $pcmodels	cz_qwerty			=	pc(%m)+cz(qwerty)
+  *		cz_qwerty			=	pc(pc105)+cz(qwerty)
   $pcmodels	dev			=	pc(%m)+in(deva)
   *		dev			=	pc(pc105)+in(deva)
   $pcmodels	dvorak			=	pc(%m)+us(dvorak)
@@ -338,7 +341,7 @@
   sun4		*			=	latin+sun_vndr/us(sun4)+%l%(v)
   sun5		$nonlatin		=	latin+sun_vndr/us(sun5)+%l%(v):2
   sun5		*			=	latin+sun_vndr/us(sun5)+%l%(v)
-  pc98		nec/jp			=	nec_vndr/jp(pc98)
+  pc98		nec_vndr/jp		=	nec_vndr/jp(pc98)
   abnt2		br			=	pc(pc104)+br
   old_macintosh	us			=	macintosh_vndr/us(extended)
   old_macintosh	en_US			=	macintosh_vndr/us(extended)
@@ -362,6 +365,8 @@
   *		ben			=	pc(pc105)+in(ben)%(v[1])
   $pcmodels	bs			=	pc(%m)+ba%(v[1])
   *		bs			=	pc(pc105)+ba%(v[1])
+  $pcmodels	cz_qwerty			=	pc(%m)+cz(qwerty)%(v[1])
+  *		cz_qwerty			=	pc(pc105)+cz(qwerty)%(v[1])
   $pcmodels	dev			=	pc(%m)+in(deva)%(v[1])
   *		dev			=	pc(pc105)+in(deva)%(v[1])
   $pcmodels	dvorak			=	pc(%m)+us(dvorak)%(v[1])
@@ -583,6 +588,7 @@
   ar		=	+ara%(v[2]):2
   ben		=	+in(ben)%(v[2]):2
   bs		=	+ba%(v[2]):2
+  cz_qwerty		=	+cz(qwerty)%(v[2]):2
   dev		=	+in(deva)%(v[2]):2
   dvorak		=	+us(dvorak)%(v[2]):2
   dzdwi		=	+bt%(v[2]):2
@@ -651,6 +657,7 @@
   ar		=	+ara%(v[3]):3
   ben		=	+in(ben)%(v[3]):3
   bs		=	+ba%(v[3]):3
+  cz_qwerty		=	+cz(qwerty)%(v[3]):3
   dev		=	+in(deva)%(v[3]):3
   dvorak		=	+us(dvorak)%(v[3]):3
   dzdwi		=	+bt%(v[3]):3
@@ -719,6 +726,7 @@
   ar		=	+ara%(v[4]):4
   ben		=	+in(ben)%(v[4]):4
   bs		=	+ba%(v[4]):4
+  cz_qwerty		=	+cz(qwerty)%(v[4]):4
   dev		=	+in(deva)%(v[4]):4
   dvorak		=	+us(dvorak)%(v[4]):4
   dzdwi		=	+bt%(v[4]):4
@@ -914,7 +922,7 @@
   $inetkbds     =       +inet(%m)
 
 ! model		layout		=	compat
-  pc98		nec/jp		=	pc98(basic)
+  pc98		nec_vndr/jp	=	pc98(basic)
   *		*		=	complete
 
 ! model		layout[1]	=	compat
@@ -962,6 +970,7 @@
   grp:lctrl_toggle	=	+group(lctrl_toggle)
   grp:rctrl_toggle	=	+group(rctrl_toggle)
   grp:lalt_toggle	=	+group(lalt_toggle)
+  grp:sclk_toggle	=	+group(sclk_toggle)
   lv3:switch		=	+level3(switch)
   lv3:ralt_switch	=	+level3(ralt_switch)
   lv3:lalt_switch	=	+level3(lalt_switch)
@@ -1000,6 +1009,7 @@
   grp_led:caps		=	+ledcaps(group_lock)
   grp_led:scroll	=	+ledscroll(group_lock)
   grp:caps_toggle	=	+ledcaps(group_lock)
+  japan:kana_lock	=	+japan(kana_lock)
 
 
 ! option	=	types
