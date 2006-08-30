@@ -9,12 +9,5 @@ if ! grep -q "\$lvmok" $recipedir/*; then
 	exit 0
 fi
 
-mypart=''
-mysize=0
-
-for dev in $DEVICES/*; do
-	[ -d "$dev" ] || continue
-	db_subst partman-auto-crypto/text/use_device DEVICE $(device_name $dev)
-	db_metaget partman-auto-crypto/text/use_device description
-	printf "$dev\t$RET\n"
-done
+db_metaget partman-auto-crypto/text/choice description
+printf "crypto\t$RET\n"

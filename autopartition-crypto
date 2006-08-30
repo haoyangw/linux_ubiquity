@@ -27,15 +27,9 @@ if type update-dev >/dev/null 2>&1; then
 	log-output -t update-dev update-dev
 fi
 
-# Check if the device already contains any physical volumes
-realdev=$(mapdevfs "$(cat $dev/device)")
-if pv_get_info "$realdev"; then
-	bail_out pv_on_device
-fi
+wipe_disk || exit $?
 
 choose_recipe "$free_size" lvm || exit $?
-
-wipe_disk || exit $?
 
 # Check if partition is usable; use existing partman-auto template as we depend on it
 if [ "$free_type" = unusable ]; then
@@ -47,8 +41,13 @@ free_size=$(expr 0000000"$free_size" : '0*\(..*\)......$') # convert to megabyte
 
 decode_recipe $recipe lvm
 
-# Check if the recipe contains lvmok tags otherwise fail
-if [ -z "$(echo "$scheme" | grep "lvmok")" ]; then
+# Make sure the recipe contains lvmok tags
+if ! echo "$scheme" | grep -q "lvmok"; then
+	bail_out unusable_recipe
+fi
+
+# Make sure a boot partition isn't marked as lvmok
+if echo "$scheme" | grep "lvmok" | grep -q "[[:space:]]/boot[[:boot:]]"; then
 	bail_out unusable_recipe
 fi
 
@@ -61,7 +60,7 @@ fi
 ### - recipe 2 everything that can go on lvm and it's calculated in perform_recipe_by_lvm.
 
 # Get the scheme of partitions that must be created outside LVM
-normalscheme=$(echo "$scheme" | grep -v "lvmok\|linux-swap")
+normalscheme=$(echo "$scheme" | grep -v "lvmok")
 
 # Check if the scheme contains a boot partition; if not warn the user
 if ! echo "$normalscheme" | grep -q "[[:space:]]/boot[[:space:]]"; then
@@ -79,6 +78,12 @@ expand_scheme
 clean_method
 
 create_primary_partitions
+
+# This variable will be used to store the partitions that will be LVM
+# by create_partitions; zero it to be sure it's not cluttered.
+# It will be used later to provide real paths to partitions to LVM.
+# (still one atm)
+devfspv_devices=''
 
 create_partitions
 
@@ -157,8 +162,7 @@ for dev in $DEVICES/*; do
 	done
 done
 
-# The crypto device is now setup, create VG and attach each partition
-# as a physical volume
+# Choose name, create VG and attach each partition as a physical volume
 noninteractive=true
 while true; do
 	db_input medium partman-auto-lvm/new_vg_name || eval $noninteractive
