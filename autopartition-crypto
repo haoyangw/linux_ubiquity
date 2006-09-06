@@ -14,25 +14,18 @@ auto_lvm_prepare $dev $method || exit 1
 
 found="no"
 for dev in $DEVICES/*; do
-
 	[ -d "$dev" ] || continue
 	cd $dev
 	partitions=
 	open_dialog PARTITIONS
 	while { read_line num id size type fs path name; [ "$id" ]; }; do
 		if [ "$fs" != free ]; then
-			partitions="$partitions $id:$num:$size:$path"
+			partitions="$partitions $id"
 		fi
 	done
         close_dialog
 
-	for p in $partitions; do
-		set -- $(IFS=: && echo $p)
-		id=$1
-		num=$2
-		size=$3
-		path=$4
-
+	for id in $partitions; do
 		[ -f $id/method ] || continue
 		method=$(cat $id/method)
 		[ $method = crypto ] || continue
@@ -48,7 +41,7 @@ done
 crypto_check_setup || exit 1
 crypto_setup no || exit 1
 
-# This is a cludge to workaround parted's refusal to allow dm devices
+# This is a kludge to workaround parted's refusal to allow dm devices
 # to be used for LVM
 for dev in $DEVICES/*; do
 	[ -d "$dev" ] || continue
@@ -64,13 +57,11 @@ for dev in $DEVICES/*; do
 	open_dialog PARTITIONS
 	while { read_line num id size type fs path name; [ "$id" ]; }; do
 		[ "$fs" != free ] || continue
-		partitions="$partitions $id,$path"
+		partitions="$partitions $id"
 	done
 	close_dialog
 
-	for part in $partitions; do
-		id=${part%,*}
-		path=${part#*,}
+	for id in $partitions; do
 		for file in acting_filesystem filesystem format formatable use_filesystem; do
 			rm -f $id/$file
 		done

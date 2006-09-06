@@ -3,7 +3,6 @@ version at your option.
 On Debian system, the GPL is available in 
 /usr/share/common-licenses/GPL-2
 
-partman-auto-crypto is heavily based on partman-auto-lvm, with changes made 
-by David Härdeman <david@2gen.com>. The only file with substantial changes 
-from the partman-auto-lvm base is 
-automatically_partition/some_device_crypto/do_option.
+partman-auto-crypto mostly uses shared code from partman-auto-lvm and
+partman-crypto. The only file with some substantial additional code is
+autopartition-crypto written by David Härdeman <david@hardeman.nu>.
