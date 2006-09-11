@@ -31,7 +31,7 @@ for dev in $DEVICES/*; do
 		[ $method = crypto ] || continue
 
 		echo "dm-crypt" > $id/crypto_type
-		crypto_set_defaults "$dev/$id" "dm-crypt" || exit 1
+		crypto_prepare_method "$dev/$id" "dm-crypt" || exit 1
 		found="yes"
 		break
 	done
