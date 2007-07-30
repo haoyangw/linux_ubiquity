@@ -21,6 +21,7 @@ install: build
 	dh_testroot
 	dh_clean -k
 	dh_install autopartition-loop bin
+	debian/install-rc finish.d
 
 binary-indep: build install
 	dh_testdir
