@@ -120,8 +120,7 @@ case $partition_fs in
 		exit 1
 		;;
 esac
-# TODO: avoid completely filling up the disk
-free_size="$(expr "$cursize" - "$minsize")"
+free_size="$(expr \( "$cursize" - "$minsize" \) \* 9 / 10)"
 # convert to megabytes
 free_size="$(expr 0000000"$free_size" : '0*\(..*\)......$')"
 
