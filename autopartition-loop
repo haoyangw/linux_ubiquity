@@ -236,12 +236,25 @@ setup_loop () {
 		shift
 		continue
 	fi
-	for loop in /dev/loop* /dev/loop/*; do
+	if [ "$4" = linux-swap ]; then
+		loops="/host$path"
+	else
+		loops="$(echo /dev/loop* /dev/loop/*)"
+	fi
+	for loop in $loops; do
 		[ -e "$loop" ] || continue
-		loopfile="$(losetup "$loop")" || continue
-		# The following works with both busybox's losetup and
-		# util-linux's losetup. Yes, this is ugly.
-		loopfile="$(echo "$loopfile" | sed 's,.*\(/host/[^)]*\).*,\1,')"
+		case $loop in
+			/dev/loop*)
+				loopfile="$(losetup "$loop")" || continue
+				# The following works with both busybox's
+				# losetup and util-linux's losetup. Yes,
+				# this is ugly.
+				loopfile="$(echo "$loopfile" | sed 's,.*\(/host/[^)]*\).*,\1,')"
+				;;
+			*)
+				loopfile="$loop"
+				;;
+		esac
 		[ "$loopfile" = "/host$path" ] || continue
 
 		dirname="$(echo "$loop" | sed 's:/:=:g')"
@@ -295,6 +308,8 @@ foreach_partition 'setup_loop $*'
 db_progress STEP 1
 
 update_all
+
+apt-install lupin-support
 
 db_progress STOP
 
