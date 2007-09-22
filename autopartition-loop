@@ -193,6 +193,9 @@ done
 mkdir -p /host
 mount $mount_move /target /host # TODO error handling
 
+# Don't try to mount this again later.
+rm -f $partition_id/mountpoint
+
 # Ensure that no old loop images are present.
 found_images=
 for path in $imagepaths; do
@@ -238,7 +241,7 @@ setup_loop () {
 	esac
 	mkdir -p "/host${path%/*}"
 	rm -f "/host$path"
-	dd if=/dev/zero of="/host$path" bs="1000000" count="$1"
+	dd if=/dev/zero of="/host$path" bs="1000000" seek="$1" count=0
 	if ! losetup -f "/host$path"; then
 		shift
 		continue
