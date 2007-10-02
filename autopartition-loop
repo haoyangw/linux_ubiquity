@@ -185,7 +185,7 @@ if [ "$mountpoint" = /target ]; then
 	# nothing to do
 	:
 elif [ "$mountpoint" ]; then
-	if ! mount -o move "$mountpoint" /target; then
+	if ! mount $mount_move "$mountpoint" /target; then
 		logger -t partman-auto-loop "Error: Failed to move $mountpoint to /target"
 		exit 1
 	fi
