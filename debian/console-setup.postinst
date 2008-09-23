@@ -2,6 +2,9 @@
 
 set -e
 
+# Source debconf library.
+. /usr/share/debconf/confmodule
+
 # The same as /usr/bin/which - in order to make this script work
 # in environments where "which" is not available
 which () {
@@ -31,12 +34,9 @@ fi
 CONFIGDIR=/etc/console-setup
 CONFIGFILE=/etc/default/console-setup
 
-# Source debconf library.
-. /usr/share/debconf/confmodule
-
 if [ "$1" = "configure" ]; then
     
-    db_get console-setup/codeset
+    db_get console-setup/codesetcode
     codeset="$RET"
     db_get console-setup/fontface
     fontface="$RET"
@@ -45,8 +45,12 @@ if [ "$1" = "configure" ]; then
 
     fontname=$codeset-$fontface$fontsize.psf.gz
     
-    db_get console-setup/charmap
-    charmap="$RET"
+    if which ckbcomp-mini >/dev/null; then
+	charmap=UTF-8
+    else
+	db_get console-setup/charmap
+	charmap="${RET:-UTF-8}"
+    fi
 
     db_get console-setup/ttys
     ttys="$RET"
@@ -75,6 +79,7 @@ if [ "$1" = "configure" ]; then
     if [ ! -e $CONFIGFILE ]; then
 	cat /usr/share/doc/console-setup/examples/console-setup \
 	    /usr/share/doc/console-setup-mini/examples/console-setup \
+	    /usr/share/console-setup-mini/console-setup.proto \
 	    2>/dev/null >$CONFIGFILE || true
 	cat >>$CONFIGFILE <<EOF
 
@@ -136,7 +141,7 @@ fi
 
 # In d-i debhelper doesn't use /etc/init.d scripts :-)
 if [ -f /usr/share/console-setup-mini/console-setup.config ]; then
-    setupcon
+    setupcon --force --save
 fi
 
 #DEBHELPER#

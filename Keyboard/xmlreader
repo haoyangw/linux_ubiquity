@@ -100,7 +100,8 @@ sub parse_configItem {
 	    if (! %{$arg->[0]}) {
 		$description = parse_text $arg;
 	    }
-	} elsif ($tag eq 'shortDescription' || $tag eq '_description') {
+	} elsif ($tag =~ /^(shortDescription|_description
+                           |vendor|languageList|countryList)$/x) {
 	} elsif ($tag eq 0) {
 	    warning "configItem: Garbage in configItem: $arg.\n" if ($arg !~ /^\s*$/);
 	} else {
@@ -261,6 +262,21 @@ while (@{$tree}) {
     if ($tag eq 'xkbConfigRegistry') {
 	parse_xkbConfigRegistry $arg;
     }
+}
+
+# Fixups for model names we need
+my %modelvalues = map { $_ => 1 } values %models;
+if (not exists $modelvalues{amiga}) {
+    $models{'Amiga'} = 'amiga';
+}
+if (not exists $modelvalues{ataritt}) {
+    $models{'Atari TT'} = 'ataritt';
+}
+if (not exists $modelvalues{sun4}) {
+    $models{'Sun Type 4'} = 'sun4';
+}
+if (not exists $modelvalues{sun5}) {
+    $models{'Sun Type 5'} = 'sun5';
 }
 
 print <<'EOT';

@@ -65,6 +65,10 @@ set -e
 
 CONFIGFILE=/etc/default/console-setup
 
+## PACKAGE ## Will be replaced by assignment for $package
+
+# package=console-setup
+
 ## FONTSETS ## Will be replaced by assignment for $fontsets:
 
 # fontsets='Arabic-Fixed15
@@ -90,6 +94,28 @@ CONFIGFILE=/etc/default/console-setup
 # layout*el*Greek
 # ...
 # variant*it*nodeadkeys*Eliminate dead keys'
+
+## CODESETS ##
+
+codesets='Arabic*. Arabic
+Armenian*# Armenian
+CyrKoi*# Cyrillic - KOI8-R and KOI8-U
+CyrAsia*# Cyrillic - non-Slavic languages
+CyrSlav*# Cyrillic - Slavic languages (also Bosnian and Serbian Latin)
+Ethiopian*. Ethiopic
+Georgian*# Georgian
+Greek*# Greek
+Hebrew*# Hebrew
+Lao*# Lao
+Lat15*# Latin1 and Latin5 - western Europe and Turkic languages
+Lat2*# Latin2 - central Europe and Romanian
+Lat38*# Latin3 and Latin8 - Chichewa; Esperanto; Irish; Maltese and Welsh
+Lat7*# Latin7 - Lithuanian; Latvian; Maori and Marshallese
+Vietnamese*. Latin - Vietnamese
+Thai*# Thai
+Uni1*. Combined - Latin; Slavic Cyrillic; Hebrew; basic Arabic
+Uni2*. Combined - Latin; Slavic Cyrillic; Greek
+Uni3*. Combined - Latin; Slavic and non-Slavic Cyrillic'
 
 db_capb backup
 
@@ -120,6 +146,12 @@ ask_debconf () {
     default_description=`echo "$kbdnames" |  
         grep "^$prefix\*${default_code}\*" |
         sed -e "s/^$prefix\*${default_code}\*//"`
+    if [ -z "$default_description" ]; then
+	# Vor XkbVariant the empty string is usualy a sensible default
+	default_description=`echo "$kbdnames" |  
+            grep "^$prefix\*\*" |
+            sed -e "s/^$prefix\*\*//"`
+    fi
     if [ -n "$default_description" ]; then
 	db_default $template "$default_description"
     fi
@@ -149,6 +181,8 @@ ask_debconf () {
 # ppc/chrp	pc,mac		"machine: CHRP"
 # ppc/pmac	mac		"machine: PowerMac|[Pp]ower[Bb]ook*|Power|iMac*|PowerMac1*"
 # ppc/prep	pc		"machine: PReP"
+# ppc/ps3	pc		"platform: PS3"
+# ppc/cell	pc		"platform: Cell"
 # ppc/{bbox,mbx,ppc64,82xx,8xx} Not yet supported by Debian
 
 # arm/*		pc		(refered to as 'arm' only)
@@ -165,12 +199,17 @@ guess_arch () {
     
     if [ "$arch" = 'powerpc' -o "$arch" = 'm68k' ]; then
 	if [ "$arch" = powerpc ]; then
-	    line=`sed -n 's/^machine.*: *//p' /proc/cpuinfo`
-	    if [ "$line" = '' ]; then
-		echo unknown
-		return 0
+	    line=`sed -n 's/^platform.*: *//p' /proc/cpuinfo`
+	    if [ "$line" = PS3 ] || [ "$line" = Cell ]; then
+		subarch=`echo $line|tr A-Z a-z`
+	    else
+		line=`sed -n 's/^machine.*: *//p' /proc/cpuinfo`
+		if [ "$line" = '' ]; then
+		    echo unknown
+		    return 0
+		fi
+		subarch=`echo $line|tr A-Z a-z`
 	    fi
-	    subarch=`echo $line|tr A-Z a-z`
 	elif [ "$arch" = m68k ]; then
 	    line=`sed -n 's/^Model.*: *//p' /proc/hardware`
 	    if [ "$line" = '' ]; then
@@ -227,15 +266,28 @@ available_fontsizes () {
 	uniq
 }
 
+decode_codeset () {
+    echo "$codesets" | \
+	grep -F "$**" | \
+	sed 's/.*[*]//'
+}
+
+encode_codeset () {
+    echo "$codesets" | \
+	grep -F "*$*" | \
+	sed 's/[*].*//'
+}
+
 if which locale >/dev/null; then
     eval `locale`
 fi
 
 if [ "$LC_CTYPE"  -a "$LC_CTYPE" != C ]; then
     locale=$LC_CTYPE
-else
-    db_get debian-installer/locale
+elif db_get debian-installer/locale && [ "$RET" ]; then
     locale="$RET"
+else
+    locale=C
 fi
 
 case "$locale" in
@@ -319,7 +371,7 @@ case "$locale" in
 	default_codeset=Lat15
 	codeset_priority=low
 	;;
-    eo_*)
+    eo|eo.*|eo_*|eo\@*)
 	default_codeset=Lat38
 	codeset_priority=low
 	;;
@@ -640,12 +692,15 @@ case "$locale" in
 	codeset_priority=high
 	;;
 esac
+if [ "$default_codeset" = unsupported ]; then
+    default_codeset=Uni1
+fi
 
-
+default_codeset="`decode_codeset $default_codeset`"
 
 default_layout=''
 default_variant=''
-layout_priority=''
+layout_priority=critical
 case "$locale" in
     # Keyboards for countries
     *_AL*)
@@ -670,8 +725,15 @@ case "$locale" in
     *_BY*)
 	default_layout=by  # Belarus
 	;;
-    *_CA*)
+    fr_CA*)
 	default_layout=ca  # Canada
+	;;
+    *_CA*)
+	default_layout=us  # U.S. English
+	;;
+    fr_CH*)
+	default_layout=ch  # Switzerland
+	default_variant=fr # French
 	;;
     *_CH*)
 	default_layout=ch  # Switzerland
@@ -802,13 +864,16 @@ case "$locale" in
 	default_layout=ara # Arabic
 	;;
     bs_*)
-	default_layout=bs  # Bosnia and Herzegovina
+	default_layout=ba  # Bosnia and Herzegovina
 	;;
     de_*)
 	default_layout=de  # Germany
 	;;
     el_*)
 	default_layout=gr  # Greece
+	;;
+    eo|eo.*|eo_*|eo\@*)
+	default_layout=epo  # Esperanto
 	;;
     fr_*)
 	default_layout=fr  # France
@@ -820,7 +885,7 @@ case "$locale" in
 	;;
     hi_*)
 	default_layout=in  # India
-	default_variant=dev # Devangari
+	default_variant=deva # Devanagari
 	;;
     hr_*)
 	default_layout=hr  # Croatia
@@ -869,15 +934,21 @@ case "$locale" in
 	;;
 esac
 
-if which locale >/dev/null; then
-    default_charmap=`locale charmap`
-else
-    default_charmap=unknown # TODO: d-i
-fi
-if [ "$locale" = C ]; then
+if \
+    [ -d /lib/debian-installer ] \
+    && db_get debian-installer/charmap \
+    && [ "$RET" ]
+then
+    default_charmap="$RET"
+elif [ "$locale" = C ]; then
     default_charmap=UTF-8
     charmap_priority=high
-elif echo "$charmaps" | grep "$default_charmap" >/dev/null; then
+elif which locale >/dev/null; then
+    default_charmap=`locale charmap`
+else
+    default_charmap=unknown
+fi
+if echo "$charmaps" | grep "$default_charmap" >/dev/null; then
     charmap_priority=low
 else
     default_charmap=UTF-8
@@ -947,11 +1018,19 @@ case "$arch" in
 	default_model=pc105
 	model_priority=medium
 	;;
+    powerpc/pasemi)
+	default_model=pc105
+	model_priority=medium
+	;;
     powerpc/powermac*)
 	default_model=pc105
 	model_priority=medium
 	;;
     powerpc/prep)
+	default_model=pc105
+	model_priority=medium
+	;;
+    powerpc/ps3|powerpc/cell)
 	default_model=pc105
 	model_priority=medium
 	;;
@@ -969,22 +1048,148 @@ case "$arch" in
 	;;
 esac    
 
-######################################################################
+#######################################################################
+
+# Use the value of debian-installer/keymap to get better default
+# layout.  Lower the priority of the Debconf question to medium.
+
+# This is a desperation measure, but required for migration from
+# pre-console-setup systems without X installed. We just have to copy
+# the guesswork formerly done by xserver-xorg.config.
+
+if db_get debian-installer/keymap && [ "$RET" ]; then
+    di_keymap="${RET##mac-usb-}"
+    di_keymap="${di_keymap%%-latin1}"
+
+    XKBMODEL=''
+    XKBLAYOUT=''
+    XKBVARIANT=''
+    case "$di_keymap" in
+	be2) XKBLAYOUT="be";;
+	bg) XKBLAYOUT="bg"; XKBVARIANT="bds";;
+	br) XKBLAYOUT="us"; XKBVARIANT="intl"; XKBMODEL="pc104";;
+	br-abnt2) XKBLAYOUT="br"; XKBVARIANT="abnt2"; XKBMODEL="abnt2";;
+	by) XKBLAYOUT="by";;
+	cf) XKBLAYOUT="ca"; XKBVARIANT="fr";;
+	croat) XKBLAYOUT="hr";;
+	cz-lat2) XKBLAYOUT="cz";;
+	de-latin1-nodeadkeys) XKBLAYOUT="de"; XKBVARIANT="nodeadkeys";;
+	de) XKBLAYOUT="de";;
+	dvorak) XKBLAYOUT="us"; XKBVARIANT="dvorak"; XKBMODEL="pc104";;
+	dk) XKBLAYOUT="dk";;
+	es) XKBLAYOUT="es";;
+	et) XKBLAYOUT="ee";;
+	'fi') XKBLAYOUT="fi";;
+	fr-latin9) XKBLAYOUT="fr"; XKBVARIANT="latin9";;
+	fr_CH) XKBLAYOUT="ch"; XKBVARIANT="fr";;
+	fr) XKBLAYOUT="fr";;
+	hebrew) XKBLAYOUT="il";;
+	hu) XKBLAYOUT="hu";;
+	gb) XKBLAYOUT="gb";;
+	is) XKBLAYOUT="is";;
+	it) XKBLAYOUT="it";;
+	jp106) XKBLAYOUT="jp"; XKBVARIANT="jp106"; XKBMODEL="jp106";;
+	la) XKBLAYOUT="latam";;
+	lt) XKBLAYOUT="lt";; 
+	lv-latin4) XKBLAYOUT="lv";;
+	mac-us-std) XKBLAYOUT="us";;
+	mac-de2-ext) XKBLAYOUT="de"; XKBVARIANT="nodeadkeys";;
+	mac-fr2-ext) XKBLAYOUT="fr";;
+	mac-fr3) XKBLAYOUT="fr";;
+	mac-es) XKBLAYOUT="es";;
+	mk) XKBLAYOUT="mk";;
+	nl) XKBLAYOUT="nl";;
+	no) XKBLAYOUT="no";;
+	pl) XKBLAYOUT="pl";;
+	pt) XKBLAYOUT="pt";;
+	ro) XKBLAYOUT="ro";;
+	ru) XKBLAYOUT="ru";;
+	se) XKBLAYOUT="se";;
+	sg) XKBLAYOUT="ch"; XKBVARIANT="de";;
+	sk-qwerty) XKBLAYOUT="sk"; XKBVARIANT="qwerty";;
+	slovene) XKBLAYOUT="si";;
+	sr-cy) XKBLAYOUT="cs";;
+	trf|trfu) XKBLAYOUT="tr"; XKBVARIANT="f";;
+	trq|trqu) XKBLAYOUT="tr";;
+	ua) XKBLAYOUT="ua";;
+	uk) XKBLAYOUT="gb";;
+	us) XKBLAYOUT="us"; XKBMODEL="pc104";;
+    esac
+
+    # Currently the following two lines are meaningless but stay here
+    # in case some wants to use the real XkbLayout and XkbVariant for
+    # the non-Latin layouts
+    XKBLAYOUT=${XKBLAYOUT#*,}
+    XKBVARIANT=${XKBVARIANT#*,}
+
+    case "$XKBLAYOUT" in
+	'')
+	    layout_priority=critical
+	    ;;
+	bg)
+	    # since there are two incompatible layouts and the console
+	    # provides only one of them
+	    default_layout="$XKBLAYOUT"
+	    default_variant="$XKBVARIANT"
+	    layout_priority=high
+	    ;;
+	*)
+	    if [ "$XKBMODEL" ]; then
+		default_model="$XKBMODEL"
+	    fi
+	    default_layout="$XKBLAYOUT"
+	    default_variant="$XKBVARIANT"
+	    layout_priority=medium
+	    ;;
+    esac
+fi
+    
+# Get defaults from debconf, to allow preseeding.
+if [ -d /lib/debian-installer ]; then
+    if db_get console-setup/modelcode && [ "$RET" ]; then
+	default_model="$RET"
+    fi
+    if db_get console-setup/layoutcode && [ "$RET" ]; then
+	default_layout="$RET"
+	layout_priority=medium
+    fi
+    if db_get console-setup/variantcode && [ "$RET" ]; then
+	default_variant="$RET"
+    fi
+    if db_get console-setup/optionscode && [ "$RET" ]; then
+	XKBOPTIONS="$RET"
+	got_xkboptions=yes
+    fi
+    if db_get console-setup/fontsize && [ "$RET" ]; then
+	db_set console-setup/fontsize-text "$RET"
+	db_set console-setup/fontsize-fb "$RET"
+    fi
+fi
 
 # Load the config file, if it exists.
 if [ -e $CONFIGFILE ]; then
     . $CONFIGFILE || true
     
+    got_full_config=yes
+    got_xkboptions=yes
+    model_priority=medium
+    layout_priority=medium
     default_ttys="$ACTIVE_CONSOLES"
     default_charmap="$CHARMAP"
-    default_codeset="$CODESET"
     default_fontface="$FONTFACE"
     default_fontsize="$FONTSIZE"
     default_model="$XKBMODEL"
 
+    default_codeset="`decode_codeset $CODESET`"
+
     case "$XKBLAYOUT" in
+	lt,lt)
+	    default_layout=${XKBLAYOUT%,*}
+	    default_variant="${XKBVARIANT%,*}"
+	    unsupported_layout=no
+	    ;;	    
 	# TODO: make s.t. to not forget to update this list
-	cs,cs|us,am|us,ara|us,ben|us,bd|us,bg|us,bt|us,by|us,deva|us,ge|us,gh|us,gr|us,guj|us,guru|us,il|us,in|us,ir|us,iku|us,jp|us,kan|us,kh|us,la|us,lao|us,lk|us,mk|us,mm|us,mn|us,mv|us,mal|us,ori|us,pk|us,ru|us,scc|us,sy|us,syr|us,tel|us,th|us,tj|us,tam|us,ua|us,uz)
+	cs,cs|us,am|us,ara|us,ben|us,bd|us,bg|us,bt|us,by|us,deva|us,ge|us,gh|us,gr|us,guj|us,guru|us,il|us,in|us,ir|us,iku|jp,jp|us,jp|us,kan|us,kh|us,la|us,lao|us,lk|us,lt|us,mk|us,mm|us,mn|us,mv|us,mal|us,ori|us,pk|us,ru|us,scc|us,sy|us,syr|us,tel|us,th|us,tj|us,tam|us,ua|us,uz)
 	    default_layout=${XKBLAYOUT#*,}
 	    default_variant="${XKBVARIANT#*,}"
 	    unsupported_layout=no
@@ -997,88 +1202,96 @@ if [ -e $CONFIGFILE ]; then
 	    default_variant="$XKBVARIANT"
 	    ;;
     esac
+fi
 
+if [ "$got_xkboptions" = yes ]; then
     default_toggle='No toggling'
     default_switch='No temporary switch'
     default_altgr='No AltGr key'
     default_compose='No compose key'
     for option in `echo $XKBOPTIONS | sed 's/,/ /g'`; do
 	case "$option" in
-	    grp:caps_toggle)
-		default_toggle='Caps Lock';;
-	    grp:toggle)
-		default_toggle='Right Alt';;
-	    grp:rctrl_toggle)
-		default_toggle='Right Control';;
-	    grp:rshift_toggle)
-		default_toggle='Right Shift';;
-	    grp:rwin_toggle)
-		default_toggle='Right Logo key';;
-	    grp:menu_toggle)
-		default_toggle='Menu key';;
+	    compose:caps)
+		default_compose='Caps Lock';;
+	    compose:lwin)
+		default_compose='Left Logo key';;
+	    compose:menu)
+		default_compose='Menu key';;
+	    compose:ralt)
+		default_compose='Right Alt';;
+	    compose:rctrl)
+		default_compose='Right Control';;
+	    compose:rwin)
+		default_compose='Right Logo key';;
+	    grp:alt_caps_toggle)
+		default_toggle='Alt+Caps Lock';;
 	    grp:alt_shift_toggle)
 		default_toggle='Alt+Shift';;
-	    grp:ctrl_shift_toggle)
-		default_toggle='Control+Shift';;
-	    grp:shift_caps_toggle)
-		default_toggle='Shift+Caps Lock';;
+	    grp:caps_toggle)
+		default_toggle='Caps Lock';;
 	    grp:ctrl_alt_toggle)
 		default_toggle='Control+Alt';;
-	    grp:shifts_toggle)
-		default_toggle='Both Shift keys together';;
-	    grp:ctrls_toggle)
-		default_toggle='Both Control keys together';;
-	    grp:alts_toggle)
-		default_toggle='Both Alt keys together';;
+	    grp:ctrl_shift_toggle)
+		default_toggle='Control+Shift';;
 	    grp:lalt_toggle)
 		default_toggle='Left Alt';;
+	    grp:lctrl_lshift_toggle)
+		default_toggle='Left Control+Left Shift';;
 	    grp:lctrl_toggle)
 		default_toggle='Left Control';;
 	    grp:lshift_toggle)
 		default_toggle='Left Shift';;
-	    grp:lwin_toggle)
-		default_toggle='Left Logo key';;
-	    grp:switch)
-		default_switch='Right Alt';;
 	    grp:lswitch)
 		default_switch='Left Alt';;
-	    grp:rwin_switch)
-		default_switch='Right Logo key';;
 	    grp:lwin_switch)
 		default_switch='Left Logo key';;
+	    grp:lwin_toggle)
+		default_toggle='Left Logo key';;
+	    grp:menu_toggle)
+		default_toggle='Menu key';;
+	    grp:rctrl_toggle)
+		default_toggle='Right Control';;
+	    grp:rshift_toggle)
+		default_toggle='Right Shift';;
+	    grp:rwin_switch)
+		default_switch='Right Logo key';;
+	    grp:rwin_toggle)
+		default_toggle='Right Logo key';;
+	    grp:sclk_toggle)
+		default_toggle='Scroll Lock key';;
+	    grp:switch)
+		default_switch='Right Alt';;
+	    grp:toggle)
+		default_toggle='Right Alt';;
 	    grp:win_switch)
 		default_switch='Both Logo keys';;
-	    lv3:ralt_switch)
-		default_altgr='Right Alt';;
-	    lv3:switch)
-		default_altgr='Right Control';;
-	    lv3:menu_switch)
-		default_altgr='Menu key';;
-	    lv3:rwin_switch)
-		default_altgr='Right Logo key';;
-	    lv3:lwin_switch)
-		default_altgr='Left Logo key';;
-	    lv3:win_switch)
-		default_altgr='Both Logo keys';;
+	    lv3:alt_switch)
+		default_altgr='Both Alt keys';;
+	    lv3:enter_switch)
+		default_altgr='Keypad Enter key';;
 	    lv3:lalt_switch)
 		default_altgr='Left Alt';;
-	    compose:ralt)
-		default_compose='Right Alt';;
-	    compose:rwin)
-		default_compose='Right Logo key';;
-	    compose:rctrl)
-		default_compose='Right Control';;
-	    compose:menu)
-		default_compose='Menu key';;
-	    compose:caps)
-		default_compose='Caps Lock';;
+	    lv3:lwin_switch)
+		default_altgr='Left Logo key';;
+	    lv3:menu_switch)
+		default_altgr='Menu key';;
+	    lv3:ralt_switch)
+		default_altgr='Right Alt';;
+	    lv3:rwin_switch)
+		default_altgr='Right Logo key';;
+	    lv3:switch)
+		default_altgr='Right Control';;
+	    lv3:win_switch)
+		default_altgr='Both Logo keys';;
 	    grp_led:scroll)
 		;;
 	    *)
 		unsupported_layout=yes;;
 	esac
     done
+fi
 
+if [ "$got_full_config" = yes ]; then
     # Store values from config file into debconf db.
     
     db_set console-setup/ttys "$default_ttys"
@@ -1088,13 +1301,15 @@ if [ -e $CONFIGFILE ]; then
     db_set console-setup/fontsize-text "$default_fontsize"
     db_set console-setup/fontsize-fb "$default_fontsize"
     db_set console-setup/fontsize "$default_fontsize"
+fi
+if [ "$got_xkboptions" = yes ]; then
     db_set console-setup/toggle "$default_toggle"
     db_set console-setup/switch "$default_switch"
     db_set console-setup/altgr "$default_altgr"
     db_set console-setup/compose "$default_compose"
 fi
 
-######################################################################
+#######################################################################
 
 STATE=1
 old_state=0
@@ -1123,7 +1338,7 @@ while :; do
 		    STATE=$(($STATE - 1))
 		fi
 	    elif \
-		ask_debconf console-setup/layout critical \
+		ask_debconf console-setup/layout "$layout_priority" \
 		    layout "$default_layout"
 	    then
 		layout="$RET"
@@ -1138,17 +1353,11 @@ while :; do
 		# skip the question without making Debconf loop
 		STATE=$(( $STATE + $STATE - $old_state ))
 	    elif \
-		ask_debconf console-setup/variant critical \
+		ask_debconf console-setup/variant "$layout_priority" \
                     "variant\*${layout}" "$default_variant"
 	    then
 		variant="$RET"
 		case "$layout" in
-		    # TODO: make s.t. to not forget to update this list
-                    # Don't forget to update also the list in kbdcompiler
-		    am|ara|ben|bd|bg|bt|by|cs|deva|ge|gh|gr|guj|guru|il|in|ir|iku|jp|kan|kh|la|lao|lk|mk|mm|mn|mv|mal|ori|pk|ru|scc|sy|syr|tel|th|tj|tam|ua|uz)
-			latin=no
-			real_layout=us,$layout
-			;;
 		    cs)
 			case "$variant" in
 			    latin*)
@@ -1160,6 +1369,28 @@ while :; do
 				real_layout=cs,cs
 				;;
 			esac
+			;;
+		    jp)
+			case "$variant" in
+			    latin)
+				latin=yes
+				real_layout=$layout
+				;;
+			    *)
+				latin=no
+				real_layout=jp,jp
+				;;
+			esac
+			;;
+		    lt)
+			latin=no
+			real_layout=lt,lt
+			;;
+		    # TODO: make s.t. to not forget to update this list.  Don't
+		    # forget to update also the nonlatin list in kbdcompiler
+		    am|ara|ben|bd|bg|bt|by|deva|ge|gh|gr|guj|guru|il|in|ir|iku|kan|kh|la|lao|lk|mk|mm|mn|mv|mal|ori|pk|ru|scc|sy|syr|tel|th|tj|tam|ua|uz)
+			latin=no
+			real_layout=us,$layout
 			;;
 		    *)
 			latin=yes
@@ -1184,6 +1415,17 @@ while :; do
 				"latin,$variant"
 			    ;;
 		    esac
+		elif [ "$real_layout" = lt,lt ]; then
+		    case "$variant" in
+			us)
+			    db_set console-setup/variantcode "us,"
+			    ;;
+			*)
+			    db_set console-setup/variantcode "$variant,us"
+			    ;;
+		    esac
+		elif [ "$real_layout" = jp,jp ]; then
+			    db_set console-setup/variantcode "latin,$variant"
 		else
 		    db_set console-setup/variantcode ",$variant"
 		fi
@@ -1206,6 +1448,14 @@ while :; do
 		if [ "$latin" = no ]; then
 		    db_input high console-setup/toggle || true
 		    db_input medium console-setup/switch || true
+		fi
+		if [ ! -f $CONFIGFILE -a "$layout" = us ]; then
+		    if [ "$variant" = '' ]; then
+			# basic US keyboard doesn't use AltGr.
+			db_default console-setup/altgr 'No AltGr key'
+		    else
+			db_default console-setup/altgr 'Right Alt'
+		    fi
 		fi
 		db_input medium console-setup/altgr || true
 		db_input medium console-setup/compose || true
@@ -1241,16 +1491,14 @@ while :; do
 			toggle=alt_shift_toggle;;
 		    Control+Shift)
 			toggle=ctrl_shift_toggle;;
-		    Shift+Caps\ Lock)
-			toggle=shift_caps_toggle;;
+		    Left\ Control+Left\ Shift)
+			toggle=lctrl_lshift_toggle;;
+		    Scroll\ Lock\ key)
+			toggle=sclk_toggle;;
+		    Alt+Caps\ Lock)
+			toggle=alt_caps_toggle;;
 		    Control+Alt)
 			toggle=ctrl_alt_toggle;;
-		    Both\ Shift\ keys\ together)
-		        toggle=shifts_toggle;;
-		    Both\ Control\ keys\ together)
-		        toggle=ctrls_toggle;;
-		    Both\ Alt\ keys\ together)
-		        toggle=alts_toggle;;
 		    Left\ Alt)
 		        lalt_allocated=yes
 		        toggle=lalt_toggle;;
@@ -1337,6 +1585,8 @@ while :; do
 			    altgr=menu_switch
 			    menu_allocated=yes
 			fi;;
+		    Keypad?Enter?key)
+			altgr=enter_switch;;
 		    Right?Logo?key)
 			if [ "$rwin_allocated" != yes ]; then
 			    altgr=rwin_switch
@@ -1355,6 +1605,15 @@ while :; do
 			    altgr=win_switch
 			    rwin_allocated=yes
 			    lwin_allocated=yes
+			fi;;
+		    Both?Alt?keys)
+			if \
+			    [ "$lalt_allocated" != yes ] \
+			    && [ "$ralt_allocated" != yes ]
+			then
+			    altgr=alt_switch
+			    ralt_allocated=yes
+			    lalt_allocated=yes
 			fi;;
 		    Left?Alt)
 			if [ "$lalt_allocated" != yes ]; then
@@ -1384,6 +1643,11 @@ while :; do
 			if [ "$rwin_allocated" != yes ]; then
 			    compose=rwin
 			    rwin_allocated=yes
+			fi;;
+		    Left?Logo?key)
+			if [ "$lwin_allocated" != yes ]; then
+			    compose=lwin 
+			    lwin_allocated=yes
 			fi;;
 		    Right?Control)
 			if [ "$rctrl_allocated" != yes ]; then
@@ -1424,31 +1688,45 @@ while :; do
 	    fi
 	    ;;		    
 	5)
-	    # add commas
-	    choices=`echo "$charmaps" | sed -e 's/$/,/g' | sort `
-	    # remove newlines
-	    choices=`echo $choices | sed -e 's/,$//' `
-	    db_subst console-setup/charmap CHOICES "$choices"
-	    db_default console-setup/charmap "$default_charmap"
-	    db_input $charmap_priority console-setup/charmap || true
-	    if db_go; then
-		STATE=$(($STATE + 1))
+	    if [ "$package" = console-setup-mini ]; then
+		if [ "$STATE" -ge "$old_state" ]; then
+		    STATE=$(($STATE + 1))
+		else
+		    STATE=$(($STATE - 1))
+		fi
+		charmap=UTF-8
 	    else
-		STATE=$(($STATE - 1))
+		# add commas
+		choices=`echo "$charmaps" | sed -e 's/$/,/g' | sort `
+		# remove newlines
+		choices=`echo $choices | sed -e 's/,$//' `
+		db_subst console-setup/charmap CHOICES "$choices"
+		db_default console-setup/charmap "$default_charmap"
+		db_input $charmap_priority console-setup/charmap || true
+		if db_go; then
+		    STATE=$(($STATE + 1))
+		else
+		    STATE=$(($STATE - 1))
+		fi
+		db_get console-setup/charmap
+		charmap=$RET
 	    fi
-	    db_get console-setup/charmap
-	    charmap=$RET
 	    ;;
 	6)
-	    db_default console-setup/codeset "$default_codeset"
+	    # It shouldn't be possible for $default_codeset to be
+	    # empty, but just a precaution.
+	    if [ "$default_codeset" ]; then
+		db_default console-setup/codeset "$default_codeset"
+	    fi
 	    db_input $codeset_priority console-setup/codeset || true
 	    if db_go; then
+		db_get console-setup/codeset
+		codeset="`encode_codeset $RET`"
+		db_set console-setup/codesetcode "$codeset"
 		STATE=$(($STATE + 1))
 	    else
 		STATE=$(($STATE - 1))
 	    fi
-	    db_get console-setup/codeset
-	    codeset=$RET
 	    ;;
 	7)
 	    fontfaces=`available_fontfaces`
@@ -1570,6 +1848,23 @@ while :; do
     old_state=$starting_state
 done
 
-if [ $STATE -eq 1 ]; then
+if [ $STATE -eq 0 ]; then
     exit 10
+else
+    # we don't do the following corrections during the state 2 or 3 of
+    # the loop because if the user backs up and selects another layout
+    # the keyboard model will be wrong.  We also want the combinations
+    # Brasilian layout on Japanese keyboard and Japanese layout on
+    # Brasilian keyboard to be possible.
+    db_get console-setup/modelcode
+    if [ "$RET" = "$default_model" ]; then
+	if [ "$layout" = br ]; then 
+	    model=abnt2
+	elif [ "$layout" = jp ]; then 
+	    model=jp106
+	fi
+	db_set console-setup/modelcode "$model"
+    fi
 fi
+
+exit 0
