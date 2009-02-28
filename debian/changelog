@@ -1,3 +1,27 @@
+localechooser (2.10) unstable; urgency=low
+
+  [ Christian Perrier ]
+  * Add commented entry for Breton in languagelist
+  * Add commented entry for Asturian in languagelist
+  * Activate Kazakh
+
+  [ Philip Hands ]
+  * in localechooser.isinstallable check if we're in an auto-install,
+    and if so that we have a preseed source.  If so, return false delaying
+    the locale configuration, but if the preseed source is missing, touch:
+      /var/run/preseed_unspecified_at_boot
+    in order to flag that we're not really doing a proper auto-install
+
+  [ Colin Watson ]
+  * Remove "COUTRYNAME" typo; this variable isn't used any more anyway.
+  * Merge from Ubuntu:
+    - Install kbd rather than console-tools. Remove configuration file
+      changes that: (a) modify a dpkg-handled conffile and so are policy
+      violations; (b) are partly composed of workarounds for console-tools
+      bugs not present in kbd; (c) are superseded by console-setup anyway.
+
+ -- Christian Perrier <bubulle@debian.org>  Sat, 28 Feb 2009 11:01:16 +0100
+
 localechooser (2.09) unstable; urgency=low
 
   * Fix incorrect use of no longer existing variable.
