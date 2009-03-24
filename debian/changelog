@@ -1,3 +1,66 @@
+console-setup (1.29) unstable; urgency=low
+
+  [ Anton Zinoviev ]
+  * Better Arabic letters for VGA16 fonts.  Thanks to Ahmed El-Mahmoudy,
+    closes: #485921.
+  * I was suggested to use VGA font face instead of Terminus by
+    default. Unfortunately in most cases VGA is incomplete so in these
+    cases I used Fixed.  I don't think Fixed is better choice than
+    Terminus so feel free to revert the defaults back to Terminus, they
+    are in debian/config.proto around line 1770.  Thanks to Josh Triplett,
+    closes: #497331.
+  * Give VoidSymbol to plain or shifted PrintScreen key.  Patch provided
+    by Colin Watson.  Thanks to Jason Spiro, closes: #501654.
+  * Do not use Shift_Lock instead of Caps_Lock.  Use CtrlL_Lock for
+    keymaps that need this.  Closes: #514212.  The idea was given by
+    Samuel Thibault.  He also provided a patch for proper locale-based
+    capitalization of the letters.
+  * Do not ignore XF86_Switch_VT_* xkeysyms, closes: #514537.   Patch
+    provided by Samuel Thibault.
+  * Recognise the braille keys, closes: #514539.  Patch provided by Samuel
+    Thibault.
+  * Allow to specify more than one font in the configuration file in
+    FONT=...  Thanks to Samuel Thibault, closes: #508862.
+  * On first install read defaults for the keyboard layout from
+    /etc/X11/xorg.conf.  Julien Cristau provided the script parsing
+    xorg.conf. Closes: #515685.
+  * Save cached keymap in /etc/console-setup/cached.kmap.gz if possible.
+    Thanks to Frédéric Boiteux, closes: #509117.
+  * Fix a bug: empty string as keyboard model in the config file when the
+    user selects the default keyboard model.
+  * Do not display error template when debconf doesn't support the layout in
+    the config file.  Ask the user if the settings must be preserved.
+    Debconf questions when the default values for layout or options
+    (coming most likely from xorg.conf) are not supported.
+  
+  [ Colin Watson ]
+  * Merge from Ubuntu:
+    - Fix property counts in Goha and legacy BDF fonts.
+    - Fix keymap reduction not to try to express keymap A in terms of keymap
+      B when B includes keys not mapped by A.
+    - If reading a user configuration file, disable --save, and don't use
+      /etc/console-setup/cached.kmap.gz; using the cached file tends to
+      cause confusion here since the maintainer scripts and init scripts are
+      expecting that to correspond to the main configuration (LP: #332728).
+    - Raise priority to critical for questions preseeded with a nonexistent
+      code (LP: #328078).
+  * Sort the null variant to the top of the choices list rather than to the
+    bottom.
+  * Make %.ekmap target depend on MyKeyboardNames.pl.
+  * Use printf rather than /bin/echo in setupcon; it's typically a shell
+    builtin and is therefore faster.
+
+  [ Christian Perrier ]
+  * Debconf templates and debian/control reviewed by the debian-l10n-
+    english team as part of the Smith review project. Closes: #520375
+  * Debconf translations:
+    - Brazilian Portuguese. Closes: #512457
+    - French
+    - Belarusian. Closes: #520828
+    - Bulgarian
+  
+ -- Anton Zinoviev <zinoviev@debian.org>  Tue, 24 Mar 2009 20:53:51 +0200
+
 console-setup (1.28) unstable; urgency=low
 
   [ Debconf translations ]
