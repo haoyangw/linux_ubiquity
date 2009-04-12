@@ -1,3 +1,39 @@
+console-setup (1.32) unstable; urgency=low
+
+  [ Anton Zinoviev ]
+  * Make Alt+ScrollLock generate Show_Registers and Alt+up generate
+    KeyboardSignal.  Thanks to Steve Cotton, closes: #523792.
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Sun, 12 Apr 2009 18:32:49 +0300
+
+console-setup (1.31) unstable; urgency=low
+
+  [ Debconf translations ]
+  * French corrections (thanks to Florentin Duneau)
+  * Portuguese. Closes: #521224
+  * Czech. Closes: #521660
+  * German. Closes: #522107
+  * Russian. Closes: #522305
+  * Brazilian Portuguese. Closes: #522404
+  * Spanish. Closes: #521806
+  * Thai. Closes: #522534
+
+  [ Frans Pop ]
+  * Change default keyboard layout for Netherlands (NL) to us as the Dutch
+    keyboard layout is only rarely used. This is in line with the existing
+    default in console-data.
+
+  [ Anton Zinoviev ]
+  * Do not combine ctrll with plain when the layout contains unresolved
+    NoSymbol.  Thanks to Steve Cotton, closes: #523559.    
+  * Recognize 'Option "XkbLayout" "layout(variant)" in xorg.conf.  Thanks
+    to Josselin Mouette, closes: #523487.
+  * Use the same mappings for (Alt\+|Control\+|AltGr\+|Shift\+)*F[0-9]+ as
+    defkeymap.kmap and linux-keys-extd.inc.  Thanks to Bert Riding,
+    closes: #523649.
+  
+ -- Anton Zinoviev <zinoviev@debian.org>  Sun, 12 Apr 2009 16:51:46 +0300
+
 console-setup (1.30) unstable; urgency=low
 
   [ Anton Zinoviev ]

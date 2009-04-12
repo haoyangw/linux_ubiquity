@@ -174,7 +174,7 @@ ask_debconf () {
         grep "^$prefix\*${default_code}\*" |
         sed -e "s/^$prefix\*${default_code}\*//"`
     if [ -z "$default_description" ]; then
-	# Vor XkbVariant the empty string is usualy a sensible default
+	# For XkbVariant the empty string is usualy a sensible default
 	default_description=`echo "$kbdnames" |  
             grep "^$prefix\*\*" |
             sed -e "s/^$prefix\*\*//"`
@@ -827,7 +827,7 @@ case "$locale" in
 	default_layout=mk  # Macedonia
 	;;
     *_NL*)
-	default_layout=nl  # Netherlands
+	default_layout=us  # Netherlands
 	;;
     *_MN*)
 	default_layout=mn  # Mongolia
@@ -1196,7 +1196,15 @@ xkb != "" && /^[ \t]*\"[^"]+\"[ \t]*$/ {
     sub("^[ \t]*\"", "");
     sub("\".*", "");
     gsub("[ \t]", "");
-    print xkb "=\"" $0 "\"";
+    if ($1 !~ /[()]/) {
+	print xkb "=\"" $0 "\"";
+    } else {
+	if (xkb == "XKBLAYOUT" && $1 ~ /^[^()]+\([^()]+\)$/) {
+	    split($1, s, /[()]/);
+	    print "XKBLAYOUT=" s[1];
+	    print "XKBVARIANT=" s[2];
+	}
+    }
 }
 '
     eval $(awk "$awk_expr" < /etc/X11/xorg.conf)
