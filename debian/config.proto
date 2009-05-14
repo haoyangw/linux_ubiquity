@@ -165,7 +165,7 @@ ask_debconf () {
     prefix=$3       # The prefix for $kbdnames
     default_code=$4 # The default choice (optional)
     choices=`echo "$kbdnames" | grep "^$prefix\*" | 
-        sed -e "s/^$prefix\*[^\*]*\*//" -e 's/,//g' | sort |
+        sed -e "s/^$prefix\*[^\*]*\*//" -e 's/,/\\\\,/g' | sort |
         sed -e 's/$/,/'`
     choices=`echo $choices | sed 's/, *$//'`
 
@@ -174,7 +174,7 @@ ask_debconf () {
         grep "^$prefix\*${default_code}\*" |
         sed -e "s/^$prefix\*${default_code}\*//"`
     if [ -z "$default_description" ]; then
-	# For XkbVariant the empty string is usualy a sensible default
+	# For XkbVariant the empty string is usually a sensible default
 	default_description=`echo "$kbdnames" |  
             grep "^$prefix\*\*" |
             sed -e "s/^$prefix\*\*//"`
@@ -294,6 +294,7 @@ available_fontsizes () {
     echo "$fontsets" | sort | \
 	grep "^$codeset-$fontface[0-9]" | \
 	sed -e "s/^$codeset-$fontface//" | \
+	sort -n | \
 	uniq
 }
 
@@ -320,6 +321,18 @@ elif db_get debian-installer/locale && [ "$RET" ]; then
 else
     locale=C
 fi
+
+locale_lang=$(echo $locale | sed 's/_.*//')
+locale_country=$(echo $locale | sed 's/.*_//;s/\..*//;s/@.*//')
+locale_modif=
+echo $locale | grep -v -q @ || locale_modif=$(echo $locale | sed 's/.*@//')
+
+eval kbdnames=\"\${kbdnames_${locale_lang}_${locale_country}__${locale_modif}}\"
+[ -n "$kbdnames" ] || eval kbdnames=\"\${kbdnames_${locale_lang}_${locale_country}}\"
+[ -n "$kbdnames" ] || eval kbdnames=\"\${kbdnames_${locale_lang}__${locale_modif}}\"
+[ -n "$kbdnames" ] || eval kbdnames=\"\${kbdnames_${locale_lang}}\"
+[ -n "$kbdnames" ] || kbdnames="$kbdnames_C"
+! type iconv >/dev/null || kbdnames="$(echo "$kbdnames" | iconv -f UTF-8)"
 
 case "$locale" in
     *KOI8*|*koi8*)
@@ -532,6 +545,10 @@ case "$locale" in
 	;;
     lv_*)
 	default_codeset=Lat7
+	codeset_priority=low
+	;;
+    ky_*)
+	default_codeset=CyrAsia
 	codeset_priority=low
 	;;
     mi_*)
@@ -822,6 +839,12 @@ case "$locale" in
 	;;
     *_LV*)
 	default_layout=lv  # Latvia
+	;;
+    *_KG*)
+	default_layout=kg  # Kyrgyzstan
+	;;
+    *_MA*)
+	default_layout=ma  # Morocco
 	;;
     *_MK*)
 	default_layout=mk  # Macedonia
@@ -1126,6 +1149,7 @@ if db_get debian-installer/keymap && [ "$RET" ]; then
 	mac-fr2-ext) XKBLAYOUT="fr";;
 	mac-fr3) XKBLAYOUT="fr";;
 	mac-es) XKBLAYOUT="es";;
+	ky) XKBLAYOUT="us,kg";;
 	mk) XKBLAYOUT="us,mk";;
 	nl) XKBLAYOUT="nl";;
 	no) XKBLAYOUT="no";;
@@ -1223,6 +1247,9 @@ if [ "$CHARMAP" ]; then
 fi
 if [ "$FONTFACE" ]; then
     default_fontface="$FONTFACE"
+elif [ -e $CONFIGFILE ]; then
+    db_metaget console-setup/use_system_font description
+    default_fontface="$RET"
 fi
 if [ "$FONTSIZE" ]; then
     default_fontsize="$FONTSIZE"
@@ -1253,7 +1280,7 @@ if [ "$XKBLAYOUT" ]; then
 	    unsupported_layout=no
 	    ;;
 	# TODO: make s.t. to not forget to update this list
-	cs,cs|us,am|us,ara|us,ben|us,bd|us,bg|us,bt|us,by|us,deva|us,ge|us,gh|us,gr|us,guj|us,guru|us,il|us,in|us,ir|us,iku|us,kan|us,kh|us,la|us,lao|us,lk|us,lt|us,mk|us,mm|us,mn|us,mv|us,mal|us,ori|us,pk|us,ru|us,scc|us,sy|us,syr|us,tel|us,th|us,tj|us,tam|us,ua|us,uz)
+	cs,cs|us,am|us,ara|us,ben|us,bd|us,bg|us,bt|us,by|us,deva|us,ge|us,gh|us,gr|us,guj|us,guru|us,il|us,in|us,ir|us,iku|us,kan|us,kh|us,kz|us,la|us,lao|us,lk|us,lt|us,kg|us,mk|us,mm|us,mn|us,mv|us,mal|us,ori|us,pk|us,ru|us,scc|us,sy|us,syr|us,tel|us,th|us,tj|us,tam|us,ua|us,uz)
 	    if [ "${XKBVARIANT%,*}" = '' ]; then
 		default_layout="${XKBLAYOUT#*,}"
 		default_variant="${XKBVARIANT#*,}"
@@ -1489,7 +1516,7 @@ while :; do
 			;;
 		    # TODO: make s.t. to not forget to update this list.  Don't
 		    # forget to update also the nonlatin list in kbdcompiler
-		    am|ara|ben|bd|bg|bt|by|deva|ge|gh|gr|guj|guru|il|in|ir|iku|kan|kh|la|lao|lk|mk|mm|mn|mv|mal|ori|pk|ru|scc|sy|syr|tel|th|tj|tam|ua|uz)
+		    am|ara|ben|bd|bg|bt|by|deva|ge|gh|gr|guj|guru|il|in|ir|iku|kan|kh|kz|la|lao|lk|kg|mk|mm|mn|mv|mal|ori|pk|ru|scc|sy|syr|tel|th|tj|tam|ua|uz)
 			latin=no
 			real_layout=us,$layout
 			;;
@@ -1875,6 +1902,8 @@ while :; do
 	    choices=`echo "$fontfaces" | sed -e 's/$/,/g'`
 	    # remove newlines
 	    choices=`echo $choices | sed -e 's/,$//'`
+	    db_metaget console-setup/use_system_font description
+	    choices="$choices, $RET"
 	    db_subst console-setup/fontface CHOICES "$choices"
 	    if [ -z "$default_fontface" ]; then
 		case "$codeset" in
@@ -1949,6 +1978,10 @@ while :; do
 	    fi
 	    db_get console-setup/fontface
 	    fontface=$RET
+	    db_metaget console-setup/use_system_font description
+	    if [ "$fontface" = "$RET" ]; then
+		fontface=''
+	    fi
 	    ;;
 	10)
 	    fontsizes=`available_fontsizes`
@@ -1956,21 +1989,26 @@ while :; do
 	    choices=`echo "$fontsizes" | sed -e 's/$/,/g' `
 	    # remove newlines
 	    choices=`echo $choices | sed -e 's/,$//'`
-	    if echo "$choices" | grep -q x; then
-		size_template=console-setup/fontsize-fb
+	    if [ "$choices" ]; then
+		if echo "$choices" | grep -q x; then
+		    size_template=console-setup/fontsize-fb
+		else
+		    size_template=console-setup/fontsize-text
+		fi
+		db_subst $size_template CHOICES "$choices"
+		db_input medium $size_template || true
+		if db_go; then
+		    STATE=$(($STATE + 1))
+		else
+		    STATE=$(($STATE - 1))
+		fi
+		db_get $size_template
+		fontsize=$RET
+		db_set console-setup/fontsize "$fontsize"
 	    else
-		size_template=console-setup/fontsize-text
+		db_set console-setup/fontsize ''
+		STATE=$(( $STATE + $STATE - $old_state ))
 	    fi
-	    db_subst $size_template CHOICES "$choices"
-	    db_input medium $size_template || true
-	    if db_go; then
-		STATE=$(($STATE + 1))
-	    else
-		STATE=$(($STATE - 1))
-	    fi
-	    db_get $size_template
-	    fontsize=$RET
-	    db_set console-setup/fontsize "$fontsize"
 	    ;;
 	11)
 	    db_input medium console-setup/ttys || true
