@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 #     Copyright © 2005 Anton Zinoviev <anton@lml.bas.bg>
 
@@ -221,7 +221,7 @@ ask_debconf () {
 guess_arch () {
     local arch subarch line
 
-    if which archdetect >/dev/null; then
+    if type archdetect 2>/dev/null >/dev/null; then
 	archdetect
 	return 0
     fi
@@ -310,7 +310,7 @@ encode_codeset () {
 	sed 's/[*].*//'
 }
 
-if which locale >/dev/null; then
+if type locale 2>/dev/null >/dev/null; then
     eval `locale`
 fi
 
@@ -332,7 +332,9 @@ eval kbdnames=\"\${kbdnames_${locale_lang}_${locale_country}__${locale_modif}}\"
 [ -n "$kbdnames" ] || eval kbdnames=\"\${kbdnames_${locale_lang}__${locale_modif}}\"
 [ -n "$kbdnames" ] || eval kbdnames=\"\${kbdnames_${locale_lang}}\"
 [ -n "$kbdnames" ] || kbdnames="$kbdnames_C"
-! type iconv >/dev/null || kbdnames="$(echo "$kbdnames" | iconv -f UTF-8)"
+! type iconv >/dev/null || \
+    kbdnames="$(echo "$kbdnames" |
+                iconv -f UTF-8 -t $(locale charmap)//TRANSLIT)"
 
 case "$locale" in
     *KOI8*|*koi8*)
@@ -997,7 +999,7 @@ then
 elif [ "$locale" = C ]; then
     default_charmap=UTF-8
     charmap_priority=high
-elif which locale >/dev/null; then
+elif type locale 2>/dev/null >/dev/null; then
     default_charmap=`locale charmap`
 else
     default_charmap=unknown
@@ -1109,10 +1111,81 @@ XKBLAYOUT=''
 XKBVARIANT=''
 XKBOPTIONS=''
 
+# Get defaults from debconf, to allow preseeding.
+if [ -d /lib/debian-installer ]; then
+    if db_get console-setup/modelcode && [ "$RET" ]; then
+	default_model="$RET"
+    fi
+    if db_get console-setup/layoutcode && [ "$RET" ]; then
+	default_layout="$RET"
+	layout_priority=medium
+    fi
+    if db_get console-setup/variantcode && [ "$RET" ]; then
+	default_variant="$RET"
+    fi
+    if db_get console-setup/optionscode && [ "$RET" ]; then
+	XKBOPTIONS="$RET"
+    fi
+    if db_get console-setup/fontsize && [ "$RET" ]; then
+	db_set console-setup/fontsize-text "$RET"
+	db_set console-setup/fontsize-fb "$RET"
+    fi
+fi
+
+# Get default layout from xorg.conf if available
+# Lower the priority of the Debconf question to medium.
+if \
+    [ -f /etc/X11/xorg.conf -a -z "$XKBLAYOUT" ] \
+    && type awk 2>/dev/null >/dev/null
+then
+    awk_expr='
+{
+    $0 = tolower($0);
+    sub("#.*","")
+    xkb = "";
+}
+
+/^[ \t]*section[ \t]+"inputdevice"/,/^[ \t]*endsection/ {
+    if ($1 == "option") {
+	if ($2 == "\"xkbmodel\"") {
+	    xkb = "XKBMODEL";
+	} else if ($2 == "\"xkblayout\"") {
+	    xkb = "XKBLAYOUT";
+	} else if ($2 == "\"xkbvariant\"") {
+	    xkb = "XKBVARIANT";
+	} else if ($2 == "\"xkboptions\"") {
+	    xkb = "XKBOPTIONS"; 
+	}
+	$1 = "";
+	$2 = "";
+    }
+}
+
+xkb != "" && /^[ \t]*\"[^"]+\"[ \t]*$/ {
+    sub("^[ \t]*\"", "");
+    sub("\".*", "");
+    gsub("[ \t]", "");
+    if ($1 !~ /[()]/) {
+	print xkb "=\"" $0 "\"";
+    } else {
+	if (xkb == "XKBLAYOUT" && $1 ~ /^[^()]+\([^()]+\)$/) {
+	    split($1, s, /[()]/);
+	    print "XKBLAYOUT=" s[1];
+	    print "XKBVARIANT=" s[2];
+	}
+    }
+}
+'
+    eval $(awk "$awk_expr" < /etc/X11/xorg.conf)
+    if [ "$XKBLAYOUT" ]; then
+	layout_priority=medium
+    fi
+fi
+
 # Use the value of debian-installer/keymap to get better default
-# layout.  Lower the priority of the Debconf question to medium.
-# This guesswork is copied from xserver-xorg.config.
-if db_get debian-installer/keymap && [ "$RET" ]; then
+# layout.  This guesswork is copied from xserver-xorg.config.
+# Lower the priority of the Debconf question to medium.
+if db_get debian-installer/keymap && [ "$RET" ] && [ -z "$XKBLAYOUT" ]; then
     di_keymap="${RET##mac-usb-}"
     di_keymap="${di_keymap%%-latin1}"
 
@@ -1168,70 +1241,9 @@ if db_get debian-installer/keymap && [ "$RET" ]; then
 	uk) XKBLAYOUT="gb";;
 	us) XKBLAYOUT="us"; XKBMODEL="pc104";;
     esac
-fi
-
-# Get defaults from debconf, to allow preseeding.
-if [ -d /lib/debian-installer ]; then
-    if db_get console-setup/modelcode && [ "$RET" ]; then
-	default_model="$RET"
-    fi
-    if db_get console-setup/layoutcode && [ "$RET" ]; then
-	default_layout="$RET"
+    if [ "$XKBLAYOUT" ]; then
 	layout_priority=medium
     fi
-    if db_get console-setup/variantcode && [ "$RET" ]; then
-	default_variant="$RET"
-    fi
-    if db_get console-setup/optionscode && [ "$RET" ]; then
-	XKBOPTIONS="$RET"
-    fi
-    if db_get console-setup/fontsize && [ "$RET" ]; then
-	db_set console-setup/fontsize-text "$RET"
-	db_set console-setup/fontsize-fb "$RET"
-    fi
-fi
-
-# Get default layout from xorg.conf if available
-if [ -f /etc/X11/xorg.conf ] && which awk >/dev/null; then
-    awk_expr='
-{
-    $0 = tolower($0);
-    sub("#.*","")
-    xkb = "";
-}
-
-/^[ \t]*section[ \t]+"inputdevice"/,/^[ \t]*endsection/ {
-    if ($1 == "option") {
-	if ($2 == "\"xkbmodel\"") {
-	    xkb = "XKBMODEL";
-	} else if ($2 == "\"xkblayout\"") {
-	    xkb = "XKBLAYOUT";
-	} else if ($2 == "\"xkbvariant\"") {
-	    xkb = "XKBVARIANT";
-	} else if ($2 == "\"xkboptions\"") {
-	    xkb = "XKBOPTIONS"; 
-	}
-	$1 = "";
-	$2 = "";
-    }
-}
-
-xkb != "" && /^[ \t]*\"[^"]+\"[ \t]*$/ {
-    sub("^[ \t]*\"", "");
-    sub("\".*", "");
-    gsub("[ \t]", "");
-    if ($1 !~ /[()]/) {
-	print xkb "=\"" $0 "\"";
-    } else {
-	if (xkb == "XKBLAYOUT" && $1 ~ /^[^()]+\([^()]+\)$/) {
-	    split($1, s, /[()]/);
-	    print "XKBLAYOUT=" s[1];
-	    print "XKBVARIANT=" s[2];
-	}
-    }
-}
-'
-    eval $(awk "$awk_expr" < /etc/X11/xorg.conf)
 fi
 
 # Load the config file, if it exists.
@@ -1266,7 +1278,6 @@ XKBLAYOUT=$(echo $XKBLAYOUT | sed 's/ *//g')
 XKBVARIANT=$(echo $XKBVARIANT | sed 's/ *//g')
 
 if [ "$XKBLAYOUT" ]; then
-    layout_priority=medium
     case "$XKBLAYOUT" in
 	lt,lt)
 	    default_layout="${XKBLAYOUT%,*}"
