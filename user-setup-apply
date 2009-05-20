@@ -29,13 +29,12 @@ setpassword () {
 	USER="$1"
 	PASSWD="$2"
 	if [ "$3" = true ]; then
-		OPTS=-e
+		$chroot $ROOT usermod --password=$PASSWD $USER
 	else
-		OPTS=-m
-	fi
-	$chroot $ROOT chpasswd $OPTS <<EOF
+		$chroot $ROOT chpasswd $OPTS <<EOF
 $USER:$PASSWD
 EOF
+	fi
 }
 
 # Enable/disable shadow passwords.

@@ -4,7 +4,7 @@
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
 # Italian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
+# Copyright (C) 2003, 2004, 2005, 2006, 2007, 2008, 2009 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
 # The translation team (for all four levels):
 # Cristian Rigamonti <cri@linux.it>
@@ -19,14 +19,14 @@
 # Samuele Giovanni Tonon <samu@linuxasylum.net>
 # Stefano Canepa <sc@linux.it>
 # Stefano Melchior <stefano.melchior@openlabs.it>
-# Milo Casagrande <milo@ubuntu.com>, 2008
+# Milo Casagrande <milo@ubuntu.com>, 2008, 2009
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: 2008-07-05 18:33+0200\n"
+"Report-Msgid-Bugs-To: user-setup@packages.debian.org\n"
+"POT-Creation-Date: 2009-04-28 22:50+0000\n"
+"PO-Revision-Date: 2009-04-29 22:15+0200\n"
 "Last-Translator: Milo Casagrande <milo@ubuntu.com>\n"
 "Language-Team: Italian <debian-l10n-italian@lists.debian.org>\n"
 "MIME-Version: 1.0\n"
@@ -94,6 +94,20 @@ msgstr ""
 #. Description
 #. :sl1:
 #: ../user-setup-udeb.templates:6001
+msgid ""
+"The root user should not have an empty password. If you leave this empty, "
+"the root account will be disabled and the system's initial user account will "
+"be given the power to become root using the \"sudo\" command."
+msgstr ""
+"L'utente root non dovrebbe avere una password nulla. Lasciando questo campo "
+"vuoto l'account root viene disabilitato e vengono concessi i privilegi di "
+"super utente attraverso l'uso del comando «sudo» all'account di sistema "
+"iniziale."
+
+#. Type: password
+#. Description
+#. :sl1:
+#: ../user-setup-udeb.templates:6001
 msgid "Note that you will not be able to see the password as you type it."
 msgstr ""
 "Tenere presente che non sarà possibile vedere la password mentre viene "
@@ -152,8 +166,8 @@ msgid ""
 "'imurdock' or 'rms'."
 msgstr ""
 "È possibile creare tale account anche dopo (e se ne possono creare quanti si "
-"desidera), digitando «adduser <nomeutente>» come root, dove <nomeutente> è "
-"il nome dell'utente da creare, come «mario» o «carlo»."
+"desidera), digitando «adduser <nomeutente>» come root, dove <nomeutente> è il "
+"nome dell'utente da creare, come «mario» o «carlo»."
 
 #. Type: string
 #. Description
@@ -313,11 +327,10 @@ msgid ""
 "can only be read by special programs. The use of shadow passwords is "
 "strongly recommended, except in a few cases such as NIS environments."
 msgstr ""
-"Le «shadow password» rendono il sistema più sicuro, perché nessuno può "
-"vedere nemmeno le password cifrate: queste ultime vengono memorizzate in un "
-"file separato, visibile solo attraverso programmi speciali. L'uso delle "
-"«shadow password» è raccomandato, tranne in alcuni casi come ambienti che "
-"usano NIS."
+"Le «shadow password» rendono il sistema più sicuro, perché nessuno può vedere "
+"nemmeno le password cifrate: queste ultime vengono memorizzate in un file "
+"separato, visibile solo attraverso programmi speciali. L'uso delle «shadow "
+"password» è raccomandato, tranne in alcuni casi come ambienti che usano NIS."
 
 #. Type: title
 #. Description
