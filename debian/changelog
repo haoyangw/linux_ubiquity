@@ -1,3 +1,26 @@
+localechooser (2.12) unstable; urgency=low
+
+  [ Christian Perrier ]
+  * Add commented entry for Kirghiz in languagelist
+  * Re-activate Estonian
+  * Switch to console-setup for all languages previously
+    using kbd
+
+  [ Frans Pop ]
+  * Drop support for the ppc64 architecture.
+
+  [ Colin Watson ]
+  * Explicitly use UTF-8 locales for Asturian and Breton.
+
+  [ Updated translations ]
+  * Asturian (ast.po) by Marcos Alvarez Costales
+  * Bengali (bn.po) by Md. Rezwan Shahid
+  * Estonian (et.po) by Mattias Põldaru
+  * Italian (it.po) by Milo Casagrande
+  * Slovak (sk.po) by Ivan Masár
+
+ -- Christian Perrier <bubulle@debian.org>  Sat, 13 Jun 2009 12:06:09 +0200
+
 localechooser (2.11) unstable; urgency=low
 
   * Add commented entry for Sinhala in languagelist
