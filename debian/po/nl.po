@@ -1,170 +1,206 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# THIS FILE IS GENERATED AUTOMATICALLY FROM THE D-I PO MASTER FILES
+# The master files can be found under packages/po/
 #
+# DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
+#
+# translation of nl.po to Dutch
+# Dutch messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+#
+# Frans Pop <aragorn@tiscali.nl>, 2005.
+# Frans Pop <elendil@planet.nl>, 2007, 2008.
 msgid ""
 msgstr ""
-"Project-Id-Version: console-setup\n"
+"Project-Id-Version: nl\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2009-05-12 20:36+0300\n"
-"PO-Revision-Date: 2007-05-11 18:53+0100\n"
-"Last-Translator: Bart Cornelis <cobaco@skolelinux.no>\n"
-"Language-Team: debian-l10n-dutch <debian-l10n-dutch@lists.debian.org>\n"
+"POT-Creation-Date: 2009-07-10 14:34+0300\n"
+"PO-Revision-Date: 2008-12-07 08:11+0100\n"
+"Last-Translator: Frans Pop <elendil@planet.nl>\n"
+"Language-Team: Dutch <debian-l10n-dutch@lists.debian.org>\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Poedit-Language: Dutch\n"
 
 #. Type: text
 #. Description
 #. Main menu item. Please keep below 55 columns
+#. :sl1:
 #: ../console-setup.templates:2001
 #, fuzzy
-#| msgid "The origin of the keyboard:"
 msgid "Configure the keyboard"
-msgstr "Oorsprong van het toetsenbord:"
+msgstr "Het netwerk configureren"
 
 #. Type: text
 #. Description
+#. :sl2:
 #: ../console-setup.templates:3001
 msgid "Do not change the boot/kernel font"
 msgstr ""
 
+#. Type: text
+#. Description
+#. :sl1:
+#: ../console-setup.templates:4001
+msgid "Other"
+msgstr ""
+
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Arabic"
 msgstr ". Arabisch"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Armenian"
 msgstr "# Armeens"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Cyrillic - KOI8-R and KOI8-U"
 msgstr "# Cyrillisch - KOI8-R en KOI8-U"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Cyrillic - non-Slavic languages"
 msgstr "# Cyrillisch - niet-Slavische talen"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Cyrillic - Slavic languages (also Bosnian and Serbian Latin)"
 msgstr ""
 "# Cyrillisch - Slavische talen (waaronder Bosnisch en Servisch Latijns)"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Ethiopic"
 msgstr ". Ethiopisch"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Georgian"
 msgstr "# Georgisch"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Greek"
 msgstr "# Grieks"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Hebrew"
 msgstr "# Hebreeuws"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Lao"
 msgstr "# Laoees"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Latin1 and Latin5 - western Europe and Turkic languages"
 msgstr "# Latijns1 en Latijns5 - West-Europese en Turkse talen"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Latin2 - central Europe and Romanian"
 msgstr "# Latijns2 - Centraal-Europa en Roemenië "
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Latin3 and Latin8 - Chichewa; Esperanto; Irish; Maltese and Welsh"
 msgstr "# Latijns3 en Latijns8 - Chichewa; Esperanto; Iers; Maltees en Welsh"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Latin7 - Lithuanian; Latvian; Maori and Marshallese"
 msgstr "# Latijns7 - Litouws; Lets; Maori en Marshallees"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Latin - Vietnamese"
 msgstr ". Latijns - Vietnamees"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Thai"
 msgstr "# Thais "
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Combined - Latin; Slavic Cyrillic; Hebrew; basic Arabic"
 msgstr ""
 ". Gecombineerd - Latijns; Slavisch Cyrillisch; Hebreeuws; basis-Arabisch"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Combined - Latin; Slavic Cyrillic; Greek"
 msgstr ". Gecombineerd - Latijns; Slavisch Cyrillisch; Grieks"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Combined - Latin; Slavic and non-Slavic Cyrillic"
 msgstr ". Gecombineerd - Latijns; Slavisch en niet-Slavisch Cyrillisch"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:4002
+#. :sl3:
+#: ../console-setup.templates:5002
+#, fuzzy
 msgid "Character set to support:"
-msgstr ""
+msgstr "Architectuur wordt niet ondersteund"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:4002
+#. :sl3:
+#: ../console-setup.templates:5002
 #, fuzzy
-#| msgid "Set of characters that should be supported by the console font:"
 msgid ""
 "Please choose the character set that should be supported by the console font."
 msgstr "Door het console-lettertype te ondersteunen karakterset:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:4002
+#. :sl3:
+#: ../console-setup.templates:5002
 #, fuzzy
 msgid ""
 "If you don't use a framebuffer, the choices that start with \".\" will "
@@ -175,45 +211,45 @@ msgstr ""
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:5001
+#. :sl2:
+#: ../console-setup.templates:6001
 msgid "Keyboard model:"
 msgstr "Toetsenbordmodel:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:6001
+#. :sl1:
+#: ../console-setup.templates:7001
 #, fuzzy
 msgid "Origin of the keyboard:"
-msgstr "Oorsprong van het toetsenbord:"
+msgstr "Type toetsenbord:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:7001
+#. :sl1:
+#: ../console-setup.templates:8001
 msgid "Keyboard layout:"
 msgstr "Toetsenbordindeling:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:7001
-#, fuzzy
-msgid ""
-"There is more than one possible keyboard layout with the origin you "
-"selected. Please select the layout matching the keyboard for this machine."
+#. :sl1:
+#: ../console-setup.templates:8001
+msgid "Please select the layout matching the keyboard for this machine."
 msgstr ""
-"Er is meer dan één toetsenbordindeling met de door u gekozen oorsprong. "
-"Welke indeling komt overeen met uw toetsenbord?"
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:8001
+#. :sl3:
+#: ../console-setup.templates:9001
 #, fuzzy
-#| msgid "Unsupported settings in configuration file"
 msgid "Keep unsupported settings in configuration file?"
 msgstr "Niet-ondersteunde instellingen in het configuratiebestand"
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:8001
+#. :sl3:
+#: ../console-setup.templates:9001
 #, fuzzy
 msgid ""
 "The configuration file /etc/default/console-setup specifies a keyboard "
@@ -226,7 +262,8 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:8001
+#. :sl3:
+#: ../console-setup.templates:9001
 #, fuzzy
 msgid ""
 "Please choose whether you want to keep it. If you choose this option, no "
@@ -240,13 +277,15 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:9001
+#. :sl3:
+#: ../console-setup.templates:10001
 msgid "Keep default keyboard layout (${XKBLAYOUT})?"
 msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:9001
+#. :sl3:
+#: ../console-setup.templates:10001
 msgid ""
 "The default value for the keyboard layout is based on the currently defined "
 "language/region and the settings in /etc/X11/xorg.conf. This default value "
@@ -255,23 +294,30 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:9001
+#. :sl3:
+#: ../console-setup.templates:10001
+#, fuzzy
 msgid ""
 "Please choose whether you want to keep it. If you choose this option, no "
 "questions about the keyboard layout will be asked."
 msgstr ""
+"Wilt u de nieuwe partitie aanmaken aan het begin of aan het einde van de "
+"beschikbare ruimte?"
 
 #. Type: boolean
 #. Description
+#. :sl3:
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:10001 ../console-setup.templates:11001
+#. :sl3:
+#: ../console-setup.templates:11001 ../console-setup.templates:12001
 msgid "Keep unsupported options (${XKBOPTIONS})?"
 msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:10001
+#. :sl3:
+#: ../console-setup.templates:11001
 #, fuzzy
 msgid ""
 "The configuration file /etc/default/console-setup specifies options for the "
@@ -285,7 +331,8 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:11001
+#. :sl3:
+#: ../console-setup.templates:12001
 msgid ""
 "The default value for the options of the keyboard layout is based on the "
 "currently defined language/region and the settings in /etc/X11/xorg.conf. "
@@ -298,7 +345,8 @@ msgstr ""
 #. The languages with many non-ASCII letters should not use formatted
 #. lists.  If you decide to use formatted lists then keep the lines
 #. relatively short.
-#: ../console-setup.templates:12001
+#. :sl2:
+#: ../console-setup.templates:13001
 msgid "Font for the console:"
 msgstr "Lettertype voor op de console:"
 
@@ -307,7 +355,8 @@ msgstr "Lettertype voor op de console:"
 #. The languages with many non-ASCII letters should not use formatted
 #. lists.  If you decide to use formatted lists then keep the lines
 #. relatively short.
-#: ../console-setup.templates:12001
+#. :sl2:
+#: ../console-setup.templates:13001
 #, fuzzy
 msgid ""
 "\"VGA\" has a traditional appearance and has medium coverage of "
@@ -331,7 +380,8 @@ msgstr ""
 #. The languages with many non-ASCII letters should not use formatted
 #. lists.  If you decide to use formatted lists then keep the lines
 #. relatively short.
-#: ../console-setup.templates:12001
+#. :sl2:
+#: ../console-setup.templates:13001
 #, fuzzy
 msgid ""
 "If you prefer a bold version of the Terminus font, choose either "
@@ -343,15 +393,18 @@ msgstr ""
 
 #. Type: select
 #. Description
+#. :sl2:
 #. Type: select
 #. Description
-#: ../console-setup.templates:13001 ../console-setup.templates:14001
+#. :sl2:
+#: ../console-setup.templates:14001 ../console-setup.templates:15001
 msgid "Font size:"
 msgstr "Lettertype-grootte:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:13001
+#. :sl2:
+#: ../console-setup.templates:14001
 #, fuzzy
 msgid ""
 "Please select the size of the font for the Linux console. For reference, the "
@@ -362,7 +415,8 @@ msgstr ""
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:14001
+#. :sl2:
+#: ../console-setup.templates:15001
 #, fuzzy
 msgid ""
 "Please select the size of the font for the Linux console. Simple integers "
@@ -384,7 +438,8 @@ msgstr ""
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:14001
+#. :sl2:
+#: ../console-setup.templates:15001
 #, fuzzy
 msgid ""
 "Font heights can be useful for figuring out the real size of the symbols on "
@@ -397,61 +452,34 @@ msgstr ""
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:15001
+#. :sl3:
+#: ../console-setup.templates:16001
 #, fuzzy
-#| msgid "Encoding on the console:"
 msgid "Encoding to use on the console:"
 msgstr "Codering voor de console:"
 
-#. Type: string
-#. Description
-#: ../console-setup.templates:16001
-msgid "Virtual consoles in use:"
-msgstr "In gebruik zijnde virtuele consoles:"
-
-#. Type: string
-#. Description
-#: ../console-setup.templates:16001
-#, fuzzy
-msgid ""
-"Please enter a space-delimited list of virtual consoles you use. The usual "
-"Unix filename wildcards are allowed (*, ? and [...])."
-msgstr ""
-"Gelieve een met spaties gescheiden lijst van door u gebruikte virtuele "
-"consoles op te geven. De normale bestandsnaam-jokers zijn toegelaten (*, ? "
-"en [...])."
-
-#. Type: string
-#. Description
-#: ../console-setup.templates:16001
-#, fuzzy
-#| msgid ""
-#| "If you are unsure, then use the default /dev/tty[1-6] which stands for "
-#| "six virtual consoles. If you use devfs, then enter /dev/vc/[1-6] instead."
-msgid ""
-"If you are unsure, then use the default /dev/tty[1-6] which stands for six "
-"virtual consoles."
-msgstr ""
-"Als u onzeker bent gebruik dan de standaardwaarde /dev/tty[1-6], wat zes "
-"virtuele consoles geeft. Als u devfs gebruikt dient u in plaats hiervan /dev/"
-"vc[1-6] op te geven."
-
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:20001
 msgid "Caps Lock"
 msgstr "Caps Lock"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:18001
 #: ../console-setup.templates:19001 ../console-setup.templates:20001
 msgid "Right Alt"
@@ -459,10 +487,13 @@ msgstr "Alt-Rechts"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:19001
 #: ../console-setup.templates:20001
 msgid "Right Control"
@@ -470,18 +501,23 @@ msgstr "Control-Rechts"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Right Shift"
 msgstr "Shift-Rechts"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:18001
 #: ../console-setup.templates:19001 ../console-setup.templates:20001
 msgid "Right Logo key"
@@ -489,10 +525,13 @@ msgstr "Logotoets-Rechts"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:19001
 #: ../console-setup.templates:20001
 msgid "Menu key"
@@ -500,42 +539,48 @@ msgstr "Menutoets"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Alt+Shift"
 msgstr "Alt+Shift"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Control+Shift"
 msgstr "Control+Shift"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Control+Alt"
 msgstr "Control+Alt"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
-#, fuzzy
 msgid "Alt+Caps Lock"
-msgstr "Caps Lock"
+msgstr ""
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
-#, fuzzy
 msgid "Left Control+Left Shift"
-msgstr "Control+Shift"
+msgstr ""
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:18001
 #: ../console-setup.templates:19001
 msgid "Left Alt"
@@ -543,24 +588,30 @@ msgstr "Alt-Links"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Left Control"
 msgstr "Control-Links"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Left Shift"
 msgstr "Shift-Links"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:18001
 #: ../console-setup.templates:19001 ../console-setup.templates:20001
 msgid "Left Logo key"
@@ -568,77 +619,72 @@ msgstr "Logotoets-Links"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Scroll Lock key"
 msgstr ""
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "No toggling"
 msgstr "Niet schakelen"
 
 #. Type: select
 #. Description
+#. :sl1:
 #: ../console-setup.templates:17002
 msgid "Method for toggling between national and Latin mode:"
 msgstr "Methode om te schakelen tussen Latijnse en nationale modus:"
 
 #. Type: select
 #. Description
+#. :sl1:
 #: ../console-setup.templates:17002
-#, fuzzy
-#| msgid ""
-#| "You will need a way to toggle the keyboard between the national layout "
-#| "and the standard Latin layout.  Several options are available."
 msgid ""
 "You will need a way to toggle the keyboard between the national layout and "
 "the standard Latin layout."
 msgstr ""
-"U zult een manier nodig hebben om te schakelen tussen de nationale indeling "
-"en de standaard Latijnse indeling. Er zijn verschillende opties beschikbaar."
 
 #. Type: select
 #. Description
+#. :sl1:
 #: ../console-setup.templates:17002
-#, fuzzy
 msgid ""
 "Right Alt or Caps Lock keys are often chosen for ergonomic reasons (in the "
 "latter case, use the combination Shift+Caps Lock for normal Caps toggle). Alt"
 "+Shift is also a popular combination; it will however lose its usual "
 "behavior in Emacs and other programs that use it for specific needs."
 msgstr ""
-"De meest ergonomische keuzes lijken de 'Alt-Rechts' en 'Caps Lock' toetsen "
-"te zijn (in het laatste geval gebruikt u de combinatie Shift+Caps Lock om te "
-"schakelen tussen hoofd en kleine letters). Een andere populaire keuze is de "
-"'Alt+Shift' combinatie; merk wel op dat in dat geval de combinatie 'Alt"
-"+Shift' (of 'Control+Shift' als u dat kiest) zijn gewone betekenis in Emacs "
-"en andere programma's (die deze combinatie gebruiken) verliest."
 
 #. Type: select
 #. Description
+#. :sl1:
 #: ../console-setup.templates:17002
-#, fuzzy
 msgid "Not all listed keys are present on all keyboards."
 msgstr ""
-"Merk op dat de weergegeven toetsen niet op alle toetsenborden aanwezig zijn."
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:18001
 msgid "No temporary switch"
 msgstr "Geen tijdelijke omschakeling"
 
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:18001 ../console-setup.templates:19001
 msgid "Both Logo keys"
 msgstr "Beide Logotoetsen"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:18002
 #, fuzzy
 msgid "Method for temporarily toggling between national and Latin input:"
@@ -647,6 +693,7 @@ msgstr ""
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:18002
 #, fuzzy
 msgid ""
@@ -665,10 +712,9 @@ msgstr ""
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:18002
 #, fuzzy
-#| msgid ""
-#| "If you don't like this feature, choose the option \"No temporary switch\"."
 msgid "You can disable this feature by choosing \"No temporary switch\"."
 msgstr ""
 "Als dit feature u niet bevalt dient u hier 'Geen tijdelijke omschakeling' te "
@@ -676,18 +722,21 @@ msgstr ""
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:19001
-msgid "No AltGr key"
-msgstr "Geen AltGr-toets"
+msgid "The default for the keyboard layout"
+msgstr ""
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:19001
 msgid "Keypad Enter key"
 msgstr ""
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:19001
 #, fuzzy
 msgid "Both Alt keys"
@@ -695,12 +744,14 @@ msgstr "Beide Alt-toetsen tegelijk"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:19002
 msgid "AltGr key replacement:"
 msgstr "Vervanging voor de AltGr-toets:"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:19002
 #, fuzzy
 msgid ""
@@ -718,18 +769,21 @@ msgstr ""
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:20001
 msgid "No compose key"
 msgstr "Geen samenstellingstoets"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:20002
 msgid "Compose key:"
 msgstr "Samenstellingstoets:"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:20002
 #, fuzzy
 msgid ""
@@ -744,6 +798,7 @@ msgstr ""
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:20002
 #, fuzzy
 msgid ""
@@ -755,19 +810,21 @@ msgstr ""
 "zich niet in Unicode-modus bevindt kunt u -onafhankelijk van wat u hier "
 "kiest- altijd de Alt+punt combinatie gebruiken als Samenstellingstoets."
 
-#~ msgid "Please choose the font face you would like to use on Linux console."
-#~ msgstr ""
-#~ "Gelieve het lettertype dat u op de Linux-console wilt gebruiken te kiezen."
+#. Type: boolean
+#. Description
+#. :sl3:
+#: ../console-setup.templates:21001
+msgid "Use Control+Alt+Backspace to terminate the X server?"
+msgstr ""
 
-#, fuzzy
-#~ msgid "Select a keyboard layout"
-#~ msgstr "Toetsenbordindeling:"
+#. Type: boolean
+#. Description
+#. :sl3:
+#: ../console-setup.templates:21001
+msgid ""
+"By default the combination Control+Alt+Backspace does nothing.  If you want "
+"it can be used to terminate the X server."
+msgstr ""
 
-#~ msgid "Shift+Caps Lock"
-#~ msgstr "Shift+Caps Lock"
-
-#~ msgid "Both Shift keys together"
-#~ msgstr "Beide Shift-toetsen tegelijk"
-
-#~ msgid "Both Control keys together"
-#~ msgstr "Beide Controle-toetsen tegelijk"
+#~ msgid "No AltGr key"
+#~ msgstr "Geen AltGr-toets"

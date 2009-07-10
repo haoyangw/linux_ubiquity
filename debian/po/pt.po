@@ -1,156 +1,190 @@
-# Portuguese translation for console-setup debconf messages.
-# Copyright (C) 2007-2009 Pedro Ribeiro <p.m42.ribeiro@gmail.com>
-# This file is distributed under the same license as the console-setup package.
-# Pedro Ribeiro <p.m42.ribeiro@gmail.com>, 2009
+# THIS FILE IS GENERATED AUTOMATICALLY FROM THE D-I PO MASTER FILES
+# The master files can be found under packages/po/
+#
+# DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
+#
+# Portuguese messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: console-setup 1.30\n"
+"Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2009-05-12 20:36+0300\n"
-"PO-Revision-Date: 2009-03-20 12:00+0000\n"
-"Last-Translator: Pedro Ribeiro <p.m42.ribeiro@gmail.com>\n"
-"Language-Team: Portuguese <traduz@debianpt.org>\n"
+"POT-Creation-Date: 2009-07-10 14:34+0300\n"
+"PO-Revision-Date: 2009-06-28 18:55+0100\n"
+"Last-Translator:  Miguel Figueiredo <elmig@debianpt.org>\n"
+"Language-Team:  Portuguese <traduz@debianpt.org>\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. Type: text
 #. Description
 #. Main menu item. Please keep below 55 columns
+#. :sl1:
 #: ../console-setup.templates:2001
 msgid "Configure the keyboard"
 msgstr "Configure o teclado"
 
 #. Type: text
 #. Description
+#. :sl2:
 #: ../console-setup.templates:3001
 msgid "Do not change the boot/kernel font"
+msgstr "Não mudar o tipo de letra do arranque/kernel"
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../console-setup.templates:4001
+msgid "Other"
 msgstr ""
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Arabic"
 msgstr ". Árabe"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Armenian"
 msgstr "# Arménio"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Cyrillic - KOI8-R and KOI8-U"
 msgstr "# Cirílico - KOI8-R e KOI8-U"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Cyrillic - non-Slavic languages"
 msgstr "# Cirílico - línguas não eslavas"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Cyrillic - Slavic languages (also Bosnian and Serbian Latin)"
 msgstr "# Cirílico - Línguas eslavas (também Bósnio e Sérvio Latino)"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Ethiopic"
 msgstr ". Etíope"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Georgian"
 msgstr "# Georgiano"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Greek"
 msgstr "# Grego"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Hebrew"
 msgstr "# Hebraico"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Lao"
 msgstr "# Lao"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Latin1 and Latin5 - western Europe and Turkic languages"
 msgstr "# Latin1 e Latin5 - línguas da Europa ocidental e turcas"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Latin2 - central Europe and Romanian"
 msgstr "# Latin2 - Europa central e Romeno"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Latin3 and Latin8 - Chichewa; Esperanto; Irish; Maltese and Welsh"
 msgstr "# Latin3 e Latin8 - Chichewa; Esperanto: Irlandês; Maltês e Galês"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Latin7 - Lithuanian; Latvian; Maori and Marshallese"
 msgstr "# Latin7 - Lituano; Letão; Maori e Marshallês"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Latin - Vietnamese"
 msgstr ". Latin - Vietnamita"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid "# Thai"
 msgstr "# Tailandês"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Combined - Latin; Slavic Cyrillic; Hebrew; basic Arabic"
 msgstr ". Combinado - Latino; Cirílico Eslavo; Hebraico; Árabe básico"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Combined - Latin; Slavic Cyrillic; Greek"
 msgstr ". Combinado - Latino; Cirílico Eslavo; Grego"
 
 #. Type: select
 #. Choices
-#: ../console-setup.templates:4001
+#. :sl3:
+#: ../console-setup.templates:5001
 msgid ". Combined - Latin; Slavic and non-Slavic Cyrillic"
 msgstr ". Combinado - Latino; Cirílico Eslavo e não Eslavo"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:4002
+#. :sl3:
+#: ../console-setup.templates:5002
 msgid "Character set to support:"
 msgstr "Conjunto de caracteres a suportar:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:4002
+#. :sl3:
+#: ../console-setup.templates:5002
 msgid ""
 "Please choose the character set that should be supported by the console font."
 msgstr ""
@@ -159,7 +193,8 @@ msgstr ""
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:4002
+#. :sl3:
+#: ../console-setup.templates:5002
 msgid ""
 "If you don't use a framebuffer, the choices that start with \".\" will "
 "reduce the number of available colors on the console."
@@ -169,41 +204,49 @@ msgstr ""
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:5001
+#. :sl2:
+#: ../console-setup.templates:6001
 msgid "Keyboard model:"
 msgstr "Modelo de teclado:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:6001
+#. :sl1:
+#: ../console-setup.templates:7001
 msgid "Origin of the keyboard:"
 msgstr "Origem do teclado:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:7001
+#. :sl1:
+#: ../console-setup.templates:8001
 msgid "Keyboard layout:"
 msgstr "Disposição do teclado:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:7001
-msgid ""
-"There is more than one possible keyboard layout with the origin you "
-"selected. Please select the layout matching the keyboard for this machine."
+#. :sl1:
+#: ../console-setup.templates:8001
+#, fuzzy
+#| msgid ""
+#| "There is more than one possible keyboard layout with the origin you "
+#| "selected. Please select the layout matching the keyboard for this machine."
+msgid "Please select the layout matching the keyboard for this machine."
 msgstr ""
 "Há mais de uma disposição de teclado com a origem escolhida. Por favor "
 "escolha a disposição que corresponde ao teclado desta máquina."
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:8001
+#. :sl3:
+#: ../console-setup.templates:9001
 msgid "Keep unsupported settings in configuration file?"
 msgstr "Manter opções não suportadas no ficheiro de configuração?"
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:8001
+#. :sl3:
+#: ../console-setup.templates:9001
 msgid ""
 "The configuration file /etc/default/console-setup specifies a keyboard "
 "layout (${XKBLAYOUT}), which is not supported by the configuration program."
@@ -214,7 +257,8 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:8001
+#. :sl3:
+#: ../console-setup.templates:9001
 msgid ""
 "Please choose whether you want to keep it. If you choose this option, no "
 "questions about the keyboard layout will be asked and the current "
@@ -226,13 +270,15 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:9001
+#. :sl3:
+#: ../console-setup.templates:10001
 msgid "Keep default keyboard layout (${XKBLAYOUT})?"
 msgstr "Manter disposição padrão do teclado (${XKBLAYOUT})?"
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:9001
+#. :sl3:
+#: ../console-setup.templates:10001
 msgid ""
 "The default value for the keyboard layout is based on the currently defined "
 "language/region and the settings in /etc/X11/xorg.conf. This default value "
@@ -244,7 +290,8 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:9001
+#. :sl3:
+#: ../console-setup.templates:10001
 msgid ""
 "Please choose whether you want to keep it. If you choose this option, no "
 "questions about the keyboard layout will be asked."
@@ -254,15 +301,18 @@ msgstr ""
 
 #. Type: boolean
 #. Description
+#. :sl3:
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:10001 ../console-setup.templates:11001
+#. :sl3:
+#: ../console-setup.templates:11001 ../console-setup.templates:12001
 msgid "Keep unsupported options (${XKBOPTIONS})?"
 msgstr "Manter opções não suportadas (${XKBOPTIONS})?"
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:10001
+#. :sl3:
+#: ../console-setup.templates:11001
 msgid ""
 "The configuration file /etc/default/console-setup specifies options for the "
 "keyboard layout (${XKBOPTIONS}) that are not supported by the configuration "
@@ -274,7 +324,8 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../console-setup.templates:11001
+#. :sl3:
+#: ../console-setup.templates:12001
 msgid ""
 "The default value for the options of the keyboard layout is based on the "
 "currently defined language/region and the settings in /etc/X11/xorg.conf. "
@@ -290,7 +341,8 @@ msgstr ""
 #. The languages with many non-ASCII letters should not use formatted
 #. lists.  If you decide to use formatted lists then keep the lines
 #. relatively short.
-#: ../console-setup.templates:12001
+#. :sl2:
+#: ../console-setup.templates:13001
 msgid "Font for the console:"
 msgstr "Tipo de letra para a consola:"
 
@@ -299,7 +351,8 @@ msgstr "Tipo de letra para a consola:"
 #. The languages with many non-ASCII letters should not use formatted
 #. lists.  If you decide to use formatted lists then keep the lines
 #. relatively short.
-#: ../console-setup.templates:12001
+#. :sl2:
+#: ../console-setup.templates:13001
 msgid ""
 "\"VGA\" has a traditional appearance and has medium coverage of "
 "international scripts. \"Fixed\" has a simplistic appearance and has better "
@@ -318,7 +371,8 @@ msgstr ""
 #. The languages with many non-ASCII letters should not use formatted
 #. lists.  If you decide to use formatted lists then keep the lines
 #. relatively short.
-#: ../console-setup.templates:12001
+#. :sl2:
+#: ../console-setup.templates:13001
 msgid ""
 "If you prefer a bold version of the Terminus font, choose either "
 "TerminusBold (if you use a framebuffer) or TerminusBoldVGA (otherwise)."
@@ -328,15 +382,18 @@ msgstr ""
 
 #. Type: select
 #. Description
+#. :sl2:
 #. Type: select
 #. Description
-#: ../console-setup.templates:13001 ../console-setup.templates:14001
+#. :sl2:
+#: ../console-setup.templates:14001 ../console-setup.templates:15001
 msgid "Font size:"
 msgstr "Tamanho da letra:"
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:13001
+#. :sl2:
+#: ../console-setup.templates:14001
 msgid ""
 "Please select the size of the font for the Linux console. For reference, the "
 "font used when the computer boots has size 16."
@@ -346,7 +403,8 @@ msgstr ""
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:14001
+#. :sl2:
+#: ../console-setup.templates:15001
 msgid ""
 "Please select the size of the font for the Linux console. Simple integers "
 "corresponding to fonts can be used with all console drivers. The number then "
@@ -366,7 +424,8 @@ msgstr ""
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:14001
+#. :sl2:
+#: ../console-setup.templates:15001
 msgid ""
 "Font heights can be useful for figuring out the real size of the symbols on "
 "the console. For reference, the font used when the computer boots has size "
@@ -378,57 +437,33 @@ msgstr ""
 
 #. Type: select
 #. Description
-#: ../console-setup.templates:15001
+#. :sl3:
+#: ../console-setup.templates:16001
 msgid "Encoding to use on the console:"
 msgstr "Codificação a usar na consola:"
 
-#. Type: string
-#. Description
-#: ../console-setup.templates:16001
-msgid "Virtual consoles in use:"
-msgstr "Consolas virtuais em utilização:"
-
-#. Type: string
-#. Description
-#: ../console-setup.templates:16001
-msgid ""
-"Please enter a space-delimited list of virtual consoles you use. The usual "
-"Unix filename wildcards are allowed (*, ? and [...])."
-msgstr ""
-"Por favor indique uma lista de consolas virtuais delimitada por espaços. Os "
-"caracteres especiais habituais de nomes de ficheiros Unix são permitidos "
-"(*, ? e [...])."
-
-#. Type: string
-#. Description
-#: ../console-setup.templates:16001
-#, fuzzy
-#| msgid ""
-#| "If you are unsure, then use the default /dev/tty[1-6] which stands for "
-#| "six virtual consoles. If you use devfs, then enter /dev/vc/[1-6] instead."
-msgid ""
-"If you are unsure, then use the default /dev/tty[1-6] which stands for six "
-"virtual consoles."
-msgstr ""
-"Se não tem certeza, use o valor padrão /dev/tty[1-6] que significa seis "
-"consolas virtuais. Se usar devfs, então indique /dev/vc/[1-6]."
-
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:20001
 msgid "Caps Lock"
 msgstr "Caps Lock"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:18001
 #: ../console-setup.templates:19001 ../console-setup.templates:20001
 msgid "Right Alt"
@@ -436,10 +471,13 @@ msgstr "Alt direito"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:19001
 #: ../console-setup.templates:20001
 msgid "Right Control"
@@ -447,18 +485,23 @@ msgstr "Control Direito"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Right Shift"
 msgstr "Shift Direito"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:18001
 #: ../console-setup.templates:19001 ../console-setup.templates:20001
 msgid "Right Logo key"
@@ -466,10 +509,13 @@ msgstr "Tecla Logotipo Direito"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:19001
 #: ../console-setup.templates:20001
 msgid "Menu key"
@@ -477,40 +523,48 @@ msgstr "Tecla Menu"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Alt+Shift"
 msgstr "Alt+Shift"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Control+Shift"
 msgstr "Control+Shift"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Control+Alt"
 msgstr "Control+Alt"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Alt+Caps Lock"
 msgstr "Alt+Caps Lock"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Left Control+Left Shift"
 msgstr "Control Esquerdo+Shift Esquerdo"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:18001
 #: ../console-setup.templates:19001
 msgid "Left Alt"
@@ -518,24 +572,30 @@ msgstr "Alt Esquerdo"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Left Control"
 msgstr "Control Esquerdo"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Left Shift"
 msgstr "Shift Esquerdo"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:17001 ../console-setup.templates:18001
 #: ../console-setup.templates:19001 ../console-setup.templates:20001
 msgid "Left Logo key"
@@ -543,24 +603,28 @@ msgstr "Tecla de Logotipo Esquerdo"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "Scroll Lock key"
 msgstr "Tecla Scroll Lock"
 
 #. Type: select
 #. Choices
+#. :sl1:
 #: ../console-setup.templates:17001
 msgid "No toggling"
 msgstr "Sem alternância"
 
 #. Type: select
 #. Description
+#. :sl1:
 #: ../console-setup.templates:17002
 msgid "Method for toggling between national and Latin mode:"
 msgstr "Método para alternar entre o modo nacional e Latin:"
 
 #. Type: select
 #. Description
+#. :sl1:
 #: ../console-setup.templates:17002
 msgid ""
 "You will need a way to toggle the keyboard between the national layout and "
@@ -571,6 +635,7 @@ msgstr ""
 
 #. Type: select
 #. Description
+#. :sl1:
 #: ../console-setup.templates:17002
 msgid ""
 "Right Alt or Caps Lock keys are often chosen for ergonomic reasons (in the "
@@ -585,32 +650,38 @@ msgstr ""
 
 #. Type: select
 #. Description
+#. :sl1:
 #: ../console-setup.templates:17002
 msgid "Not all listed keys are present on all keyboards."
 msgstr "Nem todas as teclas referidas estão presentes em todos os teclados."
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:18001
 msgid "No temporary switch"
 msgstr "Sem alternância temporária"
 
 #. Type: select
 #. Choices
+#. :sl2:
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:18001 ../console-setup.templates:19001
 msgid "Both Logo keys"
 msgstr "Ambas as teclas de Logotipo"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:18002
 msgid "Method for temporarily toggling between national and Latin input:"
 msgstr "Método para alternar temporariamente entre teclado nacional e Latin:"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:18002
 msgid ""
 "When the keyboard is in national mode and one wants to type only a few Latin "
@@ -627,6 +698,7 @@ msgstr ""
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:18002
 msgid "You can disable this feature by choosing \"No temporary switch\"."
 msgstr ""
@@ -634,30 +706,37 @@ msgstr ""
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:19001
-msgid "No AltGr key"
-msgstr "Sem tecla AltGr"
+#, fuzzy
+#| msgid "Keep default keyboard layout (${XKBLAYOUT})?"
+msgid "The default for the keyboard layout"
+msgstr "Manter disposição padrão do teclado (${XKBLAYOUT})?"
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:19001
 msgid "Keypad Enter key"
 msgstr "Tecla Enter do teclado numérico"
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:19001
 msgid "Both Alt keys"
 msgstr "Ambas as teclas Alt"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:19002
 msgid "AltGr key replacement:"
 msgstr "Substituição para AltGr:"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:19002
 msgid ""
 "With some keyboard layouts, AltGr is a modifier key used to input some "
@@ -672,18 +751,21 @@ msgstr ""
 
 #. Type: select
 #. Choices
+#. :sl2:
 #: ../console-setup.templates:20001
 msgid "No compose key"
 msgstr "Sem tecla compose"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:20002
 msgid "Compose key:"
 msgstr "Tecla compose:"
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:20002
 msgid ""
 "The Compose key (known also as Multi_key) causes the computer to interpret "
@@ -696,29 +778,32 @@ msgstr ""
 
 #. Type: select
 #. Description
+#. :sl2:
 #: ../console-setup.templates:20002
-#, fuzzy
-#| msgid ""
-#| "On the text console the Compose key does not work in Unicode mode. If not "
-#| "in Unicode mode, regardless of what you choose here, you can always also "
-#| "use the Alt+period combination as a Compose key."
 msgid ""
 "On the text console the Compose key does not work in Unicode mode. If not in "
 "Unicode mode, regardless of what you choose here, you can always also use "
 "the Control+period combination as a Compose key."
 msgstr ""
 "Na consola de texto a tecla Compose não funciona em modo Unicode. Se não "
-"estiver em modo Unicode, independentemente da escolha, pode sempre usar a "
-"combinação Alt+ponto como tecla Compose."
+"estiver em modo Unicode, independentemente do que escolher aqui, pode sempre "
+"utilizar a combinação Alt+ponto como tecla Compose."
 
-#~ msgid "Please choose the font face you would like to use on Linux console."
-#~ msgstr "Por favor escolha o tipo de letra que quer usar na consola Linux."
+#. Type: boolean
+#. Description
+#. :sl3:
+#: ../console-setup.templates:21001
+msgid "Use Control+Alt+Backspace to terminate the X server?"
+msgstr ""
 
-#~ msgid "Shift+Caps Lock"
-#~ msgstr "Shift+Caps Lock"
+#. Type: boolean
+#. Description
+#. :sl3:
+#: ../console-setup.templates:21001
+msgid ""
+"By default the combination Control+Alt+Backspace does nothing.  If you want "
+"it can be used to terminate the X server."
+msgstr ""
 
-#~ msgid "Both Shift keys together"
-#~ msgstr "Ambas as teclas Shift em simultâneo"
-
-#~ msgid "Both Control keys together"
-#~ msgstr "Ambas as teclas Control em simultâneo"
+#~ msgid "No AltGr key"
+#~ msgstr "Sem tecla AltGr"
