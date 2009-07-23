@@ -1,3 +1,22 @@
+localechooser (2.13) unstable; urgency=low
+
+  [ Colin Watson ]
+  * mktemplates.shortlist sometimes seems to hang in "sed -e 's/,/\\\\,/'"
+    when running in a UTF-8 locale. Work around this by forcing LC_ALL=C,
+    which we need to be able to operate in anyway for buildds.
+
+  [ Otavio Salvador ]
+  * Drop code that handles console handlig packages installation since it
+    is going to be handled by kbd-chooser now.
+  * Drop unused code that used to install localization-config but has
+    not been used since Etch.
+
+  [ Updated translations ]
+  * Hindi (hi.po)
+  * Italian (it.po) by Milo Casagrande
+
+ -- Otavio Salvador <otavio@ossystems.com.br>  Thu, 23 Jul 2009 12:55:06 -0300
+
 localechooser (2.12) unstable; urgency=low
 
   [ Christian Perrier ]
