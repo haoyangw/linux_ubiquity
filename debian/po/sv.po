@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
 "POT-Creation-Date: 2009-07-10 14:34+0300\n"
-"PO-Revision-Date: 2009-04-29 07:43+0100\n"
+"PO-Revision-Date: 2009-07-26 12:32+0100\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <debian-l10n-swedish@lists.debian.org>\n"
 "MIME-Version: 1.0\n"
@@ -48,7 +48,7 @@ msgstr "Ändra inte teckensnittet för uppstart/kärna"
 #. :sl1:
 #: ../console-setup.templates:4001
 msgid "Other"
-msgstr ""
+msgstr "Annan"
 
 #. Type: select
 #. Choices
@@ -236,14 +236,8 @@ msgstr "Tangentbordsupplägg:"
 #. Description
 #. :sl1:
 #: ../console-setup.templates:8001
-#, fuzzy
-#| msgid ""
-#| "There is more than one possible keyboard layout with the origin you "
-#| "selected. Please select the layout matching the keyboard for this machine."
 msgid "Please select the layout matching the keyboard for this machine."
-msgstr ""
-"Det finns mer än ett upplägg för tangentbord i den region du angav, vänligen "
-"välj tangentbordsupplägg för den här maskinen."
+msgstr "Välj en layout som matchar tangentbordet på den här datorn."
 
 #. Type: boolean
 #. Description
@@ -721,10 +715,8 @@ msgstr ""
 #. Choices
 #. :sl2:
 #: ../console-setup.templates:19001
-#, fuzzy
-#| msgid "Keep default keyboard layout (${XKBLAYOUT})?"
 msgid "The default for the keyboard layout"
-msgstr "Ska standardupplägg (${XKBLAYOUT}) för tangentbordet sparas?"
+msgstr "Standardvärdet för tangentbordslayouten"
 
 #. Type: select
 #. Choices
@@ -807,7 +799,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:21001
 msgid "Use Control+Alt+Backspace to terminate the X server?"
-msgstr ""
+msgstr "Använd Control+Alt+Backsteg för att avsluta X-servern?"
 
 #. Type: boolean
 #. Description
@@ -817,6 +809,5 @@ msgid ""
 "By default the combination Control+Alt+Backspace does nothing.  If you want "
 "it can be used to terminate the X server."
 msgstr ""
-
-#~ msgid "No AltGr key"
-#~ msgstr "Ingen AltGr-tangent"
+"Som standard så gör kombinationen Control+Alt+Backsteg ingenting.  Om du "
+"vill så kan den användas för att avsluta X-servern."

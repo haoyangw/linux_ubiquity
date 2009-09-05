@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
 "POT-Creation-Date: 2009-07-10 14:34+0300\n"
-"PO-Revision-Date: 2009-06-11 12:10+0200\n"
+"PO-Revision-Date: 2009-07-19 19:24+0200\n"
 "Last-Translator:  Miroslav Kure <kurem@debian.cz>\n"
 "Language-Team:  Czech <provoz@debian.cz>\n"
 "MIME-Version: 1.0\n"
@@ -39,7 +39,7 @@ msgstr "Neměnit font jádra/zaváděcích hlášek"
 #. :sl1:
 #: ../console-setup.templates:4001
 msgid "Other"
-msgstr ""
+msgstr "Jiné"
 
 #. Type: select
 #. Choices
@@ -227,14 +227,8 @@ msgstr "Rozložení klávesnice:"
 #. Description
 #. :sl1:
 #: ../console-setup.templates:8001
-#, fuzzy
-#| msgid ""
-#| "There is more than one possible keyboard layout with the origin you "
-#| "selected. Please select the layout matching the keyboard for this machine."
 msgid "Please select the layout matching the keyboard for this machine."
-msgstr ""
-"Ke zvolenému původu existuje více klávesových rozložení. Vyberte prosím "
-"rozložení odpovídající klávesnici připojené k tomuto počítači."
+msgstr "Vyberte rozložení klávesnice odpovídající tomuto počítači."
 
 #. Type: boolean
 #. Description
@@ -706,10 +700,8 @@ msgstr "Tuto vlastnost můžete zakázat volbou „Bez dočasného přepnutí“
 #. Choices
 #. :sl2:
 #: ../console-setup.templates:19001
-#, fuzzy
-#| msgid "Keep default keyboard layout (${XKBLAYOUT})?"
 msgid "The default for the keyboard layout"
-msgstr "Ponechat výchozí rozložení klávesnice (${XKBLAYOUT})?"
+msgstr "Výchozí pro klávesové rozložení"
 
 #. Type: select
 #. Choices
@@ -792,7 +784,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:21001
 msgid "Use Control+Alt+Backspace to terminate the X server?"
-msgstr ""
+msgstr "Použít Control+Alt+Backspace pro ukončení X serveru?"
 
 #. Type: boolean
 #. Description
@@ -802,6 +794,5 @@ msgid ""
 "By default the combination Control+Alt+Backspace does nothing.  If you want "
 "it can be used to terminate the X server."
 msgstr ""
-
-#~ msgid "No AltGr key"
-#~ msgstr "Bez klávesy AltGr"
+"Ve výchozím nastavení nedělá klávesová kombinace Control+Alt+Backspace nic. "
+"Pokud chcete, můžete ji použít pro ukončení X serveru."
