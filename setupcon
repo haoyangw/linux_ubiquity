@@ -162,6 +162,7 @@ if [ "$keyboard_only" != yes ] && [ "$ACTIVE_CONSOLES" ]; then
     
     # Load the font
     if [ -z "$FONT" ]; then
+	UNIMAP=''
 	if which ckbcomp-mini >/dev/null; then
 	    FONT=$(echo `ls /usr/share/consolefonts/$CODESET-*.psf \
                 2>/dev/null`)
@@ -199,6 +200,28 @@ if [ "$keyboard_only" != yes ] && [ "$ACTIVE_CONSOLES" ]; then
 	    done
 	fi
     done
+    LOADUNIMAP=''
+    for f in $UNIMAP; do
+	[ -z "$LOADUNIMAP" ] || break # only one unicode map
+	if [ -f "$f" ]; then
+	    LOADUNIMAP="$LOADUNIMAP $f"
+	else
+	    for dir in \
+		/usr/local/share/consoletrans \
+		/usr/share/consoletrans \
+		/etc/console-setup \
+		UNIMAP_IS_MISSING
+	    do
+		if [ -f "$dir/${f##*/}" ]; then
+		    LOADUNIMAP="$LOADUNIMAP $dir/${f##*/}"
+		    break
+		fi
+		if [ "$dir" = UNIMAP_IS_MISSING ]; then
+		    echo setupcon: Warning: the unicode map ${f##*/} does not exist! >&2
+		fi
+	    done
+	fi
+    done
     
     for f in $LOADFONTS; do
 	if \
@@ -208,8 +231,20 @@ if [ "$keyboard_only" != yes ] && [ "$ACTIVE_CONSOLES" ]; then
 	    cp "$f" /etc/console-setup/
 	fi
     done
+    for f in $LOADUNIMAP; do
+	if \
+	    [ "$save" = yes ] \
+	    && [ "${f%/*}" != /etc/console-setup ]
+	then
+	    cp "$f" /etc/console-setup/
+	fi
+    done
     
-    
+    # Due to bug in splashy: do not load fonts (#540314)
+    if pidof splashy > /dev/null; then
+	LOADFONTS=''
+    fi
+
     if [ "$save_only" != yes ] && [ "$LOADFONTS" ]; then
 	for console in $ACTIVE_CONSOLES; do
 	    [ -w $console ] || continue
@@ -217,9 +252,17 @@ if [ "$keyboard_only" != yes ] && [ "$ACTIVE_CONSOLES" ]; then
 		if [ "$bigfont" = yes ]; then
 		    echo "setupcon: The consolechars utility from the console-setup font can load only fonts with 8 pixel width matrix.  Please install the setfont utility from the kbd package." >&2
 		fi
-		eval consolechars -v --tty=$console -f $LOADFONTS $verbose
+		if [ "$LOADUNIMAP" ]; then
+		    eval consolechars -v --tty=$console -f $LOADFONTS -u "$LOADUNIMAP" $verbose
+		else
+		    eval consolechars -v --tty=$console -f $LOADFONTS $verbose
+		fi
 	    elif which setfont >/dev/null; then
-		eval setfont -v -C $console $LOADFONTS $verbose
+		if [ "$LOADUNIMAP" ]; then
+		    eval setfont -v -C $console $LOADFONTS -u "$LOADUNIMAP" $verbose
+		else
+		    eval setfont -v -C $console $LOADFONTS $verbose
+		fi
 	    fi
 	done
     fi
@@ -247,7 +290,9 @@ if [ "$keyboard_only" != yes ] && [ "$ACTIVE_CONSOLES" ]; then
     else
 	ACM="$CHARMAP.acm.gz"
     fi
-    if [ "$save_only" != yes ] && [ "$CHARMAP" != UTF-8 ]; then
+    if \
+	[ "$save_only" != yes ] && [ "$CHARMAP" != UTF-8 ] && [ "$LOADFONTS" ]
+    then
 	for console in $ACTIVE_CONSOLES; do
 	    [ -w $console ] || continue
 	    if which consolechars >/dev/null; then
@@ -281,13 +326,16 @@ if [ "$font_only" != yes -a "$XKBMODEL" != unknown ]; then
     fi
     
     if [ "$save_only" != yes ]; then
-	if which kbd_mode >/dev/null; then
-	    if [ "$CHARMAP" = UTF-8 ] || [ -z "$ACM" ]; then
-		kbd_mode -u
-	    else
-		kbd_mode -a
+	for console in $ACTIVE_CONSOLES; do
+	    [ -w $console ] || continue
+	    if which kbd_mode >/dev/null; then
+		if [ "$CHARMAP" = UTF-8 ] || [ -z "$ACM" ]; then
+		    kbd_mode -u <$console
+		else
+		    kbd_mode -a <$console
+		fi
 	    fi
-	fi
+	done
     fi
     
     if which loadkeys >/dev/null; then

@@ -342,9 +342,11 @@ my @modifier_combinations = ('plain',
 			    );
 
 # Some Unicodes cause the kernel/loadkeys to issue "Segmentation fault"
+# kbd 1.15-1 (deliberately) fails on anything in the range 0xf000..0xffff;
+# see http://bugs.debian.org/500116.
 my %forbidden;
 {
-    for my $i (0xfd00..0xfdff) {
+    for my $i (0xf000..0xffff) {
 	$forbidden{$i} = 1;
     }
 }
@@ -3267,6 +3269,17 @@ sub flatten {
 	next if ($real_group < 0);
 	for my $level (0..3) {
 	    my $real_level = $level;
+	    if ($types_table{$key} eq 'ONE_LEVEL') {
+		$real_level = 0;
+	    } elsif ($types_table{$key} eq 'TWO_LEVEL') {
+		if ($real_level > 1) {
+		    $real_level = 1;
+		}
+	    } elsif ($types_table{$key} eq 'THREE_LEVEL') {
+		if ($real_level > 2) {
+		    $real_level = 2;
+		}
+	    }
 	    while ($real_level > $#{$symbols_table{$key}[$real_group]}) {
 		if ($real_level == 2) {
 		    $real_level = $real_level - 2;

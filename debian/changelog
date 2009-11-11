@@ -1,3 +1,39 @@
+console-setup (1.46) unstable; urgency=low
+
+  [ Christian Perrier ]
+  * Add kbd to Should-Start in init script. Thanks to Michael Schutte
+    for the patch. Closes: #548101
+
+  [ Colin Watson ]
+  * Add default codeset/layout/variant for Asturian.
+  * Forbid Unicode keysyms in the range 0xf000-0xffff, as kbd 1.15-1 rejects
+    the entire keymap if it contains any keysyms in that range (LP:
+    #416949).
+
+  [ Jordi Mallach ]
+  * Set XKBVARIANT to "cat" for Catalan.
+
+  [ Anton Zinoviev]
+  * Protect the special symbols in the regular expressions of ask_debconf.
+    Thanks to Tibor Zenis, Rogério Brito, Michael Gold, W. Goesgens, Martin
+    Ziegler, Andreas Juch, Colin Tuckley, Samuel Thibault and Arnaud Giersch.  
+    Closes: #536683, #546654, #551586.
+  * Do not load fonts when splashy is active.  Thanks to Mathieu Parent and
+    Adam Trickett, closes: #510211, #548354.
+  * Make keys of type ONE_LEVEL, TWO_LEVEL or THREE_LEVEL realy such.
+    Thanks to Samuel Thibault and aCaB, closes: #542832, #536723.
+  * New configuration option: UNIMAP.  Thanks to Samuel Thibault, 
+    closes: #543478.
+  * Execute kbd_mode for all consoles (doesn't work with console-tools).
+    Thanks to Samuel Thibault, closes: #546702.
+  * New question in the FAQ: "The non-ASCII characters don't work".
+    Thanks to Harald Braumann, closes: #541291.
+  * Use LC_MESSAGES in order to determine the output language of the
+    keyboard models and layouts.  Thanks to Harald Braumann, 
+    closes: #543214.  
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Wed, 11 Nov 2009 23:30:08 +0200
+
 console-setup (1.45) unstable; urgency=low
 
   [ Anton Zinoviev ]
