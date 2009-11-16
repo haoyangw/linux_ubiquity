@@ -4,7 +4,7 @@
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
 # translation of Debian Installer templates to French
-# Copyright (C) 2004-2008 Software in the Public Interest, Inc.
+# Copyright (C) 2004-2009 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
 #
 # Christian Perrier <bubulle@debian.org>, 2002-2004.
@@ -12,13 +12,13 @@
 # Denis Barbier <barbier@debian.org>, 2002-2004.
 # Philippe Batailler <philippe.batailler@free.fr>, 2002-2004.
 # Michel Grentzinger <mic.grentz@online.fr>, 2003-2004.
-# Christian Perrier <bubulle@debian.org>, 2005, 2006, 2007, 2008.
+# Christian Perrier <bubulle@debian.org>, 2005, 2006, 2007, 2008, 2009.
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-04-12 16:46+0000\n"
-"PO-Revision-Date: 2008-08-05 09:12+0200\n"
+"Project-Id-Version: fr\n"
+"Report-Msgid-Bugs-To: localechooser@packages.debian.org\n"
+"POT-Creation-Date: 2009-11-07 17:42+0000\n"
+"PO-Revision-Date: 2009-11-07 20:04+0100\n"
 "Last-Translator: Christian Perrier <bubulle@debian.org>\n"
 "Language-Team: French <debian-l10n-french@lists.debian.org>\n"
 "MIME-Version: 1.0\n"
@@ -40,20 +40,17 @@ msgstr "Choisir la langue/Choose language"
 #. Type: select
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:2001
-msgid "Choose a locale:"
-msgstr "Paramètres régionaux :"
+#: ../localechooser.templates-in:4001
+msgid "System locale:"
+msgstr "Paramètres régionaux (« locale ») du système :"
 
 #. Type: select
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:2001
-msgid ""
-"Based on your language and country choices, the following locale parameters "
-"are supported."
+#: ../localechooser.templates-in:4001
+msgid "Select the default locale for the installed system."
 msgstr ""
-"D'après vos choix de langue et de pays, les paramètres régionaux suivants "
-"sont gérés."
+"Veuillez choisir les paramètres régionaux par défaut du système à installer."
 
 #. Type: text
 #. Description
@@ -219,39 +216,93 @@ msgstr ""
 msgid "other"
 msgstr "Autre"
 
-#. Type: select
+#. Type: text
 #. Description
 #. :sl1:
-#: ../localechooser.templates-in:21002 ../../mktemplates.continents:102
-msgid "Choose a country, territory or area:"
-msgstr "Choisissez un pays, territoire ou lieu géographique :"
+#: ../localechooser.templates-in:22001
+msgid "Country, territory or area:"
+msgstr "Pays, territoire ou lieu géographique :"
 
-#. Type: select
+#. Type: text
 #. Description
 #. :sl1:
-#: ../localechooser.templates-in:21002
+#: ../localechooser.templates-in:23001
 msgid ""
-"Based on your language, you are probably located in one of these countries "
-"or regions."
+"The country selected here will be used for example to select a default "
+"locale and time zone. Normally this should be the country where you live."
 msgstr ""
-"D'après votre choix de langue, vous êtes probablement situé dans un des pays "
-"ou régions suivants."
+"Le pays choisi ici sera utilisé notamment pour choisir des paramètres "
+"régionaux (« locale ») et un fuseau horaire par défaut. Ce devrait être le "
+"plus souvent le pays où vous vivez."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../localechooser.templates-in:24001
+msgid "Choose \"other\" if your country is not listed."
+msgstr "Choisissez « Autre » si votre pays n'est pas affiché."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../localechooser.templates-in:25001
+msgid ""
+"This is a shortlist based on the language you selected. Choose \"other\" if "
+"your country is not listed."
+msgstr ""
+"Cette liste courte dépend de la langue choisie. Choisissez « Autre » si votre "
+"pays n'est pas affiché."
 
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:22001
-msgid "Choose other locales to be supported:"
-msgstr "Autres paramètres régionaux gérés :"
+#: ../localechooser.templates-in:26001
+msgid "Additional locales:"
+msgstr "Paramètres régionaux supplémentaires :"
 
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:22001
-msgid "You may choose additional locales to be installed from this list."
+#: ../localechooser.templates-in:26001
+msgid ""
+"Based on the selected language and country, the default locale selected for "
+"the installed system is '${LOCALE}'."
 msgstr ""
-"Vous pouvez choisir des paramètres régionaux supplémentaires qui seront "
-"gérés par le système."
+"Suite au choix de la langue et du pays, les paramètres régionaux (« locale ») "
+"par défaut du système installé seront « ${LOCALE} »."
+
+#. Type: multiselect
+#. Description
+#. :sl2:
+#: ../localechooser.templates-in:26001
+msgid ""
+"If you wish to use a different default or to also have other locales "
+"available, you may choose additional locales to be installed. If you are "
+"unsure it is best to just use the selected default."
+msgstr ""
+"Si vous souhaitez choisir une autre valeur par défaut ou disposer d'autres "
+"jeux de paramètres régionaux, vous pouvez en choisir des supplémentaires à "
+"installer. Dans le doute, il est conseillé de laisser les réglages par "
+"défaut."
+
+#. Type: note
+#. Description
+#. :sl2:
+#: ../localechooser.templates-in:28001
+msgid "locale"
+msgstr "Paramètres régionaux (« locale »)"
+
+#. Type: note
+#. Description
+#. :sl2:
+#: ../localechooser.templates-in:28001
+msgid ""
+"A locale determines character encoding and contains information on for "
+"example currency, date format and alphabetical sort order."
+msgstr ""
+"Les paramètres régionaux déterminent le codage des caractères et permettent "
+"par exemple de définir les informations relatives à la monnaie, le format de "
+"date ou l'ordre de tri alphabétique."
 
 #: ../../mktemplates.continents:15
 msgid "Africa"
@@ -293,12 +344,12 @@ msgstr "Océanie"
 msgid "South America"
 msgstr "Amérique du Sud"
 
-#: ../../mktemplates.continents:114
-msgid "Choose a continent or region:"
+#: ../../mktemplates.continents:117
+msgid "Continent or region:"
 msgstr "Continent ou région :"
 
-#: ../../mktemplates.continents:115
-msgid "The continent or region in which the desired country is located."
+#: ../../mktemplates.continents:118
+msgid "Select the continent or region in which your country is located."
 msgstr ""
-"Veuillez choisir le continent ou la région géographique où est situé le pays "
-"à sélectionner."
+"Veuillez choisir le continent ou la région géographique où est situé votre "
+"pays."

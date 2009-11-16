@@ -15,10 +15,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-04-12 16:46+0000\n"
-"PO-Revision-Date: 2009-08-16 23:22+0100\n"
-"Last-Translator: Marcos Antonio Alvarez Costales <marcoscostales@gmail.com>\n"
+"Report-Msgid-Bugs-To: localechooser@packages.debian.org\n"
+"POT-Creation-Date: 2009-11-07 17:42+0000\n"
+"PO-Revision-Date: 2009-11-12 20:36+0100\n"
+"Last-Translator: Softastur <alministradores@softastur.org>\n"
 "Language-Team: Asturian <ubuntu-l10n-ast@lists.ubuntu.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -38,20 +38,16 @@ msgstr "Escueya llingua/Choose language"
 #. Type: select
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:2001
-msgid "Choose a locale:"
-msgstr "Escueya una llocalización:"
+#: ../localechooser.templates-in:4001
+msgid "System locale:"
+msgstr "Llocalización del sistema:"
 
 #. Type: select
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:2001
-msgid ""
-"Based on your language and country choices, the following locale parameters "
-"are supported."
-msgstr ""
-"Inclúise soporte de los siguientes parámetros de llocalización basándose na "
-"elleición que fizo de llingua y país."
+#: ../localechooser.templates-in:4001
+msgid "Select the default locale for the installed system."
+msgstr "Seleiciona la llocalización por defeutu pal sistema instaláu."
 
 #. Type: text
 #. Description
@@ -214,37 +210,91 @@ msgstr ""
 msgid "other"
 msgstr "otru"
 
-#. Type: select
+#. Type: text
 #. Description
 #. :sl1:
-#: ../localechooser.templates-in:21002 ../../mktemplates.continents:102
-msgid "Choose a country, territory or area:"
-msgstr "Escueya un país, territoriu o área:"
+#: ../localechooser.templates-in:22001
+msgid "Country, territory or area:"
+msgstr "País, territoriu o ária:"
 
-#. Type: select
+#. Type: text
 #. Description
 #. :sl1:
-#: ../localechooser.templates-in:21002
+#: ../localechooser.templates-in:23001
 msgid ""
-"Based on your language, you are probably located in one of these countries "
-"or regions."
+"The country selected here will be used for example to select a default "
+"locale and time zone. Normally this should be the country where you live."
 msgstr ""
-"Pola llingua qu'escoyó, ye dable que s'alcuentre en dalgún de los siguientes "
-"países o rexones."
+"El país seleicionáu equí será usáu por exemplu pa seleiciona una "
+"localización y estaya horaria por defeutu. Normalmente esto debería ser el "
+"país onde vives."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../localechooser.templates-in:24001
+msgid "Choose \"other\" if your country is not listed."
+msgstr "Escueye \"otru\" si'l to país nun ta na llista."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../localechooser.templates-in:25001
+msgid ""
+"This is a shortlist based on the language you selected. Choose \"other\" if "
+"your country is not listed."
+msgstr ""
+"Esto ye una llista curtía basada na llingua que seleicionaste. Escueye \"otru"
+"\" si'l to país nun ta na llista."
 
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:22001
-msgid "Choose other locales to be supported:"
-msgstr "Escueya les llingües pa les que-y prestaría sofitu:"
+#: ../localechooser.templates-in:26001
+msgid "Additional locales:"
+msgstr "Llugares adicionales:"
 
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:22001
-msgid "You may choose additional locales to be installed from this list."
-msgstr "Nesta llista pue escoyer llingües adicionales que s'instalarán."
+#: ../localechooser.templates-in:26001
+msgid ""
+"Based on the selected language and country, the default locale selected for "
+"the installed system is '${LOCALE}'."
+msgstr ""
+"Basáu na llingua y país seleicionaos, la localización por defeutu "
+"seleicionada pal sistema instaláu ye '${LOCALE}'."
+
+#. Type: multiselect
+#. Description
+#. :sl2:
+#: ../localechooser.templates-in:26001
+msgid ""
+"If you wish to use a different default or to also have other locales "
+"available, you may choose additional locales to be installed. If you are "
+"unsure it is best to just use the selected default."
+msgstr ""
+"Si quies usar una distinta por defeutu o tamién tener otres llocalizaciones "
+"disponibles, puedes escoyer llocalizaciones adicionales pa instalar. Si nun "
+"tas seguru si esto ye meyor, usa la seleicionada por defeutu."
+
+#. Type: note
+#. Description
+#. :sl2:
+#: ../localechooser.templates-in:28001
+msgid "locale"
+msgstr "llocalización"
+
+#. Type: note
+#. Description
+#. :sl2:
+#: ../localechooser.templates-in:28001
+msgid ""
+"A locale determines character encoding and contains information on for "
+"example currency, date format and alphabetical sort order."
+msgstr ""
+"Una llocalización determina la codificación de carauteres y la información "
+"que caltien, por exemplu, la moneda, formatu data y la ordenación alfabetica."
 
 #: ../../mktemplates.continents:15
 msgid "Africa"
@@ -286,10 +336,10 @@ msgstr "Oceanía"
 msgid "South America"
 msgstr "Sudamérica"
 
-#: ../../mktemplates.continents:114
-msgid "Choose a continent or region:"
-msgstr "Escueya un continente o rexón:"
+#: ../../mktemplates.continents:117
+msgid "Continent or region:"
+msgstr "Continente o rexón:"
 
-#: ../../mktemplates.continents:115
-msgid "The continent or region in which the desired country is located."
-msgstr "El continente o rexón au s'alluga el país deseyáu."
+#: ../../mktemplates.continents:118
+msgid "Select the continent or region in which your country is located."
+msgstr "Seleiciona'l continente o rexón nel cual ta'l to país."

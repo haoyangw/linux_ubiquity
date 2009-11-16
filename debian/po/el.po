@@ -3,6 +3,7 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# translation of el.po to Greek
 # translation of el.po to
 # Greek messages for debian-installer.
 # Copyright (C) 2003 Software in the Public Interest, Inc.
@@ -13,16 +14,18 @@
 # Konstantinos Margaritis <markos@debian.org>, 2004, 2006.
 # Greek Translation Team <debian-l10n-greek@lists.debian.org>, 2004, 2005.
 # quad-nrg.net <galaxico@quad-nrg.net>, 2005, 2006, 2007.
-# quad-nrg.net <yodesy@quad-nrg.net>, 2006.
+# quad-nrg.net <yodesy@quad-nrg.net>, 2006, 2008.
 # QUAD-nrg.net <yodesy@quad-nrg.net>, 2006.
+# galaxico@quad-nrg.net <galaxico@quad-nrg.net>, 2009.
+# Emmanuel Galatoulas <galaxico@quad-nrg.net>, 2009.
 msgid ""
 msgstr ""
 "Project-Id-Version: el\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-04-12 16:46+0000\n"
-"PO-Revision-Date: 2008-08-22 20:23+0300\n"
-"Last-Translator: \n"
-"Language-Team:  <en@li.org>\n"
+"Report-Msgid-Bugs-To: localechooser@packages.debian.org\n"
+"POT-Creation-Date: 2009-11-07 17:42+0000\n"
+"PO-Revision-Date: 2009-08-31 14:05+0300\n"
+"Last-Translator: Emmanuel Galatoulas <galaxico@quad-nrg.net>\n"
+"Language-Team: Greek <debian-l10n-greek@lists.debian.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -42,20 +45,18 @@ msgstr "Επιλογή Γλώσσας / Choose language"
 #. Type: select
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:2001
-msgid "Choose a locale:"
+#: ../localechooser.templates-in:4001
+#, fuzzy
+msgid "System locale:"
 msgstr "Επιλέξτε μια τοπικοποίηση:"
 
 #. Type: select
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:2001
-msgid ""
-"Based on your language and country choices, the following locale parameters "
-"are supported."
-msgstr ""
-"Βάσει των επιλογών σας για τη γλώσσα και τη χώρα, οι ακόλουθες παράμετροι "
-"τοπικοποίησης υποστηρίζονται."
+#: ../localechooser.templates-in:4001
+#, fuzzy
+msgid "Select the default locale for the installed system."
+msgstr "Παρακαλώ, εισάγετε το όνομα γι' αυτόν τον υπολογιστή."
 
 #. Type: text
 #. Description
@@ -222,39 +223,81 @@ msgstr ""
 msgid "other"
 msgstr "άλλη"
 
-#. Type: select
+#. Type: text
 #. Description
 #. :sl1:
-#: ../localechooser.templates-in:21002 ../../mktemplates.continents:102
-msgid "Choose a country, territory or area:"
+#: ../localechooser.templates-in:22001
+#, fuzzy
+msgid "Country, territory or area:"
 msgstr "Επιλέξτε μια χώρα, επικράτεια ή περιοχή:"
 
-#. Type: select
+#. Type: text
 #. Description
 #. :sl1:
-#: ../localechooser.templates-in:21002
+#: ../localechooser.templates-in:23001
 msgid ""
-"Based on your language, you are probably located in one of these countries "
-"or regions."
+"The country selected here will be used for example to select a default "
+"locale and time zone. Normally this should be the country where you live."
 msgstr ""
-"Με βάση την επιλογή της γλώσσας, μάλλον βρίσκεστε σε μία από τις ακόλουθες "
-"χώρες ή περιοχές."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../localechooser.templates-in:24001
+msgid "Choose \"other\" if your country is not listed."
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../localechooser.templates-in:25001
+msgid ""
+"This is a shortlist based on the language you selected. Choose \"other\" if "
+"your country is not listed."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:22001
-msgid "Choose other locales to be supported:"
-msgstr "Επιλέξτε άλλες τοπικοποιήσεις που θα υποστηρίζονται:"
+#: ../localechooser.templates-in:26001
+msgid "Additional locales:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../localechooser.templates-in:22001
-msgid "You may choose additional locales to be installed from this list."
+#: ../localechooser.templates-in:26001
+msgid ""
+"Based on the selected language and country, the default locale selected for "
+"the installed system is '${LOCALE}'."
 msgstr ""
-"Μπορείτε να επιλέξετε επιπλέον τοπικοποιήσεις για εγκατάσταση, από αυτή τη "
-"λίστα."
+
+#. Type: multiselect
+#. Description
+#. :sl2:
+#: ../localechooser.templates-in:26001
+msgid ""
+"If you wish to use a different default or to also have other locales "
+"available, you may choose additional locales to be installed. If you are "
+"unsure it is best to just use the selected default."
+msgstr ""
+
+#. Type: note
+#. Description
+#. :sl2:
+#: ../localechooser.templates-in:28001
+#, fuzzy
+msgid "locale"
+msgstr "λογική"
+
+#. Type: note
+#. Description
+#. :sl2:
+#: ../localechooser.templates-in:28001
+msgid ""
+"A locale determines character encoding and contains information on for "
+"example currency, date format and alphabetical sort order."
+msgstr ""
 
 #: ../../mktemplates.continents:15
 msgid "Africa"
@@ -296,10 +339,12 @@ msgstr "Ωκεανία"
 msgid "South America"
 msgstr "Νότια Αμερική"
 
-#: ../../mktemplates.continents:114
-msgid "Choose a continent or region:"
+#: ../../mktemplates.continents:117
+#, fuzzy
+msgid "Continent or region:"
 msgstr "Επιλέξτε μια ήπειρο ή περιοχή:"
 
-#: ../../mktemplates.continents:115
-msgid "The continent or region in which the desired country is located."
+#: ../../mktemplates.continents:118
+#, fuzzy
+msgid "Select the continent or region in which your country is located."
 msgstr "Η ήπειρος ή περιοχή στην οποία βρίσκεται η επιθυμητή χώρα."
