@@ -27,11 +27,6 @@ Template: debian-installer/consoledisplay
 Type: string
 Description: for internal use only
 
-Template: debian-installer/charmap
-Type: string
-Description: for internal use; cannot be preseeded
- This variable is meant for console-setup use.
-
 Template: finish-install/progress/localechooser
 Type: text
 # finish-install progress bar item
@@ -148,17 +143,29 @@ _Description: Country, territory or area:
 Template: localechooser/text/country2
 Type: text
 # :sl1:
-_Description: The country selected here will be used for example to select a default locale and time zone. Normally this should be the country where you live.
+_Description: The country selected here will be used to set your time zone and also for example in the determination of the system locale. Normally this should be the country where you live.
 
 Template: localechooser/text/country3
 Type: text
 # :sl1:
-_Description: Choose "other" if your country is not listed.
+_Description: Choose <Go Back> if your country is not listed.
 
 Template: localechooser/text/country3-short
 Type: text
 # :sl1:
 _Description: This is a shortlist based on the language you selected. Choose "other" if your country is not listed.
+
+Template: localechooser/preferred-locale
+Help: localechooser/help/locale
+Choices-C: ${CHOICES-C}
+Choices: ${CHOICES}
+Type: select
+# :sl1:
+_Description: Country to base default locale settings on:
+ There is no locale defined for the combination of language and country
+ you have selected. You can now select your preference from the locales
+ available for the selected language. The locale that will be used is
+ listed in the second column.
 
 Template: localechooser/supported-locales
 Help: localechooser/help/locale
