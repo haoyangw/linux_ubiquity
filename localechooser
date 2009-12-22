@@ -442,6 +442,8 @@ STATE=10
 while :; do
 	case "$STATE" in
 	   10)	# Display language list
+		db_settitle localechooser/title/language
+
 		sel_language=1
 		# Disabled because of #470258: template is set to true too early
 		if false && \
@@ -553,6 +555,8 @@ while :; do
 		;;
 
 	   20)	# Display a country shortlist if there is one
+		db_settitle localechooser/title/location
+
 		askedshort=
 		db_get $tpl_di_country
 		current_country="$RET"
@@ -718,23 +722,11 @@ while :; do
 				fi
 			fi
 		fi
-
-		# The code below adds lang_COUNTRY at the beginning of the
-		# language list we got from language selection, unless it's
-		# already included.
-		if [ "$LOCALE" != C ] && \
-		   [ "$LANGUAGE" ] && [ "$COUNTRYCODE" ] && \
-		   [ "$COUNTRYCODE" != "$DEFAULT_COUNTRY" ] && \
-		   [ "$LANGUAGELIST" != "$LANGUAGE" ] && \
-		   ! echo ":$LANGUAGELIST:" | \
-		     grep -q ":${LANGUAGE%%_*}_$COUNTRYCODE:"; then
-			LANGUAGELIST=${LANGUAGE%%_*}_$COUNTRYCODE:$LANGUAGELIST
-			db_set "$tpl_di_language" "$LANGUAGELIST"
-			log "Set $tpl_di_language = '$LANGUAGELIST'"
-		fi
 		;;
 
 	   30)	# Select preferred locale if needed
+		db_settitle localechooser/title/locale
+
 		askedpreflocale=
 		if [ -z "$locale_preseeded" ] && [ "$use_lang" ] && \
 		   ! has_choice $tpl_shortlist $COUNTRYCODE; then
@@ -788,6 +780,25 @@ while :; do
 
 		db_get $tpl_di_locale
 		log "System locale ($tpl_di_locale) = '$RET'"
+
+		# The code below adds lang_COUNTRY at the beginning of the
+		# language list we got from language selection, unless it's
+		# already included or no locale exists for the combination.
+		if [ "$askedpreflocale" ]; then
+			extra_lang=$(echo "$LOCALE" | sed -e 's/[.@].*$//')
+		else
+			extra_lang=${LANGUAGE%%_*}_$COUNTRYCODE
+		fi
+		if [ "$LOCALE" != C ] && \
+		   [ "$LANGUAGE" ] && [ "$COUNTRYCODE" ] && \
+		   [ "$COUNTRYCODE" != "$DEFAULT_COUNTRY" ] && \
+		   ! echo ":$LANGUAGELIST:" | grep -q ":$extra_lang:" && \
+		   grep -q "^$extra_lang" $SUPPORTEDLOCALES; then
+			LANGUAGELIST=$extra_lang:$LANGUAGELIST
+			db_set "$tpl_di_language" "$LANGUAGELIST"
+			log "Set $tpl_di_language = '$LANGUAGELIST'"
+			set_debconf_language "$LANGUAGELIST"
+		fi
 		;;
 
 	    *)
