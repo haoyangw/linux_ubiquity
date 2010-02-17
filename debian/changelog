@@ -1,3 +1,28 @@
+console-setup (1.53) unstable; urgency=low
+
+  * console-setup-udeb.base-installer: fix bad package name for the
+    templates to mark as seen (keyboard-configuration instead of
+    keyboard-setup).
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Wed, 17 Feb 2010 19:55:24 +0200
+
+console-setup (1.52) unstable; urgency=low
+
+  * Use lv3:ralt_alt only if there is no other option for the right Alt
+    key.  Thanks to GW, closes: #566009.
+  * Some installer related changes (thanks to Cyril Brulebois for finding
+    the problems and proposing some patches):
+    - keyboard-configuration.config: properly test that we are in the
+      installer (in which case the model question has to be skipped).
+    - mark the questions of keyboard-configuration as seen in
+      console-setup-udeb.base-installer to avoid asking them by the main
+      package.
+    - run setxkbmap in the postinst of the udeb.
+  * setupcon: print error message when not started from the console.
+    Thanks to Michal Suchanek, closes: #569057.
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Wed, 17 Feb 2010 17:59:38 +0200
+
 console-setup (1.51) unstable; urgency=low
 
   * Correct typo in the FAQ.  Thanks to Luís Picciochi Oliveira, 
