@@ -1,3 +1,27 @@
+console-setup (1.56) unstable; urgency=low
+
+  [ Colin Watson ]
+  * Set default layout for Guernsey, Jersey, and the Isle of Man to gb
+    (LP: #533003).
+
+  [ Samuel Thibault ]
+  * config: Add SCREEN_WIDTH and SCREEN_HEIGHT variables.
+  * setupcon: When these are provided, call stty to adjust the screen size
+    (Closes: Bug#594817).
+
+  [ Anton Zinoviev]
+  * setupcon (console-setup-mini): in verbose mode, issue a warning that
+    FONTFACE and FONTSIZE are ignored.  Document the issue in a
+    README.Debian file.  Thanks to ael, closes: #575806.
+  * keyboard-configuration.config: while reading defaults from xorg.conf
+    do not turn the option values to lowercase.  Thanks to Soeren
+    Sonnenburg who discovered the problem and to Julien Cristau and
+    Olivier Schwander for the patches, closes: #596547.
+  * Do not mention HAL in the comment of /etc/default/keyboard.  Suggest a
+    reboot instead.
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Tue, 14 Sep 2010 13:06:38 +0300
+
 console-setup (1.55) unstable; urgency=low
 
   [ Cyril Brulebois ]

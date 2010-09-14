@@ -180,6 +180,9 @@ if [ "$keyboard_only" != yes ] && [ "$ACTIVE_CONSOLES" ]; then
 	    FONT=$(echo `ls /usr/share/consolefonts/$CODESET-*.psf* \
 		            /etc/console-setup/$CODESET-*.psf* 2>/dev/null`)
 	    FONT=${FONT%% *}
+	    if [ "$FONTFACE" ] || [ "$FONTSIZE" ]; then
+		eval echo setupcon: Warning: ignoring the FONTFACE and FONTSIZE specifications! $verbose
+	    fi
 	elif [ "$FONTFACE" ] && [ "$FONTSIZE" ]; then
 	    FONT="$CODESET-$FONTFACE$FONTSIZE.psf.gz"
 	    case "$FONTSIZE" in
@@ -316,6 +319,18 @@ if [ "$keyboard_only" != yes ] && [ "$ACTIVE_CONSOLES" ]; then
 	    elif which setfont >/dev/null; then
 		eval setfont -v -C $console -m "$CONSOLE_MAP" $verbose
 	    fi	    
+	done
+    fi
+
+    STTY=""
+    [ -z "$SCREEN_WIDTH"  ] || STTY="$STTY cols $SCREEN_WIDTH"
+    [ -z "$SCREEN_HEIGHT" ] || STTY="$STTY rows $SCREEN_HEIGHT"
+
+    if [ -n "$STTY" ]
+    then
+	for console in $ACTIVE_CONSOLES; do
+	    [ -r $console ] || continue
+	    stty $STTY < $console
 	done
     fi
 fi
