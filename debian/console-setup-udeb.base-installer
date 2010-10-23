@@ -27,6 +27,8 @@ if keyboard_present; then
     do
 	echo keyboard-configuration $template seen true
     done | chroot /target debconf-set-selections
+######################################################################
+
     apt-install keyboard-configuration || true
     apt-install console-setup || true
 fi

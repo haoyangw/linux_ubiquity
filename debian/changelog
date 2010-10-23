@@ -1,3 +1,24 @@
+console-setup (1.58) unstable; urgency=low
+
+  [ Samuel Thibault ]
+  * debian/keyboard-configuration.README.Debian: New file to contain
+    documentation on how changes can be enforced. Provide there the proper
+    udevadm incantation to make Xorg get the new Keyboard configuration without
+    rebooting.
+  * config.kbd: Reference the abovementioned README.
+  * debian/keyboard-configuration.config: Do not specify abnt2 and jp106
+    xkb models as the base model now has their keys (Closes: Bug#600490).
+  * debian/control: Bump xkb-data dependency version to >= 1.6 to make sure
+    the assumption above is true.
+
+  [ Anton Zinoviev]
+  * Do not enforce abnt2 and jp106 models for Brasilian and Japanese layouts.
+  * setupcon(console-setup-mini): do not expect /usr/share/X11/xkb when
+    testing if /usr is mounted.  Thanks to Marek Straka and Samuel
+    Thibault, closes: #600861.
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Sat, 23 Oct 2010 10:14:45 +0300
+
 console-setup (1.57) unstable; urgency=low
 
   * udeb: properly preseed system based on installer values.
