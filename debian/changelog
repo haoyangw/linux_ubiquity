@@ -1,3 +1,70 @@
+console-setup (1.59) unstable; urgency=low
+
+  * Team upload
+
+  [ Christian Perrier ]
+  * Activate keyboard-configuration.templates for translation.
+    Re-use old translations we had in the past. Thanks to
+    Samuel Thibault for the help. Closes: #581683
+
+  [ Anton Zinoviev]
+  * Fix the code detecting the presence of a hardware keyboard.  Thanks to
+    Thibaut GIRKA for the patch, closes: #602425.
+  * keyboard-configuration.config: default keyboard layout for Sinhala language
+
+  [ Debconf translations ]
+  * French (Christian Perrier)
+  * Simplified Chinese (YunQiang Su).  Closes: #603072
+  * Portuguese (Miguel Figueiredo).  Closes: #603071
+  * Russian (Yuri Kozlov).  Closes: #603073
+  * Catalan (Jordi Mallach).  Closes: #603086
+  * Greek (Lampropoulos Anastasios).
+  * Slovak (Ivan Masár).  Closes: #603108
+  * Spanish (Javier Fernández-Sanguino).  Closes: #603120
+  * Icelandic (Sveinn í Felli).
+  * Bulgarian (Damyan Ivanov).  Closes: #603149
+  * Japanese (Kenshi Muto).  Closes: #603154
+  * Bosnian (Armin Beširović).
+  * Finnish (Esko Arajärvi).  Closes: #603200
+  * Esperanto (Felipe Castro).  Closes: #603226
+  * Gujarati (Kartik Mistry).  Closes: #603238
+  * Hindi (Kumar Appaiah).  Closes: #603098
+  * Estonian (Mattias Põldaru).
+  * Dzongkha (Jurmey Rabgay).
+  * Persian (Behrad Eslamifar).  Closes: #603312
+  * Danish (Ask Hjorth Larsen).  Closes: #603365
+  * German (Holger Wansing).  Closes: #603404
+  * Czech (Miroslav Kure).  Closes: #603449
+  * Serbian (Janos Guljas).  Closes: #603497
+  * Serbian (Latin) (Janos Guljas).  Closes: #603498
+  * Arabic (Ossama Khayat).  Closes: #603519, #603520
+  * Turkish (Mert Dirik).  Closes: #603522
+  * Bengali (Israt Jahan). 
+  * Kazakh (Baurzhan Muftakhidinov).  Closes: #603539
+  * Bokmål, Norwegian (Hans Fredrik Nordhaug).  Closes: #603576
+  * Slovenian (Vanja Cvelbar).  Closes: #603689
+  * Macedonian (Georgi Stanojevski).
+
+  [ Samuel Thibault ]
+  * Keyboard/kbdcompiler: Add np to nonlatin layouts.
+  * debian/keyboard-configuration.templates: Add simplified
+    keyboard-configuration/xkb-keymap question (Closes: #581683).
+  * debian/keyboard-configuration.config:
+    - Set default layouts for Bhutan, Ethiopia, France (for Basque in France),
+    Cambodia, Korea, Kazakhstan, Sri Lanka, Nepal, Bengali, and Chinese,
+    Swiss German to handle all languages supported by d-i.
+    - Use latin9 variant of fr keyboard to get œ.
+    - Raise priority for Esperanto to critical as it's typically used on any
+    kind of keyboard.
+    - Add np to nonlatin layouts.
+    - Use phonetic variant by default for bg.
+    - In d-i, skip all questions except the simplified
+    keyboard-configuration/xkb-keymap and keyboard-configuration/toggle for
+    non-latin languages.
+  * Import keyboard layout translations from console-data.
+
+ -- Christian Perrier <bubulle@debian.org>  Tue, 16 Nov 2010 20:00:38 +0100
+
 console-setup (1.58) unstable; urgency=low
 
   [ Samuel Thibault ]
