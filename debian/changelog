@@ -1,3 +1,34 @@
+console-setup (1.60) unstable; urgency=low
+
+  [ Samuel Thibault ]
+  * debian/keyboard-configuration.templates: Fix typo in bg(bds) keymap name,
+    making it not working. Rename Bulgarian into Bulgarian (phonetic layout),
+    rename Bulgarian (BDS layout) into Bulgarian. Fix translations
+    accordingly.
+  * debian/keyboard-configuration.config: For Bulgary, use the BDS layout by
+    default, as this is what non-technical people usually know.
+
+  [ Christian Perrier ]
+  * Romanian (Andrei POPESCU).  Closes: #603716
+  * Galician (Jorge Barreiro).  Closes: #603636
+  * Dutch (Eric Spreen).  Closes: #603756
+  * Thai (Theppitak Karoonboonyanan).  Closes: #603664
+  * Khmer (Khoem Sokhem).
+  * Irish (Kevin Scannell).  Closes: #603833
+  * Tamil (Dr.T.Vasudevan). 
+  * Hungarian (SZERVÁC Attila). 
+  * Latvian (Aigars Mahinovs). 
+  * Ukrainian (Borys Yanovych).  Closes: #603863
+  * Indonesian (Arief S Fitrianto).  Closes: #603879
+  * Punjabi.
+  * Kurdish (Amed Çeko Jiyan).
+  * Swedish (Daniel Nylander). 
+  * Brazilian Portuguese (Felipe Augusto van de Wiel (faw)).  Closes: #603977
+  * Basque (Iñaki Larrañaga Murgoitio). 
+  * Asturian (ivarela). 
+
+ -- Otavio Salvador <otavio@debian.org>  Fri, 19 Nov 2010 19:33:54 -0200
+
 console-setup (1.59) unstable; urgency=low
 
   * Team upload
