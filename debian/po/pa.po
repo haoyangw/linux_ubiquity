@@ -298,7 +298,6 @@ msgstr "ਕਨਸੋਲ ਉੱਤੇ ਵਰਤਣ ਲਈ ਇੰਕੋਡਿੰ�
 #. Main menu item. Please keep below 55 columns
 #. :sl1:
 #: ../keyboard-configuration.templates:2001
-#, fuzzy
 msgid "Configure the keyboard"
 msgstr "ਨੈੱਟਵਰਕ ਸੰਰਚਨਾ ਕਰੋ"
 
@@ -306,7 +305,6 @@ msgstr "ਨੈੱਟਵਰਕ ਸੰਰਚਨਾ ਕਰੋ"
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:3001
-#, fuzzy
 msgid "Other"
 msgstr "ਹੋਰ"
 
@@ -314,7 +312,6 @@ msgstr "ਹੋਰ"
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:4001
-#, fuzzy
 msgid "Keyboard model:"
 msgstr "ਕੀਬੋਰਡ ਮਾਡਲ:"
 
@@ -322,7 +319,6 @@ msgstr "ਕੀਬੋਰਡ ਮਾਡਲ:"
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:4001
-#, fuzzy
 msgid "Please select the model of the keyboard of this machine."
 msgstr "ਆਪਣੇ ਕੀ-ਬੋਰਡ ਦੀ ਸੰਰਚਨਾ ਚੁਣੋ ਜੀ।"
 
@@ -330,7 +326,6 @@ msgstr "ਆਪਣੇ ਕੀ-ਬੋਰਡ ਦੀ ਸੰਰਚਨਾ ਚੁਣੋ 
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:5001
-#, fuzzy
 msgid "Country of origin for the keyboard:"
 msgstr "ਕੀ-ਬੋਰਡ ਦੀ ਟਾਈਪ:"
 
@@ -338,7 +333,6 @@ msgstr "ਕੀ-ਬੋਰਡ ਦੀ ਟਾਈਪ:"
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:5001
-#, fuzzy
 msgid ""
 "The layout of keyboards varies per country, with some countries having "
 "multiple common layouts. Please select the country of origin for the "
@@ -351,7 +345,6 @@ msgstr ""
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:6001
-#, fuzzy
 msgid "Keyboard layout:"
 msgstr "ਆਪਣਾ ਕੀ-ਬੋਰਡ ਲੇਆਉਟ ਚੁਣੋ"
 
@@ -359,7 +352,6 @@ msgstr "ਆਪਣਾ ਕੀ-ਬੋਰਡ ਲੇਆਉਟ ਚੁਣੋ"
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:6001
-#, fuzzy
 msgid "Please select the layout matching the keyboard for this machine."
 msgstr "ਜਾਂਚ ਕਰੋ ਕਿ ਹਾਰਡ ਡਿਸਕ ਇਸ ਮਸ਼ੀਨ ਨਾਲ ਜੁੜੀ ਹੈ ਜੀ।"
 
@@ -367,7 +359,6 @@ msgstr "ਜਾਂਚ ਕਰੋ ਕਿ ਹਾਰਡ ਡਿਸਕ ਇਸ ਮਸ਼ੀ
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:7001
-#, fuzzy
 msgid "Keep the current keyboard layout in the configuration file?"
 msgstr "ਮੌਜੂਦਾ ਪਾਰਟੀਸ਼ਨ ਲੇਆਉਟ ਰੱਖੋ ਅਤੇ LVM ਸੰਰਚਿਤ ਕਰੋ?"
 
@@ -375,7 +366,6 @@ msgstr "ਮੌਜੂਦਾ ਪਾਰਟੀਸ਼ਨ ਲੇਆਉਟ ਰੱਖੋ
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:7001
-#, fuzzy
 msgid ""
 "The current keyboard layout in the configuration file /etc/default/keyboard "
 "is defined as XKBLAYOUT=\"${XKBLAYOUT}\" and XKBVARIANT=\"${XKBVARIANT}\"."
@@ -387,7 +377,6 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:7001
-#, fuzzy
 msgid ""
 "Please choose whether you want to keep it. If you choose this option, no "
 "questions about the keyboard layout will be asked and the current "
@@ -400,7 +389,6 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:8001
-#, fuzzy
 msgid "Keep default keyboard layout (${XKBLAYOUTVARIANT})?"
 msgstr "ਕੀ ਡੀਫਾਲਟ ਕੀ-ਬੋਰਡ ਲੇਆਉਟ ਰੱਖਣਾ ਹੈ (${XKBLAYOUTVARIANT})?"
 
@@ -408,7 +396,6 @@ msgstr "ਕੀ ਡੀਫਾਲਟ ਕੀ-ਬੋਰਡ ਲੇਆਉਟ ਰੱਖ�
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:8001
-#, fuzzy
 msgid ""
 "The default value for the keyboard layout is XKBLAYOUT=\"${XKBLAYOUT}\" and "
 "XKBVARIANT=\"${XKBVARIANT}\".  This default value is based on the currently "
@@ -422,7 +409,6 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:8001
-#, fuzzy
 msgid ""
 "Please choose whether you want to keep it. If you choose this option, no "
 "questions about the keyboard layout will be asked."
@@ -432,7 +418,6 @@ msgstr "ਚੁਣੋ ਕਿ ਕੀ ਤੁਸੀਂ ਨਵਾਂ ਪਾਰਟੀ�
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:9001
-#, fuzzy
 msgid "Keep current keyboard options in the configuration file?"
 msgstr "ਇੰਕ੍ਰਿਪਸ਼ਨ ਸੰਰਚਨਾ ਅਸਫਲਤਾ"
 
@@ -440,7 +425,6 @@ msgstr "ਇੰਕ੍ਰਿਪਸ਼ਨ ਸੰਰਚਨਾ ਅਸਫਲਤਾ"
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:9001
-#, fuzzy
 msgid ""
 "The current keyboard options in the configuration file /etc/default/keyboard "
 "are defined as XKBOPTIONS=\"${XKBOPTIONS}\"."
@@ -452,7 +436,6 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:9001
-#, fuzzy
 msgid ""
 "If you choose to keep these options, no questions about the keyboard options "
 "will be asked."
@@ -462,7 +445,6 @@ msgstr "ਚੁਣੋ ਕਿ ਕੀ ਤੁਸੀਂ ਨਵਾਂ ਪਾਰਟੀ�
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:10001
-#, fuzzy
 msgid "Keep default keyboard options (${XKBOPTIONS})?"
 msgstr "ਕੀ ਡੀਫਾਲਟ ਕੀ-ਬੋਰਡ ਲੇਆਉਟ ਰੱਖਣਾ ਹੈ (${XKBOPTIONS})?"
 
@@ -482,7 +464,6 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:10001
-#, fuzzy
 msgid ""
 "If you choose to keep it, no questions about the keyboard options will be "
 "asked."
@@ -675,7 +656,6 @@ msgstr ""
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:11002
-#, fuzzy
 msgid "Method for toggling between national and Latin mode:"
 msgstr "ਰਾਸ਼ਟਰੀ ਤੇ ਲਾਤੀਨੀ ਮੋਡ ਵਿੱਚ ਬਦਲਣ ਦਾ ਤਰੀਕਾ:"
 
@@ -683,7 +663,6 @@ msgstr "ਰਾਸ਼ਟਰੀ ਤੇ ਲਾਤੀਨੀ ਮੋਡ ਵਿੱਚ ਬ�
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:11002
-#, fuzzy
 msgid ""
 "You will need a way to toggle the keyboard between the national layout and "
 "the standard Latin layout."
@@ -693,7 +672,6 @@ msgstr "ਤੁਹਾਨੂੰ ਰਾਸ਼ਟਰੀ ਲੇਆਉਟ ਤੇ ਸਟ�
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:11002
-#, fuzzy
 msgid ""
 "Right Alt or Caps Lock keys are often chosen for ergonomic reasons (in the "
 "latter case, use the combination Shift+Caps Lock for normal Caps toggle). Alt"
@@ -763,7 +741,6 @@ msgstr "ਤੁਸੀਂ ਇਹ ਗੁਣ \"ਕੋਈ ਕੰਮ-ਚਲਾਊ ਸ�
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
-#, fuzzy
 msgid "The default for the keyboard layout"
 msgstr "ਆਪਣਾ ਕੀ-ਬੋਰਡ ਲੇਆਉਟ ਚੁਣੋ"
 
@@ -771,7 +748,6 @@ msgstr "ਆਪਣਾ ਕੀ-ਬੋਰਡ ਲੇਆਉਟ ਚੁਣੋ"
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
-#, fuzzy
 msgid "No AltGr key"
 msgstr "ਕੋਈ altGr ਸਵਿੱਚ ਨਹੀਂ"
 
@@ -786,7 +762,6 @@ msgstr "ਕੀ-ਪੈਡ Enter ਸਵਿੱਚ"
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
-#, fuzzy
 msgid "Both Alt keys"
 msgstr "ਦੋਵੇਂ Alt ਸਵਿੱਚ"
 
@@ -801,7 +776,6 @@ msgstr "ਸਵਿੱਚ AltGr ਵਾਂਗ ਕੰਮ ਕਰੇਗੀ:"
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:13002
-#, fuzzy
 msgid ""
 "With some keyboard layouts, AltGr is a modifier key used to input some "
 "characters, primarily ones that are unusual for the language of the keyboard "
@@ -823,7 +797,6 @@ msgstr "ਕੋਈ ਸੰਰਚਨਾ ਸਵਿੱਚ ਨਹੀਂ"
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:14002
-#, fuzzy
 msgid "Compose key:"
 msgstr "ਸੰਰਚਨਾ ਸਵਿੱਚ:"
 
@@ -831,7 +804,6 @@ msgstr "ਸੰਰਚਨਾ ਸਵਿੱਚ:"
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:14002
-#, fuzzy
 msgid ""
 "The Compose key (known also as Multi_key) causes the computer to interpret "
 "the next few keystrokes as a combination in order to produce a character not "
@@ -844,7 +816,6 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:14002
-#, fuzzy
 msgid ""
 "On the text console the Compose key does not work in Unicode mode. If not in "
 "Unicode mode, regardless of what you choose here, you can always also use "
@@ -857,7 +828,6 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:15001
-#, fuzzy
 msgid "Use Control+Alt+Backspace to terminate the X server?"
 msgstr "ਕੀ Control+Alt+Backspace ਨੂੰ X ਸੇਰ੍ਵੇਰ ਨੂੰ ਬੰਦ ਕਰਨ ਲਈ ਵਰਤਣਾ ਚਾਹੁੰਦੇ ਹੋ?"
 
@@ -865,7 +835,6 @@ msgstr "ਕੀ Control+Alt+Backspace ਨੂੰ X ਸੇਰ੍ਵੇਰ ਨੂੰ
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:15001
-#, fuzzy
 msgid ""
 "By default the combination Control+Alt+Backspace does nothing.  If you want "
 "it can be used to terminate the X server."
@@ -876,49 +845,42 @@ msgstr ""
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "American English"
 msgstr "ਅਮਰੀਕਨ ਅੰਗ੍ਰੇਜ਼ੀ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Belarusian"
 msgstr "ਬੇਲਾਰੂਸੀਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Belgian"
 msgstr "ਬੈਲਜੀਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Brazilian (ABNT2 layout)"
 msgstr "ਬ੍ਰਾਜ਼ੀਲੀਅਨ (ABNT2 layout)"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Brazilian (EUA layout)"
 msgstr "ਬ੍ਰਾਜ਼ੀਲੀਅਨ (EUA layout)"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "British English"
 msgstr "ਬਰਤਾਨਵੀ ਅੰਗ੍ਰੇਜ਼ੀ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Bulgarian"
 msgstr "ਬੁਲਗਾਰੀਅਨ"
 
@@ -931,270 +893,228 @@ msgstr ""
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Canadian French"
 msgstr "ਕਨੇਡੀਅਨ ਫ੍ਰੈਂਚ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Canadian Multilingual"
 msgstr "ਕਨੇਡੀਅਨ ਬਹੁ-ਭਾਸ਼ਾਈ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Croatian"
 msgstr "ਕਰੋਸ਼ੀਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Czech"
 msgstr "ਚੇਕ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Danish"
 msgstr "ਡੈਨਿਸ਼"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Dutch"
 msgstr "ਡੱਚ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Dvorak"
 msgstr "Dvorak"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Estonian"
 msgstr "ਏਸਟੋਨੀਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Finnish"
 msgstr "ਫਿੰਨਿਸ਼"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "French"
 msgstr "ਫ੍ਰੈਂਚ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "German"
 msgstr "ਜਰਮਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
-#| msgid "# Greek"
 msgid "Greek"
 msgstr "# ਗਰੀਕ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
-#| msgid "# Hebrew"
 msgid "Hebrew"
 msgstr "# ਹੈਬਰਿਉ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Hungarian"
 msgstr "ਹੰਗੇਰਿਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Icelandic"
 msgstr "ਆਈਸਲੈਨਡਿਕ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Italian"
 msgstr "ਇਟਾਲੀਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Japanese"
 msgstr "ਜਾਪਾਨੀ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Kirghiz"
 msgstr "ਕਿਰਗਿਜ਼"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Latin American"
 msgstr "ਲਾਤੀਨੀ ਅਮਰੀਕਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Latvian"
 msgstr "ਲਾਤੀਵੀਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Lithuanian"
 msgstr "ਲਿਥੁਏਨਿਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Macedonian"
 msgstr "ਮੈਸੇਡੋਨੀਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
-#| msgid "# Georgian"
 msgid "Norwegian"
 msgstr "# ਜਾਰਜੀਆਈ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Polish"
 msgstr "ਪੋਲਿਸ਼"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Portuguese"
 msgstr "ਪੁਰਤਗਾਲੀ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Romanian"
 msgstr "ਰੋਮਾਨੀਅਨ "
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Russian"
 msgstr "ਰੂਸੀ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Serbian (Cyrillic)"
 msgstr "ਸਰਬੀਅਨ (Cyrillic)"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Slovakian"
 msgstr "ਸਲੋਵਾਕੀਅਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Slovene"
 msgstr "ਸਲੋਵੀਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Spanish"
 msgstr "ਸਪੈਨਿਸ਼"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Swedish"
 msgstr "ਸਵੀਡਿਸ਼"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Swiss French"
 msgstr "ਸਵਿਸ  ਫ੍ਰੈਂਚ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Swiss German"
 msgstr "ਸਵਿਸ ਜਰਮਨ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
-#| msgid "# Thai"
 msgid "Thai"
 msgstr "# ਥਾਈ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Turkish (F layout)"
 msgstr "ਤੁਰਕੀ (F ਲੇਆਊਟ )"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Turkish (Q layout)"
 msgstr "ਤੁਰਕੀ (Q ਲੇਆਊਟ )"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Ukrainian"
 msgstr "ਯੂਕਰੇਨੀਅਨ"
 
@@ -1204,6 +1124,5 @@ msgstr "ਯੂਕਰੇਨੀਅਨ"
 msgid "Keymap to use:"
 msgstr ""
 
-#, fuzzy
 #~ msgid "Bulgarian (BDS layout)"
 #~ msgstr "ਬੁਲਗਾਰੀਅਨ (BDS layout)"
