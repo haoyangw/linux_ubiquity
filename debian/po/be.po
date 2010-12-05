@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: be\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2010-11-16 00:58+0100\n"
-"PO-Revision-Date: 2010-09-28 12:34+0300\n"
+"POT-Creation-Date: 2010-11-16 20:01+0100\n"
+"PO-Revision-Date: 2010-11-24 12:03+0300\n"
 "Last-Translator: Viktar Siarheichyk <vics@eq.by>\n"
 "Language-Team: Belarusian (Official spelling) <debian-l10n-belarusian@lists."
 "debian.org>\n"
@@ -303,9 +303,8 @@ msgstr "Наладзіць клавіятуру"
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:3001
-#, fuzzy
 msgid "Other"
-msgstr "іншае"
+msgstr "Іншае"
 
 #. Type: select
 #. Description
@@ -318,17 +317,15 @@ msgstr "Мадэль клавіятуры:"
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:4001
-#, fuzzy
 msgid "Please select the model of the keyboard of this machine."
-msgstr "Калі ласка, абярыце тып Вашай клавіятуры."
+msgstr "Калі ласка, абярыце мадэль клавіятуры гэтае машыны."
 
 #. Type: select
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:5001
-#, fuzzy
 msgid "Country of origin for the keyboard:"
-msgstr "Паходжанне клавіятуры:"
+msgstr "Краіна паходжання клавіятуры:"
 
 #. Type: select
 #. Description
@@ -339,6 +336,9 @@ msgid ""
 "multiple common layouts. Please select the country of origin for the "
 "keyboard of this computer."
 msgstr ""
+"Раскладка клавіятураў розніцца для розных краінаў, і некаторыя краіны маюць "
+"шматлікія агульныя раскладкі. Калі ласка, выберыце краіну, да якой належыць "
+"вашая клавіятура."
 
 #. Type: select
 #. Description
@@ -351,17 +351,15 @@ msgstr "Раскладка клавіятуры:"
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:6001
-#, fuzzy
 msgid "Please select the layout matching the keyboard for this machine."
-msgstr "Калі ласка, праверце,каб да машыны быў падключаны жорсткі дыск."
+msgstr "Калі ласка, пазначце раскладку клавіятуры гэтае машыны."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:7001
-#, fuzzy
 msgid "Keep the current keyboard layout in the configuration file?"
-msgstr "Запісаць змены на дыск і наладзіць LVM?"
+msgstr "Пакінуць цяперашнюю раскладку клавіятуры ў канфігурацыйным файле?"
 
 #. Type: boolean
 #. Description
@@ -371,6 +369,9 @@ msgid ""
 "The current keyboard layout in the configuration file /etc/default/keyboard "
 "is defined as XKBLAYOUT=\"${XKBLAYOUT}\" and XKBVARIANT=\"${XKBVARIANT}\"."
 msgstr ""
+"Цяперашняя раскладка клавиятуры ў канфігурацыйным файле /etc/default/"
+"keyboard вызначаная як XKBLAYOUT=\"${XKBLAYOUT}\" і XKBVARIANT="
+"\"${XKBVARIANT}\"."
 
 #. Type: boolean
 #. Description
@@ -388,23 +389,21 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:8001
-#, fuzzy
 msgid "Keep default keyboard layout (${XKBLAYOUTVARIANT})?"
-msgstr "Пакінуць прадвызначанаю раскладку клавіятуры (${XKBLAYOUT})?"
+msgstr "Пакінуць перадвызначаную раскладку клавіятуры (${XKBLAYOUTVARIANT})?"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:8001
-#, fuzzy
 msgid ""
 "The default value for the keyboard layout is XKBLAYOUT=\"${XKBLAYOUT}\" and "
 "XKBVARIANT=\"${XKBVARIANT}\".  This default value is based on the currently "
 "defined language/region and the settings in /etc/X11/xorg.conf."
 msgstr ""
-"Прадвызначанае значэнне раскладкі клавіятуры заснавана на выбранай мове,"
-"рэгіёне і наладках у /etc/X11/xorg.conf. Яно зараз ${XKBLAYOT}, што не "
-"падтрымліваецца праграмай наладжвання."
+"Перадвызначанае значэнне раскладкі клавіятуры: XKBLAYOUT=\"${XKBLAYOUT}\" і "
+"XKBVARIANT=\"${XKBVARIANT}\".  Гэтае перадвызначанае значэнне заснавана на "
+"выбранай мове, рэгіёне і наладках у /etc/X11/xorg.conf."
 
 #. Type: boolean
 #. Description
@@ -421,9 +420,8 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:9001
-#, fuzzy
 msgid "Keep current keyboard options in the configuration file?"
-msgstr "Ці пакінуць настаўленні, што не падтрымлівацца, у файле налад?"
+msgstr "Ці пакінуць цяперашнія настаўленні клавіятуры ў канфігурацыйным файле?"
 
 #. Type: boolean
 #. Description
@@ -433,52 +431,49 @@ msgid ""
 "The current keyboard options in the configuration file /etc/default/keyboard "
 "are defined as XKBOPTIONS=\"${XKBOPTIONS}\"."
 msgstr ""
+"Цяперашнія наладкі клавіятуры ў канфігурацыйным файле /etc/default/keyboard "
+"вызначаныя як XKBOPTIONS=\"${XKBOPTIONS}\"."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:9001
-#, fuzzy
 msgid ""
 "If you choose to keep these options, no questions about the keyboard options "
 "will be asked."
 msgstr ""
-"Вызначце, ці хочаце вы захаваць гэта. Калі выберыце, то ніякіх пытанняў пра "
-"раскладку клавіятуры не будзе спытана."
+"Калі вы вырашыце пакінуць гэтыя наладкі, то не будзе задавацца ніякіх "
+"пытанняў пра наладкі клавіятуры."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:10001
-#, fuzzy
 msgid "Keep default keyboard options (${XKBOPTIONS})?"
-msgstr "Пакінуць прадвызначанаю раскладку клавіятуры (${XKBLAYOUT})?"
+msgstr "Пакінуць перадвызначаныя наладкі клавіятуры (${XKBOPTIONS})?"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:10001
-#, fuzzy
 msgid ""
 "The default value for the options of the keyboard layout is XKBOPTIONS="
 "\"${XKBOPTIONS}\".  It is based on the currently defined language/region and "
 "the settings in /etc/X11/xorg.conf."
 msgstr ""
-"Прадвызначанае значэнне наладак раскладкі клавіятуры заснавана на выбранай "
-"мове,рэгіёне і наладках у /etc/X11/xorg.conf. Яно зараз ${XKBOPTIONS}, што "
-"не падтрымліваецца праграмай наладжвання."
+"Перадвызначанае значэнне наладак клавіятуры: XKBOPTIONS=\"${XKBOPTIONS}\".  "
+"Яно заснаванае на выбранай мове, рэгіёне і наладках у /etc/X11/xorg.conf."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:10001
-#, fuzzy
 msgid ""
 "If you choose to keep it, no questions about the keyboard options will be "
 "asked."
 msgstr ""
-"Вызначце, ці хочаце вы захаваць гэта. Калі выберыце, то ніякіх пытанняў пра "
-"раскладку клавіятуры не будзе спытана."
+"Калі вы вырашыце пакінуць гэта так, то не будзе задавацца ніякіх пытанняў "
+"пра наладкі клавіятуры."
 
 #. Type: select
 #. Choices
@@ -507,9 +502,8 @@ msgstr "Caps Lock"
 #: ../keyboard-configuration.templates:12001
 #: ../keyboard-configuration.templates:13001
 #: ../keyboard-configuration.templates:14001
-#, fuzzy
 msgid "Right Alt (AltGr)"
-msgstr "Правы Alt"
+msgstr "Правы Alt (AltGr)"
 
 #. Type: select
 #. Choices
@@ -758,17 +752,15 @@ msgstr ""
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
-#, fuzzy
 msgid "The default for the keyboard layout"
-msgstr "Пазначце раскладку клавіятуры"
+msgstr "Перадвызначаная раскладка клавіятуры"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
-#, fuzzy
 msgid "No AltGr key"
-msgstr "Кнопкі Alt разам"
+msgstr "Няма кнопкі AltGr"
 
 #. Type: select
 #. Choices
@@ -789,7 +781,7 @@ msgstr "Кнопкі Alt разам"
 #. :sl2:
 #: ../keyboard-configuration.templates:13002
 msgid "Key to function as AltGr:"
-msgstr ""
+msgstr "Кнопка, якая будзе працаваць як AltGr:"
 
 #. Type: select
 #. Description
@@ -851,7 +843,7 @@ msgstr ""
 #. :sl3:
 #: ../keyboard-configuration.templates:15001
 msgid "Use Control+Alt+Backspace to terminate the X server?"
-msgstr ""
+msgstr "Ужываць Control+Alt+Backspace, каб спыніць X сервер?"
 
 #. Type: boolean
 #. Description
@@ -861,6 +853,8 @@ msgid ""
 "By default the combination Control+Alt+Backspace does nothing.  If you want "
 "it can be used to terminate the X server."
 msgstr ""
+"Ад пачатку камбінацыя Control+Alt+Backspace нічога не робіць.  Калі хочаце, "
+"яе можна выкарыстоўваць для спынення X сервера."
 
 #. Type: select
 #. Choices
@@ -907,8 +901,10 @@ msgstr "Балгарская"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+#, fuzzy
+#| msgid "Bulgarian (BDS layout)"
 msgid "Bulgarian (phonetic layout)"
-msgstr "Балгарская (раскладка phonetic)"
+msgstr "Балгарская (раскладка BDS)"
 
 #. Type: select
 #. Choices
