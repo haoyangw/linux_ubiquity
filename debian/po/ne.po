@@ -3,7 +3,7 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of DI_ne.po to Nepali
+# translation of debian-installer_packages_po_sublevel1_ne.po to Nepali
 # Shyam Krishna Bal <shyamkrishna_bal@yahoo.com>, 2006.
 # Shiva Pokharel <pokharelshiva@hotmail.com>, 2006.
 # Shyam Krishna Bal <shyam@mpp.org.np>, 2006.
@@ -13,14 +13,15 @@
 # shyam krishna bal <shyamkrishna_bal@yahoo.com>, 2007.
 # Nabin Gautam <nabin@mpp.org.np>, 2007.
 # Shyam Krishna Bal <balshyam24@yahoo.com>, 2008.
+# Shiva Prasad Pokharel <shiva@mpp.org.np>, 2008, 2010, 2011.
 msgid ""
 msgstr ""
-"Project-Id-Version: DI_ne\n"
+"Project-Id-Version: debian-installer_packages_po_sublevel1_ne\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2009-07-24 12:28+0000\n"
-"PO-Revision-Date: 2008-02-05 19:19+0545\n"
-"Last-Translator: Shyam Krishna Bal <balshyam24@yahoo.com>\n"
-"Language-Team: Nepali <info@mpp.org.np>\n"
+"PO-Revision-Date: 2011-01-26 17:38-0600\n"
+"Last-Translator: \n"
+"Language-Team: American English <kde-i18n-doc@kde.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -958,10 +959,8 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
-#, fuzzy
-#| msgid "Logical volume name:"
 msgid "Logical Volume Management"
-msgstr "लोजिकल भोल्युम नाम:"
+msgstr "लोजिकल भोल्युम ब्यबस्थापन "
 
 #. Type: note
 #. Description
@@ -973,6 +972,9 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
+"तंत्र प्रशासकको लागि एक सामान्य अवस्था भनेको यो पत्ता लगाउनु हो कि केहि डिस्क विभाजन "
+"(सम्भवत सबैभन्दा महत्वपूर्ण)मा स्थानको अभाव छ, जब कि केहि अरु भएका विभाजनहरु प्रयोगमा "
+"छैनन्।यसको लागि लजिकल भोलुम म्यानेजर (LVM) को सहयोग हुन सक्छ।"
 
 #. Type: note
 #. Description
@@ -986,6 +988,11 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
+"LVM डिक्स जोड्न वा विभाजन यन्त्रहरु(\"भौतिक भोलुमहरु\") लाई आभासी डिक्स (\"भोलुम समुह"
+"\") बन्न दिन्छ जुनलाई आभासीविभाजनहरु (\"लोजिकल भोलुमहरु\")मा भाग लगाउन सकिन्छ ।भोलुम "
+"समुहहरु र लोजिकल भोलुमहरु प्रसस्त भौतिक डिक्सहरुमा फैलन सक्छन् ।नयाँ भौतिक भोलुमहरु कुनै पनि "
+"समयमा भोलुम समुहमा थपिन सक्छन् र लोजिकल भोलुमहरु भोलुम समुहमा स्थान नियुक्त नगरिएको सम्म "
+"पुनआकार हुनसक्छन्।"
 
 #. Type: note
 #. Description
@@ -997,3 +1004,6 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
+"LVM कन्फिगरेशन मेनुमा भएको अंशलाई भोलुम समुहहरु र लोजिकल भोलुमहरुको सम्पादनको लागि "
+"प्रयोग गर्न सकिन्छ। तपाईँ मुख्य विभाजन म्यानेजर स्क्रीनममा फर्किएपछि, लोजिकल भोलुमहरुपनि "
+"सामान्य बिभाजनहरु जस्त्तै देखा पर्छ र त्यसलाई त्यस्त्तै बुझ्न पर्छ।"
