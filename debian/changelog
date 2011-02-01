@@ -1,8 +1,23 @@
 partman-target (72) UNRELEASED; urgency=low
 
+  [ Christian Perrier ]
   * Point users to blkid instead of non-existing vol_id (on the
     installed system) in /etc/fstab file header
     Closes: #608996
+
+  [ Joey Hess ]
+  * On kFreeBSD, mount does not follow symlinks in the mountpoint, so
+    the way mount points were set up for removable media caused problems.
+    So on that OS only, rather than making /media/cdrom -> /media/cdrom0,
+    and putting /media/cdrom0 in /etc/fstab, instead make /media/cdrom
+    a directory, and put /media/cdrom in /etc/fstab. This way¸ 
+    "mount /media/cdrom", "mount /media/usb" etc all work, and so does
+    apt-setup add.  Closes: #611569
+    (Note that additional CD devices will be set up as /media/cdrom1, etc,
+    same as before. This leads to the minor inconsistency on kFreeBSD that
+    "mount /media/cdrom1" is needed for the second CD, while
+    "mount /media/cdrom0" won't work for the first, but I don't
+    see a way to avoid that.)
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 05 Jan 2011 19:28:49 +0100
 
