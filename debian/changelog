@@ -12,7 +12,7 @@ partman-target (72) UNRELEASED; urgency=low
     and putting /media/cdrom0 in /etc/fstab, instead make /media/cdrom
     a directory, and put /media/cdrom in /etc/fstab. This way¸ 
     "mount /media/cdrom", "mount /media/usb" etc all work, and so does
-    apt-setup add.  Closes: #611569
+    apt-cdrom add.  Closes: #611569
     (Note that additional CD devices will be set up as /media/cdrom1, etc,
     same as before. This leads to the minor inconsistency on kFreeBSD that
     "mount /media/cdrom1" is needed for the second CD, while
