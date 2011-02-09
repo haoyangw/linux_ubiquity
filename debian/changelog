@@ -1,7 +1,11 @@
 partman-base (148) UNRELEASED; urgency=low
 
+  [ Christian Perrier ]
   * Make partman/text/mmc_disk and partman/text/mmc_partition
     translatable
+
+  [ Colin Watson ]
+  * Include <sys/stat.h> in parted_server.c for mkfifo.
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 30 Jan 2011 17:33:02 +0100
 
