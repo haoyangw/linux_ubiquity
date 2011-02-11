@@ -5,7 +5,7 @@
 ARCH_OS=$(shell dpkg-architecture -qDEB_HOST_ARCH_OS)
 
 ifeq ($(ARCH_OS),linux)
-DEFAULT_FS=ext3
+DEFAULT_FS=ext4
 endif
 ifeq ($(ARCH_OS),kfreebsd)
 DEFAULT_FS=ufs

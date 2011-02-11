@@ -3,6 +3,7 @@ partman-base (148) UNRELEASED; urgency=low
   [ Christian Perrier ]
   * Make partman/text/mmc_disk and partman/text/mmc_partition
     translatable
+  * Make ext4 the default file system for Linux
 
   [ Colin Watson ]
   * Include <sys/stat.h> in parted_server.c for mkfifo.
