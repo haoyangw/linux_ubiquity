@@ -8,6 +8,13 @@ if [ "$(uname)" != Linux ]; then
 	exit 0
 fi
 
+# Install mmc modules if no other disks are found
+# (ex: embedded device with µSD storage)
+# TODO: more checks?
+if [ -z "$(list-devices disk)" ]; then
+	anna-install mmc-modules || true
+fi
+
 log () { 
 	logger -t disk-detect "$@"
 }

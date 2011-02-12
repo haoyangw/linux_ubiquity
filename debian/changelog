@@ -1,3 +1,10 @@
+hw-detect (1.85) UNRELEASED; urgency=low
+
+  * Install mmc-modules if no disk is found, since some devices may not
+    have hard drives, but SD slots instead. Closes: #593108
+
+ -- Thibaut Girka <thib@sitedethib.com>  Thu, 10 Feb 2011 21:15:37 +0100
+
 hw-detect (1.84) unstable; urgency=low
 
   [ Joey Hess ]
