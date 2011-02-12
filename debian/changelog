@@ -1,3 +1,11 @@
+partconf (1.37) UNRELEASED; urgency=low
+
+  [ Aurelien Jarno ]
+  * Don't set default debconf values, they are already set in the
+    templates. This fixes preseeding.
+
+ -- Aurelien Jarno <aurel32@debian.org>  Sat, 12 Feb 2011 22:14:02 +0100
+
 partconf (1.36) unstable; urgency=low
 
   [ Updated translations ]
