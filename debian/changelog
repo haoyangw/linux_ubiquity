@@ -1,3 +1,11 @@
+choose-mirror (2.38) UNRELEASED; urgency=low
+
+  * Append "http://" to proxy hostname (and optionnally port)
+    only when "://" is not found in what's supplied through debconf
+    Closes: #590507
+
+ -- Christian Perrier <bubulle@debian.org>  Mon, 14 Feb 2011 07:49:39 +0100
+
 choose-mirror (2.37) unstable; urgency=low
 
   [ Christian Perrier ]
