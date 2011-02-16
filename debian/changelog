@@ -1,5 +1,8 @@
 hw-detect (1.85) UNRELEASED; urgency=low
 
+  * discover-mac-io.sh: Fix module loading for Ibook G4 (powermac). Closes:
+    #525902, #525946, #606984. 
+    Thanks to Risto Suominen <risto.suminen@gmail.com>.
   * Install mmc-modules if no disk is found, since some devices may not
     have hard drives, but SD slots instead. Closes: #593108
 
