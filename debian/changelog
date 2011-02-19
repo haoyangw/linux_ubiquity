@@ -5,6 +5,11 @@ hw-detect (1.85) UNRELEASED; urgency=low
     Thanks to Risto Suominen <risto.suminen@gmail.com>.
   * Install mmc-modules if no disk is found, since some devices may not
     have hard drives, but SD slots instead. Closes: #593108
+  * Increase the number of attempts to detect the new disk devices in
+    disk_found() of disk-detect.sh to 15, bringing the total waiting time
+    to 28 seconds. Current timeout of 4 seconds is not sufficient for
+    some SCSI subsystems with long driver/disk initialization time.
+    Closes: #611314
 
  -- Thibaut Girka <thib@sitedethib.com>  Thu, 10 Feb 2011 21:15:37 +0100
 
