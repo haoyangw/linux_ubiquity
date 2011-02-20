@@ -27,6 +27,11 @@ os_needs_local_clock () {
 		case $shortname in
 		MS-DOS*|Windows*|FreeDOS*) # keep in sync with os-prober
 			return 0
+		Solaris*)
+			case "$(udpkg --print-architecture)" in
+			*i386*|*amd64*)
+				return 0
+			;;
 		;;
 		esac
 	done
