@@ -1,3 +1,9 @@
+hw-detect (1.86) UNRELEASED; urgency=low
+
+  * Blacklist snd-aoa to allow snd-powermac to work. Refs: #606984.
+
+ -- Otavio Salvador <otavio@ossystems.com.br>  Mon, 28 Feb 2011 08:40:34 -0300
+
 hw-detect (1.85) unstable; urgency=low
 
   * discover-mac-io.sh: Fix module loading for Ibook G4 (powermac). Closes:

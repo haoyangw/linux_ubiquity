@@ -53,6 +53,7 @@ for dir in $(find "/proc/device-tree/" -type d); do
 			if [ -f "$child/name" ]; then
 				childname="$(cat "$child/name" 2>/dev/null || true)"
 				if [ "$childname" = sound ]; then
+					register-module -b snd-aoa
 					register-module snd-powermac
 				fi
 			fi
