@@ -1,6 +1,8 @@
 hw-detect (1.86) UNRELEASED; urgency=low
 
   [ Miguel Figueiredo ]
+  * discover-mac-io.sh: blacklist snd-aoa-* modules to allow snd-powermac 
+    to work. Closes #606984.
   * Change priority of driver-injection-disk/load template. Closes: #583650.
  
   [ Otavio Salvador ]
