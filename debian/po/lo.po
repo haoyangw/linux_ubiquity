@@ -26,9 +26,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partconf.templates:1001
-#, fuzzy
 msgid "No partitions found"
-msgstr "ບໍ່ມີຊື່ທີ່ສາມາດແບ່ງພຣາທິຊັນໄດ້"
+msgstr "ບໍ່ພົບພາທີຊັນ"
 
 #. Type: error
 #. Description
@@ -38,14 +37,15 @@ msgid ""
 "No partitions were found in your system. You may need to partition your hard "
 "drives or load additional kernel modules."
 msgstr ""
+"ບໍ່ພົບພາທິຊັນໃນຮາດດິດສ໌ຂອງທ່ານ ທ່ານອາດຕ້ອງແບ່ງພາທິຊັ້ນໃນຮາດດິດສ໌ກ່ອນ ຫຼື "
+"ອາດຕ້ອງໂຫຼດໂມດູນເຄີເນວເພີ່ມເຕີມ"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:2001
-#, fuzzy
 msgid "No file systems found"
-msgstr " ບໍ່ໄດ້ກຳນົດລະບົບແຟັມຮາກ"
+msgstr "ບໍ່ພົບລະບົບແຟ້ມ"
 
 #. Type: error
 #. Description
@@ -54,22 +54,21 @@ msgstr " ບໍ່ໄດ້ກຳນົດລະບົບແຟັມຮາກ"
 msgid ""
 "No usable file systems were found. You may need to load additional kernel "
 "modules."
-msgstr ""
+msgstr "ບໍ່ພົບລະບົບແຟ້ມທີ່ໃຊ້ການໄດ້ ອາດຕ້ອງໂຫຼດໂມດູນເຄີເນວເພີ່ມເຕີມ"
 
 #. Type: select
 #. Choices
 #. :sl5:
 #: ../partconf.templates:3001
-#, fuzzy
 msgid "Finish"
-msgstr "Davis"
+msgstr "ສຳເລັດ"
 
 #. Type: select
 #. Choices
 #. :sl5:
 #: ../partconf.templates:3001
 msgid "Abort"
-msgstr ""
+msgstr "ຍົກເລີກ"
 
 #. Type: select
 #. Description
@@ -103,9 +102,8 @@ msgstr "ຂໍ້ມູນຈະສະແດງຕາມລຳດັບດັ່
 #. below a 65 columns limit (which means 65 characters
 #. in single-byte languages)
 #: ../partconf.templates:4001
-#, fuzzy
 msgid "Leave the file system intact"
-msgstr "ປ້າຍຊື່ສຳລັບລະບົບແຟັມໃນພາທິຊັນນີ້:"
+msgstr "ປ່ອຍລະບົບແຟ້ມໃວ້ຕາມເດີມ"
 
 #. Type: select
 #. Choices
@@ -121,9 +119,8 @@ msgstr "ປ້າຍຊື່ສຳລັບລະບົບແຟັມໃນພ
 #. below a 65 columns limit (which means 65 characters
 #. in single-byte languages)
 #: ../partconf.templates:4001 ../partconf.templates:5001
-#, fuzzy
 msgid "Create swap space"
-msgstr "ສ້າງພື້ນທີ່ສະຫຼັບບໍ່ສຳເລັດ"
+msgstr "ສ້າງພື້ນທີ່ສະຫຼັບ"
 
 #. Type: select
 #. Description
@@ -133,7 +130,7 @@ msgstr "ສ້າງພື້ນທີ່ສະຫຼັບບໍ່ສຳເລ
 #. :sl5:
 #: ../partconf.templates:4002 ../partconf.templates:5002
 msgid "Action on ${PARTITION}:"
-msgstr ""
+msgstr "ການກະທຳໃນ ${PARTITION}:"
 
 #. Type: select
 #. Description
@@ -144,6 +141,8 @@ msgid ""
 "choose to leave this file system intact, create a new file system, or create "
 "swap space."
 msgstr ""
+"ພາທິຊັ້ນນີ້ເບີ່ງຄືຈະມີລະບົບແຟ້ມ (${FSTYPE}) ຢູ່ແລ້ວ ທ່ານສາມາດເລືອກທີ່ຈະປ່ອຍລະບົບແຟ້ມໃວ້ຕາມເດີມ ຫຼື "
+"ສ້າງລະບົບແຟ້ມໃໝ່ ຫຼື ສ້າງພື້ນທີ່ສະຫຼັບກໍ່ໄດ້"
 
 #. Type: select
 #. Description
@@ -152,7 +151,7 @@ msgstr ""
 msgid ""
 "This partition does not seem to have a file system. You can create a file "
 "system or swap space on it."
-msgstr ""
+msgstr "ພາທິຊັ້ນນີ້ເບີ່ງຄືຈະບໍ່ມີລະບົບແຟ້ມຢູ່ ທ່ານສາມາດໃຊ້ສ້າງລະບົບແຟ້ມ ຫຼື ພື້ນທີ່ສະຫຼັບກໍ່ໄດ້"
 
 #. Type: select
 #. Choices
@@ -163,9 +162,8 @@ msgstr ""
 #. :sl5:
 #. "it" is a partition
 #: ../partconf.templates:6001
-#, fuzzy
 msgid "Don't mount it"
-msgstr "ບໍ່ຕອ້ງເມົ້າ"
+msgstr "ບໍ່ຕ້ອງເມົ້າທ໌"
 
 #. Type: select
 #. Choices
@@ -187,7 +185,7 @@ msgstr "ປ້ອນຊື່ເອງ"
 #. :sl5:
 #: ../partconf.templates:6002 ../partconf.templates:7001
 msgid "Mount point for ${PARTITION}:"
-msgstr ""
+msgstr "ຕຳແໜ່ງເມົ້າທ໌ສຳລັບ ${PARTITION}:"
 
 #. Type: select
 #. Description
@@ -198,22 +196,22 @@ msgid ""
 "always need a root (\"/\") partition, and it's often good to have a separate "
 "partition for /home."
 msgstr ""
+"ເມື່ອເມົ້າທ໌ພາທີຊັ້ນແລ້ວ ພາທີຊັ້ນນັ້ນກໍ່ຈະສາມາດເລີ່ມໃຊ້ງານໄດ້ ທ່ານຕ້ອງມີພາທີຊັ້ນພື້ນຖານ (\"/\") ສະເໝີ ແລະ "
+"ໂດຍປົກະຕິແລ້ວ ການມີພາທີຊັ້ນແຍກຕ່າງຫາກ /home ກໍ່ເປັນຄວາມຄິດທີ່ດີ"
 
 #. Type: string
 #. Description
 #. :sl5:
 #: ../partconf.templates:7001
-#, fuzzy
 msgid "Please enter where the partition should be mounted."
-msgstr " ກະລຸນາແກ້ໄຂໂດຍສັ່ງທີ່ລາຍການແບ່ງພາທິຊັນ"
+msgstr "ກະລຸນາປ້ອນຕຳແໜ່ງທີ່ພາທີຊັ້ນນີ້ຄວນຈະເມົ້າທ໌"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:8001
-#, fuzzy
 msgid "Do you want to unmount the partitions so you can make changes?"
-msgstr " ເຈົ້າຕອ້ງການກັບໄປທີ່ລາຍການແບ່ງພາທິຊັນຫຼືບໍ່?"
+msgstr "ທ່ານຕ້ອງການຍົກເລີກເມົ້າທ໌ພາທີຊັ້ນ ເພື່ອທີ່ຈະໄດ້ປ່ຽນແປງໄດ້ ຫຼື ບໍ?"
 
 #. Type: boolean
 #. Description
@@ -221,47 +219,43 @@ msgstr " ເຈົ້າຕອ້ງການກັບໄປທີ່ລາຍ�
 #: ../partconf.templates:8001
 msgid ""
 "Since the partitions have already been mounted, you cannot do any changes."
-msgstr ""
+msgstr "ເນື່ອງຈາກພາທີຊັ້ນເຫຼົ່ານີ້ຖືກເມົ້າທ໌ໃວ້ແລ້ວ ທ່ານຈຶ່ງຍັງປ່ຽນແປງຫັຍງບໍ່ໄດ້"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
-#, fuzzy
 msgid "Failed to unmount partitions"
-msgstr "ບໍ່ສຳເລັດໃນການເຊີ່ມຟຣອບປີິ້ດີສ໌"
+msgstr "ຍົກເລີກເມົ້າທ໌ພາທີຊັ້ນບໍ່ສຳເລັດ"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
-#, fuzzy
 msgid "An unexpected error occurred while unmounting the partitions."
-msgstr "ເກີດຂໍ້ມູນຜິດພາດໃນຂະນຂຽນການປ່ຽນແປງຕ່າງໆ ລົງໃນອຸປະກອນເກັບຂໍ້ມູນ."
+msgstr "ເກີດຂໍ້ຜິດພາດຂະນະຍົກເລີກເມົ້າທ໌ພາທີຊັ້ນ"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
-#, fuzzy
 msgid "The partition configuration process has been aborted."
-msgstr "ຍົກເລີກຂະບວນການຕັ້ງຄ່າ DHCP."
+msgstr "ຈະຍົກເລີກຂະບວນການຕັ້ງຄ່າພາທີຊັ້ນ"
 
 #. Type: text
 #. Description
 #. :sl5:
 #: ../partconf.templates:10001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Create %s file system"
-msgstr "ສ້າງລະບົບແຟັມບໍ່ສຳເລັດ"
+msgstr "ສ້າງລະບົບແຟ້ມ %s"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:11001
-#, fuzzy
 msgid "No root partition (/)"
-msgstr "ບໍ່ເຫັນພາທິຊັນສຳຫລັບບູຕ"
+msgstr "ບໍ່ມີພາທີຊັ້ນພື້ນຖານ (/)"
 
 #. Type: error
 #. Description
@@ -270,28 +264,28 @@ msgstr "ບໍ່ເຫັນພາທິຊັນສຳຫລັບບູຕ"
 msgid ""
 "You need a root partition. Please assign a partition to the root mount point "
 "before continuing."
-msgstr ""
+msgstr "ທ່ານຕ້ອງມີພາທີຊັ້ນພື້ນຖານ ກະລຸນາກຳນົດພາທີຊັ້ນທີ່ຊັນໜຶ່ງໃຫ້ເມົ້າທ໌ທີ່ຕຳແໜ່ງພື້ນຖານທີ່ຈະດຳເນີນການຕໍ່ໄປ"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:12001
 msgid "Partition assigned to ${MOUNT}"
-msgstr ""
+msgstr "ພາທີຊັ້ນຖືກກຳນົດໃຫ້ເມົ້າ ${MOUNT}"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:12001
 msgid "Mounting a partition on ${MOUNT} makes no sense. Please change this."
-msgstr ""
+msgstr "ບໍ່ມີເຫດຜົນທີ່ຈະເມົ້າທ໌ພາທິຊັ້ນທີ່ ${MOUNT} ກະລຸນາປ່ຽນໃໝ່"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:13001
 msgid "Several partitions assigned to ${MOUNT}"
-msgstr ""
+msgstr "ມີຫຼາຍພາທິຊັ້ນຖືກກຳນົດໃຫ້ເມົ້າທ໌ທີ່ ${MOUNT}"
 
 #. Type: error
 #. Description
@@ -300,48 +294,44 @@ msgstr ""
 msgid ""
 "You cannot assign several partitions to the same mount point. Please change "
 "all but one of them."
-msgstr ""
+msgstr "ທ່ານບໍ່ສາມາດກຳນົດຫຼາຍພາທິຊັ້ນເມົ້າທ໌ທີ່ຕຳແໜ່ງດຽວກັນໄດ້ ກະລຸນາປ່ຽນໃໝ່ໃຫ້ເຫຼືອພຽງແຕ່ພາທິຊັ້ນດຽວ"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:14001
-#, fuzzy
 msgid "Ready to create file systems and mount partitions?"
-msgstr "ປ້າຍຊື່ສຳລັບລະບົບແຟັມໃນພາທິຊັນນີ້:"
+msgstr "ພ້ອມທີ່ຈະສ້າງລະບົບແຟ້ມ ແລະ ເມົ້າທ໌ພາທິຊັ້ນ ຫຼື ບໍ?"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:14001
 msgid "File systems will be created and partitions mounted."
-msgstr ""
+msgstr "ຈະສ້າງລະບົບແຟ້ມ ແລະ ເມົ້າທ໌ພາທິຊັ້ນ"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:14001
-#, fuzzy
 msgid ""
 "WARNING: This will destroy all data on the partitions you have assigned file "
 "systems to."
-msgstr ""
-"ຄຳເຕືອນ: ການຂຽນນີ້ ຈະທຳລາຍຂໍ້ມູນທັ້ງໝົດໃນພາທິຊັນທີ່ທ່ານສັ່ງລຶບ ລວມທັ້ງໃນພາທິຊັນທີ່ທ່ານສັ່ງຟໍແມດນຳ."
+msgstr "ຄຳເຕືອນ: ຂໍ້ມູນທັງໝົດໃນພາທິຊັ້ນທີ່ທ່ານກຳນົດໃຫ້ສ້າງລະບົບແຟ້ມ ຈະຖືກທຳລາຍ"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:15001
-#, fuzzy
 msgid "Failed to create swap space on ${PARTITION}"
-msgstr "ສ້າງພື້ນທີ່ສະຫຼັບບໍ່ສຳເລັດ"
+msgstr "ບໍ່ສາມາດສ້າງພື້ນທີ່ສະຫຼັບໃນ ${PARTITION}"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:15001
 msgid "An error occurred when the swap space was created on ${PARTITION}."
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດຂະນະສ້າງພື້ນທີ່ສະຫຼັບໃນ ${PARTITION}"
 
 #. Type: error
 #. Description
@@ -361,29 +351,28 @@ msgid ""
 "Please check the error log on the third console or /var/log/messages for "
 "more information."
 msgstr ""
+"ກະລຸນາກວດສອບບັນທຶກຂໍ້ຜິດພາດໃນຄອນໂຊນທີ່ສາມ ຫຼື ທີ່ແຟ້ມ /var/log/messages ເພື່ອເບີ່ງຂໍ້ມູນເພີ່ມເຕີມ"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:16001
-#, fuzzy
 msgid "Failed to activate the swap space on ${PARTITION}"
-msgstr "ສ້າງພື້ນທີ່ສະຫຼັບບໍ່ສຳເລັດ"
+msgstr "ບໍ່ສາມາດເປີດໃຊ້ພື້ນທີ່ສະຫຼັບໃນ ${PARTITION} ໄດ້"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:16001
 msgid "An error occurred when the swap space on ${PARTITION} was activated."
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດຂະນະເປີດໃຊ້ພື້ນທີ່ສະຫຼັບໃນ ${PARTITION}"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:17001
-#, fuzzy
 msgid "Failed to create ${FS} file system on ${PARTITION}"
-msgstr "ສ້າງລະບົບແຟັມບໍ່ສຳເລັດ"
+msgstr "ບໍ່ສາມາດສ້າງລະບົບແຟ້ມ ${FS} ໃນ ${PARTITION}"
 
 #. Type: error
 #. Description
@@ -391,27 +380,26 @@ msgstr "ສ້າງລະບົບແຟັມບໍ່ສຳເລັດ"
 #: ../partconf.templates:17001
 msgid ""
 "An error occurred when the ${FS} file system was created on ${PARTITION}."
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດຂະນະສ້າງລະບົບແຟ້ມ ${FS} ໃນ ${PARTITION}"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:18001
 msgid "Failed to mount ${PARTITION} on ${MOUNT}"
-msgstr ""
+msgstr "ບໍ່ສາມາດເມົ້າທ໌ ${PARTITION} ທີ່ ${MOUNT} ໄດ້"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:18001
 msgid "An error occurred when ${PARTITION} was mounted on ${MOUNT}."
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດຂະນະເມົ້າທ໌ ${PARTITION} ທີ່ ${MOUNT}"
 
 #. Type: text
 #. Description
 #. Main menu item
 #. :sl5:
 #: ../partconf.templates:19001
-#, fuzzy
 msgid "Configure and mount partitions"
-msgstr "ສ້າງພາທິຊັ້ນໃໝ່"
+msgstr "ຕັ້ງຄ່າ ແລະ ເມົ້າທ໌ພາທິຊັ້ນ"
