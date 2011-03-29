@@ -1,29 +1,37 @@
 #!/bin/sh
 
 #     setupcon -- setup the font and keyboard on the Linux console
-#     Copyright © 1999,2000,2001,2002,2003,2006,2007,2008,2009,2010,2011 Anton Zinoviev
+#     Copyright (C) 2011 Anton Zinoviev <anton@lml.bas.bg>
 
-#     This program is free software; you can redistribute it and/or modify
-#     it under the terms of the GNU General Public License as published by
-#     the Free Software Foundation; either version 2 of the License, or
-#     (at your option) any later version.
+#     Permission is hereby granted, free of charge, to any person
+#     obtaining a copy of this file (the "Program"), to deal in the
+#     Program without restriction, including without limitation the
+#     rights to use, copy, modify, merge, publish, distribute,
+#     sublicense, and/or sell copies of the Program, and to permit
+#     persons to whom the Program is furnished to do so, subject to
+#     the following conditions: The above copyright notice and this
+#     permission notice shall be included in all copies or substantial
+#     portions of the Program.
 
-#     This program is distributed in the hope that it will be useful,
-#     but WITHOUT ANY WARRANTY; without even the implied warranty of
-#     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-#     GNU General Public License for more details.
-
-#     If you have not received a copy of the GNU General Public License
-#     along with this program, write to the Free Software Foundation, Inc.,
-#     59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+#     THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+#     EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+#     OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+#     NONINFRINGEMENT.  IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+#     HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+#     WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+#     FROM, OUT OF OR IN CONNECTION WITH THE PROGRAM OR THE USE OR
+#     OTHER DEALINGS IN THE PROGRAM.
 
 ###########################################################################
 
-do_font=yes   # configure font
-do_kbd=yes    # configure keyboard
-do_save=''    # save the required files in /etc/console-setup
-do_check=yes  # test whether we are on the console
-do_verbose='' # explain what is being doing
+do_font=yes     # configure font
+do_kbd=yes      # configure keyboard
+do_check=yes    # test whether we are on the console
+do_verbose=''   # explain what is being doing
+do_save=''      # save the required files in /etc/console-setup
+savekbdfile=''  # save the keyboard map in $savekbdfile
+setupdir=''     # directory for --setup-dir
+SETUP=''
 
 # The same as /usr/bin/which - in order to make "which" available before
 # /usr is mounted
@@ -31,7 +39,7 @@ which () {
     local IFS
     IFS=:
     for i in $PATH; do
-	if [ -x "$i/$1" ]; then
+	if [ -f "$i/$1" -a -x "$i/$1" ]; then
 	    echo "$i/$1"
 	    return 0
 	fi
@@ -83,7 +91,10 @@ run () {
     fi
     case "$ttyarg" in
         plain)
-            if [ "$do_verbose" ]; then
+            if [ "$setupdir" ]; then
+                SETUP="$SETUP$cmd $@
+"
+            elif [ "$do_verbose" ]; then
 		case "$verbose" in
 		    ECHO)
 			report Executing $cmd "$@".
@@ -100,8 +111,14 @@ run () {
         in)
             for tty in $ACTIVE_CONSOLES; do
                 if [ -r $tty ]; then
-                    report For $tty:
-                    run plain "$verbose" "$cmd" "$@" <$tty
+                    if [ "$setupdir" ]; then
+                        # keep the space between < and $tty
+                        SETUP="$SETUP$cmd $@ < $tty
+"
+                    else
+                        report For $tty:
+                        run plain "$verbose" "$cmd" "$@" <$tty
+                    fi
                 else
                     report No read access from $tty. Can not execute $cmd.
                 fi
@@ -130,8 +147,8 @@ findfile () {
             fi
             ;;
     esac
-    x=`(ls "$installdir"/$1/$2 /usr/local/$1/$2
-	   /usr/$1/$2 /etc/console-setup/$2
+    x=`(ls "$installdir"/$1/$2 /usr/local/$1/$2 \
+	   /usr/$1/$2 /etc/console-setup/$2 \
 	   "$installdir"/etc/console-setup/$2) 2>/dev/null`
     x=`echo $x`
     [ "${x%% *}" ] || report Unable to find "$2".
@@ -162,11 +179,16 @@ utf_stop () {
 
 # Return code 0: we are on the console; 1: we are not on the console
 test_console () {
-    case "`tty`" in
-	/dev/tty[1-9]*|/dev/vc/[0-9]*|/dev/console|/dev/ttyv[0-9]*)
-            return 0
-            ;;
-    esac
+    local ok
+    ok=0
+    if which tty >/dev/null; then
+        case "`tty`" in
+	    /dev/tty[1-9]*|/dev/vc/[0-9]*|/dev/console|/dev/ttyv[0-9]*)
+                return 0
+                ;;
+        esac
+        ok=1
+    fi
 
     if which kbd_mode >/dev/null; then
         mode="`(LC_ALL=C; export LC_ALL; kbd_mode) 2>&1`"
@@ -174,14 +196,17 @@ test_console () {
         case "$mode" in
             Unicode*|default*|xlate*) return 0 ;;
         esac
+        ok=1
     fi
 
     if which vidcontrol >/dev/null; then
         if vidcontrol -i adapter >&- 2>&-; then
             return 0
         fi
+        ok=1
     fi
-    return 1
+
+    return $ok
 }
 
 ###########################################################################
@@ -211,6 +236,18 @@ while [ "$1" ]; do
             do_font=''
             do_check=''
 	    ;;
+        --save-keyboard)
+            shift
+            savekbdfile="$1"
+            do_kbd=''
+            do_font=''
+            do_check=''
+            ;;
+        --setup-dir)
+            shift
+            setupdir="$1"
+            do_check=''
+            ;;
 	-h|--help)
 	    cat >&2 <<EOF
 Usage: setupcon [OPTION] [VARIANT]
@@ -375,6 +412,7 @@ case "$CHARMAP" in
     ISO8859-*) CHARMAP="ISO-8859-${CHARMAP#ISO8859-}" ;;
     US-ASCII|ANSI*) CHARMAP=ISO-8859-1 ;;
 esac
+report The charmap is $CHARMAP
 
 # unicode
 if \
@@ -505,7 +543,9 @@ case "$kernel" in
         stdmap=$CHARMAP.acm.gz
         fontdir=share/consolefonts
         stdfont=$CODESET-$FONTFACE$FONTSIZE.psf.gz
-        stdfontfallback=$CODESET-*[A-Za-z]$FONTSIZE.psf.gz
+        # [A-WXYZa-wyz] is a funny way to say [A-Za-wyz].  In some locales 
+        # [A-Z] includes x and we don't want this.
+        stdfontfallback=$CODESET-*[A-WXYZa-wyz]$FONTSIZE.psf.gz
         ;;
     freebsd)
         mapdir=share/syscons/scrnmaps
@@ -514,9 +554,9 @@ case "$kernel" in
         stdfont16=$CODESET-${FONTFACE}16.fnt
         stdfont14=$CODESET-${FONTFACE}14.fnt
         stdfont8=$CODESET-${FONTFACE}8.fnt
-        stdfontfallback16=$CODESET-*[A-Za-z]16.fnt
-        stdfontfallback14=$CODESET-*[A-Za-z]14.fnt
-        stdfontfallback8=$CODESET-*[A-Za-z]8.fnt
+        stdfontfallback16=$CODESET-*[A-WXYZa-wyz]16.fnt
+        stdfontfallback14=$CODESET-*[A-WXYZa-wyz]14.fnt
+        stdfontfallback8=$CODESET-*[A-WXYZa-wyz]8.fnt
         ;;
 esac
 
@@ -576,7 +616,7 @@ if [ "$kernel" = linux -a -n "$FONT_MAP" ]; then
 fi
 
 # XKBMODEL
-if [ -n "$do_kbd$do_save" -a "$XKBMODEL" = unknown ]; then
+if [ -n "$do_kbd$do_save$savekbdfile$setupdir" -a "$XKBMODEL" = unknown ]; then
     echo The keyboard model is unknown.  Keyboard will not be configured. >&2
     XKBMODEL=''
 fi
@@ -654,15 +694,27 @@ case "$kernel" in
         ;;
 esac
 
-# do_savekbd
-do_savekbd=${do_save:+$kernel}
-[ "$XKBMODEL" ] || do_savekbd=''
-if [ "$do_savekbd" = linux ] && ! which gzip >/dev/null; then
-    do_savekbd=''
+# savekbdfile
+if \
+    [ -z "$savekbdfile" -a -n "$do_save" ] \
+    && [ ! -f "$cached" \
+         -o "$cached" -ot "$CONFIG"  \
+         -o "$cached" -ot "$CONFIG2" ]
+then
+    savekbdfile="$cached"
+fi
+if [ -z "$savekbdfile" -a -n "$setupdir" ]; then
+    mkdir -p "$setupdir"/etc/console-setup
+    case "$kernel" in
+        linux) savekbdfile="$setupdir"/etc/console-setup/cached.kmap.gz ;;
+        freebsd) savekbdfile="$setupdir"/etc/console-setup/cached.kbd ;;
+    esac
+fi
+[ "$XKBMODEL" ] || savekbdfile=''
+if [ "$kernel" = linux ] && ! which gzip >/dev/null; then
+    savekbdfile=''
     echo gzip is not accessible.  Will not save cached keyboard map. >&2
 fi
-[ ! -f "$cached" -o "$cached" -ot "$CONFIG"  -o "$cached" -ot "$CONFIG2" ] \
-    || do_savekbd=''
 
 # KMAP
 if [ -n "$KMAP" -a ! -f "$KMAP" ]; then
@@ -692,18 +744,21 @@ if [ -n "$do_save" ]; then
     esac
 fi
 
-case "$do_savekbd" in
-    linux)
-	$installdir/bin/ckbcomp -backspace "$backspace" $acm_option \
-            $rules_option -model "$XKBMODEL" \
-	    "$XKBLAYOUT" "$XKBVARIANT" "$XKBOPTIONS" | gzip -9 >"$cached"
-        ;;
-    freebsd)
-	$installdir/bin/ckbcomp -freebsd -backspace "$backspace" $acm_option \
-            $rules_option -model "$XKBMODEL" \
-	    "$XKBLAYOUT" "$XKBVARIANT" "$XKBOPTIONS" >"$cached"
-        ;;
-esac
+if [ "$savekbdfile" ]; then
+    case "$kernel" in
+        linux)
+	    $installdir/bin/ckbcomp -backspace "$backspace" $acm_option \
+                $rules_option -model "$XKBMODEL" \
+	        "$XKBLAYOUT" "$XKBVARIANT" "$XKBOPTIONS" \
+                | gzip -9 >"$savekbdfile"
+            ;;
+        freebsd)
+	    $installdir/bin/ckbcomp -freebsd -backspace "$backspace" \
+                $acm_option $rules_option -model "$XKBMODEL" \
+	        "$XKBLAYOUT" "$XKBVARIANT" "$XKBOPTIONS" >"$savekbdfile"
+            ;;
+    esac
+fi
 
 
 ###########################################################################
@@ -849,22 +904,88 @@ if [ "$KMAP" ]; then
         freebsd) run plain ECHO kbdcontrol -l "$KMAP" ;;
     esac
 else
+    TMPFILE=`mktemp /tmp/tmpkbd.XXXXXX` \
+        || { echo Can not create temporary file >&2; exit 1; }
     case "$do_kbd" in
         linux)
 	    $installdir/bin/ckbcomp -backspace "$backspace" $acm_option \
                 $rules_option -model "$XKBMODEL" \
-	        "$XKBLAYOUT" "$XKBVARIANT" "$XKBOPTIONS" \
-                | run plain ECHO loadkeys
+	        "$XKBLAYOUT" "$XKBVARIANT" "$XKBOPTIONS" >$TMPFILE
+            run plain ECHO loadkeys $TMPFILE
             ;;
         freebsd)
-            TMPFILE=`mktemp /tmp/console-setup.XXXXXX` \
-                || { echo Can not create temporary file >&2; exit 1; }
 	    $installdir/bin/ckbcomp -freebsd -backspace "$backspace" \
                 $acm_option $rules_option -model "$XKBMODEL" \
 	        "$XKBLAYOUT" "$XKBVARIANT" "$XKBOPTIONS" >$TMPFILE
             run plain ECHO kbdcontrol -l $TMPFILE
             run plain ECHO kbdcontrol -f 70 "`printf '\033[3~'`"
-            rm $TMPFILE
             ;;
     esac
+    rm $TMPFILE
+fi
+
+
+###########################################################################
+### SETUPDIR
+###########################################################################
+
+if [ "$setupdir" ]; then
+
+    filearg () {
+        case "$1" in
+            *.kmap.gz|*.kbd|/tmp/tmpkbd.*)
+                echo -n "/etc/console-setup/${savekbdfile##*/} "
+                ;;
+            /*)
+                if [ -e "$1" ]; then
+                    if [ ! -e "$setupdir/etc/console-setup/${1##*/}" ]; then
+                        cp -a "$1" "$setupdir/etc/console-setup/${1##*/}"
+                    fi
+                    echo -n "/etc/console-setup/${1##*/} "
+                else
+                    echo -n "$1 "
+                fi
+                ;;
+            *)
+                echo -n "$1 "
+                ;;
+        esac
+    }
+
+    mkdir -p "$setupdir"/bin
+
+    echo '#!/bin/sh' >"$setupdir"/bin/setupcon
+    echo '# A micro-version of setupcon with static configuration.' >>"$setupdir"/bin/setupcon
+    chmod +x "$setupdir"/bin/setupcon
+    TMPFILE=`mktemp /tmp/console-setup.XXXXXX` \
+        || { echo Can not create temporary file >&2; exit 1; }
+    echo "$SETUP" |
+    while read cmd args; do
+        case "$cmd $args" in
+            utf_start*)
+                echo -n printf \'\\\\'033%%G'\'' >'
+                filearg "${args%% *}"
+                echo
+                ;;
+            utf_stop*)
+                echo -n printf \'\\\\'033%%@'\'' >'
+                filearg "${args%% *}"
+                echo
+                ;;
+            kbdcontrol?-f?70*)
+                echo kbdcontrol -f 70 \"\`printf \'\\\\033[3~\'\`\"
+                ;;
+            *)
+                which "$cmd" >>$TMPFILE || true
+                echo -n "$cmd "
+                for arg in $args; do
+                    filearg "$arg"
+                done
+                echo
+                ;;
+        esac
+    done >>"$setupdir"/bin/setupcon
+    echo exit 0 >>"$setupdir"/bin/setupcon
+    sort $TMPFILE | uniq >"$setupdir"/morefiles
+    rm $TMPFILE
 fi
