@@ -60,7 +60,7 @@ msgstr ""
 #. :sl3:
 #: ../ethdetect.templates:2001
 msgid "Do you intend to use FireWire Ethernet?"
-msgstr ""
+msgstr "ເຈົ້າເຈດຕະນາໃຊ້ອີນເທີເນັດຜ່ານ FireWire ຫຼື ບໍ່ ?"
 
 #. Type: boolean
 #. Description
@@ -71,6 +71,8 @@ msgid ""
 "possible, though unlikely, that with the right FireWire hardware connected "
 "to it, this could be your primary Ethernet interface."
 msgstr ""
+"ກວດສອບບໍ່ພົບກຣາດອິນເທີເນັດ ແຕ່ມີອີນເທີເຟຣແບບ FireWire ຢູ່ເປັນໄປໄດ້ຄືກັນ ແຕ່ບໍ່ຫຼາຍທີ່ຈະມີຮາດແວຣ໌ "
+"FireWire ເຊື່ອມຕໍ່ຢູ່ກັບອີນເທີເຟຣດັ່ງກວ່າອາດເປັນອີນເທີເຟຣຫຼັກແບບອີນເທີເນັດຂອງເຈົ້າກໍ່ໄດ້"
 
 #. Type: error
 #. Description
@@ -262,7 +264,7 @@ msgstr "ສຳລັບຮາດແວຣ໌ສ່ວນໃຫ່ຍເຈົ້
 #. :sl3:
 #: ../hw-detect.templates:8001
 msgid "Additional parameters for module ${MODULE}:"
-msgstr ""
+msgstr "ພາລາມີເຕີເພີ່ມເຕີມສຳລັບໂມດູນ ${MODULE}:"
 
 #. Type: string
 #. Description
@@ -275,6 +277,10 @@ msgid ""
 "cannot be determined from the hardware. An example string looks something "
 "like \"irq=7 io=0x220\""
 msgstr ""
+"ໂຫຼດໂມດູນ ${MODULE} ບໍ່ສຳເລັດອາດຕ້ອງກຳນົດພາລາມີເຕີໃຫ້ກັບໂມດູນເພື່ອໃຫ້ໂຫຼດໄດ້ "
+"ເລື່ອງນີ້ເປັນເລື່ອງປົກກະຕິສຳລັບຮາດແວຣເກົ່າໆ  ຫຼາຍເທື່ອພາລາມີເຕີເຫຼົ່ານີ້ຈະເປັນພຣອດ I/O ແລະ IRQ "
+"ຊື່ງຈະບໍ່ຄືກັນໃນແຕ່ລະເຄື່ອງ ແລະບໍ່ສາມາດກວດສອບຂໍ້ມູນຈາກ "
+"ຕົວຮາດແວຣ໌ເອງໄດ້ຕົວຢ່າງຮູບແບບການກຳນົດຂອງພາລາມິເຕີເຊັ່ນ: \"irq=7 io=0x220\"."
 
 #. Type: string
 #. Description
@@ -284,6 +290,7 @@ msgid ""
 "If you don't know what to enter, consult your documentation, or leave it "
 "blank to not load the module."
 msgstr ""
+"ຖ້າເຈົ້າບໍ່ຮູ້ວ່າຈະປ້ອນຂໍ້ມູນຫຍັງ ກະລຸນາສຶກສາຈາກເອກະສານ ຫຼື ປ່ອຍເປັນຄ່າທີ່ຄ້າງໄວ້ເພື່ອຈະບໍ່ຕ້ອງໂຫຼດໂມດູນ."
 
 #. Type: error
 #. Description
@@ -358,15 +365,14 @@ msgstr "ກຳລັງກວດຫາເຟີມແວຣ໌...."
 #. :sl3:
 #: ../driver-injection-disk-detect.templates:1001
 msgid "Detect virtual driver disks from hardware manufacturer"
-msgstr ""
+msgstr "ກວດພົບແຜ່ນໄດເວີຕາມຄວາມຈີງຈາກຜູ້ຜະລິດຮາດແວຣ໌"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../driver-injection-disk-detect.templates:2001
-#, fuzzy
 msgid "Load drivers from internal virtual driver disk?"
-msgstr "ຈະໂຫລດໄດເວີຈາກສື່ຖອດສຽບອື່ນຫລືບໍ່?"
+msgstr "ຈະໂຫຼດໄດເວີຣ໌ຈາກແຜ່ນໄດເວີຣ໌ຕາມຄວາມຈີ່ງພາຍໃນ ຫຼື ບໍ່ ?"
 
 #. Type: boolean
 #. Description
@@ -375,4 +381,4 @@ msgstr "ຈະໂຫລດໄດເວີຈາກສື່ຖອດສຽບອ
 msgid ""
 "Installing on this hardware may require some drivers provided by the "
 "manufacturer to be loaded from the built-in driver injection disk."
-msgstr ""
+msgstr "ການຕິດຕັ້ງລະບົບໃນຮາດແວຣ໌ອາດຕ້ອງໂຫຼດໄດ້ເວີຣ໌ບາງຕົວທີ່ຜູ້ຜະລິດຈັດຕຽມໄວ້ໃຫ້ຈາກແຜ່ນໄດເວີຣ໌ເສີມ."
