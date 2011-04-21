@@ -1,3 +1,19 @@
+localechooser (2.35) unstable; urgency=low
+
+  [ Christian Perrier ]
+  * Activate Uyghur
+
+  [ Samuel Thibault ]
+  * localechooser: Set display level 0 for the Mach console.
+
+  [ Colin Watson ]
+  * Add post-base-installer.d/05localechooser to list of scripts to
+    syntax-check.
+  * Ensure that SUPPORTED-short never contains commented entries, even if
+    /usr/share/i18n/SUPPORTED does.
+
+ -- Christian Perrier <bubulle@debian.org>  Thu, 21 Apr 2011 20:06:03 +0200
+
 localechooser (2.34) unstable; urgency=low
 
   [ Updated translations ]
