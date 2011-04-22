@@ -1,4 +1,6 @@
-hw-detect (1.86) UNRELEASED; urgency=low
+hw-detect (1.86) unstable; urgency=low
+
+  * Team upload
 
   [ Miguel Figueiredo ]
   * discover-mac-io.sh: blacklist snd-aoa-* modules to allow snd-powermac 
@@ -8,7 +10,16 @@ hw-detect (1.86) UNRELEASED; urgency=low
   [ Otavio Salvador ]
   * Blacklist snd-aoa to allow snd-powermac to work. Refs: #606984.
 
- -- Otavio Salvador <otavio@ossystems.com.br>  Mon, 28 Feb 2011 08:40:34 -0300
+  [ Updated translations ]
+  * Bulgarian (bg.po) by Damyan Ivanov
+  * Esperanto (eo.po) by Felipe Castro
+  * Korean (ko.po) by Changwoo Ryu
+  * Romanian (ro.po) by Eddy Petrișor
+  * Slovak (sk.po) by Ivan Masár
+  * Swedish (sv.po) by Daniel Nylander
+  * Uighur (ug.po) by Sahran
+
+ -- Christian Perrier <bubulle@debian.org>  Fri, 22 Apr 2011 22:22:00 +0200
 
 hw-detect (1.85) unstable; urgency=low
 
