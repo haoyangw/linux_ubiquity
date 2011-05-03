@@ -1,3 +1,13 @@
+partman-basicfilesystems (71) UNRELEASED; urgency=low
+
+  * Merge from Ubuntu:
+    - Stop checking ext2 filesystems using libparted, since it can't deal
+      with those created with recent versions of mke2fs (LP: #517349).  We
+      were already refraining from checking ext3 and ext4 filesystems using
+      libparted for the same reason.
+
+ -- Colin Watson <cjwatson@debian.org>  Tue, 03 May 2011 16:30:31 +0100
+
 partman-basicfilesystems (70) unstable; urgency=low
 
   [ Updated translations ]
