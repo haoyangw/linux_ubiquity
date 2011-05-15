@@ -81,7 +81,7 @@ case `udpkg --print-os` in
 		populate_media cdrom cd9660 ro,noauto $CDDEVICES
 		;;
 	hurd)
-		populate_media cdrom iso9660fs user,noauto $CDDEVICES
+		populate_media cdrom iso9660fs noauto $CDDEVICES
 		;;
 esac
 
@@ -93,7 +93,17 @@ for dev in $(list-devices floppy); do
 	fi
 done
 
-populate_media floppy auto rw,user,noauto $FDDEVICES
+case `udpkg --print-os` in
+	linux)
+		populate_media floppy auto rw,user,noauto $FDDEVICES
+		;;
+	kfreebsd)
+		populate_media floppy auto rw,noauto $FDDEVICES
+		;;
+	hurd)
+		populate_media floppy fatfs rw,noauto $FDDEVICES
+		;;
+esac
 
 # See if a usb storage device is plugged in right now. If so, assume it is
 # removable media unless the disk is already listed in the fstab.
@@ -147,4 +157,14 @@ for dev in $founddevs; do
 	fi
 done
 
-populate_media usb auto rw,user,noauto $USBDEVICES
+case `udpkg --print-os` in
+	linux)
+		populate_media usb auto rw,user,noauto $USBDEVICES
+		;;
+	kfreebsd)
+		populate_media usb auto rw,noauto $USBDEVICES
+		;;
+	hurd)
+		populate_media usb fatfs rw,noauto $USBDEVICES
+		;;
+esac
