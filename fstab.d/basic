@@ -63,7 +63,7 @@ for dev in $DEVICES/*; do
 				echo "$path" "$mountpoint" ext2 $options 0 $pass
 			fi
 			if [ "$os" = hurd ] ; then
-				settrans -pk "/target/$mountpoint" /hurd/ext2fs "$path"
+				settrans -pk "/target/$mountpoint" /hurd/ext2fs.static "$path"
 			fi
 			;;
 		    fat16|fat32)
