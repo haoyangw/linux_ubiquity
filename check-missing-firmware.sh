@@ -2,7 +2,7 @@
 set -e
 . /usr/share/debconf/confmodule
 
-MISSING=/dev/.udev/firmware-missing
+MISSING=/run/udev/firmware-missing
 DENIED=/tmp/missing-firmware-denied
 
 if [ "x$1" = "x-n" ]; then
