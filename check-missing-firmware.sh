@@ -2,7 +2,7 @@
 set -e
 . /usr/share/debconf/confmodule
 
-MISSING=/run/udev/firmware-missing
+MISSING='/dev/.udev/firmware-missing /run/udev/firmware-missing'
 DENIED=/tmp/missing-firmware-denied
 
 if [ "x$1" = "x-n" ]; then
@@ -69,8 +69,13 @@ check_missing () {
 	
 	modules=""
 	files=""
-	if [ -d "$MISSING" ]; then
-		for file in $(find $MISSING -type l); do
+	for missing_dir in $MISSING
+	do
+		if [ ! -d "$missing_dir" ]; then
+			log "$missing_dir does not exist, skipping"
+			continue
+		fi
+		for file in $(find $missing_dir -type l); do
 			# decode firmware filename as encoded by
 			# udev firmware.agent
 			fwfile="$(basename $file | sed -e 's#\\x2f#/#g')"
@@ -97,7 +102,7 @@ check_missing () {
 			modules="$module${modules:+ $modules}"
 			files="$fwfile${files:+ $files}"
 		done
-	fi
+	done
 
 	if [ -n "$modules" ]; then
 		log "missing firmware files ($files) for $modules"

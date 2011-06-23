@@ -1,8 +1,8 @@
 hw-detect (1.87) UNRELEASED; urgency=low
 
   [ Jurij Smakov ]
-  * check-missing-firmware.sh: use new missing firmware directory location,
-    /run/udev/firmware-missing instead of /dev/.udev/firmware-missing.
+  * check-missing-firmware.sh: support new missing firmware directory
+    location (/run/udev/firmware-missing) in addition to the old one.
 
  -- Jurij Smakov <jurij@debian.org>  Thu, 23 Jun 2011 00:17:32 +0100
 
