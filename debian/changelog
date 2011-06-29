@@ -10,7 +10,12 @@ partman-basicfilesystems (71) UNRELEASED; urgency=low
   [ Samuel Thibault ]
   * Fix mounting filesystems at reboot on hurd-i386.
 
- -- Samuel Thibault <sthibault@debian.org>  Mon, 30 May 2011 19:11:19 +0200
+  [ Wouter Verhelst ]
+  * Allow device types to specify mount options, too. This is so that
+    NBD can specify _netdev, which it needs to do in order for things to
+    work correctly.
+
+ -- Wouter Verhelst <wouter@debian.org>  Wed, 29 Jun 2011 08:43:23 +0200
 
 partman-basicfilesystems (70) unstable; urgency=low
 
