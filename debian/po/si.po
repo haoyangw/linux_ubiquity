@@ -12,13 +12,13 @@
 # in doc/i18n/i18n.txt
 #
 #
-# Danishka Navin <danishka@gmail.com>, 2009.
+# Danishka Navin <danishka@gmail.com>, 2009, 2011.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
 "POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: 2010-11-13 23:01+0530\n"
+"PO-Revision-Date: 2011-07-26 22:24+0530\n"
 "Last-Translator: Danishka Navin <danishka@gmail.com>\n"
 "Language-Team: Sinhala <info@hanthana.org>\n"
 "Language: si\n"
@@ -49,15 +49,14 @@ msgstr ""
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
 #, fuzzy
 msgid "EFI boot partition"
-msgstr "ඇරඹුම් කොටස හදුනාගෙන නැත"
+msgstr "SiByl ආරම්භ කොටස"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
-#, fuzzy
 msgid "Go back to the menu and resume partitioning?"
-msgstr "මෙනුවට ආපසු ගොස් දෝශ නිවැරදි කරන්නද?"
+msgstr "මෙනුවට ආපසු ගොස් කොටස්කිරීම සිදුකරගෙන යන්නද?"
 
 #. Type: boolean
 #. Description
@@ -73,8 +72,9 @@ msgstr "කිසිඳු කොටසක් හමු නොවිනි"
 #. short variant of 'EFI boot partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
+#, fuzzy
 msgid "EFIboot"
-msgstr ""
+msgstr "boot"
 
 #. Type: text
 #. Description
