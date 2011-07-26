@@ -1,6 +1,12 @@
 choose-mirror (2.39) UNRELEASED; urgency=low
 
+  [ Tollef Fog Heen ]
   * Update URL for master mirror list.
+
+  [ Otavio Salvador ]
+  * Do not overwrite the contents of mirror/suite and mirror/codename in
+    case those has been preseeded. Thanks to Tokarski Boleslaw
+    <boleslaw.tokarski@tieto.com> for the patch. Closes: #635053.
 
  -- Tollef Fog Heen <tfheen@debian.org>  Fri, 27 May 2011 08:21:06 +0200
 
