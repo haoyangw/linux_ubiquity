@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
 "POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: 2011-07-26 22:24+0530\n"
+"PO-Revision-Date: 2011-07-27 16:26+0530\n"
 "Last-Translator: Danishka Navin <danishka@gmail.com>\n"
 "Language-Team: Sinhala <info@hanthana.org>\n"
 "Language: si\n"
@@ -39,6 +39,10 @@ msgid ""
 "Most installations place the EFI partition on the first primary partition of "
 "the same hard disk that holds the root file system."
 msgstr ""
+"ඔබේ නව පද්ධතිය ආරම්භ කිරීමට, ස්ථිරාංග ඔබේ Itanium පද්ධතිය විසින් දෘඩ තැටිය මත සාදන පුද්ගලික "
+"EFI කොටසක ඇති ආරම්භක පූරකයක් පූර්ණය කරයි. ආරම්භක පූරකය එම කොටසේම ඇති මෙහෙයුම් පද්ධතිය පූර්ණය "
+"කරයි. EFI කොටසක් සතුව FAT16 මගින් හැඩසවි කල හා ආරම්භක ධජය ඇති ගොනු පද්ධතියක් ඇත. බොහෝ "
+"ස්ථාපනයන්ගේ EFI කොටස root ගොනු පද්ධතිය පවතින තැටියේම ප්‍රථම ප්‍රාථමික කොටසේ පවතී."
 
 #. Type: text
 #. Description
@@ -47,9 +51,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI boot partition"
-msgstr "SiByl ආරම්භ කොටස"
+msgstr "EFI ආරම්භක කොටස"
 
 #. Type: boolean
 #. Description
@@ -62,9 +65,8 @@ msgstr "මෙනුවට ආපසු ගොස් කොටස්කිරී
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
-#, fuzzy
 msgid "No EFI partition was found."
-msgstr "කිසිඳු කොටසක් හමු නොවිනි"
+msgstr "කිසිඳු EFI කොටක් හමුනොවිනි."
 
 #. Type: text
 #. Description
@@ -72,14 +74,12 @@ msgstr "කිසිඳු කොටසක් හමු නොවිනි"
 #. short variant of 'EFI boot partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
-#, fuzzy
 msgid "EFIboot"
-msgstr "boot"
+msgstr "EFIboot"
 
 #. Type: text
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:7001
-#, fuzzy
 msgid "EFI-fat16"
-msgstr "fat16"
+msgstr "EFI-fat16"
