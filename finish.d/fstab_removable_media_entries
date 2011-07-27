@@ -55,7 +55,7 @@ populate_media () {
 	done
 }
 
-CDDEV=$(grep /cdrom /proc/mounts | cut -d ' ' -f 1 | grep -v ^/dev/loop)
+CDDEV=$(grep /cdrom /proc/mounts | cut -d ' ' -f 1 | grep -Ev '^/dev/(loop|sd[a-z])')
 if [ -n "$CDDEV" ]; then
 	MAPCDDEV=$(mapdevfs $CDDEV)
 else
