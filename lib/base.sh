@@ -991,6 +991,12 @@ humandev () {
 	    db_metaget partman/text/scsi_simple_disk description
 	    printf "$RET" "$drive" "$kfreebsd"
 	    ;;
+	/dev/zvol/*)
+	    pool=`echo "$1" | sed -e 's,/dev/zvol/\([^/]*\)/[^/]*,\1,'`
+	    zvol=`echo "$1" | sed -e 's,/dev/zvol/[^/]*/\([^/]*\),\1,'`
+	    db_metaget partman/text/zfs_volume description
+	    printf "$RET" "$pool" "$zvol"
+	    ;;
 	*)
 	    # Check if it's an LVM1 device
 	    vg=`echo "$1" | sed -e 's,/dev/\([^/]\+\).*,\1,'`
