@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-01-30 18:04+0000\n"
+"POT-Creation-Date: 2011-07-27 22:47+0000\n"
 "PO-Revision-Date: 2011-02-02 11:11+0700\n"
 "Last-Translator: Theppitak Karoonboonyanan <thep@linux.thai.net>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -540,8 +540,16 @@ msgstr "LVM VG %s, LV %s"
 
 #. Type: text
 #. Description
-#. :sl3:
+#. :sl5:
 #: ../partman-base.templates:60001
+#, no-c-format
+msgid "ZFS pool %s, volume %s"
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl3:
+#: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
 msgstr "วกกลับ (loop%s)"
@@ -549,7 +557,7 @@ msgstr "วกกลับ (loop%s)"
 #. Type: text
 #. Description
 #. :sl5:
-#: ../partman-base.templates:61001
+#: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
 msgstr "DASD %s (%s)"
@@ -557,7 +565,7 @@ msgstr "DASD %s (%s)"
 #. Type: text
 #. Description
 #. :sl5:
-#: ../partman-base.templates:62001
+#: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
 msgstr "DASD %s (%s), พาร์ทิชัน #%s"
@@ -566,7 +574,7 @@ msgstr "DASD %s (%s), พาร์ทิชัน #%s"
 #. Description
 #. eg. Virtual disk 1 (xvda)
 #. :sl4:
-#: ../partman-base.templates:63001
+#: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
 msgstr "ดิสก์เสมือน %s (%s)"
@@ -575,7 +583,7 @@ msgstr "ดิสก์เสมือน %s (%s)"
 #. Description
 #. eg. Virtual disk 1, partition #1 (xvda1)
 #. :sl4:
-#: ../partman-base.templates:64001
+#: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
 msgstr "ดิสก์เสมือน %s, พาร์ทิชัน #%s (%s)"
@@ -583,7 +591,7 @@ msgstr "ดิสก์เสมือน %s, พาร์ทิชัน #%s (%
 #. Type: text
 #. Description
 #. :sl1:
-#: ../partman-base.templates:65001
+#: ../partman-base.templates:66001
 msgid "Cancel this menu"
 msgstr "ยกเลิกเมนูนี้"
 
@@ -591,6 +599,6 @@ msgstr "ยกเลิกเมนูนี้"
 #. Description
 #. Main menu entry
 #. :sl1:
-#: ../partman-base.templates:66001
+#: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "แบ่งพาร์ทิชันในดิสก์"

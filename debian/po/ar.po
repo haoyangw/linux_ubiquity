@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ar\n"
 "Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-01-30 18:04+0000\n"
+"POT-Creation-Date: 2011-07-27 22:47+0000\n"
 "PO-Revision-Date: 2010-08-22 23:44+0300\n"
 "Last-Translator: Ossama M. Khayat <okhayat@yahoo.com>\n"
 "Language-Team: American English <support@arabeyes.org>\n"
@@ -541,8 +541,16 @@ msgstr "LVM VG %s, LV %s"
 
 #. Type: text
 #. Description
-#. :sl3:
+#. :sl5:
 #: ../partman-base.templates:60001
+#, no-c-format
+msgid "ZFS pool %s, volume %s"
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl3:
+#: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
 msgstr "Loopback (loop%s)"
@@ -550,7 +558,7 @@ msgstr "Loopback (loop%s)"
 #. Type: text
 #. Description
 #. :sl5:
-#: ../partman-base.templates:61001
+#: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
 msgstr "DASD %s (%s)"
@@ -558,7 +566,7 @@ msgstr "DASD %s (%s)"
 #. Type: text
 #. Description
 #. :sl5:
-#: ../partman-base.templates:62001
+#: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
 msgstr "DASD %s (%s)، الجزء #%s"
@@ -567,7 +575,7 @@ msgstr "DASD %s (%s)، الجزء #%s"
 #. Description
 #. eg. Virtual disk 1 (xvda)
 #. :sl4:
-#: ../partman-base.templates:63001
+#: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
 msgstr "القرص الافتراضي%s (%s)"
@@ -576,7 +584,7 @@ msgstr "القرص الافتراضي%s (%s)"
 #. Description
 #. eg. Virtual disk 1, partition #1 (xvda1)
 #. :sl4:
-#: ../partman-base.templates:64001
+#: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
 msgstr "القرص الافتراضي %s، الجزء#%s (%s)"
@@ -584,7 +592,7 @@ msgstr "القرص الافتراضي %s، الجزء#%s (%s)"
 #. Type: text
 #. Description
 #. :sl1:
-#: ../partman-base.templates:65001
+#: ../partman-base.templates:66001
 msgid "Cancel this menu"
 msgstr "الغ هذه القائمة"
 
@@ -592,6 +600,6 @@ msgstr "الغ هذه القائمة"
 #. Description
 #. Main menu entry
 #. :sl1:
-#: ../partman-base.templates:66001
+#: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "تجزيء الأقراص"
