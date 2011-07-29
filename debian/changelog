@@ -1,3 +1,17 @@
+localechooser (2.38) unstable; urgency=low
+
+  [ Samuel Thibault ]
+  * Switch espeakup language around language selection. Closes: #630477
+
+  [ Colin Watson ]
+  * Make sure to fail the build if isoquery fails for some reason.
+
+  [ Updated translations ]
+  * Hebrew (he.po) by Lior Kaplan
+  * Macedonian (mk.po) by Arangel Angov
+
+ -- Colin Watson <cjwatson@debian.org>  Fri, 29 Jul 2011 15:04:16 +0100
+
 localechooser (2.37) unstable; urgency=low
 
   * Correct (again) name of Uyghur language (missing first letter)
