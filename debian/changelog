@@ -1,3 +1,10 @@
+partman-basicfilesystems (72) UNRELEASED; urgency=low
+
+  * Set swap flag for ZVOL swap instead of adding it to fstab. Thanks to
+    Robert Millan <rmh@debian.org> for the patch. Closes: #635991.
+
+ -- Otavio Salvador <otavio@ossystems.com.br>  Sat, 30 Jul 2011 08:09:36 +0200
+
 partman-basicfilesystems (71) unstable; urgency=low
 
   [ Colin Watson ]
