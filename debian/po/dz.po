@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dDz.po\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2009-07-24 12:28+0000\n"
+"POT-Creation-Date: 2011-08-01 22:50+0000\n"
 "PO-Revision-Date: 2010-06-25 14:36-0500\n"
 "Last-Translator: Jurmey Rabgay <jrabgay@dit.gov.bt>\n"
 "Language-Team: Dzongkha <pgeyleg@dit.gov.bt>\n"
@@ -183,9 +183,14 @@ msgstr "ཌིཀསི་ཚུ་ལུ་བསྒྱུར་བཅོས་
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
+#, fuzzy
+#| msgid ""
+#| "Before the Logical Volume Manager can be configured, the current "
+#| "partitioning scheme has to be written to disk.  These changes cannot be "
+#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
-"partitioning scheme has to be written to disk.  These changes cannot be "
+"partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
 "གཏན་ཚིག་ཅན་གྱི་བོ་ལུསམ་འཛིན་སྐྱོང་པ་འདི་རིམ་སྒྲིག་མ་འབད་བའི་ཧེ་མ་ ཌིཀསི་ལུ་ད་ལྟོའི་བར་བཅད་འབད་ནིའི་"
@@ -709,7 +714,10 @@ msgstr "གཏན་ཚིག་ཅན་གྱི་བོ་ལུསམ་མ
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-msgid "No name for the logical volume has been entered.  Please enter a name."
+#, fuzzy
+#| msgid ""
+#| "No name for the logical volume has been entered.  Please enter a name."
+msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "གཏན་ཚིག་ཅན་གྱི་བོ་ལུསམ་དོན་ལུ་མིང་མ་བཙུགས་པས། མིང་བཙུགས་ད་གནང་།"
 
 #. Type: error
@@ -775,8 +783,10 @@ msgstr "གཏན་ཚིག་ཅན་གྱི་བོ་ལུསམ་འ
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-msgid ""
-"No logical volume has been found.  Please create a logical volume first."
+#, fuzzy
+#| msgid ""
+#| "No logical volume has been found.  Please create a logical volume first."
+msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
 "གཏན་ཚིག་ཅན་གྱི་བོ་ལུསམ་འཚོལ་མ་ཐོབ། དང་པ་རང་གཏན་ཚིག་ཅན་གྱི་སྐད་ཤུགས་གསར་བསྐྲུན་འབད་གནང་།"
 
@@ -812,7 +822,9 @@ msgstr "གཏན་ཚིག་ཅན་གྱི་བོ་ལུསམ་བ
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+#, fuzzy
+#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr " ${VG}ལུ་ཡོད་མི་གཏན་ཚིག་ཅན་གྱི་བོ་ལུསམ་(${LV})འདི་བཏོན་གཏང་མི་ཚུགས།"
 
 #. Type: error
@@ -878,11 +890,19 @@ msgstr "ནུས་མེད་གཏན་ཚིགས་ཅན་གྱི་
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
+#, fuzzy
+#| msgid ""
+#| "Logical volume or volume group names may only contain alphanumeric "
+#| "characters, hyphen, plus, period and underscore. They must be 128 "
+#| "characters or less and may not begin with a hyphen. The names \".\" and "
+#| "\"..\" are not allowed. In addition, logical volume names may not begin "
+#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
-"characters, hyphen, plus, period and underscore. They must be 128 characters "
-"or less and may not begin with a hyphen. The names \".\" and \"..\" are not "
-"allowed. In addition, logical volume names may not begin with \"snapshot\"."
+"characters, hyphen, plus, period, and underscore. They must be 128 "
+"characters or less and may not begin with a hyphen. The names \".\" and \".."
+"\" are not allowed. In addition, logical volume names cannot begin with "
+"\"snapshot\"."
 msgstr ""
 "གཏན་ཚིགས་ཅན་གྱི་བོ་ལུསམ་ ཡང་ན་ སྐད་ཤུགས་སྡེ་ཚན་གྱི་མིང་ནང་ལུ་ ཀ་ཁ་ཨང་ཡིག་གི་ཡིག་འབྲུ་ཚུ་དང་ སྦྲེལ་"
 "རྟགས་ དེ་ལས་ བསྡོམས་རྟགས་དང་དུས་ཡུན་ གཞན་ཡང་གཤམ་ཐིག་ཚུ་རྐྱངམ་ཅིག་ཡོདཔ་ཨིན། དེ་ཚུ་ལུ་ཡིག་འབྲུ་ "

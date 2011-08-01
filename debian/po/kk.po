@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2009-07-24 12:28+0000\n"
+"POT-Creation-Date: 2011-08-01 22:50+0000\n"
 "PO-Revision-Date: 2010-06-25 13:14+0600\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh <kk_KZ@googlegroups.com>\n"
@@ -184,9 +184,14 @@ msgstr "Өзгерістерді дискке жазу керек пе?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
+#, fuzzy
+#| msgid ""
+#| "Before the Logical Volume Manager can be configured, the current "
+#| "partitioning scheme has to be written to disk.  These changes cannot be "
+#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
-"partitioning scheme has to be written to disk.  These changes cannot be "
+"partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
 "Логикалық томдарды баптау алдында дискке бөлімдер туралы деректерді жазу "
@@ -703,7 +708,10 @@ msgstr "Логикалық томның атауы көрсетілмеген"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-msgid "No name for the logical volume has been entered.  Please enter a name."
+#, fuzzy
+#| msgid ""
+#| "No name for the logical volume has been entered.  Please enter a name."
+msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "Логикалық томға атауы берілген жоқ. Атауын енгізіңіз."
 
 #. Type: error
@@ -768,8 +776,10 @@ msgstr "Ешбір логикалық том табылмады"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-msgid ""
-"No logical volume has been found.  Please create a logical volume first."
+#, fuzzy
+#| msgid ""
+#| "No logical volume has been found.  Please create a logical volume first."
+msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "Ешбір логикалық том табылмады. Алдымен логикалық том жасаңыз."
 
 #. Type: select
@@ -804,7 +814,9 @@ msgstr "Логикалық томды жою кезінде қате кетті"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+#, fuzzy
+#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "${VG} тобынан (${LV}) логикалық томы жойылмайды."
 
 #. Type: error
@@ -871,11 +883,19 @@ msgstr "Логикалық томның не томдар тобының аты 
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
+#, fuzzy
+#| msgid ""
+#| "Logical volume or volume group names may only contain alphanumeric "
+#| "characters, hyphen, plus, period and underscore. They must be 128 "
+#| "characters or less and may not begin with a hyphen. The names \".\" and "
+#| "\"..\" are not allowed. In addition, logical volume names may not begin "
+#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
-"characters, hyphen, plus, period and underscore. They must be 128 characters "
-"or less and may not begin with a hyphen. The names \".\" and \"..\" are not "
-"allowed. In addition, logical volume names may not begin with \"snapshot\"."
+"characters, hyphen, plus, period, and underscore. They must be 128 "
+"characters or less and may not begin with a hyphen. The names \".\" and \".."
+"\" are not allowed. In addition, logical volume names cannot begin with "
+"\"snapshot\"."
 msgstr ""
 "Логикалық томның не томдар тобының аты 128 таңбадан аспайтын әрі дефистен "
 "басталмайтын әріп, сан, дефис, плюс, нүкте, астын сызу белгсінен тұруы "

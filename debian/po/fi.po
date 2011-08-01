@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2009-07-24 12:28+0000\n"
+"POT-Creation-Date: 2011-08-01 22:50+0000\n"
 "PO-Revision-Date: 2010-08-22 12:24+0300\n"
 "Last-Translator: Esko Arajärvi <edu@iki.fi>\n"
 "Language-Team: Finnish <debian-l10n-finnish@lists.debian.org>\n"
@@ -186,9 +186,14 @@ msgstr "Tallenna muutokset levyille ja tee LVM:n asetukset?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
+#, fuzzy
+#| msgid ""
+#| "Before the Logical Volume Manager can be configured, the current "
+#| "partitioning scheme has to be written to disk.  These changes cannot be "
+#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
-"partitioning scheme has to be written to disk.  These changes cannot be "
+"partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
 "Ennen kuin loogisen taltiohallinnan asetukset voidaan tehdä, on muutokset "
@@ -710,7 +715,10 @@ msgstr "Loogisen taltion nimeä ei annettu"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-msgid "No name for the logical volume has been entered.  Please enter a name."
+#, fuzzy
+#| msgid ""
+#| "No name for the logical volume has been entered.  Please enter a name."
+msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "Loogiselle taltiolle ei ole annettu nimeä. Anna jokin nimi."
 
 #. Type: error
@@ -775,8 +783,10 @@ msgstr "Yhtään loogista taltiota ei löytynyt"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-msgid ""
-"No logical volume has been found.  Please create a logical volume first."
+#, fuzzy
+#| msgid ""
+#| "No logical volume has been found.  Please create a logical volume first."
+msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "Yhtään loogista taltiota ei löytynyt. Luo ensin looginen taltio."
 
 #. Type: select
@@ -811,7 +821,9 @@ msgstr "Virhe poistettaessa loogista taltiota"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+#, fuzzy
+#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "Loogista taltiota ${LV} ei voitu poistaa taltioryhmästä ${VG}."
 
 #. Type: error
@@ -877,11 +889,19 @@ msgstr "Virheellinen loogisen taltion tai taltioryhmän nimi"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
+#, fuzzy
+#| msgid ""
+#| "Logical volume or volume group names may only contain alphanumeric "
+#| "characters, hyphen, plus, period and underscore. They must be 128 "
+#| "characters or less and may not begin with a hyphen. The names \".\" and "
+#| "\"..\" are not allowed. In addition, logical volume names may not begin "
+#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
-"characters, hyphen, plus, period and underscore. They must be 128 characters "
-"or less and may not begin with a hyphen. The names \".\" and \"..\" are not "
-"allowed. In addition, logical volume names may not begin with \"snapshot\"."
+"characters, hyphen, plus, period, and underscore. They must be 128 "
+"characters or less and may not begin with a hyphen. The names \".\" and \".."
+"\" are not allowed. In addition, logical volume names cannot begin with "
+"\"snapshot\"."
 msgstr ""
 "Loogisten taltioiden tai taltioryhmien nimissä saa olla vain kirjaimia, "
 "numeroita, tavuviiva, plusmerkki, piste ja alaviiva. Nimen enimmäispituus on "

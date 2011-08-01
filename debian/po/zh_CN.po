@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2009-07-24 12:28+0000\n"
+"POT-Creation-Date: 2011-08-01 22:50+0000\n"
 "PO-Revision-Date: 2010-10-04 03:35+0800\n"
 "Last-Translator: YunQiang Su <wzssyqa@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
@@ -187,9 +187,14 @@ msgstr "将修改写入磁盘并配置 LVM 吗？"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
+#, fuzzy
+#| msgid ""
+#| "Before the Logical Volume Manager can be configured, the current "
+#| "partitioning scheme has to be written to disk.  These changes cannot be "
+#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
-"partitioning scheme has to be written to disk.  These changes cannot be "
+"partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
 "必须先将当前的分区方案写入磁盘，然后才能开始对逻辑卷管理器进行配置。这些改动"
@@ -698,7 +703,10 @@ msgstr "未输入逻辑卷名"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-msgid "No name for the logical volume has been entered.  Please enter a name."
+#, fuzzy
+#| msgid ""
+#| "No name for the logical volume has been entered.  Please enter a name."
+msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "尚未设定逻辑卷名，请为此逻辑卷输入一个名称。"
 
 #. Type: error
@@ -759,8 +767,10 @@ msgstr "未找到逻辑卷"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-msgid ""
-"No logical volume has been found.  Please create a logical volume first."
+#, fuzzy
+#| msgid ""
+#| "No logical volume has been found.  Please create a logical volume first."
+msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "没有找到逻辑卷。请先创建一个逻辑卷。"
 
 #. Type: select
@@ -795,7 +805,9 @@ msgstr "删除逻辑卷时出错"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+#, fuzzy
+#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "${VG} 上的逻辑卷 (${LV}) 不能被删除。"
 
 #. Type: error
@@ -858,11 +870,19 @@ msgstr "无效的逻辑卷或卷组名称"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
+#, fuzzy
+#| msgid ""
+#| "Logical volume or volume group names may only contain alphanumeric "
+#| "characters, hyphen, plus, period and underscore. They must be 128 "
+#| "characters or less and may not begin with a hyphen. The names \".\" and "
+#| "\"..\" are not allowed. In addition, logical volume names may not begin "
+#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
-"characters, hyphen, plus, period and underscore. They must be 128 characters "
-"or less and may not begin with a hyphen. The names \".\" and \"..\" are not "
-"allowed. In addition, logical volume names may not begin with \"snapshot\"."
+"characters, hyphen, plus, period, and underscore. They must be 128 "
+"characters or less and may not begin with a hyphen. The names \".\" and \".."
+"\" are not allowed. In addition, logical volume names cannot begin with "
+"\"snapshot\"."
 msgstr ""
 "逻辑卷或卷组的名称只能包含半角的英文字母、数字、连字符 (-)、加号、句点和下划"
 "线。这些名称必须少于或等于 128 个字符，并且不能以连字符开始。“.”和“..”两个名"

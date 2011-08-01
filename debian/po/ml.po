@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Debian Installer Level 1\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2009-07-24 12:28+0000\n"
+"POT-Creation-Date: 2011-08-01 22:50+0000\n"
 "PO-Revision-Date: 2010-11-21 02:13+0530\n"
 "Last-Translator: Praveen Arimbrathodiyil <pravi.a@gmail.com>\n"
 "Language-Team: Debian Malayalam <debian-l10n-malayalam@lists.debian.org>\n"
@@ -189,9 +189,14 @@ msgstr "മാറ്റങ്ങള്‍ ഡിസ്കുകളിലേക�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
+#, fuzzy
+#| msgid ""
+#| "Before the Logical Volume Manager can be configured, the current "
+#| "partitioning scheme has to be written to disk.  These changes cannot be "
+#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
-"partitioning scheme has to be written to disk.  These changes cannot be "
+"partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
 "ലോജിക്കല്‍ വാള്യം മാനേജര്‍ ക്രമീകരിക്കുന്നതിന് മുമ്പു് ഇപ്പോഴത്തെ വിഭജന പദ്ധതി ഡിസ്കിലേക്ക് "
@@ -716,7 +721,10 @@ msgstr "ലോജിക്കല്‍ വാള്യം പേരൊന്ന�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-msgid "No name for the logical volume has been entered.  Please enter a name."
+#, fuzzy
+#| msgid ""
+#| "No name for the logical volume has been entered.  Please enter a name."
+msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "ലോജിക്കല്‍ വാള്യത്തിനായി പേരൊന്നും നല്‍കിയില്ല. ദയവായി ഒരു പേര് നല്‍കുക."
 
 #. Type: error
@@ -782,8 +790,10 @@ msgstr "ലോജിക്കല്‍ വാള്യമൊന്നും ക�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-msgid ""
-"No logical volume has been found.  Please create a logical volume first."
+#, fuzzy
+#| msgid ""
+#| "No logical volume has been found.  Please create a logical volume first."
+msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "ലോജിക്കല്‍ വാള്യമൊന്നും കണ്ടില്ല. ദയവായി ആദ്യം ലോജിക്കല്‍ വാള്യം സൃഷ്ടിക്കുക."
 
 #. Type: select
@@ -818,7 +828,9 @@ msgstr "ലോജിക്കല്‍ വാള്യം നീക്കം ച
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+#, fuzzy
+#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "${VG} ലെ ലോജിക്കല്‍ വാള്യം (${LV}) നീക്കം ചെയ്യാന്‍ സാധ്യമല്ല."
 
 #. Type: error
@@ -884,11 +896,19 @@ msgstr "ലോജിക്കല്‍ വാള്യത്തിന്റേ�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
+#, fuzzy
+#| msgid ""
+#| "Logical volume or volume group names may only contain alphanumeric "
+#| "characters, hyphen, plus, period and underscore. They must be 128 "
+#| "characters or less and may not begin with a hyphen. The names \".\" and "
+#| "\"..\" are not allowed. In addition, logical volume names may not begin "
+#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
-"characters, hyphen, plus, period and underscore. They must be 128 characters "
-"or less and may not begin with a hyphen. The names \".\" and \"..\" are not "
-"allowed. In addition, logical volume names may not begin with \"snapshot\"."
+"characters, hyphen, plus, period, and underscore. They must be 128 "
+"characters or less and may not begin with a hyphen. The names \".\" and \".."
+"\" are not allowed. In addition, logical volume names cannot begin with "
+"\"snapshot\"."
 msgstr ""
 "ലോജിക്കല്‍ വാള്യത്തിന്റേയോ വാള്യം ഗ്രൂപ്പിന്റേയോ പേര് അക്ഷരങ്ങളും അക്കങ്ങളും, വ്യവകലന ചിഹ്നം, "
 "സങ്കലന ചിഹ്നം, പൂര്‍ണവിരാമ ചിഹ്നം, അടിവര എന്നിവ മാത്രമുള്‍​ക്കൊള്ളുന്നവയാകണം. അവ 128 "

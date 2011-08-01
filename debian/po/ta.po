@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ta\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2009-07-24 12:28+0000\n"
+"POT-Creation-Date: 2011-08-01 22:50+0000\n"
 "PO-Revision-Date: 2010-04-18 15:33+0530\n"
 "Last-Translator: Dr,T,Vasudevan <agnihot3@gmail.com>\n"
 "Language-Team: Tamil <Ubuntu-l10n-tam@lists.ubuntu.com>>\n"
@@ -186,9 +186,14 @@ msgstr "மாறுதல்களை சேமிப்பு சாதனங�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
+#, fuzzy
+#| msgid ""
+#| "Before the Logical Volume Manager can be configured, the current "
+#| "partitioning scheme has to be written to disk.  These changes cannot be "
+#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
-"partitioning scheme has to be written to disk.  These changes cannot be "
+"partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
 "தர்க்க ரீதியான தொகுதி மேலாளரை வடிவமைக்கும் முன்னால் தற்போதய பகிர்வு உருவமைப்பு வன் "
@@ -719,7 +724,10 @@ msgstr "தர்க்க ரீதியான தொகுதியின் 
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-msgid "No name for the logical volume has been entered.  Please enter a name."
+#, fuzzy
+#| msgid ""
+#| "No name for the logical volume has been entered.  Please enter a name."
+msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr ""
 "தர்க்க ரீதியான தொகுதிக்கு பெயர் ஏதும் உள்ளிடவில்லை. தயவு செய்து ஒரு பெயரை உள்ளிடவும்"
 
@@ -785,8 +793,10 @@ msgstr "தர்க்க ரீதியான தொகுதி ஏதும
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-msgid ""
-"No logical volume has been found.  Please create a logical volume first."
+#, fuzzy
+#| msgid ""
+#| "No logical volume has been found.  Please create a logical volume first."
+msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
 "தர்க்க ரீதியான தொகுதி ஏதும் காணவில்லை தயவு செய்து தர்க்க ரீதியான தொகுதியை முதலில் "
 "உருவாக்குங்கள்."
@@ -823,7 +833,9 @@ msgstr "தர்க்க ரீதியான தொகுதியை நீ
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+#, fuzzy
+#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
+msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "${VG}இல் உள்ள தர்க்க ரீதியான தொகுதி (${LV}) நீக்கப் பட இயலவில்லை."
 
 #. Type: error
@@ -890,11 +902,19 @@ msgstr "செல்லுபடியாகாத த்ருக்க தொ�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
+#, fuzzy
+#| msgid ""
+#| "Logical volume or volume group names may only contain alphanumeric "
+#| "characters, hyphen, plus, period and underscore. They must be 128 "
+#| "characters or less and may not begin with a hyphen. The names \".\" and "
+#| "\"..\" are not allowed. In addition, logical volume names may not begin "
+#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
-"characters, hyphen, plus, period and underscore. They must be 128 characters "
-"or less and may not begin with a hyphen. The names \".\" and \"..\" are not "
-"allowed. In addition, logical volume names may not begin with \"snapshot\"."
+"characters, hyphen, plus, period, and underscore. They must be 128 "
+"characters or less and may not begin with a hyphen. The names \".\" and \".."
+"\" are not allowed. In addition, logical volume names cannot begin with "
+"\"snapshot\"."
 msgstr ""
 "தருக்க தொகுதி அல்லது தொகுதி குழு பெயர்கள் எழுத்துகள், எண்கள், -, கூட்டல் குறி, _ "
 "ஆகியவற்றை மட்டுமே கொண்டிருக்க முடியும். அவை 128 எழுத்துக்களோ அல்லது குறைவாகவோ இருத்தல் "
