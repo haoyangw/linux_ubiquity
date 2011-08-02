@@ -7,12 +7,19 @@
 # Copyright (C) 2003 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
 #
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@computer.org>, 2001.
+#   Free Software Foundation, 2002,2004 
+#   Miroslav Kure <kurem@debian.cz>, 2004--2010.
+#   Petr Cech <cech@debian.org> (Petr Čech), 2000.
+#   Stanislav Brabec <utx@penguin.cz>, 2001.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2011-02-20 19:50+0100\n"
+"PO-Revision-Date: 2011-08-02 18:41+0200\n"
 "Last-Translator:  Miroslav Kure <kurem@debian.cz>\n"
 "Language-Team:  Czech <provoz@debian.cz>\n"
 "Language: cs\n"
@@ -180,11 +187,6 @@ msgstr "Zapsat změny na disky a nastavit LVM?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
@@ -203,9 +205,9 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"Po nastavení manažeru logických svazků již nebudete moci zasahovat do "
-"rozdělení disků obsahujících fyzické svazky. Před pokračováním se ujistěte, "
-"že jste s nynějším rozdělením spokojeni."
+"Po nastavení manažeru logických svazků již nebudete moci po dobu instalace "
+"zasahovat do rozdělení disků obsahujících fyzické svazky. Před pokračováním "
+"se ujistěte, že jste s nynějším rozdělením spokojeni."
 
 #. Type: boolean
 #. Description
@@ -697,7 +699,7 @@ msgstr "Skupina svazků:"
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "Vyberte skupinu svazků, kde se má vytvořit nový logický svazek."
+msgstr "Vyberte skupinu svazků, na které se má vytvořit nový logický svazek."
 
 #. Type: error
 #. Description
@@ -710,11 +712,8 @@ msgstr "Nebyl zadán název logického svazku"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Nezadali jste jméno logického svazku. Zadejte prosím nějaké jméno."
+msgstr "Nebylo zadáno jméno logického svazku. Zadejte prosím nějaké jméno."
 
 #. Type: error
 #. Description
@@ -778,9 +777,6 @@ msgstr "Nebyly nalezeny žádné logické svazky"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "Nebyl nalezen žádný logický svazek. Nejprve nějaký vytvořte."
 
@@ -816,10 +812,8 @@ msgstr "Chyba při rušení logického svazku"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "Logický svazek (${LV}) na ${VG} nemohl být zrušen."
+msgstr "Logický svazek ${LV} na ${VG} nemohl být zrušen."
 
 #. Type: error
 #. Description
@@ -837,9 +831,9 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"Ve vašem systému nebyly nalezeny žádné fyzické svazky (t.j. oblasti). Je "
+"Ve vašem systému nebyly nalezeny žádné fyzické svazky (tj. oblasti). Je "
 "možné, že jsou již všechny fyzické svazky použity. Také možná budete muset "
-"přerozdělit disk nebo nahrát příslušné jaderné moduly."
+"přerozdělit disky nebo nahrát příslušné jaderné moduly."
 
 #. Type: error
 #. Description
@@ -884,13 +878,6 @@ msgstr "Neplatné jméno logického svazku nebo skupiny svazků"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -925,8 +912,8 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
-"Zvolené zařízení již obsahuje následující logické LVM svazky, skupiny svazků "
-"a fyzické svazky, které budou odstraněny:"
+"Zvolené zařízení obsahuje následující logické LVM svazky, skupiny svazků a "
+"fyzické svazky, které budou odstraněny:"
 
 #. Type: boolean
 #. Description
