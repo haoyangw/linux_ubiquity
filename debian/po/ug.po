@@ -12,6 +12,8 @@
 # in doc/i18n/i18n.txt
 #
 #
+# Translations from iso-codes:
+# Sahran <sahran.ug@gmail.com>, 2010.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
@@ -185,11 +187,6 @@ msgstr "ئۆزگەرتىشنى دىسكىغا يېزىپ LVM سەپلەمسىز�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
@@ -721,9 +718,6 @@ msgstr "لوگىكىلىق دىسكا ئاتى كىرگۈزۈلمىدى"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "لوگىكىلىق دىسكا گۇرۇپپا ئاتىنى بېكىتمىدىڭىز، ئىسىمدىن بىرنى كىرگۈزۈڭ."
 
@@ -789,9 +783,6 @@ msgstr "لوگىكىلىق دىسكا تېپىلمىدى"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
 "لوگىكىلىق دىسكا تېپىلمىدى. ئالدى بىلەن يېڭى لوگىكىلىق دىسكىدىن بىرنى قۇرۇڭ."
@@ -828,8 +819,6 @@ msgstr "لوگىكىلىق دىسكىنى ئۆچۈرۈشتە خاتالىق كۆ
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "${VG} دىكى لوگىكىلىق دىسكا (${LV}) نى ئۆچۈرەلمەيدۇ."
 
@@ -897,13 +886,6 @@ msgstr "ئىناۋەتسىز لوگىكىلىق دىسكا ياكى دىسكا �
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
