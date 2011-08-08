@@ -1,3 +1,11 @@
+partman-target (76) UNRELEASED; urgency=low
+
+  * check.d/proper_mountpoints: List lib32 and lib64 explicitly instead
+    of using lib* wildcard, so that mountpoints like /lib/modules are
+    supported.  (Closes: #637032)
+
+ -- Robert Millan <rmh@debian.org>  Mon, 08 Aug 2011 12:54:55 +0000
+
 partman-target (75) unstable; urgency=low
 
   [ Jérémy Bobbio ]
