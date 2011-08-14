@@ -10,6 +10,7 @@
 # Copyright (C) 2006, the console-setup package'c copyright holder
 # Copyright (C) 2006, Matthias Julius
 # Copyright (C) 2007-2009 Helge Kreutzmann
+# Copyright (C) 2008-2011 Holger Wansing
 # This file is distributed under the same license as debian-installer.
 # Holger Wansing <linux@wansing-online.de>, 2008, 2009, 2010, 2011.
 # Jens Seidel <jensseidel@users.sf.net>, 2005, 2006, 2007, 2008.
@@ -18,20 +19,31 @@
 # Bastian Blank <waldi@debian.org>, 2003.
 # Jan Luebbe <jluebbe@lasnet.de>, 2003.
 # Thorsten Sauter <tsauter@gmx.net>, 2003.
-#
-#
+# Translations from iso-codes:
+# Alastair McKinstry <mckinstry@computer.org>, 2001.
+# Björn Ganslandt <bganslan@gmx.net>, 2000, 2001.
+# Bruno Haible <bruno@clisp.org>, 2004, 2007.
+# Christian Stimming <stimming@tuhh.de>, 2006.
+# Dennis Stampfer <seppy@debian.org>, 2004.
+# Karl Eichwalder <ke@suse.de>, 2001.
+# Simon Hürlimann <simon.huerlimann@access.unizh.ch>, 2004.
+# Stefan Siegel <siegel@mandrakesoft.com>, 2001.
+# Tobias Quathamer <toddy@debian.org>, 2006, 2007, 2008, 2009, 2010.
+# Translations taken from ICU SVN on 2007-09-09
+# Wolfgang Rohdewald <wolfgang@rohdewald.de>, 2005.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2011-05-03 20:44+0100\n"
+"PO-Revision-Date: 2011-08-14 21:42+0200\n"
 "Last-Translator: Holger Wansing <linux@wansing-online.de>\n"
 "Language-Team: Debian German <debian-l10n-german@lists.debian.org>\n"
-"Language: \n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Type: text
 #. Description
@@ -193,11 +205,6 @@ msgstr "Änderungen auf die Speichergeräte schreiben und LVM einrichten?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
@@ -743,9 +750,6 @@ msgstr "Kein Name für das logische Volume angegeben"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr ""
 "Es wurde kein Name für das logische Volume angegeben. Bitte geben Sie einen "
@@ -815,9 +819,6 @@ msgstr "Kein logisches Volume gefunden"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
 "Es wurde kein logisches Volume gefunden. Bitte erstellen Sie zuerst ein "
@@ -855,8 +856,6 @@ msgstr "Beim Löschen des logischen Volumes ist ein Fehler aufgetreten"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "Das logische Volume ${LV} auf ${VG} konnte nicht gelöscht werden."
 
@@ -924,13 +923,6 @@ msgstr "Ungültiger logischer Volume-Name oder Volume-Gruppen-Name"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
