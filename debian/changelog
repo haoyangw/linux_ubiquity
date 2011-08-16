@@ -1,3 +1,11 @@
+hw-detect (1.88) UNRELEASED; urgency=low
+
+  * discover-mac-io.sh: Detect OHare, Heathrow/Paddington, and KeyLargo ATA
+    controllers to support transition from formerly compiled-in ide-pmac driver
+    to pata_macio module. Ref: #636269.
+
+ -- Milan Kupcevic <milan@physics.harvard.edu>  Tue, 16 Aug 2011 17:50:07 -0400
+
 hw-detect (1.87) unstable; urgency=low
 
   [ Jurij Smakov ]
