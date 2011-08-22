@@ -632,7 +632,7 @@ static int set_proxy(void) {
 
 	debconf_get(debconf, px);
 	if (debconf->value != NULL && strlen(debconf->value)) {
-		if (strchr(debconf->value, '://')) {
+		if (strstr(debconf->value, "://")) {
 			setenv(proxy_var, debconf->value, 1);
 		} else {
 			char *proxy_value;

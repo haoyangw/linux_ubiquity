@@ -8,6 +8,9 @@ choose-mirror (2.39) UNRELEASED; urgency=low
     case those has been preseeded. Thanks to Tokarski Boleslaw
     <boleslaw.tokarski@tieto.com> for the patch. Closes: #635053.
 
+  [ Colin Watson ]
+  * Fix broken check for "://" in proxy value.
+
  -- Tollef Fog Heen <tfheen@debian.org>  Fri, 27 May 2011 08:21:06 +0200
 
 choose-mirror (2.38) unstable; urgency=low
