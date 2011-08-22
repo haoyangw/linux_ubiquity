@@ -708,10 +708,9 @@ int set_codename (void) {
 	char *suite;
 	int i;
 
-        /* If preseed specifies codename, omit the codename check */
+	/* If preseed specifies codename, omit the codename check */
 	debconf_get(debconf, DEBCONF_BASE "codename");
-	if ( ! strlen(debconf->value) > 0) {
-
+	if (! strlen(debconf->value)) {
 		/* As suite has been determined previously, this should not fail */
 		debconf_get(debconf, DEBCONF_BASE "suite");
 		if (strlen(debconf->value) > 0) {
