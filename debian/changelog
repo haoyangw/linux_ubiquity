@@ -1,4 +1,4 @@
-choose-mirror (2.39) UNRELEASED; urgency=low
+choose-mirror (2.39) unstable; urgency=low
 
   [ Tollef Fog Heen ]
   * Update URL for master mirror list. Closes: #638877
@@ -11,7 +11,17 @@ choose-mirror (2.39) UNRELEASED; urgency=low
   [ Colin Watson ]
   * Fix broken check for "://" in proxy value.
 
- -- Tollef Fog Heen <tfheen@debian.org>  Fri, 27 May 2011 08:21:06 +0200
+  [ Updated translations ]
+  * Czech (cs.po) by Miroslav Kure
+  * German (de.po) by Holger Wansing
+  * Basque (eu.po)
+  * Hebrew (he.po) by Lior Kaplan
+  * Italian (it.po) by Milo Casagrande
+  * Japanese (ja.po) by Kenshi Muto
+  * Macedonian (mk.po) by Arangel Angov
+  * Simplified Chinese (zh_CN.po) by YunQiang Su
+
+ -- Colin Watson <cjwatson@debian.org>  Mon, 22 Aug 2011 21:33:45 +0100
 
 choose-mirror (2.38) unstable; urgency=low
 
