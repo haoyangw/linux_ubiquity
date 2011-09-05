@@ -12,13 +12,13 @@
 # in doc/i18n/i18n.txt
 #
 #
-# Danishka Navin <danishka@gmail.com>, 2009.
+# Danishka Navin <danishka@gmail.com>, 2009, 2011.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-11-13 23:01+0530\n"
+"PO-Revision-Date: 2011-09-05 11:14+0530\n"
 "Last-Translator: Danishka Navin <danishka@gmail.com>\n"
 "Language-Team: Sinhala <info@hanthana.org>\n"
 "Language: si\n"
@@ -187,17 +187,12 @@ msgstr "වෙනස්කම් තැටි වලට ලියා LVM සක�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"න්‍යායික වෙළුම් පරිපාලක සැකසීමට පෙර, වත්මන් කොටස්කිරීමේ ආකෘතිය තැටියට ලිවිය යුතුයි. මෙම වෙනස්කම් "
+"තාර්කික පරිමා කළමණාකරු සැකසීමට පෙර, වත්මන් කොටස්කිරීමේ ආකෘතිය තැටියට ලිවිය යුතුයි. මෙම වෙනස්කම් "
 "අවලංගු කල නොහැක."
 
 #. Type: boolean
@@ -705,11 +700,8 @@ msgstr "කිසිඳු න්‍යායික වෙළුම් නාම
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "න්‍යායික වෙළුම සඳහා නාමයක් ඇතුළත්කර නොමැත. කරුණාකර නමක් දෙන්න."
+msgstr "තාර්කික පරිමාව සඳහා නාමයක් ඇතුළත්කර නොමැත. කරුණාකර නමක් දෙන්න."
 
 #. Type: error
 #. Description
@@ -770,11 +762,8 @@ msgstr "කිසිඳු න්‍යායික වෙළුමක් හම
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr "කිසිඳු න්‍යායික වෙළුමක් හමු නොවිනි. කරුණාකර ප්‍රථමයෙන් න්‍යායික වෙළුමක් නිර්මාණය කරන්න."
+msgstr "කිසිඳු තාර්කික පරිමාව හමු නොවිනි. කරුණාකර පළමුව තාර්කික පරිමාවක් තනන්න."
 
 #. Type: select
 #. Description
@@ -808,10 +797,8 @@ msgstr "න්‍යායික වෙළුම මකාදැමීමේ ද
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "${VG} මත (${LV}) න්‍යායික වෙළුම මකාදැමිය නොහැක."
+msgstr "${VG} මත ${LV} තාර්කික පරිමාව මකාදැමිය නොහැක."
 
 #. Type: error
 #. Description
@@ -876,13 +863,6 @@ msgstr "වලංගු නොවන න්‍යායික වෙළුමක
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -890,9 +870,9 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"න්‍යායික වෙළුම් හෝ වෙළුම් කණ්ඩායම් නාම වල අඩංගු විය හැක්කේ අක්‍ෂර, කෙටි ඉරි, ධන ලකුණ විරාම හා "
+"තාර්කික පරිමාව හෝ පරිමා කණ්ඩායම් නාම වල අඩංගු විය හැක්කේ අක්‍ෂර, කෙටි ඉරි, ධන ලකුණ විරාම හා "
 "යට ඉර පමණි. ඒවා අක්‍ෂර 128ක සීමාවට යටත්වන අතර කෙටි ඉරකින් ඇරඹිය නොහැක. \".\" හා  \".."
-"\" වැනි නම් වලංගු නොවේ. ඊට අමතරව න්‍යායික වෙළුම් නාම \"snapshot\" ගෙන් ඇරඹිය නොහැක."
+"\" වැනි නම් වලංගු නොවේ. ඊට අමතරවතාර්කික පරිමාව නාම \"snapshot\" ගෙන් ඇරඹිය නොහැක."
 
 #. Type: error
 #. Description
