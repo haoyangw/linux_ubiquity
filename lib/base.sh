@@ -1092,6 +1092,7 @@ disable_swap () {
 # Lock a device or partition against further modifications
 partman_lock_unit() {
 	local device message cwd dev testdev
+	local num id size type fs path name
 	device="$1"
 	message="$2"
 
