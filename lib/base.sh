@@ -1129,6 +1129,7 @@ partman_lock_unit() {
 # Unlock a device or partition to allow further modifications
 partman_unlock_unit() {
 	local device cwd dev testdev
+	local num id size type fs path name
 	device="$1"
 
 	# See partman_lock_unit() for details about $cwd.
