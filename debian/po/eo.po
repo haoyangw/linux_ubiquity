@@ -10,12 +10,19 @@
 # Samuel Gimeno <sgimeno@gmail.com>, 2005.
 # Serge Leblanc <serge.leblanc@wanadoo.fr>, 2005, 2006, 2007.
 # Felipe Castro <fefcas@gmail.com>, 2008, 2009, 2010, 2011.
+#
+# Translations from iso-codes:
+# Alastair McKInstry <mckinstry@computer.org>, 2001,2002.
+# Copyright (C) 2001,2002,2003,2004 Free Software Foundation, Inc.
+# D. Dale Gulledge <dsplat@rochester.rr.com> (translations from drakfw), 2001.
+# Edmund GRIMLEY EVANS <edmundo@rano.org>, 2004-2011
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2011-03-16 20:46-0300\n"
+"PO-Revision-Date: 2011-09-14 21:52-0300\n"
 "Last-Translator: Felipe Castro <fefcas@gmail.com>\n"
 "Language-Team: Esperanto <debian-l10n-esperanto@lists.debian.org>\n"
 "Language: eo\n"
@@ -183,11 +190,6 @@ msgstr "Ĉu skribi la ŝanĝojn sur diskoj kaj agordi LVM?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
@@ -727,11 +729,9 @@ msgstr "Neniu logika datumportila nomo indikite"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Neniu logika datumportila nomo estis indikata. Bonvolu tajpi nomon."
+msgstr ""
+"Neniu nomo por la logika datumportilo estis indikata. Bonvolu tajpi nomon."
 
 #. Type: error
 #. Description
@@ -796,9 +796,6 @@ msgstr "Neniu logika datumportilo trovite"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
 "Neniu logika datumportilo estis trovata. Bonvolu unue krei logikan "
@@ -836,10 +833,8 @@ msgstr "Eraro dum forviŝo de logika datumportilo"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "La logika datumportilo (${LV}) sur ${VG} ne povis esti forviŝata."
+msgstr "La logika datumportilo ${LV} sur ${VG} ne povis esti forviŝata."
 
 #. Type: error
 #. Description
@@ -904,13 +899,6 @@ msgstr "Malvalida logika datumportilo aŭ datumportila grup-nomo"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -921,7 +909,7 @@ msgstr ""
 "La logikaj datumportiloj aŭ datumportilaj grup-nomoj povas enhavas nur "
 "literojn, ciferojn, streketon, pluson, punkton kaj substrekon. Ili ampleksas "
 "maximume 128 signojn kaj ili ne devas komenciĝi per streketo. La nomoj \".\" "
-"kaj \"..\" ne estas permesataj. Krome, la logikaj datumportil-nomoj ne devas "
+"kaj \"..\" ne estas permesataj. Krome, la logikaj datumportil-nomoj ne povas "
 "komenciĝi per \"snapshot\"."
 
 #. Type: error
