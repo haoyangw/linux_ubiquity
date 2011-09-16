@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2011-03-24 09:40+0600\n"
+"PO-Revision-Date: 2011-09-16 10:36+0600\n"
 "Last-Translator: Sahran <sahran.ug@gmail.com>\n"
 "Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
 "Language: \n"
@@ -759,7 +759,7 @@ msgid ""
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
 "يېڭى لوگىكىلىق دىسكا چوڭلۇقىنى كىرگۈزۈڭ. تۆۋەندىكىدەك كىرگۈزسىڭىز بولىدۇ: "
-"10K (كىلوبايت)، 10M (مېگابايت)، 10G (گىگابايت)، 10T (تېرابايت). كۆڭۈلدىكى "
+"10K (كىلوبايت)، 10M (مېگابايت)، 10G (گېگابايت)، 10T (تېرابايت). كۆڭۈلدىكى "
 "بىرلىك مېگابايت."
 
 #. Type: error
@@ -820,7 +820,7 @@ msgstr "لوگىكىلىق دىسكىنى ئۆچۈرۈشتە خاتالىق كۆ
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "${VG} دىكى لوگىكىلىق دىسكا (${LV}) نى ئۆچۈرەلمەيدۇ."
+msgstr "${VG} دىكى لوگىكىلىق دىسكا ${LV} نى ئۆچۈرەلمەيدۇ."
 
 #. Type: error
 #. Description
@@ -993,7 +993,10 @@ msgid ""
 "partition (usually the most important one) is short on space, while some "
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
-msgstr "كۆپ ئۇچرايدىغان ئەھۋال ..."
+msgstr ""
+"سىستېما باشقۇرغۇچى دائىم بايقايدىغان بىر مەسىلە شۇكى بەزى دىسكا رايونى "
+"(ئادەتتە ئەڭ مۇھىم بىرى)نىڭ دىسكا بوشلۇقى ئاز ئەمما باشقا رايونلار ئاساسەن "
+"ئىشلىتىلمىگەن بولىدۇ. لوگىكىلىق دىسكا باشقۇرغۇچ (LVM)نىڭ بۇنىڭغا ياردىمى بار."
 
 #. Type: note
 #. Description
@@ -1006,7 +1009,14 @@ msgid ""
 "may span several physical disks. New physical volumes may be added to a "
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
-msgstr "LVM ... بىرلەشتۈرۈشكە رۇخسەت قىلىدۇ."
+msgstr ""
+"LVM دىسكا ياكى رايون ئۈسكۈنىسى(«فىزىكىلىق دىسكا»)بىرلەشتۈرۈپ مەۋھۇم دىسكا "
+"(«دىسكا گۇرۇپپا»)تەشكىللەشكە بول قويىدۇ، ئۇلارنى مەۋھۇم رايون («لوگىكىلىق "
+"دىسكا»)غا بۆلۈشكە بولىدۇ. دىسكا گۇرۇپپا ۋە لوگىكىلىق دىسكا بىر قانچە "
+"فىزىكىلىق دىسكىدىن ھالقىسا بولىدۇ. يېڭى فىزىكىلىق دىسكا ھەر قانداق ۋاقىتتا "
+"دىسكا گۇرۇپپىسىغا قوشۇلالايدۇ ھەمدە لوگىكىلىق دىسكا سىغىم چەكلىمىسى يوق "
+"بولۇپ، ھەتتا دىسكا گۇرۇپپىسىدىكى تەقسىملەنمىگەن ھەممە بوشلۇققا كېڭەيتكىلى "
+"بولىدۇ."
 
 #. Type: note
 #. Description
@@ -1017,4 +1027,7 @@ msgid ""
 "and logical volumes. After you return to the main partition manager screen, "
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
-msgstr "تىزىملىكتىكى تۈرلەر..."
+msgstr ""
+"LVM سەپلىمە تىزىملىكىدىكى تۈرلەر LVM كۆلچىكى ۋە لوگىكىلىق دىسكا تەھرىرلەشكە "
+"ئىشلىتىلىدۇ. سىز  رايون باشقۇرغۇچنىڭ ئاساسىي ئېكرانىغا قايتقاندا، لوگىكىلىق "
+"دىسكا ئادەتتىكى رايون بىلەن ئوخشاش كۆرۈنىدۇ ھەمدە ئوخشاش مۇئامىلە قىلىنىدۇ."
