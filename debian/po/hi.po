@@ -11,19 +11,30 @@
 # in doc/i18n/i18n.txt
 #
 #
+#
+# Translations from iso-codes:
+#   Data taken from ICU-2.8; originally from:
+#   - Shehnaz Nagpurwala and Anwar Nagpurwala [first version]
+#   - IBM NLTC:  http://w3.torolab.ibm.com/gcoc/documents/india/hi-nlsgg.htm
+#   - Arundhati Bhowmick [IBM Cupertino]
+#
+#
 # Nishant Sharma <me@nishants.net>, 2005, 2006.
 # Kumar Appaiah <akumar@ee.iitm.ac.in>, 2008.
 # Kumar Appaiah <a.kumar@alumni.iitm.ac.in>, 2008, 2009, 2010.
 # Kumar Appaiah <kumar.appaiah@gmail.com>, 2009.
+#   Alastair McKinstry <mckinstry@debian.org>, 2004.
+# Kumar Appaiah <a.kumar@alumni.iitm.ac.in>, 2008.
+# Kumar Appaiah <kumar.appaiah@gmail.com>, 2008, 2011.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_hi\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-04-21 23:49-0500\n"
-"Last-Translator: Kumar Appaiah <a.kumar@alumni.iitm.ac.in>\n"
+"PO-Revision-Date: 2011-09-17 09:17-0500\n"
+"Last-Translator: Kumar Appaiah\n"
 "Language-Team: American English <kde-i18n-doc@kde.org>\n"
-"Language: \n"
+"Language: en_US\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -190,10 +201,6 @@ msgstr "परिवर्तनों को डिस्क में लि�
 #. :sl3:
 #: ../partman-lvm.templates:18001
 #, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
@@ -713,8 +720,6 @@ msgstr "लॉजिकल वॉल्यूम का कोई भी ना�
 #. :sl3:
 #: ../partman-lvm.templates:50001
 #, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "लॉजिकल वॉल्यूम के लिए कोई भी नाम नहीं भरा गया. कृपया एक नाम प्रविष्ट करें."
 
@@ -780,8 +785,6 @@ msgstr "कोई लॉज़िकल वॉल्यूम नहीं म�
 #. :sl3:
 #: ../partman-lvm.templates:54001
 #, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "कोई भी लॉजिकल वॉल्यूम नहीं पाया गया. कृपया पहले एक लॉजिकल वॉल्यूम बनायें."
 
@@ -818,7 +821,6 @@ msgstr "लॉजिकल वॉल्यूम को मिटाने म�
 #. :sl3:
 #: ../partman-lvm.templates:57001
 #, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "लॉजिकल वॉल्यूम (${LV}) जोकि ${VG} पर है, मिटाया नहीं जा सका."
 
@@ -886,12 +888,6 @@ msgstr "अवैध लॉजिकल वॉल्यूम या वॉल�
 #. :sl3:
 #: ../partman-lvm.templates:61001
 #, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "

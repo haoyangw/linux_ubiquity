@@ -10,8 +10,16 @@
 # Debian Installer translators, please read the D-I i18n documentation
 # in doc/i18n/i18n.txt
 # Contributor:
-# Kartik Mistry <kartik.mistry@gmail.com>, 2006-2009
+# Kartik Mistry <kartik.mistry@gmail.com>, 2006-2011
 #
+#
+# Translations from iso-codes:
+#   - translations from ICU-3.0
+#
+#   Alastair McKinstry <mckinstry@debian.org>, 2004.
+#   Kartik Mistry <kartik.mistry@gmail.com>, 2006, 2007, 2008.
+#   Ankit Patel <ankit644@yahoo.com>, 2009,2010.
+#   Sweta Kothari <swkothar@redhat.com>, 2009, 2010.
 msgid ""
 msgstr ""
 "Project-Id-Version: d-i\n"
@@ -186,10 +194,6 @@ msgstr "ડિસ્કમાં ફેરફારો લખશો અને LV
 #. :sl3:
 #: ../partman-lvm.templates:18001
 #, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
@@ -705,8 +709,6 @@ msgstr "કોઇ તાર્કિક કદ નામ દાખલ થયે�
 #. :sl3:
 #: ../partman-lvm.templates:50001
 #, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "તાર્કિક કદ માટે કોઇ નામ દાખલ કરાયેલ નથી. મહેરબાની કરી નામ દાખલ કરો."
 
@@ -771,8 +773,6 @@ msgstr "કોઇ તાર્કિક કદ મળ્યાં નહી"
 #. :sl3:
 #: ../partman-lvm.templates:54001
 #, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "કોઇ તાર્કિક કદ મળ્યું નહી.  મહેરબાની કરી પ્રથમ તાર્કિક કદ બનાવો."
 
@@ -808,10 +808,8 @@ msgstr "તાર્કિક કદ દૂર કરતી વખતે ક્�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "${VG} પર તાર્કિક કદ (${LV}) દૂર કરી શકાતું નથી."
+msgstr "${VG} પર તાર્કિક કદ ${LV} દૂર કરી શકાતું નથી."
 
 #. Type: error
 #. Description
@@ -876,12 +874,6 @@ msgstr "અયોગ્ય તાર્કિક કદ અથવા કદ સ�
 #. :sl3:
 #: ../partman-lvm.templates:61001
 #, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
