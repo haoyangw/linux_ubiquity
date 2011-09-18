@@ -3,30 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Polish messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# Copyright (C) 2004-2010 Bartosz Feński <fenio@debian.org>
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-01-26 07:33+0000\n"
-"PO-Revision-Date: 2010-09-06 20:59+0200\n"
-"Last-Translator: Bartosz Fenski <fenio@debian.org>\n"
-"Language-Team: Polish <debian-l10n-polish@lists.debian.org>\n"
-"Language: pl\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:1001
 msgid "No partitions found"
-msgstr "Nie znaleziono partycji"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -36,15 +18,13 @@ msgid ""
 "No partitions were found in your system. You may need to partition your hard "
 "drives or load additional kernel modules."
 msgstr ""
-"Nie znaleziono partycji w Twoim systemie. Może musisz podzielić swój dysk na "
-"partycje, lub załadować dodatkowe moduły jądra."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:2001
 msgid "No file systems found"
-msgstr "Nie znaleziono systemów plików"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -54,28 +34,26 @@ msgid ""
 "No usable file systems were found. You may need to load additional kernel "
 "modules."
 msgstr ""
-"Nie znaleziono używalnych systemów plików. Może musisz załadować dodatkowe "
-"moduły jądra."
 
 #. Type: select
 #. Choices
 #. :sl5:
 #: ../partconf.templates:3001
 msgid "Finish"
-msgstr "Zakończ"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl5:
 #: ../partconf.templates:3001
 msgid "Abort"
-msgstr "Przerwij"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partconf.templates:3002
 msgid "Select a partition"
-msgstr "Wybierz partycję"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -85,9 +63,6 @@ msgid ""
 "partition to configure. No actual changes will be made until you select "
 "\"Finish\". If you select \"Abort\", no changes will be made."
 msgstr ""
-"W Twoim systemie są następujące partycje. Proszę wybrać partycję do "
-"skonfigurowania. Nie zostaną naniesione żadne zmiany dopóki nie wybierzesz "
-"\"Zakończ\". Jeśli użyjesz \"Przerwij\", zmiany nie zostaną naniesione."
 
 #. Type: select
 #. Description
@@ -96,8 +71,6 @@ msgid ""
 "The information shown is, in order: device name, size, file system, and "
 "mount point."
 msgstr ""
-"Informacje pokazane to kolejno: nazwa urządzenia, rozmiar, system plików i "
-"punkt montowania."
 
 #. Type: select
 #. Choices
@@ -107,7 +80,7 @@ msgstr ""
 #. in single-byte languages)
 #: ../partconf.templates:4001
 msgid "Leave the file system intact"
-msgstr "Pozostaw system plików nietknięty"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -124,7 +97,7 @@ msgstr "Pozostaw system plików nietknięty"
 #. in single-byte languages)
 #: ../partconf.templates:4001 ../partconf.templates:5001
 msgid "Create swap space"
-msgstr "Utwórz partycję wymiany"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -134,7 +107,7 @@ msgstr "Utwórz partycję wymiany"
 #. :sl5:
 #: ../partconf.templates:4002 ../partconf.templates:5002
 msgid "Action on ${PARTITION}:"
-msgstr "Działanie na ${PARTITION}:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -145,8 +118,6 @@ msgid ""
 "choose to leave this file system intact, create a new file system, or create "
 "swap space."
 msgstr ""
-"Wygląda na to, że ta partycja posiada już system plików (${FSTYPE}). Możesz "
-"wybrać jego pozostawienie, modyfikację, bądź utworzyć przestrzeń wymiany."
 
 #. Type: select
 #. Description
@@ -156,8 +127,6 @@ msgid ""
 "This partition does not seem to have a file system. You can create a file "
 "system or swap space on it."
 msgstr ""
-"Partycja nie posiada systemu plików. Możesz na niej utworzyć system plików "
-"lub przestrzeń wymiany."
 
 #. Type: select
 #. Choices
@@ -169,7 +138,7 @@ msgstr ""
 #. "it" is a partition
 #: ../partconf.templates:6001
 msgid "Don't mount it"
-msgstr "Nie montuj"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -181,7 +150,7 @@ msgstr "Nie montuj"
 #. What's to be "entered manually" is a mount point
 #: ../partconf.templates:6001
 msgid "Enter manually"
-msgstr "Wprowadź ręcznie"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -191,7 +160,7 @@ msgstr "Wprowadź ręcznie"
 #. :sl5:
 #: ../partconf.templates:6002 ../partconf.templates:7001
 msgid "Mount point for ${PARTITION}:"
-msgstr "Punkt montowania dla ${PARTITION}:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -202,23 +171,20 @@ msgid ""
 "always need a root (\"/\") partition, and it's often good to have a separate "
 "partition for /home."
 msgstr ""
-"Gdy partycja jest zamontowana, użytkownicy systemu mogą z niej korzystać. "
-"Zawsze potrzebujesz partycji root (\"/\") i dobrze jest też użyć osobnej "
-"partycji na /home."
 
 #. Type: string
 #. Description
 #. :sl5:
 #: ../partconf.templates:7001
 msgid "Please enter where the partition should be mounted."
-msgstr "Wpisz gdzie ma być zamontowana partycja."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:8001
 msgid "Do you want to unmount the partitions so you can make changes?"
-msgstr "Czy chcesz odmontować partycje by dokonać zmian?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -227,28 +193,27 @@ msgstr "Czy chcesz odmontować partycje by dokonać zmian?"
 msgid ""
 "Since the partitions have already been mounted, you cannot do any changes."
 msgstr ""
-"Ponieważ partycje zostały już zamontowane, nie możesz dokonać żadnych zmian."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
 msgid "Failed to unmount partitions"
-msgstr "Odmontowanie partycji nie powiodło się"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
 msgid "An unexpected error occurred while unmounting the partitions."
-msgstr "Wystąpił nieoczekiwany błąd podczas odmontowywania partycji."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
 msgid "The partition configuration process has been aborted."
-msgstr "Konfiguracja partycji została przerwana."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -256,14 +221,14 @@ msgstr "Konfiguracja partycji została przerwana."
 #: ../partconf.templates:10001
 #, no-c-format
 msgid "Create %s file system"
-msgstr "Tworzy %s system plików"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:11001
 msgid "No root partition (/)"
-msgstr "Brak partycji root (/)"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -272,28 +237,28 @@ msgstr "Brak partycji root (/)"
 msgid ""
 "You need a root partition. Please assign a partition to the root mount point "
 "before continuing."
-msgstr "Potrzebujesz partycji root. Wskaż partycję dla punktu montowania root"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:12001
 msgid "Partition assigned to ${MOUNT}"
-msgstr "Przypisano partycję dla ${MOUNT}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:12001
 msgid "Mounting a partition on ${MOUNT} makes no sense. Please change this."
-msgstr "Nie ma sensu montowanie partycji dla ${MOUNT}. Proszę to zmienić."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:13001
 msgid "Several partitions assigned to ${MOUNT}"
-msgstr "Wskazałeś kilka partycji dla ${MOUNT}"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -303,22 +268,20 @@ msgid ""
 "You cannot assign several partitions to the same mount point. Please change "
 "all but one of them."
 msgstr ""
-"Nie możesz wskazać kilku partycji dla tego samego punktu montowania. Proszę "
-"zmień to, zostawiając tylko jedną z nich"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:14001
 msgid "Ready to create file systems and mount partitions?"
-msgstr "Gotowy do utworzenia systemów plików i zamontowania partycji?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:14001
 msgid "File systems will be created and partitions mounted."
-msgstr "Systemy plików zostaną utworzone, a partycje zamontowane."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -328,22 +291,20 @@ msgid ""
 "WARNING: This will destroy all data on the partitions you have assigned file "
 "systems to."
 msgstr ""
-"UWAGA: Ta operacja zniszczy wszelkie dane na partycjach do których "
-"przydzielono systemy plików."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:15001
 msgid "Failed to create swap space on ${PARTITION}"
-msgstr "Nie udało się utworzyć przestrzeni wymiany na ${PARTITION}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:15001
 msgid "An error occurred when the swap space was created on ${PARTITION}."
-msgstr "Wystąpił błąd podczas tworzenia przestrzeni wymiany na ${PARTITION}."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -363,29 +324,27 @@ msgid ""
 "Please check the error log on the third console or /var/log/messages for "
 "more information."
 msgstr ""
-"Sprawdź trzecią konsolę (tty3), lub /var/log/messages, aby uzyskać więcej "
-"informacji."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:16001
 msgid "Failed to activate the swap space on ${PARTITION}"
-msgstr "Nie udała się aktywacja przestrzeni wymiany na ${PARTITION}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:16001
 msgid "An error occurred when the swap space on ${PARTITION} was activated."
-msgstr "Wystąpił błąd podczas aktywowania przestrzeni wymiany na ${PARTITION}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:17001
 msgid "Failed to create ${FS} file system on ${PARTITION}"
-msgstr "Nie udało się utworzyć systemu plików ${FS} na ${PARTITION}"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -393,21 +352,21 @@ msgstr "Nie udało się utworzyć systemu plików ${FS} na ${PARTITION}"
 #: ../partconf.templates:17001
 msgid ""
 "An error occurred when the ${FS} file system was created on ${PARTITION}."
-msgstr "Wystąpił błąd podczas tworzenia systemu plików ${FS} na ${PARTITION}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:18001
 msgid "Failed to mount ${PARTITION} on ${MOUNT}"
-msgstr "Nie udało się zamontować ${PARTITION} na ${MOUNT}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:18001
 msgid "An error occurred when ${PARTITION} was mounted on ${MOUNT}."
-msgstr "Wystąpił błąd podczas montowania ${PARTITION} na ${MOUNT}."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -415,4 +374,4 @@ msgstr "Wystąpił błąd podczas montowania ${PARTITION} na ${MOUNT}."
 #. :sl5:
 #: ../partconf.templates:19001
 msgid "Configure and mount partitions"
-msgstr "Konfigurowanie i montowanie partycji"
+msgstr ""
