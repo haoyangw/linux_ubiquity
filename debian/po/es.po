@@ -44,13 +44,22 @@
 # - 'array' no está traducido aún. La traducción como 'arreglo' suena
 # fatal (y es poco conocida)
 #
-#  
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@computer.org>, 2001.
+#   Free Software Foundation, Inc., 2001,2003,2004
+#   Javier Fernández-Sanguino <jfs@debian.org>, 2004-2008, 2010
+#   Juan Manuel García Molina <juanmagm@mail.com>, 2001.
+#   Ricardo Fernández Pascual <ric@users.sourceforge.net>, 2000, 2001.
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2011-02-04 03:13+0100\n"
+"PO-Revision-Date: 2011-09-20 00:39+0200\n"
 "Last-Translator: Javier Fernández-Sanguino <jfs@debian.org>\n"
 "Language-Team:  Debian Spanish <debian-l10n-spanish@lists.debian.org>\n"
 "Language: \n"
@@ -214,15 +223,11 @@ msgstr "Terminar"
 msgid "Write the changes to disks and configure LVM?"
 msgstr "¿Desea guardar los cambios a los discos y configurar LVM?"
 
+# Debe guardarse el esquema de particionado actual en el disco antes de poder configurar el Gestor de Volúmenes Lógicos («Logical Volume Manager» o LVM, N. del T.) . Estos cambios no pueden deshacerse.
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
@@ -770,9 +775,6 @@ msgstr "No se introdujo el nombre de un volumen lógico"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr ""
 "No se ha introducido ningún nombre para el volumen lógico. Por favor, "
@@ -841,9 +843,6 @@ msgstr "No se ha encontrado ningún volumen lógico"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
 "No se ha encontrado ningún volumen lógico. Por favor, cree primero un "
@@ -881,10 +880,8 @@ msgstr "Se ha producido un error al borrarse el volumen lógico"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "No se pudo borrar el volumen Lógico (${LV}) en ${VG}."
+msgstr "No se pudo borrar el volumen lógico ${LV} en ${VG}."
 
 #. Type: error
 #. Description
@@ -949,13 +946,6 @@ msgstr "Nombre de volumen lógico o grupo de volúmenes inválido"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
