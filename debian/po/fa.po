@@ -7,12 +7,24 @@
 # Copyright (C) 2003 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
 # , 2005.
+#
+# Translations from iso-codes:
+#   Alastair McKinstry - further translations from ICU-3.0
+#   Alastair McKinstry <mckinstry@computer.org>, 2001,2004.
+#   Free Software Foundation, Inc., 2001,2003,2004
+#   Roozbeh Pournader <roozbeh@farsiweb.info>, 2004,2005.
+#   Sharif FarsiWeb, Inc., 2004
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#   Translations from kde:
+#   - FarsiKDE Team <info@farsikde.org>
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: fa\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-10-28 07:59+0330\n"
+"PO-Revision-Date: 2011-09-22 07:08+0330\n"
 "Last-Translator: Behrad Eslamifar <behrad_es@yahoo.com>\n"
 "Language-Team: Debian-l10n-persian <debian-l10n-persian@lists.debian.org>\n"
 "Language: \n"
@@ -180,17 +192,12 @@ msgstr " را تایید کنید؟LVMآیا می‌خواهید تغییرات 
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"پیش از آنکه مدیریت‌کنندهٔ حجم‌های منطقی بتواند تنظیم شود، پارتیشن‌بندی جاری "
+"پیش از آنکه مدیریت‌کنندهٔ Logical Volume بتواند پیکربندی شود، پارتیشن‌بندی جاری "
 "بابیستی بر دیسک نوشته شود. این تغییرات قابل برگشت نیستند."
 
 #. Type: boolean
@@ -705,9 +712,6 @@ msgstr "هیچ نام logical volume وارد نشده است"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "هیچ نامی برای logical volume وارد نشده است. لطفا یک نام وارد کنید."
 
@@ -774,11 +778,9 @@ msgstr "هیچ logical volume پیدا نشد."
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr "هیچ logical volume یافت نشد. لطفا ابتدا یک logical volume ایجاد کنید."
+msgstr ""
+"هیچ logical volumeای یافت نشد. لطفا ابتدا یک logical volume ایجاد کنید."
 
 #. Type: select
 #. Description
@@ -812,10 +814,8 @@ msgstr "خطا در هنگام حذف logical volume"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "logical volume (${LV}) بر ${VG} نمی‌تواند که حذف شود ."
+msgstr "logical volume (${LV}) بر ${VG} نمی‌تواند که حذف شود."
 
 # تا این جا ...
 #. Type: error
@@ -882,13 +882,6 @@ msgstr "حجم منطقی یا نام گروه صدای نامعتبر"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -896,10 +889,10 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"آن‌ها باید 128 کاراکتر یا کمتر باشند و نباید با  hyphen, plus, period و "
-"underscore حجم منطقی یا نام های گروه صدا ممکن است تنها شامل کاراکترهای "
-"آلفانیومریک باشند، شروع شوند. «snapshot» مجاز نیستند. به علاوه، اسامی صدای "
-"منطقی نمی‌توانند با  «..»  و «.» آغاز شوند. اسامی hyphen "
+"نام Logical Volume و volume group تنها می‌تواند شامل حروف الفبای انگلیسی، خط "
+"تیره، به علاوه، نقطه و underscore باشد. باید از۱۲۸ کاراکتر کمتر باشد و با خط "
+"تیره شروع نشود. نام‌های \".\" و \"..\" مجاز نیستند. علاوه بر آن اسامی Logical "
+"Volume ها نمی‌تواند با \"snapshot\" شروع شود."
 
 #. Type: error
 #. Description
