@@ -31,7 +31,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
 "POT-Creation-Date: 2008-08-16 22:50+0000\n"
-"PO-Revision-Date: 2011-09-18 21:28+0100\n"
+"PO-Revision-Date: 2011-09-26 10:46+0100\n"
 "Last-Translator: Marcin Owsiany <porridge@debian.org>\n"
 "Language-Team: Polish <debian-l10n-polish@lists.debian.org>\n"
 "Language: pl\n"
@@ -45,7 +45,7 @@ msgstr ""
 #. TRANSLATORS: This is a menu entry. Keep in under 55 columns/characters
 #: ../partman-auto-lvm.templates:1001
 msgid "Guided - use entire disk and set up LVM"
-msgstr ""
+msgstr "Przewodnik - cały dysk i ustawienie LVM"
 
 #. Type: string
 #. Description
@@ -55,7 +55,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-auto-lvm.templates:2001 ../partman-auto-lvm.templates:3001
 msgid "Name of the volume group for the new system:"
-msgstr ""
+msgstr "Nazwa grupy woluminów dla nowego systemu:"
 
 #. Type: string
 #. Description
@@ -64,13 +64,14 @@ msgstr ""
 msgid ""
 "The selected volume group name is already in use. Please choose another name."
 msgstr ""
+"Wybrana nazwa grupy woluminów jest już używana. Proszę wybrać inną nazwę."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:4001
 msgid "Failed to partition the selected disk"
-msgstr ""
+msgstr "Nie udało się spartycjonować wybranego dysku"
 
 #. Type: error
 #. Description
@@ -80,13 +81,15 @@ msgid ""
 "This happened because the selected recipe does not contain any partition "
 "that can be created on LVM volumes."
 msgstr ""
+"Błąd wystąpił ponieważ wybór nie zawiera żadnej partycji, która może być "
+"utworzona na woluminie LVM."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:5001
 msgid "Continue installation without /boot partition?"
-msgstr ""
+msgstr "Kontynuować instalację bez partycji /boot?"
 
 #. Type: boolean
 #. Description
@@ -96,6 +99,8 @@ msgid ""
 "The recipe you selected does not contain a separate partition for /boot. "
 "This is normally needed to allow you to boot the system when using LVM."
 msgstr ""
+"Dokonany wybór nie zawiera osobnej partycji dla /boot. Zazwyczaj jest ona "
+"konieczna by móc uruchomić system z użyciem LVM."
 
 #. Type: boolean
 #. Description
@@ -105,13 +110,15 @@ msgid ""
 "You can choose to ignore this warning, but that may result in a failure to "
 "reboot the system after the installation is completed."
 msgstr ""
+"Możesz wybrać zignorowanie tego ostrzeżenia, ale może to doprowadzić do "
+"sytuacji, że po instalacji system nie uruchomić się."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:6001
 msgid "Volume group name already in use"
-msgstr ""
+msgstr "Nazwa grupy woluminów jest już używana"
 
 #. Type: error
 #. Description
@@ -122,13 +129,16 @@ msgid ""
 "in use. Lowering the priority for configuration questions will allow you to "
 "specify an alternative name."
 msgstr ""
+"Nazwa grupy woluminów użyta do automatycznego partycjonowania z użyciem LVM "
+"jest aktualnie wykorzystywana. Zmniejszenie priorytetu dla pytań "
+"konfiguracyjnych pozwoli określić nazwę alternatywną"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:7001
 msgid "Unexpected error while creating volume group"
-msgstr ""
+msgstr "Niespodziewany błąd podczas tworzenia grupy woluminów"
 
 #. Type: error
 #. Description
@@ -138,13 +148,15 @@ msgid ""
 "Autopartitioning using LVM failed because an error occurred while creating "
 "the volume group."
 msgstr ""
+"Automatyczne partycjonowanie z użyciem LVM nie powiodło się, ponieważ "
+"wystąpił błąd podczas tworzenia grupy woluminów."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:7001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
-msgstr ""
+msgstr "Sprawdź /var/log/messages lub wirtualną konsolę nr 4 po szczegóły."
 
 #. Type: text
 #. Description
@@ -152,14 +164,14 @@ msgstr ""
 #: ../partman-auto-lvm.templates:8001
 #, no-c-format
 msgid "Multiple disks (%s)"
-msgstr ""
+msgstr "Wiele dysków (%s)"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:9001
 msgid "Non-existing physical volume"
-msgstr ""
+msgstr "Nieistniejący fizyczny wolumin"
 
 #. Type: error
 #. Description
@@ -168,7 +180,7 @@ msgstr ""
 msgid ""
 "A volume group definition contains a reference to a non-existing physical "
 "volume."
-msgstr ""
+msgstr "Grupa woluminów odnosi się do nieistniejącego fizycznego woluminu."
 
 #. Type: error
 #. Description
@@ -178,13 +190,15 @@ msgid ""
 "Please check that all devices are properly connected. Alternatively, please "
 "check the automatic partitioning recipe."
 msgstr ""
+"Proszę sprawdzić czy wszystkie urządzenia są poprawnie podłączone lub "
+"sprawdzić sposób automatycznego partycjonowania."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:10001
 msgid "No physical volume defined in volume group"
-msgstr ""
+msgstr "Brak zdefiniowanych fizycznych woluminów w grupie woluminów"
 
 #. Type: error
 #. Description
@@ -194,10 +208,12 @@ msgid ""
 "The automatic partitioning recipe contains the definition of a volume group "
 "that does not contain any physical volume."
 msgstr ""
+"Wybrany sposób automatycznego partycjonowania zawiera definicję grupy "
+"woluminów, która nie zawiera fizycznych woluminów."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:10001
 msgid "Please check the automatic partitioning recipe."
-msgstr ""
+msgstr "Proszę sprawdzić sposób automatycznego partycjonowania."
