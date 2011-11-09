@@ -3,22 +3,27 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# 
-# 
+#
+#
 # Debian Installer master translation file template
 # Don't forget to properly fill-in the header of PO files
-# 
+#
 # Debian Installer translators, please read the D-I i18n documentation
 # in doc/i18n/i18n.txt
-# 
-# 
+#
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@debian.org>, 2004.
+#   Priti Patil <prithisd@gmail.com>, 2007.
+#   Sampada Nakhare, 2007.
+#   Sandeep Shedmake <sshedmak@redhat.com>, 2009, 2010.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-03-12 21:00+0530\n"
-"Last-Translator: Sampada <sampadanakhare@gmail.com>\n"
+"PO-Revision-Date: 2011-11-07 15:45+0530\n"
+"Last-Translator: sampada <sampadanakhare@gmail.com>\n"
 "Language-Team: Marathi, janabhaaratii, C-DAC, Mumbai, India "
 "<janabhaaratii@cdacmumbai.in>\n"
 "Language: \n"
@@ -186,11 +191,6 @@ msgstr "डिस्कस् वर बदल लिहायचे व ता�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
@@ -704,11 +704,8 @@ msgstr "तार्किक खंडाला कोणतेही नाव
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "तार्किक खंडाला कोणतेही नाव दिलेले नाही. कृपया नाव द्या."
+msgstr "तार्किक खंडासाठी कोणतेही नाव दिलेले नाही. कृपया नाव द्या."
 
 #. Type: error
 #. Description
@@ -769,9 +766,6 @@ msgstr "कोणताही तार्किक खंड सापडला
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "कोणताही तार्किक खंड सापडलेला नाही. प्रथम एखादा तार्किक खंड बनवा."
 
@@ -807,8 +801,6 @@ msgstr "तार्किक खंड काढून टाकताना �
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "${VG} वरील ${LV} हा तार्किक खंड काढून टाकता आला नाही."
 
@@ -875,13 +867,6 @@ msgstr "तार्किक खंड वा खंड गटाचे ना�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "

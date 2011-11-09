@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_bs\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2011-09-26 15:05+0100\n"
+"PO-Revision-Date: 2011-11-09 02:23+0100\n"
 "Last-Translator: Armin Besirovic <armin@linux.org.ba>\n"
 "Language-Team: Bosnian <lokal@linux.org.ba>\n"
 "Language: bs\n"
@@ -195,14 +195,13 @@ msgstr "Zapisati izmjene na diskove i podesiti LVM?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
 "Prije nego Logical Volume Manager može biti podešen, trenutna particiona "
-"šema se mora zapisati na disk.  Ove promjene se nemogu poništiti."
+"šema se mora snimiti na disk.  Ove promjene se ne mogu poništiti."
 
 #. Type: boolean
 #. Description
@@ -723,9 +722,8 @@ msgstr "Nije unesen naziv logičke particije"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Naziv za logičku particiju nije unesen.  Molim unesite naziv."
+msgstr "Naziv logičke particije nije unesen. Molimo unesite naziv."
 
 #. Type: error
 #. Description
@@ -790,11 +788,9 @@ msgstr "Logička particija nije pronađena"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
-"Nije pronađena logička particija.  Molim najprije kreirajte logičku "
-"particiju."
+"Nije pronađena logička particija.  Molim prvo kreirajte logičku particiju."
 
 #. Type: select
 #. Description
@@ -894,7 +890,6 @@ msgstr "Neispravan naziv logičke particije ili grupe particija"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -902,10 +897,10 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Nazivi logičke particije ili grupe particija samo mogu sadržavati "
+"Nazivi logičke particije ili grupe particija mogu sadržavati samo "
 "alfanumeričke znakove, povlaku, plus, tačku i donju povlaku. Oni moraju biti "
 "dugi 128 znakova ili manje i ne mogu počinjati povlakom. Nazivi \".\" i \".."
-"\" nisu dozvoljeni. K tome, nazivi logičkih particija nemogu počinjati "
+"\" nisu dozvoljeni. Dodatno, nazivi logičkih particija nemogu počinjati "
 "izrazom \"snapshot\"."
 
 #. Type: error
