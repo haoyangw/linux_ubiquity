@@ -1,8 +1,15 @@
 hw-detect (1.88) UNRELEASED; urgency=low
 
+  [ Milan Kupcevic ]
   * discover-mac-io.sh: Detect OHare, Heathrow/Paddington, and KeyLargo ATA
     controllers to support transition from formerly compiled-in ide-pmac driver
     to pata_macio module. Ref: #636269.
+
+  [ Joey Hess ]
+  * check-missing-firmware.sh: Add a special case for USB devices, for
+    which the devpath provided from firmware.agent claims to be for the
+    usbcore module. Search through subdirectories of the devpath to find
+    the actual driver module for the USB hardware. Closes: #648631
 
  -- Milan Kupcevic <milan@physics.harvard.edu>  Tue, 16 Aug 2011 17:50:07 -0400
 
