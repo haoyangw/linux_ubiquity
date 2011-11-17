@@ -1,4 +1,4 @@
-hw-detect (1.88) UNRELEASED; urgency=low
+hw-detect (1.88) unstable; urgency=low
 
   [ Milan Kupcevic ]
   * discover-mac-io.sh: Detect OHare, Heathrow/Paddington, and KeyLargo ATA
@@ -10,8 +10,9 @@ hw-detect (1.88) UNRELEASED; urgency=low
     which the devpath provided from firmware.agent claims to be for the
     usbcore module. Search through subdirectories of the devpath to find
     the actual driver module for the USB hardware. Closes: #648631
+    (Thanks, Brian Potkin, for testing the fix.)
 
- -- Milan Kupcevic <milan@physics.harvard.edu>  Tue, 16 Aug 2011 17:50:07 -0400
+ -- Joey Hess <joeyh@debian.org>  Thu, 17 Nov 2011 12:38:54 -0400
 
 hw-detect (1.87) unstable; urgency=low
 
