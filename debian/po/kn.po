@@ -11,6 +11,7 @@
 # shashi kiran <shashi859@gmail.com>, 2010, 2011.
 # Prabodh CP <prabodhcp@gmail.com>, 2011.
 #
+# Credits: Thanks to contributions from Free Software Movement Karnataka (FSMK), 2011.
 #
 # Translations from iso-codes:
 #   Shankar Prasad <svenkate@redhat.com>, 2009.
@@ -20,8 +21,8 @@ msgstr ""
 "Project-Id-Version: kn\n"
 "Report-Msgid-Bugs-To: hw-detect@packages.debian.org\n"
 "POT-Creation-Date: 2010-06-01 22:47+0000\n"
-"PO-Revision-Date: 2011-11-01 23:07+0530\n"
-"Last-Translator: vignesh prabhu <stove311987@gmail.com>\n"
+"PO-Revision-Date: 2011-11-18 19:11+0530\n"
+"Last-Translator: Prabodh C P <prabodh@fsmk.org>\n"
 "Language-Team: Kannada <debian-l10n-kannada@lists.debian.org>\n"
 "Language: kn\n"
 "MIME-Version: 1.0\n"
@@ -48,7 +49,7 @@ msgstr "ಮೇಲೆ ಸೂಚಿಸಿದವು ಯಾವುವು ಅಲ್ಲ
 #. :sl2:
 #: ../ethdetect.templates:1002
 msgid "Driver needed by your Ethernet card:"
-msgstr "ನಿಮ್ಮ ಎತರ್ನೆಟ್ ಕಾರ್ಡ್  ಬೇಕಾದ ಚಾಲಕ  ತಂತ್ರಾಂಶ   :"
+msgstr "ನಿಮ್ಮ ಎತರ್ನೆಟ್ ಕಾರ್ಡ್  ಬೇಕಾದ ಚಾಲಕ ತಂತ್ರಾಂಶ   :"
 
 #. Type: select
 #. Description
@@ -260,7 +261,7 @@ msgstr ""
 #. :sl2:
 #: ../hw-detect.templates:7001
 msgid "For most hardware, you do not need to specify anything here."
-msgstr ""
+msgstr "ಸುಮಾರು ಎಲ್ಲ ಯಂತ್ರಾಂಶಗಳಿಗೆ ನೀವಿಲ್ಲಿ ಎನನ್ನು ನಮೂದಿಸಬೇಕಾಗಿಲ್ಲ."
 
 #. Type: string
 #. Description
@@ -309,7 +310,7 @@ msgstr "'${CMD_LINE_PARAM}' ಅನ್ನು  ಚಲನಗೊಳಿಸುವಾ�
 #. :sl2:
 #: ../hw-detect.templates:10001
 msgid "Load missing drivers from removable media?"
-msgstr ""
+msgstr "ಲಭ್ಯವಿರದ ಚಾಲಕ ತಂತ್ರಾಂಶಗಳನ್ನು ತೆಗೆಯಬಹುದಾದ ಮಾಧ್ಯಮಗಳಿಂದ ತುಂಬಬಹುದೆ?"
 
 #. Type: boolean
 #. Description
@@ -319,6 +320,8 @@ msgid ""
 "A driver for your hardware is not available. You may need to load drivers "
 "from removable media, such as a USB stick, or driver floppy."
 msgstr ""
+"ನಿಮ್ಮ ಯಂತ್ರಾಂಶಕ್ಕೆ ಚಾಲಕ ತಂತ್ರಾಂಶ ಲಭ್ಯವಿಲ್ಲ. ನೀವು ತೆಗೆಯಬಹುದಾದ ಮಾಧ್ಯಮಗಳಿಂದ, ಉದಾಹರಣೆಗೆ "
+"ಫ್ಲಾಫಿ ಅಥವಾ ಯು ಎಸ್ ಬಿ ಸ್ಟಿಕ್, ಚಾಲಕ ತಂತ್ರಾಂಶವನ್ನು ತುಂಬಬಹುದು."
 
 #. Type: boolean
 #. Description
@@ -328,7 +331,7 @@ msgstr ""
 #. :sl2:
 #: ../hw-detect.templates:10001 ../hw-detect.templates:11001
 msgid "If you have such media available now, insert it, and continue."
-msgstr ""
+msgstr "ಈ ರೀತಿಯ ಮಾಧ್ಯಮಗಳು ಸದ್ಯಕ್ಕೆ ಲಭ್ಯವಿದ್ದರೆ ಅದನ್ನು ಒಳಹಾಕಿ ಮುಂದುವರೆಯಿರಿ."
 
 #. Type: boolean
 #. Description
