@@ -11,6 +11,7 @@
 # shashi kiran <shashi859@gmail.com>, 2010, 2011.
 # Prabodh CP <prabodhcp@gmail.com>, 2011.
 #
+# Credits: Thanks to contributions from Free Software Movement Karnataka (FSMK), 2011.
 #
 # Translations from iso-codes:
 #   Shankar Prasad <svenkate@redhat.com>, 2009.
@@ -20,8 +21,8 @@ msgstr ""
 "Project-Id-Version: kn\n"
 "Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
 "POT-Creation-Date: 2010-10-26 22:47+0000\n"
-"PO-Revision-Date: 2011-11-01 23:07+0530\n"
-"Last-Translator: vignesh prabhu <stove311987@gmail.com>\n"
+"PO-Revision-Date: 2011-11-18 19:11+0530\n"
+"Last-Translator: Prabodh C P <prabodh@fsmk.org>\n"
 "Language-Team: Kannada <debian-l10n-kannada@lists.debian.org>\n"
 "Language: kn\n"
 "MIME-Version: 1.0\n"
@@ -33,7 +34,7 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr "ಅನುಸ್ಥಾಪಿಸಲು  ಬೇಕಾದ ಡೆಬಿಯನ್    ಆವ್ುತ್ತಿ: "
+msgstr "ಅನುಸ್ಥಾಪಿಸಲು  ಬೇಕಾದ ಡೆಬಿಯನ್    ಆವೃತ್ತಿ: "
 
 #. Type: select
 #. Description
@@ -90,7 +91,7 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr ""
+msgstr "ಕೆಟ್ಟ ದಾಖಲಾತಿ ದರ್ಪಣ"
 
 #. Type: error
 #. Description
@@ -99,7 +100,7 @@ msgstr ""
 msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
-msgstr ""
+msgstr "ಹೇಳಲಾದ ಡೆಬಿಯನ್ ದರ್ಪಣವನ್ನು ಬಳಸಲು ಪ್ರಯತ್ನಿಸಿದಾಗ ದೋಷವೊಂದನ್ನು ಪತ್ತೆಹಚ್ಚಲಾಗಿದೆ."
 
 #. Type: error
 #. Description
@@ -111,6 +112,9 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
+"ಈ ದೋಷಕ್ಕೆ ಸಂಭಾವ್ಯ ಕಾರನಗಳು ಹೀಗಿವೆ; ದರ್ಪಣ ಅಲಭ್ಯತೆ( ಪ್ರಾಯಶಃ ದೋಷಪೂರಿತ ಜಾಲಬಂಧ ಸಂಪರ್ಕ); "
+"ಹಾಳಾದ ದರ್ಪಣ( ಉದಾಹರಣೆಗೆ ದೋಷಯುಕ್ತ ಬಿಡುಗಡೆ ಕಡತ ಪತ್ತೆಯಿಂದಾಗಿ); ಸರಿಯಾದ ಡೆಬಿಯನ್ "
+"ಆವೃತ್ತಿಯನ್ನು ದರ್ಪಣ ಬೆಂಬಲಿಸದಿರುವುದು."
 
 #. Type: error
 #. Description
@@ -120,12 +124,12 @@ msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
 msgstr ""
+"ಹೆಚ್ಚಿನ ವಿವರಗಳು /var/log/syslogನಲ್ಲಿ ಅಥವಾ ಅವಾಸ್ತವಿಕ ಆಜ್ಞಾಫಲಕ ೪ರಲ್ಲಿ ಲಭ್ಯವಿರಬಹುದು."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
-#, fuzzy
 msgid "Please check the specified mirror or try a different one."
 msgstr "ಬೇರೆ ಹೆಸರನ್ನು ಆಯ್ಕೆಮಾಡು"
 
@@ -150,7 +154,7 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr ""
+msgstr "ಹಳೆಯ ಧೃಢವಾದ"
 
 #. Type: text
 #. Description
@@ -164,7 +168,7 @@ msgstr "ಸ್ಥಿರ"
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr ""
+msgstr "ಪರೀಕ್ಷಿಸಲಾಗುತ್ತಿದೆ"
 
 #. Type: text
 #. Description
@@ -186,7 +190,7 @@ msgstr "ಡೆಬಿಯನ್ ಕೋಶದ ದರ್ಪಣ ಜಾಲತರನವ
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr "ಮಾಹಿತಿಯನ್ನು  ನಮೂದಿಸಿ"
+msgstr "ಮಾಹಿತಿಯನ್ನು ಕೈಯಾರೆ ನಮೂದಿಸಿ"
 
 #. Type: select
 #. Default
@@ -311,6 +315,7 @@ msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
 msgstr ""
+"ಪರ್ಯಾಯ ಪೋರ್ಟ್ ಸೂಚಿಸಲು ಒಂದನ್ನು ಅಂಗೀಕೃತ [ಆತಿಥೇಯ ನಾಮ]:[ಪೋರ್ಟ್] ವಿಧಾನದಲ್ಲಿಹೆಸರಿಸಬಹುದು."
 
 #. Type: string
 #. Description
@@ -318,7 +323,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr ""
+msgstr "ಡೆಬಿಯನ್ ದಾಖಲಾತಿ ದರ್ಪಣ ಸೂಚಿ:"
 
 #. Type: string
 #. Description
@@ -335,7 +340,7 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr ""
+msgstr "HTTP ಬದಲಿ ಪ್ರೇಷಕದ ಮಾಹಿತಿ (ಇಲ್ಲದಿದ್ದರೆ ಖಾಲಿ ಬಿಡಿ):"
 
 #. Type: string
 #. Description
@@ -345,6 +350,8 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"ನೀವು ಹೊರಗಿನ ಪ್ರಪಂಚವನ್ನು ಸಂಪರ್ಕಿಸಲು HTTP ಬದಲಿ ಪ್ರೇಷಕವನ್ನು ಉಪಯೋಗಿಸಬೇಕೆಂದರೆ, ಅದರ "
+"ಮಾಹಿತಿಯನ್ನು ಇಲ್ಲಿ ನಮೂದಿಸಿ. ಇಲ್ಲವಾದಲ್ಲಿ ಇದನ್ನು ಖಾಲಿ ಬಿಡಿ."
 
 #. Type: string
 #. Description
@@ -358,15 +365,15 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
-"The proxy information should be given in the standard form of \"http://"
-"[[user][:pass]@]host[:port]/\"."
+"ಬದಲಿ ಪ್ರೇಷಕದ ಮಾಹಿತಿಯನ್ನು ಅಂಗೀಕೃತ ರೀತಿಯಾದ \"http://[[user][:pass]@]host[:port]/"
+"\" ನಲ್ಲಿಯೇ ನೀಡಬೇಕು."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr ""
+msgstr "FTP ಬದಲಿ ಪ್ರೇಷಕದ ಮಾಹಿತಿ(ಇಲ್ಲದಿದ್ದಲ್ಲಿ ಖಾಲಿ ಬಿಡಿ):"
 
 #. Type: string
 #. Description
@@ -396,14 +403,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr ""
+msgstr "ಯುಎಸ್[ftpಯ ಪೂರ್ವನಿರ್ಧಾರಿತ ಪರಿಮಾಣ]"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr ""
+msgstr "ಕಡತಗಳನ್ನು ಡೌನ್ಲೋಡ್ ಮಾಡಲು ಬಳಸಬೇಕಾದ ಶಿಷ್ಟಾಚಾರ:"
 
 #. Type: select
 #. Description
@@ -413,3 +420,5 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
+"ಕಡತಗಳನ್ನು ಡೌನ್ಲೋಡ್ ಮಾಡುವಲ್ಲಿ ಬಳಸಬೇಕಾದ ಶಿಷ್ಠಾಚಾರವನ್ನು ನಮೂದಿಸಿ. ನಿಮಗೆ ಸಂದೇಹವಿದ್ದಲ್ಲಿ "
+"\"http\" ಆಯ್ಕೆಮಾಡಿ; ಅಗ್ನಿರೋಧಕಗಳೊಂದಿಗೆ ಇದರ ತೊಂದರೆಗಳ ಸಂಭವನೀಯತೆ ಬಲು ಕಡಿಮೆ."
