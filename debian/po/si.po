@@ -3,36 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-#
-#
-# Debian Installer master translation file template
-# Don't forget to properly fill-in the header of PO files
-#
-# Debian Installer translators, please read the D-I i18n documentation
-# in doc/i18n/i18n.txt
-#
-#
-# Danishka Navin <danishka@gmail.com>, 2009, 2011.
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-01-26 07:33+0000\n"
-"PO-Revision-Date: 2011-09-07 07:59+0530\n"
-"Last-Translator: Danishka Navin <danishka@gmail.com>\n"
-"Language-Team: Sinhala <info@hanthana.org>\n"
-"Language: si\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:1001
 msgid "No partitions found"
-msgstr "කිසිඳු කොටසක් හමු නොවිනි"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -42,15 +18,13 @@ msgid ""
 "No partitions were found in your system. You may need to partition your hard "
 "drives or load additional kernel modules."
 msgstr ""
-"ඔබේ පද්ධතිය තුළ කිසිඳු කොටසක් හමු නොවිය. ඔබට ඔබේ දෘඩ තැටිය කොටස් කිරීමට හෝ අමතර කර්නල "
-"මොඩියුල පූර්ණය කිරීමට සිදුවේ."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:2001
 msgid "No file systems found"
-msgstr "කිසිඳු ගොනු පද්ධතියක් හමුනොවිනි"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -60,27 +34,26 @@ msgid ""
 "No usable file systems were found. You may need to load additional kernel "
 "modules."
 msgstr ""
-"භාවිත කල හැකි ගොනු පද්ධතියක් හමු නොවිනි. ඔබට අමතර කර්නල මොඩියුල පූර්ණය කිරීමට සිදුවිය හැක."
 
 #. Type: select
 #. Choices
 #. :sl5:
 #: ../partconf.templates:3001
 msgid "Finish"
-msgstr "අවසන්"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl5:
 #: ../partconf.templates:3001
 msgid "Abort"
-msgstr "පිටවෙන්න"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partconf.templates:3002
 msgid "Select a partition"
-msgstr "කොටසක් තෝරන්න"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -90,9 +63,6 @@ msgid ""
 "partition to configure. No actual changes will be made until you select "
 "\"Finish\". If you select \"Abort\", no changes will be made."
 msgstr ""
-"ඔබගේ පද්ධතියේ අනාවරණය කල කොටස් මේවා වේ. කරුණාකර වින්‍යාස ගත කිරීමට කොටසක් තෝරන්න. ඔබ "
-"\"නිමි\" තෝරන තුරු නියම වෙනස්කම් සිදු නොවනු ඇත. ඔබ \"නවත්වන්න\" තේරුවොත් කිසිම වෙනස්කමක් සිදු "
-"නොවනු ඇත."
 
 #. Type: select
 #. Description
@@ -100,7 +70,7 @@ msgstr ""
 msgid ""
 "The information shown is, in order: device name, size, file system, and "
 "mount point."
-msgstr "පෙන්වා ඇති තොරතුරු අනුපිළිවෙලින්: උපකරණ නාමය, ප්‍රමාණය, ගොනු පද්ධතිය සහ ස්ථාපන අග්‍රය."
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -110,7 +80,7 @@ msgstr "පෙන්වා ඇති තොරතුරු අනුපිළි
 #. in single-byte languages)
 #: ../partconf.templates:4001
 msgid "Leave the file system intact"
-msgstr "ගොනු පද්ධතිය නොවෙනස්ව තබන්න"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -127,7 +97,7 @@ msgstr "ගොනු පද්ධතිය නොවෙනස්ව තබන්
 #. in single-byte languages)
 #: ../partconf.templates:4001 ../partconf.templates:5001
 msgid "Create swap space"
-msgstr "ස්වැප් ඉඩක් තනන්න"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -137,7 +107,7 @@ msgstr "ස්වැප් ඉඩක් තනන්න"
 #. :sl5:
 #: ../partconf.templates:4002 ../partconf.templates:5002
 msgid "Action on ${PARTITION}:"
-msgstr "${PARTITION} මත ක්‍රියාව:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -148,8 +118,6 @@ msgid ""
 "choose to leave this file system intact, create a new file system, or create "
 "swap space."
 msgstr ""
-"මෙම කොටස සතුව දැනටමත්  (${FSTYPE}) ගොනු පද්ධතියක් පවතින බව පෙනේ. ඔබට මෙම ගොනු පද්ධතිය "
-"නොවෙනස්ව තැබීමට හෝ නව ගොනු පද්ධතියක් හෝ ස්වැප් ඉඩක් නිර්මාණය කල හැක."
 
 #. Type: select
 #. Description
@@ -159,8 +127,6 @@ msgid ""
 "This partition does not seem to have a file system. You can create a file "
 "system or swap space on it."
 msgstr ""
-"කොටස සතුව ගොනු පද්ධතියක් නොමැති බව පෙනීයයි. ඔබට එය මත ගොනු පද්ධතියක් හෝ ස්වැප් ඉඩක් සෑදිය "
-"හැක."
 
 #. Type: select
 #. Choices
@@ -172,7 +138,7 @@ msgstr ""
 #. "it" is a partition
 #: ../partconf.templates:6001
 msgid "Don't mount it"
-msgstr "රඳවන්න එපා"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -184,7 +150,7 @@ msgstr "රඳවන්න එපා"
 #. What's to be "entered manually" is a mount point
 #: ../partconf.templates:6001
 msgid "Enter manually"
-msgstr "ශ්‍රමිකව එක් කරන්න"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -194,7 +160,7 @@ msgstr "ශ්‍රමිකව එක් කරන්න"
 #. :sl5:
 #: ../partconf.templates:6002 ../partconf.templates:7001
 msgid "Mount point for ${PARTITION}:"
-msgstr "${PARTITION} සඳහා වන රැඳවුම් ස්ථානය:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -205,22 +171,20 @@ msgid ""
 "always need a root (\"/\") partition, and it's often good to have a separate "
 "partition for /home."
 msgstr ""
-"කොටස රඳවා ඇති විට, එය පද්ධතියේ පරිශීලකයක්ට පිවිසිය හැකිවේ. ඔබට සැමවිටම root (\"/\") "
-"කොටසක් ඇවැසියි, තවද වෙන්වූ /home කොටසක් පැවතීම වඩාත් සුදුසුයි."
 
 #. Type: string
 #. Description
 #. :sl5:
 #: ../partconf.templates:7001
 msgid "Please enter where the partition should be mounted."
-msgstr "කරුණාකර කොටස රැඳවිය යුතු ස්ථානය ඇතුළත් කරන්න."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:8001
 msgid "Do you want to unmount the partitions so you can make changes?"
-msgstr "ඔබට වෙනස්කම් සිදු කිරීම සඳහා කොටස් විසන්ධි කිරීමට ඇවැසිද?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -228,28 +192,28 @@ msgstr "ඔබට වෙනස්කම් සිදු කිරීම සඳ�
 #: ../partconf.templates:8001
 msgid ""
 "Since the partitions have already been mounted, you cannot do any changes."
-msgstr "කොටස් දැනටමත් රඳවා ඇති බැවින්, ඔබට වෙනස්කම් සිදුකල නොහැක."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
 msgid "Failed to unmount partitions"
-msgstr "කොටස් විසන්ධි කිරීම අසාර්ථකයි"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
 msgid "An unexpected error occurred while unmounting the partitions."
-msgstr "කොටස් විසන්ධි කරන විට හඳුනා නොගත් දෝශයක් හට ගැණිනි."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
 msgid "The partition configuration process has been aborted."
-msgstr "කොටස් සැකසුම් ක්‍රියාවලිය නවතාදැමිනි."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -257,14 +221,14 @@ msgstr "කොටස් සැකසුම් ක්‍රියාවලිය 
 #: ../partconf.templates:10001
 #, no-c-format
 msgid "Create %s file system"
-msgstr "%s ගොනු පද්ධතිය තනන්න"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:11001
 msgid "No root partition (/)"
-msgstr "root කොටසක් හමු නොවිනි (/)"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -274,28 +238,27 @@ msgid ""
 "You need a root partition. Please assign a partition to the root mount point "
 "before continuing."
 msgstr ""
-"ඔබට root කොටසක් ඇවැසියි. කරුණාකර ඉදිරියට යාමට පෙර root රැඳවුම් ස්ථානයක් ඇතුළත් කරන්න."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:12001
 msgid "Partition assigned to ${MOUNT}"
-msgstr "${MOUNT} වෙත කොටස රඳවා ඇත"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:12001
 msgid "Mounting a partition on ${MOUNT} makes no sense. Please change this."
-msgstr "${MOUNT} මත කොටස රැඳවීම කිසිවක් ඉටු නොකරයි. කරුණාකර මෙය වෙනස් කරන්න."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:13001
 msgid "Several partitions assigned to ${MOUNT}"
-msgstr "${MOUNT} වෙත කොටස් කිහිපයක් යොදවා ඇත"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -305,21 +268,20 @@ msgid ""
 "You cannot assign several partitions to the same mount point. Please change "
 "all but one of them."
 msgstr ""
-"ඔබට එකම රැඳවුම් ස්ථානයට කොටස් කිහිපයක් යෙදිය නොහැක. කරුණාකර එකක් හැර අනික්වා වෙනස් කරන්න."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:14001
 msgid "Ready to create file systems and mount partitions?"
-msgstr "ගොනු පද්ධති හා රැඳවුම් කොටස් නිර්මාණය කිරීමට සූදානම්ද?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:14001
 msgid "File systems will be created and partitions mounted."
-msgstr "ගොනු පද්ධති නිර්මාණය වනු ඇති අතර කොටස් රැඳවේ."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -328,21 +290,21 @@ msgstr "ගොනු පද්ධති නිර්මාණය වනු ඇ�
 msgid ""
 "WARNING: This will destroy all data on the partitions you have assigned file "
 "systems to."
-msgstr "අවවාදයයි: මෙය ඔබ ගොනු පද්ධතිය යෙදූ කොටස්වල සියළු දත්ත විනාශ කරයි."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:15001
 msgid "Failed to create swap space on ${PARTITION}"
-msgstr "${PARTITION} කොටස මත ස්වැප් ඉඩ නිර්මාණය අසාර්ථකයි"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:15001
 msgid "An error occurred when the swap space was created on ${PARTITION}."
-msgstr "${PARTITION} මත ස්වැප් ඉඩ සැකසීමේදී දෝශයක් පැනනැගිනි."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -362,29 +324,27 @@ msgid ""
 "Please check the error log on the third console or /var/log/messages for "
 "more information."
 msgstr ""
-"කරුණාකර වැඩිදුර තොරතුරු සඳහා තෙවැනි කොන්සෝලය හෝ /var/log/messages මත දෝශ වාර්ථාව "
-"පිරික්සන්න."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:16001
 msgid "Failed to activate the swap space on ${PARTITION}"
-msgstr "${PARTITION} කොටස මත ස්වැප් ඉඩ සක්‍රීය කිරීම අසාර්ථකයි"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:16001
 msgid "An error occurred when the swap space on ${PARTITION} was activated."
-msgstr "${PARTITION} මත ස්වැප් ඉඩ සක්‍රීය කිරීමේදී දෝශයක් පැනනැගිනි."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:17001
 msgid "Failed to create ${FS} file system on ${PARTITION}"
-msgstr "${PARTITION} කොටස මත ${FS} ගොනු පද්ධතිය නිර්මාණය කිරීම අසාර්ථකයි"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -392,21 +352,21 @@ msgstr "${PARTITION} කොටස මත ${FS} ගොනු පද්ධති�
 #: ../partconf.templates:17001
 msgid ""
 "An error occurred when the ${FS} file system was created on ${PARTITION}."
-msgstr "${PARTITION} මත ${FS} ගොනු පද්ධතිය නිර්මාණයේදී දෝශයක් පැනනැගිනි."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:18001
 msgid "Failed to mount ${PARTITION} on ${MOUNT}"
-msgstr " ${PARTITION} කොටස ${MOUNT} හි රැඳවීම අසාර්ථක විය"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:18001
 msgid "An error occurred when ${PARTITION} was mounted on ${MOUNT}."
-msgstr " ${PARTITION} කොටස ${MOUNT} හි රැඳවූ විට දෝශයක් මතුවිය."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -414,4 +374,4 @@ msgstr " ${PARTITION} කොටස ${MOUNT} හි රැඳවූ විට ද
 #. :sl5:
 #: ../partconf.templates:19001
 msgid "Configure and mount partitions"
-msgstr "කොටස් සකසන්න හා රඳවන්න"
+msgstr ""
