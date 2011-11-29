@@ -11,20 +11,35 @@
 # Translated by Yijun Yuan (2004), Carlos Z.F. Liu (2004,2005,2006),
 # Ming Hua (2005,2006,2007,2008), Xiyue Deng (2008), Kov Chai (2008),
 # Kenlen Lai (2008), WCM (2008), Ren Xiaolei (2008).
-# YunQiang Su <wzssyqa@gmail.com>, 2010.
+#
+#
+# Translations from iso-codes:
+#   Tobias Toedter <t.toedter@gmx.net>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#
+#   Free Software Foundation, Inc., 2002, 2003, 2007, 2008.
+#   Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
+#   Translations taken from KDE:
+#   - Wang Jian <lark@linux.net.cn>, 2000.
+#   - Carlos Z.F. Liu <carlosliu@users.sourceforge.net>, 2004 - 2006.
+#   LI Daobing <lidaobing@gmail.com>, 2007, 2008, 2009, 2010.
+#   YunQiang Su <wzssyqa@gmail.com>, 2011.
+#
+#   Mai Hao Hui <mhh@126.com>, 2001 (translations from galeon)
+# YunQiang Su <wzssyqa@gmail.com>, 2010, 2011.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2011-04-10 22:47+0000\n"
-"PO-Revision-Date: 2010-10-04 03:35+0800\n"
+"POT-Creation-Date: 2011-07-03 20:43+0200\n"
+"PO-Revision-Date: 2011-08-11 11:13+0800\n"
 "Last-Translator: YunQiang Su <wzssyqa@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+"Content-Transfer-Encoding: 8bits\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. Type: text
@@ -39,7 +54,7 @@ msgstr "不修改启动/内核字体"
 #. :sl3:
 #: ../console-setup.templates:3001
 msgid "Let the system select a suitable font"
-msgstr ""
+msgstr "系统自动选择适合的字体"
 
 #. Type: text
 #. Description
@@ -47,7 +62,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:4001
 msgid "framebuffer only"
-msgstr ""
+msgstr "只有帧缓冲"
 
 #. Type: select
 #. Choices
@@ -186,9 +201,8 @@ msgstr ". 组合 - 拉丁；斯拉夫和非斯拉夫西里尔语"
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
-#, fuzzy
 msgid "Guess optimal character set"
-msgstr "请输入任意字符"
+msgstr "猜测最优字符集"
 
 #. Type: select
 #. Description
@@ -270,22 +284,22 @@ msgstr "字体大小："
 #. Description
 #. :sl3:
 #: ../console-setup.templates:7001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console. For reference, the font "
 "used when the computer boots has size 8x16."
-msgstr "请选择 Linux 控制台的字体大小。作为参考，计算机启动时的字体大小为 16。"
+msgstr "请选择控制台的字体大小。作为参考，计算机启动时的字体大小为 8x16。"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../console-setup.templates:8001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console.  For reference, the font "
 "used when the computer boots has size 8x16.  Some font sizes require the kbd "
 "console package (not console-tools) plus framebuffer."
-msgstr "请选择 Linux 控制台的字体大小。作为参考，计算机启动时的字体大小为 16。"
+msgstr ""
+"请选择控制台的字体大小。作为参考，计算机启动时的字体大小为 8x16。某些字体大小"
+"会要求 kbd 控制台包(而非 console-tools)以及帧缓冲。"
 
 #. Type: select
 #. Description
@@ -850,14 +864,50 @@ msgstr "美国英语"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Albanian"
+msgstr "阿尔巴尼亚语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Arabic"
+msgstr "阿拉伯语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Asturian"
+msgstr "阿斯图利亚斯语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bangladesh"
+msgstr "孟加拉语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Belarusian"
 msgstr "白俄罗斯语"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Bengali"
+msgstr "孟加拉语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Belgian"
 msgstr "比利时语-拉丁1"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bosnian"
+msgstr "波斯尼亚语"
 
 #. Type: select
 #. Choices
@@ -898,6 +948,18 @@ msgstr "加拿大-多語言"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Catalan"
+msgstr "加泰罗尼亚语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Chinese"
+msgstr "汉语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Croatian"
 msgstr "克罗地亚语"
 
@@ -929,8 +991,26 @@ msgstr "多冉柯键盘(Dvorak)"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Dzongkha"
+msgstr "不丹语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Esperanto"
+msgstr "世界语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Estonian"
 msgstr "爱沙尼亚语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Ethiopian"
+msgstr "埃塞俄比亚语"
 
 #. Type: select
 #. Choices
@@ -947,6 +1027,12 @@ msgstr "法语"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Georgian"
+msgstr "格鲁吉亚语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "German"
 msgstr "德语"
 
@@ -959,8 +1045,26 @@ msgstr "希腊语"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Gujarati"
+msgstr "古吉拉特语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Gurmukhi"
+msgstr "果鲁穆奇语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Hebrew"
 msgstr "希伯来语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Hindi"
+msgstr "印地语"
 
 #. Type: select
 #. Choices
@@ -977,6 +1081,12 @@ msgstr "冰岛语"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Irish"
+msgstr "爱尔兰语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Italian"
 msgstr "意大利语"
 
@@ -989,8 +1099,50 @@ msgstr "日语"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Kannada"
+msgstr "卡纳达语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kazakh"
+msgstr "哈萨克语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Khmer"
+msgstr "高棉语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Kirghiz"
 msgstr "吉尔吉斯语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Korean"
+msgstr "朝鲜语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kurdish (F layout)"
+msgstr "库尔德语(F 布局)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kurdish (Q layout)"
+msgstr "库尔德语(Q 布局)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Lao"
+msgstr "老挝语"
 
 #. Type: select
 #. Choices
@@ -1019,8 +1171,32 @@ msgstr "马其顿语"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Malayalam"
+msgstr "马拉雅拉姆语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Nepali"
+msgstr "尼泊尔语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Northern Sami"
+msgstr "北萨马语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Norwegian"
 msgstr "挪威语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Persian"
+msgstr "波斯语"
 
 #. Type: select
 #. Choices
@@ -1033,6 +1209,12 @@ msgstr "波兰语"
 #: ../keyboard-configuration.templates:16001
 msgid "Portuguese"
 msgstr "葡萄牙语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Punjabi"
+msgstr "旁遮普语"
 
 #. Type: select
 #. Choices
@@ -1051,6 +1233,12 @@ msgstr "俄语"
 #: ../keyboard-configuration.templates:16001
 msgid "Serbian (Cyrillic)"
 msgstr "塞尔维亚语-西里尔字母"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Sinhala"
+msgstr "僧伽罗语"
 
 #. Type: select
 #. Choices
@@ -1091,6 +1279,18 @@ msgstr "瑞士德语"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Tamil"
+msgstr "泰米尔语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Telugu"
+msgstr "泰卢固语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Thai"
 msgstr "泰语"
 
@@ -1111,6 +1311,18 @@ msgstr "土耳其语(Q 布局)"
 #: ../keyboard-configuration.templates:16001
 msgid "Ukrainian"
 msgstr "乌克兰语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Uyghur"
+msgstr "维吾尔语"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Vietnamese"
+msgstr "越南语"
 
 #. Type: select
 #. Description

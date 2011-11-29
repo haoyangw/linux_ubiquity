@@ -1,0 +1,11 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	fetch = +refs/heads/*:refs/remotes/origin/*
+	url = ssh://zinoviev@git.debian.org/git/d-i/console-setup.git
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master

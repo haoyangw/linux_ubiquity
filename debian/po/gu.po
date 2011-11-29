@@ -10,13 +10,21 @@
 # Debian Installer translators, please read the D-I i18n documentation
 # in doc/i18n/i18n.txt
 # Contributor:
-# Kartik Mistry <kartik.mistry@gmail.com>, 2006-2009
+# Kartik Mistry <kartik.mistry@gmail.com>, 2006-2011
 #
+#
+# Translations from iso-codes:
+#   - translations from ICU-3.0
+#
+#   Alastair McKinstry <mckinstry@debian.org>, 2004.
+#   Kartik Mistry <kartik.mistry@gmail.com>, 2006, 2007, 2008.
+#   Ankit Patel <ankit644@yahoo.com>, 2009,2010.
+#   Sweta Kothari <swkothar@redhat.com>, 2009, 2010.
 msgid ""
 msgstr ""
 "Project-Id-Version: d-i\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2011-04-10 22:47+0000\n"
+"POT-Creation-Date: 2011-07-03 20:43+0200\n"
 "PO-Revision-Date: 2008-08-07 11:42+0530\n"
 "Last-Translator: Kartik Mistry <kartik.mistry@gmail.com>\n"
 "Language-Team: Gujarati <team@utkarsh.org>\n"
@@ -37,7 +45,7 @@ msgstr "બૂટ/કર્નલ ફોન્ટ ન બદલો"
 #. :sl3:
 #: ../console-setup.templates:3001
 msgid "Let the system select a suitable font"
-msgstr ""
+msgstr "સિસ્ટમને યોગ્ય ફોન્ટ પસંદ કરવા દો"
 
 #. Type: text
 #. Description
@@ -45,7 +53,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:4001
 msgid "framebuffer only"
-msgstr ""
+msgstr "માત્ર ફ્રેમબફર"
 
 #. Type: select
 #. Choices
@@ -184,9 +192,8 @@ msgstr ". જોડેલ - લેટિન; સ્લેવિક સિરિ�
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
-#, fuzzy
 msgid "Guess optimal character set"
-msgstr "ગમેતેમ અક્ષરો દાખલ કરો"
+msgstr "સૌથી યોગ્ય અક્ષર ગણ ધારી લો"
 
 #. Type: select
 #. Description
@@ -271,26 +278,25 @@ msgstr "ફોન્ટ માપ:"
 #. Description
 #. :sl3:
 #: ../console-setup.templates:7001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console. For reference, the font "
 "used when the computer boots has size 8x16."
 msgstr ""
-"મહેરબાની કરી લિનક્સ કોન્સોલ માટે ફોન્ટનું માપ પસંદ કરો. સંદર્ભ તરીકે, કોમ્પ્યુટર બૂટ થાય તે "
-"વખતે વપરાતા ફોન્ટનું માપ ૧૬ હોય છે."
+"મહેરબાની કરી કોન્સોલ માટે ફોન્ટનું માપ પસંદ કરો. સંદર્ભ તરીકે, કોમ્પ્યુટર બૂટ થાય તે વખતે "
+"વપરાતા ફોન્ટનું માપ ૮x૧૬ હોય છે."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../console-setup.templates:8001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console.  For reference, the font "
 "used when the computer boots has size 8x16.  Some font sizes require the kbd "
 "console package (not console-tools) plus framebuffer."
 msgstr ""
-"મહેરબાની કરી લિનક્સ કોન્સોલ માટે ફોન્ટનું માપ પસંદ કરો. સંદર્ભ તરીકે, કોમ્પ્યુટર બૂટ થાય તે "
-"વખતે વપરાતા ફોન્ટનું માપ ૧૬ હોય છે."
+"મહેરબાની કરી કોન્સોલ માટે ફોન્ટનું માપ પસંદ કરો. સંદર્ભ તરીકે, કોમ્પ્યુટર બૂટ થાય તે વખતે "
+"વપરાતા ફોન્ટનું માપ ૮x૧૬ હોય છે.  કેટલાક ફોન્ટ માપ માટે kbd કોન્સોલ પેકેજો (console-"
+"tools નહી) વત્તા ફ્રેમબફર જરૂરી છે."
 
 #. Type: select
 #. Description
@@ -865,14 +871,50 @@ msgstr "અમેરિકન અંગ્રેજી"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Albanian"
+msgstr "અલ્બેનિયન"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Arabic"
+msgstr "અરેબિક"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Asturian"
+msgstr "એસ્ટુરિઅન"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bangladesh"
+msgstr "બાંગ્લાદેશ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Belarusian"
 msgstr "બેલારશિયન"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Bengali"
+msgstr "બંગાળી"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Belgian"
-msgstr "બેલ્જીયન-૨-લેટિન૧"
+msgstr "બેલ્જીયન"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bosnian"
+msgstr "બોસનીયન"
 
 #. Type: select
 #. Choices
@@ -896,7 +938,7 @@ msgstr "બલ્ગેરિયન"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Bulgarian (phonetic layout)"
-msgstr "બલ્ગેરિયન-phonetic"
+msgstr "બલ્ગેરિયન (ફોનેટિક દેખાવ)"
 
 #. Type: select
 #. Choices
@@ -908,7 +950,19 @@ msgstr "કેનેડિયન ફ્રેન્ચ"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Canadian Multilingual"
-msgstr "કેનેડિઅન-મલ્ટિ"
+msgstr "કેનેડિયન બહુભાષીય"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Catalan"
+msgstr "કેટેલાન"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Chinese"
+msgstr "ચીની"
 
 #. Type: select
 #. Choices
@@ -920,13 +974,13 @@ msgstr "ક્રોએશિયન"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Czech"
-msgstr "ચૅઝ-લેટિન૨"
+msgstr "ચૅઝ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Danish"
-msgstr "ડેનિશ-લેટિન૧"
+msgstr "ડેનિશ"
 
 #. Type: select
 #. Choices
@@ -943,8 +997,26 @@ msgstr "ડવોરાક"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Dzongkha"
+msgstr "ડ્જોન્ગખા"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Esperanto"
+msgstr "ઇસ્પેરાન્ટો"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Estonian"
 msgstr "ઇસ્ટોનિયન"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Ethiopian"
+msgstr "ઇથિઓપિક"
 
 #. Type: select
 #. Choices
@@ -961,6 +1033,12 @@ msgstr "ફ્રેન્ચ"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Georgian"
+msgstr "જોર્જિયન"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "German"
 msgstr "જર્મન"
 
@@ -973,8 +1051,26 @@ msgstr "ગ્રીક"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Gujarati"
+msgstr "ગુજરાતી"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Gurmukhi"
+msgstr "ગુરુમુખી"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Hebrew"
 msgstr "હિબ્રુ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Hindi"
+msgstr "હિન્દી"
 
 #. Type: select
 #. Choices
@@ -991,6 +1087,12 @@ msgstr "આઇસલેન્ડિક"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Irish"
+msgstr "ઇરિશ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Italian"
 msgstr "ઇટાલિયન"
 
@@ -1003,14 +1105,56 @@ msgstr "જાપાનીઝ"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Kannada"
+msgstr "કન્નડ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kazakh"
+msgstr "કઝાખ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Khmer"
+msgstr "ખ્મેર"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Kirghiz"
 msgstr "કિર્ગિઝ"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Korean"
+msgstr "કોરિયન"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kurdish (F layout)"
+msgstr "કુર્દીશ (F દેખાવ)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kurdish (Q layout)"
+msgstr "કુર્દીશ (Q દેખાવ)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Lao"
+msgstr "લાઓ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Latin American"
-msgstr "લેટિન-લેટિન૧"
+msgstr "લેટિન અમેરિકન"
 
 #. Type: select
 #. Choices
@@ -1033,8 +1177,32 @@ msgstr "મેસેડોનિયન"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Malayalam"
+msgstr "મલયાલમ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Nepali"
+msgstr "નેપાળી"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Northern Sami"
+msgstr "ઉત્તરી સામી"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Norwegian"
 msgstr "નોર્વેજીયન"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Persian"
+msgstr "પર્સિયન"
 
 #. Type: select
 #. Choices
@@ -1047,6 +1215,12 @@ msgstr "પોલીશ"
 #: ../keyboard-configuration.templates:16001
 msgid "Portuguese"
 msgstr "પોર્ટુગીઝ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Punjabi"
+msgstr "પંજાબી"
 
 #. Type: select
 #. Choices
@@ -1064,7 +1238,13 @@ msgstr "રશિયન"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Serbian (Cyrillic)"
-msgstr "સર્બિયન-સિરીલીક"
+msgstr "સર્બિયન (સિરીલીક)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Sinhala"
+msgstr "સિંહાલા"
 
 #. Type: select
 #. Choices
@@ -1105,6 +1285,18 @@ msgstr "સ્વીસ જર્મન"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Tamil"
+msgstr "તમિલ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Telugu"
+msgstr "તેલુગુ"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Thai"
 msgstr "થાઇ"
 
@@ -1112,19 +1304,31 @@ msgstr "થાઇ"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Turkish (F layout)"
-msgstr "તુર્કિશ-f લેઆઉટ"
+msgstr "તુર્કિશ (F દેખાવ)"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Turkish (Q layout)"
-msgstr "તુર્કિશ-q લેઆઉટ"
+msgstr "તુર્કિશ (Q દેખાવ)"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Ukrainian"
 msgstr "યુક્રેનિયન"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Uyghur"
+msgstr "ઉગ્હુર"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Vietnamese"
+msgstr "વિયેતનામી"
 
 #. Type: select
 #. Description

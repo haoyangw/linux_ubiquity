@@ -9,13 +9,18 @@
 # Copyright @ 2006 Free Software Foundation, Inc.
 # Sonam Rinchen <somchen@druknet.bt>, 2006.
 #
+#
+# Translations from iso-codes:
+#   Free Software Foundation, Inc., 2006
+#   Kinley Tshering <gaseokuenden2k3@hotmail.com>, 2006
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: dDz.po\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2011-04-10 22:47+0000\n"
-"PO-Revision-Date: 2010-11-16 23:22-0500\n"
-"Last-Translator: Jurmey Rabgay <jrabgay@dit.gov.bt>\n"
+"POT-Creation-Date: 2011-07-03 20:43+0200\n"
+"PO-Revision-Date: 2011-10-03 14:55+0530\n"
+"Last-Translator: Yumkee <ylhamo@dit.gov.bt>\n"
 "Language-Team: Dzongkha <pgeyleg@dit.gov.bt>\n"
 "Language: dz\n"
 "MIME-Version: 1.0\n"
@@ -35,7 +40,7 @@ msgstr "བུཊི་/ཀར་ནེལ་ ཡིག་གཟུགས་བ�
 #. :sl3:
 #: ../console-setup.templates:3001
 msgid "Let the system select a suitable font"
-msgstr ""
+msgstr "རིམ་ལུགས་ལུ་ འོས་འབབ་ཡོད་པའི་ཡིག་གཟུགས་ སེལ་འཐུ་འབད་བཅུག།"
 
 #. Type: text
 #. Description
@@ -43,7 +48,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:4001
 msgid "framebuffer only"
-msgstr ""
+msgstr "གཞི་ཁྲམ་གནད་ཁོངས་རྐྱངམ་ཅིག།"
 
 #. Type: select
 #. Choices
@@ -182,16 +187,15 @@ msgstr ". མཉམ་བསྡོམས་འབད་ཡོདཔ་ - ལེ�
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
-#, fuzzy
 msgid "Guess optimal character set"
-msgstr "གང་བྱུང་ཡིག་འབྲུ་ཚུ་བཙུགས།"
+msgstr "གང་དྲག་ ཡིག་འབྲུའི་ཆ་ཚན་ ཕོ་ཚད་དཔག།"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../console-setup.templates:5002
 msgid "Character set to support:"
-msgstr "ངོས་ལེན་འབད་ནིའི་ཡིག་འབྲུ་ཆ་ཚན:"
+msgstr "རྒྱབ་སྐྱོར་འབད་ནིའི་ ཡིག་འབྲུའི་ཆ་ཚན།"
 
 #. Type: select
 #. Description
@@ -270,33 +274,32 @@ msgstr "ཡིག་གཟུགས་ཀྱི་ཚད:"
 #. Description
 #. :sl3:
 #: ../console-setup.templates:7001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console. For reference, the font "
 "used when the computer boots has size 8x16."
 msgstr ""
-"ལི་ནགསི་མ་སྒྲོམ་གྱི་དོན་ལུ་ཡིག་གཟུགས་ཀྱི་ཚད་སེལ་འཐུ་འབད་གནང་། གཞི་བསྟུན་གྱི་དོན་ལུ་ གློག་རིག་བུཊིསི་ལུ་ "
-"ཚད་༡༦ ཡོད་པའི་སྐབས་ལག་ལེན་འཐབ་ཡོད་མི་ཡིག་གཟུགས།"
+"མ་སྒྲོམ་གྱི་དོན་ལུ་ཡིག་གཟུགས་ཀྱི་ཚད་སེལ་འཐུ་འབད་གནང་། གཞི་བསྟུན་གྱི་དོན་ལུ་ གློག་རིག་བུཊིསི་ལུ་ ཚད་ "
+"༨x༡༦ ཡོད་པའི་སྐབས་ལག་ལེན་འཐབ་ཡོད་མི་ཡིག་གཟུགས།"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../console-setup.templates:8001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console.  For reference, the font "
 "used when the computer boots has size 8x16.  Some font sizes require the kbd "
 "console package (not console-tools) plus framebuffer."
 msgstr ""
-"ལི་ནགསི་མ་སྒྲོམ་གྱི་དོན་ལུ་ཡིག་གཟུགས་ཀྱི་ཚད་སེལ་འཐུ་འབད་གནང་། གཞི་བསྟུན་གྱི་དོན་ལུ་ གློག་རིག་བུཊིསི་ལུ་ "
-"ཚད་༡༦ ཡོད་པའི་སྐབས་ལག་ལེན་འཐབ་ཡོད་མི་ཡིག་གཟུགས།"
+"མ་སྒྲོམ་གྱི་དོན་ལུ་ཡིག་གཟུགས་ཀྱི་ཚད་སེལ་འཐུ་འབད་གནང་། གཞི་བསྟུན་གྱི་དོན་ལུ་ གློག་རིག་བུཊིསི་ལུ་ ཚད་༡༦ "
+"ཡོད་པའི་སྐབས་ལག་ལེན་འཐབ་ཡོད་མི་ཡིག་གཟུགས། ཡིག་གཟུགས་ཀྱི་ཚད་ལ་ལུ་ཅིག་ལུ་  ( མ་སྒྲོམ-ལག་ཆས་ མ་ཡིན་"
+"པའི) kbd མ་སྒྲོམ་ཐུམ་སྒྲིལ་དང་ གཞི་ཁྲམ་གནད་ཁོངས་དགོཔ་ཨིན།"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../console-setup.templates:9001
 msgid "Encoding to use on the console:"
-msgstr "མ་སྒྲོམ་གུ་ལག་ལེན་འཐབ་ནིའི་ཨེན་ཀོ་ཌིང་:"
+msgstr "མ་སྒྲོམ་གུ་ལག་ལེན་འཐབ་ནིའི་ ཨིན་ཀོ་ཌིང་།"
 
 #. Type: text
 #. Description
@@ -326,9 +329,8 @@ msgstr "ལྡེ་སྒྲོམ་དཔེ་:"
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:4001
-#, fuzzy
 msgid "Please select the model of the keyboard of this machine."
-msgstr "རིམ་སྒྲིག་འབད་ནིའི་དོན་ལུ་ལྡེ་སྒྲོམ་གྱི་དབྱེ་བ་ཚུ་གདམ་ཁ་བརྐྱབ་གནང་།"
+msgstr "གློག་འཕྲུལ་འདི་གི་ལྡེ་སྒྲོམ་གྱི་དཔེ་སེལ་འཐུ་འབད་གནང་།"
 
 #. Type: select
 #. Description
@@ -370,9 +372,8 @@ msgstr "ཧརཊི་ཌིཀིསི་དེ་གློག་འཕྲུ
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:7001
-#, fuzzy
 msgid "Keep the current keyboard layout in the configuration file?"
-msgstr "ད་ལྟོའི་བར་བཅད་སྒྲིག་བཀོད་འབད་བཞག་ནི་དང་  LVMརིམ་སྒྲིག་འབད?"
+msgstr "ད་ལྟོའི་ ལྡེ་སྒྲོམ་སྒྲིག་བཀོད་འདི་ རིམ་སྒྲིག་ཡིག་སྣོད་ནང་བཞག་ནི་ཨིན་ན?"
 
 #. Type: boolean
 #. Description
@@ -421,21 +422,19 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:8001
-#, fuzzy
 msgid ""
 "Please choose whether you want to keep it. If you choose this option, no "
 "questions about the keyboard layout will be asked."
 msgstr ""
-"ཁྱོད་ཀྱིས་བར་བཅད་གསརཔ་ཚུ་འགོ་ལས་དང་ཡང་ཅིན་མཇུག་གི་བར་སྟོང་ཡོད་མི་ནང་གསར་བསྐྲུན་འབད་ནི་ཨིན་ན་"
-"གདམ་ཁ་རྐྱབ་གནང་།"
+"ཁྱོད་ར་འདི་ཕཞག་ནི་ཨིན་ན་གདམ་ཁ་རྐྱབ་གནང་། ཁྱོད་ཀྱིས་འདི་གདམ་ཁ་བརྐྱབ་པ་ཅིན་ ལྡེ་སྒྲོམ་སྒྲིག་བཀོད་ཀྱི་སྐོར་"
+"ལས་ དྲི་བ་ཚུ་མི་འདྲི།"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:9001
-#, fuzzy
 msgid "Keep current keyboard options in the configuration file?"
-msgstr "གསང་བཟོ་རིམ་སྒྲིག་འབད་ནི་ལུ་འཐུས་ཤོར།"
+msgstr "ད་ལྟོའི་ ལྡེ་སྒྲོམ་ གདམ་ཁ་ཚུ་ རིམ་སྒྲིག་ཡིག་སྣོད་ནང་བཞག་ནི་ཨིན་ན?"
 
 #. Type: boolean
 #. Description
@@ -452,13 +451,10 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:9001
-#, fuzzy
 msgid ""
 "If you choose to keep these options, no questions about the keyboard options "
 "will be asked."
-msgstr ""
-"ཁྱོད་ཀྱིས་བར་བཅད་གསརཔ་ཚུ་འགོ་ལས་དང་ཡང་ཅིན་མཇུག་གི་བར་སྟོང་ཡོད་མི་ནང་གསར་བསྐྲུན་འབད་ནི་ཨིན་ན་"
-"གདམ་ཁ་རྐྱབ་གནང་།"
+msgstr "ཁྱོད་ཀྱིས་གདམ་ཁ་འདི་ཚུ་བཞག་པ་ཅིན་ ལྡེ་སྒྲོམ་གདམ་ཁའི་སྐོར་ལས་ དྲི་བ་ཚུ་མི་འདྲི།"
 
 #. Type: boolean
 #. Description
@@ -484,11 +480,10 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../keyboard-configuration.templates:10001
-#, fuzzy
 msgid ""
 "If you choose to keep it, no questions about the keyboard options will be "
 "asked."
-msgstr "དེ་གདམ་ཁ་བརྐྱབ་པ་ཅིན་ ལྡེ་སྒྲོམ་གདམ་ཁའི་སྐོར་ལས་དྲི་བ་མི་བཀོད།"
+msgstr "འདི་བཞག་ནིའི་གདམ་ཁ་བརྐྱབ་པ་ཅིན་ ལྡེ་སྒྲོམ་གདམ་ཁའི་སྐོར་ལས་དྲི་བ་མི་བཀོད།"
 
 #. Type: select
 #. Choices
@@ -765,9 +760,8 @@ msgstr "ཁྱོད་ཀྱིས་ \"No temporary switch\" འདི་ག�
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
-#, fuzzy
 msgid "The default for the keyboard layout"
-msgstr "ལྡེ་སྒྲོམ་སྒྲིག་བཀོད་སེལ་འཐུ་འབད།"
+msgstr "ལྡེ་སྒྲོམ་སྒྲིག་བཀོད་ཀྱི་དོན་ལུ་སྔོན་སྒྲིག་"
 
 #. Type: select
 #. Choices
@@ -823,9 +817,8 @@ msgstr "ཀོམ་པོསི་ལྡེ་ཡིག་མིན་འདུ
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:14002
-#, fuzzy
 msgid "Compose key:"
-msgstr "ཌིཀསི་གདམ་ཁ་རྐྱབས:"
+msgstr "ལྡེ་ཡིག་བཟོ:"
 
 #. Type: select
 #. Description
@@ -880,8 +873,39 @@ msgstr "ཨ་མི་རི་ཀཱན་ ཨིང་ལིཤ།"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+#, fuzzy
+msgid "Albanian"
+msgstr "རོ་མ་ནི་ཡཱན། "
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Arabic"
+msgstr "ཨ་ར་བིཀ།"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Asturian"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bangladesh"
+msgstr "བང་ལ་དེཤི།"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Belarusian"
 msgstr "བེ་ལ་རུ་སི་ཡཱན། "
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bengali"
+msgstr ""
 
 # console-keymaps-acorn, Belgian
 #. Type: select
@@ -889,6 +913,13 @@ msgstr "བེ་ལ་རུ་སི་ཡཱན། "
 #: ../keyboard-configuration.templates:16001
 msgid "Belgian"
 msgstr "བེལ་ཇི་ཡཱན།"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+#, fuzzy
+msgid "Bosnian"
+msgstr "ཨིསི་ཊོ་ནི་ཡཱན།"
 
 # console-keymaps-acorn, Brazilian
 #. Type: select
@@ -931,6 +962,18 @@ msgstr "ཀེ་ན་ཌི་ཡཱན་ ཕིརེནཆི།"
 msgid "Canadian Multilingual"
 msgstr "ཀེ་ན་ཌི་ཡཱན་ སྐད་སྣ།"
 
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Catalan"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Chinese"
+msgstr ""
+
 # console-keymaps-acorn, Croatian
 #. Type: select
 #. Choices
@@ -968,8 +1011,27 @@ msgstr "ཌབ་རག"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Dzongkha"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Esperanto"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Estonian"
 msgstr "ཨིསི་ཊོ་ནི་ཡཱན།"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+#, fuzzy
+msgid "Ethiopian"
+msgstr ". ཨི་ཐིའོ་པིཀ"
 
 # console-keymaps-acorn, Finnish
 #. Type: select
@@ -985,6 +1047,12 @@ msgstr "ཕིན་ནིཤ།"
 msgid "French"
 msgstr "ཕིརེནཆི།"
 
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Georgian"
+msgstr "ཇིའོར་ཇི་ཡཱན།"
+
 # console-keymaps-acorn, German
 #. Type: select
 #. Choices
@@ -998,12 +1066,30 @@ msgstr "ཇར་མཱན།"
 msgid "Greek"
 msgstr "གི་རིཀ།"
 
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Gujarati"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Gurmukhi"
+msgstr ""
+
 # console-keymaps-acorn, Hebrew
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Hebrew"
 msgstr "ཧེབ་བིརིའུ།"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Hindi"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -1017,6 +1103,12 @@ msgstr "ཧང་ག་རི་ཡཱན།"
 #: ../keyboard-configuration.templates:16001
 msgid "Icelandic"
 msgstr "ཨའིསི་ལེན་ཌིཀ།"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Irish"
+msgstr ""
 
 # console-keymaps-acorn, Italian
 #. Type: select
@@ -1035,8 +1127,54 @@ msgstr "ཇ་པ་ནིསི།"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Kannada"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kazakh"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Khmer"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Kirghiz"
 msgstr "ཀིར་གིསི་"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Korean"
+msgstr ""
+
+# console-keymaps-acorn, Russian
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+#, fuzzy
+msgid "Kurdish (F layout)"
+msgstr "ཊར་ཀིཤ། (ཨེཕ་སྒྲིག་བཀོད།)"
+
+# console-keymaps-acorn, Turkish
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+#, fuzzy
+msgid "Kurdish (Q layout)"
+msgstr "ཊར་ཀིཤ།(ཀེཡུ་ སྒྲིག་བཀོད།)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Lao"
+msgstr "ལའོ།"
 
 # console-keymaps-acorn, Swiss
 #. Type: select
@@ -1064,12 +1202,38 @@ msgstr "ལི་ཐུ་འ་ནི་ཡཱན།"
 msgid "Macedonian"
 msgstr "མེ་སི་ཌོ་ནི་ཡཱན།"
 
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Malayalam"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Nepali"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+#, fuzzy
+msgid "Northern Sami"
+msgstr "བྱང་ ཨེ་མི་རི་ཀ"
+
 # console-keymaps-acorn, Norwegian
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Norwegian"
 msgstr "ནོར་ཝེ་ཇི་ཡཱན།"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+#, fuzzy
+msgid "Persian"
+msgstr "བེ་ལ་རུ་སི་ཡཱན། "
 
 # console-keymaps-acorn, Polish
 #. Type: select
@@ -1084,6 +1248,12 @@ msgstr "པོ་ལིཤ།"
 #: ../keyboard-configuration.templates:16001
 msgid "Portuguese"
 msgstr "པོར་ཊུ་གིསི། "
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Punjabi"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -1103,6 +1273,12 @@ msgstr "ར་ཤི་ཡཱན།"
 #: ../keyboard-configuration.templates:16001
 msgid "Serbian (Cyrillic)"
 msgstr "སར་བི་ཡཱན། (སི་རི་ལིཀ)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Sinhala"
+msgstr ""
 
 # console-keymaps-acorn, Slovakian
 #. Type: select
@@ -1149,6 +1325,18 @@ msgstr "སུའིསི་ཇར་མཱན།"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Tamil"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Telugu"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Thai"
 msgstr "ཐཱེ།"
 
@@ -1171,6 +1359,19 @@ msgstr "ཊར་ཀིཤ།(ཀེཡུ་ སྒྲིག་བཀོད།)
 #: ../keyboard-configuration.templates:16001
 msgid "Ukrainian"
 msgstr "ཡུཀ་རའི་ནི་ཡཱན།"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Uyghur"
+msgstr ""
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+#, fuzzy
+msgid "Vietnamese"
+msgstr ". ལེ་ཊིན་ - ཝེཊི་ན་མིསི།"
 
 #. Type: select
 #. Description

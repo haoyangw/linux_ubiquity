@@ -7,18 +7,27 @@
 # Basque messages for debian-installer.
 # Copyright (C) 2003 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
-# Inaki Larranaga Murgoitio 2005
-#
-# Piarres Beobide <pi@beobide.net>, 2004, 2005, 2006, 2007, 2008, 2009.
+# Translations from iso-codes:
+# Copyright (C)
+# Translations from KDE:
+# Piarres Beobide <pi@beobide.net>, 2004-2009, 2011.
 # Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2008, 2010.
+# Mikel Olasagasti <hey_neken@mundurat.net>, 2004.
+# Piarres Beobide Egaña <pi@beobide.net>, 2004,2006,2007, 2008, 2009.
+# Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2010.
+# Free Software Foundation, Inc., 2002.
+# Alastair McKinstry <mckinstry@computer.org>, 2002.
+# Marcos Goienetxe <marcos_g@infonegocio.com>, 2002.
+# Piarres Beobide <pi@beobide.net>, 2008.
+# Xabier Bilbao <xabidu@gmail.com>, 2008.
 msgid ""
 msgstr ""
 "Project-Id-Version: eu\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2011-04-10 22:47+0000\n"
-"PO-Revision-Date: 2011-01-25 07:19+0200\n"
+"POT-Creation-Date: 2011-07-03 20:43+0200\n"
+"PO-Revision-Date: 2011-09-24 15:53+0200\n"
 "Last-Translator: Piarres Beobide <pi@beobide.net>\n"
-"Language-Team: Basque <kde-i18n-doc@kde.org>\n"
+"Language-Team: debian-l10n-eu@lists.debian.org\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -38,7 +47,7 @@ msgstr "Ez aldatu abio/kernel letra-tipoa"
 #. :sl3:
 #: ../console-setup.templates:3001
 msgid "Let the system select a suitable font"
-msgstr ""
+msgstr "Utzi sistemari letra-tipo egokia hautatzen"
 
 #. Type: text
 #. Description
@@ -46,7 +55,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:4001
 msgid "framebuffer only"
-msgstr ""
+msgstr "framebuffer soilik"
 
 #. Type: select
 #. Choices
@@ -187,9 +196,8 @@ msgstr ". Askotarikoa - Latina; Eslaviar eta ez-eslaviar Zirilikoa"
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
-#, fuzzy
 msgid "Guess optimal character set"
-msgstr "Sartu ausazko karaktereak"
+msgstr "Igarri karaktere-joko egokiena"
 
 #. Type: select
 #. Description
@@ -275,26 +283,26 @@ msgstr "Letra-tipo tamaina:"
 #. Description
 #. :sl3:
 #: ../console-setup.templates:7001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console. For reference, the font "
 "used when the computer boots has size 8x16."
 msgstr ""
 "Mesedez hautatu Linux kontsolarako letra-tipo tamaina. Erreferentzia gisa: "
-"zure ordenagailuak abiaraztean erabiltzen duen tamaina 16 da."
+"zure ordenagailuak abiaraztean erabiltzen duen tamaina 8x16 da."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../console-setup.templates:8001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console.  For reference, the font "
 "used when the computer boots has size 8x16.  Some font sizes require the kbd "
 "console package (not console-tools) plus framebuffer."
 msgstr ""
 "Mesedez hautatu Linux kontsolarako letra-tipo tamaina. Erreferentzia gisa: "
-"zure ordenagailuak abiaraztean erabiltzen duen tamaina 16 da."
+"zure ordenagailuak abiaraztean erabiltzen duen tamaina 16 da. Zenbait letra-"
+"tipo tamainak kbd kontsola paketea (ez console-tools) eta framebufferbehar "
+"dituzte."
 
 #. Type: select
 #. Description
@@ -702,7 +710,7 @@ msgstr ""
 "Aukera ergonomikoenak Ezker Alt eta Blokeatu Maiuskulak teklek dirudite "
 "(bestela Maius+Blokeatu Maiuskulak erabili tamaina arruntera aldatzeko). "
 "Beste hautapen oso erabili bat Alt+Maius tekla-konbinazioa da, kontuan izan "
-"kasu honetan Alt+Maius  tekla konbinazioak Emacs edo beste programetan duen "
+"kasu honetan Alt+Maius tekla konbinazioak Emacs edo beste programetan duen "
 "erabilera galduko duela."
 
 #. Type: select
@@ -852,8 +860,8 @@ msgid ""
 msgstr ""
 "Testuzko kontsola batean tekla konposatuak ez dute funtzionatzen Unicode "
 "moduan. Unicode moduan ez dagoenean, berdin izanik hemen zer aukeratzen "
-"duzun, Ktrl + puntua teklen konbinbazioa erabil dezakezu beti tekla "
-"konposatu gisa."
+"duzun, Ktrl + puntua teklen konbinazioa erabil dezakezu beti tekla konposatu "
+"gisa."
 
 #. Type: boolean
 #. Description
@@ -882,14 +890,50 @@ msgstr "AEBko ingelesa"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Albanian"
+msgstr "Albaniera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Arabic"
+msgstr "Arabiera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Asturian"
+msgstr "Asturiarra"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bangladesh"
+msgstr "Bangladesh"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Belarusian"
 msgstr "Bielorrusiarra"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Bengali"
+msgstr "Bengalera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Belgian"
 msgstr "Belgikarra"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bosnian"
+msgstr "Bosniera"
 
 #. Type: select
 #. Choices
@@ -930,6 +974,18 @@ msgstr "Kanadar eleanitza"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Catalan"
+msgstr "Katalana"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Chinese"
+msgstr "Txinera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Croatian"
 msgstr "Kroaziarra"
 
@@ -960,8 +1016,26 @@ msgstr "Dvorak"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Dzongkha"
+msgstr "Dzongkha"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Esperanto"
+msgstr "Esperantoa"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Estonian"
 msgstr "Estoniarra"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Ethiopian"
+msgstr "Etiopiarra"
 
 #. Type: select
 #. Choices
@@ -978,6 +1052,12 @@ msgstr "Frantsesa"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Georgian"
+msgstr "Georgiera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "German"
 msgstr "Alemaniarra"
 
@@ -990,8 +1070,26 @@ msgstr "Greziarra"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Gujarati"
+msgstr "Gujeratera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Gurmukhi"
+msgstr "Gurmukhi"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Hebrew"
 msgstr "Hebrearra"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Hindi"
+msgstr "Hindi"
 
 #. Type: select
 #. Choices
@@ -1008,6 +1106,12 @@ msgstr "Islandiarra"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Irish"
+msgstr "Irlandera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Italian"
 msgstr "Italiarra"
 
@@ -1020,8 +1124,50 @@ msgstr "Japoniarra"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Kannada"
+msgstr "Kannada"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kazakh"
+msgstr "Kazakhera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Khmer"
+msgstr "Khmer"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Kirghiz"
 msgstr "Kirghizarra"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Korean"
+msgstr "Koreera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kurdish (F layout)"
+msgstr "Kurduera (F diseinua)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kurdish (Q layout)"
+msgstr "Kurduera (Q diseinua)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Lao"
+msgstr "Laosera"
 
 #. Type: select
 #. Choices
@@ -1050,8 +1196,32 @@ msgstr "Mazedoniarra"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Malayalam"
+msgstr "Malayalamera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Nepali"
+msgstr "Nepalera"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Northern Sami"
+msgstr "Iparraldeko Samiarra"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Norwegian"
 msgstr "Norvegiarra"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Persian"
+msgstr "Persiera"
 
 #. Type: select
 #. Choices
@@ -1064,6 +1234,12 @@ msgstr "Poloniarra"
 #: ../keyboard-configuration.templates:16001
 msgid "Portuguese"
 msgstr "Portugesa"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Punjabi"
+msgstr "Panjabiarra"
 
 #. Type: select
 #. Choices
@@ -1082,6 +1258,12 @@ msgstr "Errusiarra"
 #: ../keyboard-configuration.templates:16001
 msgid "Serbian (Cyrillic)"
 msgstr "Serbiarra (Zirilikoa)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Sinhala"
+msgstr "Sinhala"
 
 #. Type: select
 #. Choices
@@ -1122,6 +1304,18 @@ msgstr "Suitzako alemaniarra"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Tamil"
+msgstr "Tamil-a"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Telugu"
+msgstr "Telugu-a"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Thai"
 msgstr "Thailandiarra"
 
@@ -1142,6 +1336,18 @@ msgstr "Turkiarra (Q diseinua)"
 #: ../keyboard-configuration.templates:16001
 msgid "Ukrainian"
 msgstr "Ukraniarra"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Uyghur"
+msgstr "Uyghur"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Vietnamese"
+msgstr "Vietnamera"
 
 #. Type: select
 #. Description

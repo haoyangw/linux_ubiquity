@@ -12,14 +12,31 @@
 # Amit Dovev <debian.translator@gmail.com>, 2007.
 # Meital Bourvine <meitalbourvine@gmail.com>, 2007.
 # Omer Zak <w1@zak.co.il>, 2008, 2010.
-# Lior Kaplan <kaplan@debian.org>, 2004-2007, 2008, 2010.
+# Lior Kaplan <kaplan@debian.org>, 2004-2007, 2008, 2010, 2011.
+#
+#
+# Translations from iso-codes:
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#   Free Software Foundation, Inc., 2002,2004
+#   Alastair McKinstry <mckinstry@computer.org>, 2002
+#   Translations from KDE:
+#   Meni Livne <livne@kde.org>, 2000.
+#
+#   Translations taken from KDE:
+#
+#   Free Software Foundation, Inc., 2002,2003.
+#   Alastair McKinstry <mckinstry@computer.org>, 2002.
+#   - Meni Livne <livne@kde.org>, 2000.
+#   Lior Kaplan <kaplan@debian.org>, 2005,2006, 2007, 2008, 2010.
+#   Meital Bourvine <meitalbourvine@gmail.com>, 2007.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: he\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2011-04-10 22:47+0000\n"
-"PO-Revision-Date: 2010-09-04 12:45+0300\n"
+"POT-Creation-Date: 2011-07-03 20:43+0200\n"
+"PO-Revision-Date: 2011-11-09 22:16+0200\n"
 "Last-Translator: Lior Kaplan <kaplan@debian.org>\n"
 "Language-Team: Hebrew <>\n"
 "Language: he\n"
@@ -307,15 +324,13 @@ msgstr "קידוד לשימוש במסוף:"
 #. Main menu item. Please keep below 55 columns
 #. :sl1:
 #: ../keyboard-configuration.templates:2001
-#, fuzzy
 msgid "Configure the keyboard"
-msgstr "הגדרות רשת"
+msgstr "הגדרות מקלדת"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:3001
-#, fuzzy
 msgid "Other"
 msgstr "אחר"
 
@@ -323,25 +338,22 @@ msgstr "אחר"
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:4001
-#, fuzzy
 msgid "Keyboard model:"
-msgstr "בחירת פריסת מקלדת"
+msgstr "מודל המקלדת:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:4001
-#, fuzzy
 msgid "Please select the model of the keyboard of this machine."
-msgstr "נא לבחור את סוג המקלדת שתוגדר."
+msgstr "נא לבחור את מודל המקלדת של מכונה זאת."
 
 #. Type: select
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:5001
-#, fuzzy
 msgid "Country of origin for the keyboard:"
-msgstr "סוג המקלדת:"
+msgstr "מדינת מוצא של המקלדת:"
 
 #. Type: select
 #. Description
@@ -357,17 +369,15 @@ msgstr ""
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:6001
-#, fuzzy
 msgid "Keyboard layout:"
-msgstr "בחירת פריסת מקלדת"
+msgstr "פריסת מקלדת:"
 
 #. Type: select
 #. Description
 #. :sl1:
 #: ../keyboard-configuration.templates:6001
-#, fuzzy
 msgid "Please select the layout matching the keyboard for this machine."
-msgstr "בדוק שדיסק קשיח מחובר למחשב זה."
+msgstr "בחר בבקשה את הפריסה המתאימה למקלדת של מכונה זאת."
 
 #. Type: boolean
 #. Description
@@ -487,7 +497,7 @@ msgstr "בחר האם ליצור את המחיצה החדשה בתחילת או 
 #: ../keyboard-configuration.templates:11001
 #: ../keyboard-configuration.templates:14001
 msgid "Caps Lock"
-msgstr ""
+msgstr "Caps Lock"
 
 #. Type: select
 #. Choices
@@ -506,7 +516,7 @@ msgstr ""
 #: ../keyboard-configuration.templates:13001
 #: ../keyboard-configuration.templates:14001
 msgid "Right Alt (AltGr)"
-msgstr ""
+msgstr "Alt ימני (AltGr)"
 
 #. Type: select
 #. Choices
@@ -521,14 +531,14 @@ msgstr ""
 #: ../keyboard-configuration.templates:13001
 #: ../keyboard-configuration.templates:14001
 msgid "Right Control"
-msgstr ""
+msgstr "Control ימני"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Right Shift"
-msgstr ""
+msgstr "Shift ימני"
 
 #. Type: select
 #. Choices
@@ -547,7 +557,7 @@ msgstr ""
 #: ../keyboard-configuration.templates:13001
 #: ../keyboard-configuration.templates:14001
 msgid "Right Logo key"
-msgstr ""
+msgstr "מקש לוגו ימני"
 
 #. Type: select
 #. Choices
@@ -562,42 +572,42 @@ msgstr ""
 #: ../keyboard-configuration.templates:13001
 #: ../keyboard-configuration.templates:14001
 msgid "Menu key"
-msgstr ""
+msgstr "מקש תפריט"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Alt+Shift"
-msgstr ""
+msgstr "Alt+Shift"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Control+Shift"
-msgstr ""
+msgstr "Control+Shift"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Control+Alt"
-msgstr ""
+msgstr "Control+Alt"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Alt+Caps Lock"
-msgstr ""
+msgstr "Alt+Caps Lock"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Left Control+Left Shift"
-msgstr ""
+msgstr "Control שמאלי + Shift שמאלי"
 
 #. Type: select
 #. Choices
@@ -612,21 +622,21 @@ msgstr ""
 #: ../keyboard-configuration.templates:12001
 #: ../keyboard-configuration.templates:13001
 msgid "Left Alt"
-msgstr ""
+msgstr "Alt שמאלי"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Left Control"
-msgstr ""
+msgstr "Control שמאלי"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Left Shift"
-msgstr ""
+msgstr "Shift  שמאלי"
 
 #. Type: select
 #. Choices
@@ -645,21 +655,21 @@ msgstr ""
 #: ../keyboard-configuration.templates:13001
 #: ../keyboard-configuration.templates:14001
 msgid "Left Logo key"
-msgstr ""
+msgstr "מקש לוגו שמאלי"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Scroll Lock key"
-msgstr ""
+msgstr "מקש נעילה גלילה"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "No toggling"
-msgstr ""
+msgstr "ללא החלפה"
 
 #. Type: select
 #. Description
@@ -700,7 +710,7 @@ msgstr ""
 #. :sl2:
 #: ../keyboard-configuration.templates:12001
 msgid "No temporary switch"
-msgstr ""
+msgstr "אין החלפה זמנית"
 
 #. Type: select
 #. Choices
@@ -711,14 +721,14 @@ msgstr ""
 #: ../keyboard-configuration.templates:12001
 #: ../keyboard-configuration.templates:13001
 msgid "Both Logo keys"
-msgstr ""
+msgstr "שני מקשי הלוגו"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:12002
 msgid "Method for temporarily toggling between national and Latin input:"
-msgstr ""
+msgstr "שיטה להחלפה זמנית בין קלט לאומי לבין קלט לטיני:"
 
 #. Type: select
 #. Description
@@ -731,49 +741,52 @@ msgid ""
 "That key may also be used to input national letters when the keyboard is in "
 "Latin mode."
 msgstr ""
+"כאשר המקלדת במצא לאומי (לא לטיני) ויש צורך להקליד רק מספר אותיות בלטינית, "
+"יתכן וזה יהיה יותר נוח לעבור זמנית למצב לטיני. המקלדת תשאר במצב זה כל עוד "
+"המקש הנבחר ישאר לחוץ. מקש זה עשוי גם להיות בשימוש כדי להכניס מספר אותיות "
+"לאומיות כאשר המקלדת במצב לטיני."
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:12002
 msgid "You can disable this feature by choosing \"No temporary switch\"."
-msgstr ""
+msgstr "ניתן לבטל את אפשרות זאת על ידי בחירה באפשרות \"אין החלפה זמנית\"."
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
-#, fuzzy
 msgid "The default for the keyboard layout"
-msgstr "בחירת פריסת מקלדת"
+msgstr "ברירת המחדל עבור פריסת המקלדת"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
 msgid "No AltGr key"
-msgstr ""
+msgstr "ללא מקש AltGr"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
 msgid "Keypad Enter key"
-msgstr ""
+msgstr "מקש Enter ב-Keypad"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
 msgid "Both Alt keys"
-msgstr ""
+msgstr "שני מקשי Alt"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:13002
 msgid "Key to function as AltGr:"
-msgstr ""
+msgstr "מקש לשימוש כ-AltGr"
 
 #. Type: select
 #. Description
@@ -790,17 +803,15 @@ msgstr ""
 #. Choices
 #. :sl2:
 #: ../keyboard-configuration.templates:14001
-#, fuzzy
 msgid "No compose key"
-msgstr "בחר דיסק:"
+msgstr "ללא מקש compose"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:14002
-#, fuzzy
 msgid "Compose key:"
-msgstr "בחר דיסק:"
+msgstr "מקש compose:"
 
 #. Type: select
 #. Description
@@ -848,8 +859,38 @@ msgstr "אנגלית אמריקאית"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Albanian"
+msgstr "אלבנית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Arabic"
+msgstr "ערבית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Asturian"
+msgstr "אסטורית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bangladesh"
+msgstr "בנגלדש"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Belarusian"
 msgstr "בלרוסית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bengali"
+msgstr "בנגלית"
 
 # console-keymaps-acorn, Belgian
 #. Type: select
@@ -857,6 +898,12 @@ msgstr "בלרוסית"
 #: ../keyboard-configuration.templates:16001
 msgid "Belgian"
 msgstr "בלגית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Bosnian"
+msgstr "בוסנית"
 
 # console-keymaps-acorn, Brazilian
 #. Type: select
@@ -883,9 +930,8 @@ msgstr "בולגרית"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Bulgarian (phonetic layout)"
-msgstr "?????????????? (?????????? phonetic)"
+msgstr "בולגרית (פריסה פונטית)"
 
 # console-keymaps-acorn, Canadian
 #. Type: select
@@ -899,6 +945,18 @@ msgstr "צרפתית קנדית"
 #: ../keyboard-configuration.templates:16001
 msgid "Canadian Multilingual"
 msgstr "קנדית (ריבוי שפות)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Catalan"
+msgstr "קטלאנית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Chinese"
+msgstr "סינית"
 
 # console-keymaps-acorn, Croatian
 #. Type: select
@@ -937,8 +995,26 @@ msgstr "דובראק"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Dzongkha"
+msgstr "דזונגקה"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Esperanto"
+msgstr "אספרנטו"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Estonian"
 msgstr "אסטונית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Ethiopian"
+msgstr "אתיופית"
 
 # console-keymaps-acorn, Finnish
 #. Type: select
@@ -954,6 +1030,12 @@ msgstr "פינית"
 msgid "French"
 msgstr "צרפתית"
 
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Georgian"
+msgstr "גאורגית"
+
 # console-keymaps-acorn, German
 #. Type: select
 #. Choices
@@ -967,12 +1049,31 @@ msgstr "גרמנית"
 msgid "Greek"
 msgstr "יוונית"
 
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Gujarati"
+msgstr "גוג'ראטית"
+
+# # Thanks Amir E. Aharoni for the Hebrew translation
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Gurmukhi"
+msgstr "גורמוקהי"
+
 # console-keymaps-acorn, Hebrew
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Hebrew"
 msgstr "עברית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Hindi"
+msgstr "הינדי"
 
 #. Type: select
 #. Choices
@@ -986,6 +1087,12 @@ msgstr "הונגרית"
 #: ../keyboard-configuration.templates:16001
 msgid "Icelandic"
 msgstr "איסלנדית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Irish"
+msgstr "אירית"
 
 # console-keymaps-acorn, Italian
 #. Type: select
@@ -1004,8 +1111,52 @@ msgstr "יפנית"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Kannada"
+msgstr "קאנדה"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kazakh"
+msgstr "קזחית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Khmer"
+msgstr "קמרית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Kirghiz"
 msgstr "קירגיזית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Korean"
+msgstr "קוריאנית"
+
+# console-keymaps-acorn, Russian
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kurdish (F layout)"
+msgstr "כורדית (פריסת F)"
+
+# console-keymaps-acorn, Turkish
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Kurdish (Q layout)"
+msgstr "כורדית (פריסת Q)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Lao"
+msgstr "לאו"
 
 # console-keymaps-acorn, Swiss
 #. Type: select
@@ -1033,12 +1184,36 @@ msgstr "ליטואנית"
 msgid "Macedonian"
 msgstr "מקדונית"
 
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Malayalam"
+msgstr "מלאיאלאם"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Nepali"
+msgstr "נפאלית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Northern Sami"
+msgstr "סאמי צפוני"
+
 # console-keymaps-acorn, Norwegian
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Norwegian"
 msgstr "נורבגית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Persian"
+msgstr "פרסית"
 
 # console-keymaps-acorn, Polish
 #. Type: select
@@ -1053,6 +1228,12 @@ msgstr "פולנית"
 #: ../keyboard-configuration.templates:16001
 msgid "Portuguese"
 msgstr "פורטוגזית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Punjabi"
+msgstr "פנג'אבי"
 
 #. Type: select
 #. Choices
@@ -1072,6 +1253,12 @@ msgstr "רוסית"
 #: ../keyboard-configuration.templates:16001
 msgid "Serbian (Cyrillic)"
 msgstr "סרבית (קרילית)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Sinhala"
+msgstr "סינהלה"
 
 # console-keymaps-acorn, Slovakian
 #. Type: select
@@ -1118,6 +1305,18 @@ msgstr "גרמנית שווצרית"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Tamil"
+msgstr "טמילית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Telugu"
+msgstr "טלוגו"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Thai"
 msgstr "תיאלנדית"
 
@@ -1140,6 +1339,18 @@ msgstr "טורקית (פריסת Q)"
 #: ../keyboard-configuration.templates:16001
 msgid "Ukrainian"
 msgstr "אוקראינית"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Uyghur"
+msgstr "אויגור"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Vietnamese"
+msgstr "וייטנאמית"
 
 #. Type: select
 #. Description
