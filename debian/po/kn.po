@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kn\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2010-08-20 22:02+0200\n"
-"PO-Revision-Date: 2011-11-18 19:11+0530\n"
+"PO-Revision-Date: 2011-11-27 23:24+0530\n"
 "Last-Translator: Prabodh C P <prabodh@fsmk.org>\n"
 "Language-Team: Kannada <debian-l10n-kannada@lists.debian.org>\n"
 "Language: kn\n"
@@ -105,7 +105,7 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"ನೀವು ವಿಭಜನ ಮೆನುಗೆ ಹಿಂದಿರುಗಿ ದೋಷಗಳನ್ನು ಸರಿಪಡಿಸದಿದ್ದರೆ, ವಿಭಜನೆಯನ್ನು ಹಾಗೆ "
+"ನೀವು ವಿಭಜನ ಆಯ್ಕೆಪಟ್ಟಿಗೆ ಹಿಂದಿರುಗಿ ದೋಷಗಳನ್ನು ಸರಿಪಡಿಸದಿದ್ದರೆ, ವಿಭಜನೆಯನ್ನು ಹಾಗೆ "
 "ಬಳಸಲಾಗುತ್ತದೆ."
 
 #. Type: boolean
@@ -126,7 +126,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr ""
+msgstr "ವಿಭಜನಾ ಆಯ್ಕೆಪಟ್ಟಿಗೆ ಹಿಂದಿರುಗಲು ನೀವು ಬಯಸುವಿರಾ?"
 
 #. Type: boolean
 #. Description
@@ -154,7 +154,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr ""
+msgstr "ಕಡತ ವ್ಯವಸ್ಥೆಯನ್ನು ನಿರ್ಮಿಸುವಲ್ಲಿ ವಿಫಲವಾಗಿದೆ"
 
 #. Type: error
 #. Description
@@ -170,7 +170,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr ""
+msgstr "ಸ್ವಾಪ್ ಸ್ಥಳವನ್ನು ನಿರ್ಮಿಸುವಲ್ಲಿ ವಿಫಲವಾಗಿದೆ"
 
 #. Type: error
 #. Description
@@ -203,7 +203,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr ""
+msgstr "ಈ ಏರು ಬಿಂದುಗೆ ಈ ಕಡತ ವ್ಯವಸ್ಥೆಯು ಅಮಾನ್ಯವಾಗಿದೆ"
 
 #. Type: error
 #. Description
@@ -223,7 +223,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr ""
+msgstr "/ - ಮೂಲ ಕಡತ ವ್ಯವಸ್ಥೆ"
 
 #. Type: select
 #. Choices
@@ -233,7 +233,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr ""
+msgstr "/boot - ಬೂಟ್ ಲೋಡರಿನ ಸ್ಥಿರ ಕಡತಗಳು"
 
 #. Type: select
 #. Choices
@@ -243,7 +243,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr ""
+msgstr "/home - ಬಳಕೆದಾರರ ಗೃಹ ಕಡತಕೋಶಗಳು"
 
 #. Type: select
 #. Choices
@@ -253,7 +253,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr ""
+msgstr "/tmp - ತಾತ್ಕಾಲಿಕ ಕಡತಗಳು"
 
 #. Type: select
 #. Choices
@@ -263,7 +263,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr ""
+msgstr "/usr - ಸ್ಥಿರ ಮಾಹಿತಿ"
 
 #. Type: select
 #. Choices
@@ -273,7 +273,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr ""
+msgstr "/var - ಬದಲಾಗುವ ಮಾಹಿತಿ"
 
 #. Type: select
 #. Choices
@@ -283,7 +283,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr ""
+msgstr "/srv - ಗಣಕ ವ್ಯವಸ್ಥೆಯಿಂದ ಕೊಡಲಾಗುವ ಸೇವೆಗಳ ಮಾಹಿತಿ"
 
 #. Type: select
 #. Choices
@@ -293,7 +293,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr ""
+msgstr "/opt - ಹೆಚ್ಚುವರಿ ಕಾರ್ಯನಿಮ್ಮಿತ್ತ ತಂತ್ರಾಂಶ ಮೆದುಸರಕುಗಳು"
 
 #. Type: select
 #. Choices
@@ -303,7 +303,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr ""
+msgstr "/usr/local - ಸ್ಥಳೀಯ ಶ್ರೇಣಿವ್ಯವಸ್ಥೆ"
 
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
@@ -320,7 +320,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr ""
+msgstr "ಕೈಯಾರೆ ದಾಖಲಿಸಿ"
 
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
@@ -336,7 +336,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr ""
+msgstr "ಅದನ್ನು ಏರಿಸಬೇಡಿ"
 
 #. Type: select
 #. Description
@@ -349,35 +349,35 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr ""
+msgstr "ಈ ವಿಭಜನೆಯ ಏರು ಬಿಂದು:"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr ""
+msgstr "/dos"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr ""
+msgstr "/windows"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr ""
+msgstr "ಅಮಾನ್ಯವಾದ ಏರು ಬಿಂದು"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr ""
+msgstr "ನೀವು ದಾಖಲಿಸಿದ ಏರು ಬಿಂದು ಅಮಾನ್ಯವಾಗಿದೆ."
 
 #. Type: error
 #. Description
@@ -385,20 +385,22 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
+"ಏರು ಬಿಂದುಗಳು ಯಾವಾಗಲು \"/\"ನಿಂದ ಶುರುವಾಗಬೇಕು ಮತ್ತು ಅವುಗಳು ತೆರಪುಗಳನ್ನು "
+"ಹೊಂದಿರಬಾರದು."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr ""
+msgstr "ಈ ವಿಭಜನೆಯಲ್ಲಿನ ಕಡತ ವ್ಯವಸ್ಥೆಗೆ ಹೆಸರು:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr ""
+msgstr "ಸ್ವಾಪ್ ಜಾಗವನ್ನು ಸಿದ್ಧಪಡಿಸು:"
 
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
@@ -445,14 +447,14 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr ""
+msgstr "ಕಾಯ್ದಿರಿಸಿದ ಗುಂಪುಗಳು:"
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr ""
+msgstr "ಮೂಲ ಬಳಕೆದಾರನಿಗಾಗಿ ಕಾಯ್ದಿರಿಸಲಾದ ಶೇಕಡವಾರು ಕಡತ ವ್ಯವಸ್ಥೆಯ ವಿಭಾಗಗಳು:"
 
 #. Type: text
 #. Description
@@ -460,7 +462,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr ""
+msgstr "ಸಾಂಕೇತಿಕ ಬಳಕೆ:"
 
 #. Type: text
 #. Description
@@ -468,7 +470,7 @@ msgstr ""
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr ""
+msgstr "ಪ್ರಮಾಣ"
 
 #. Type: select
 #. Description
@@ -506,7 +508,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr ""
+msgstr "ಏರು ಬಿಂದು:"
 
 #. Type: text
 #. Description
@@ -524,7 +526,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr ""
+msgstr "Ext2 ಕಡತ ವ್ಯವಸ್ಥೆ"
 
 #. Type: text
 #. Description
@@ -539,7 +541,7 @@ msgstr "ext2"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr ""
+msgstr "FAT16 ಕಡತ ವ್ಯವಸ್ಥೆ"
 
 #. Type: text
 #. Description
@@ -554,7 +556,7 @@ msgstr "fat16"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr ""
+msgstr "FAT32 ಕಡತ ವ್ಯವಸ್ಥೆ"
 
 #. Type: text
 #. Description
@@ -572,7 +574,7 @@ msgstr "fat32"
 #: ../partman-basicfilesystems.templates:36001
 #: ../partman-basicfilesystems.templates:38001
 msgid "swap area"
-msgstr ""
+msgstr "ಸ್ವಾಪ್ ಸ್ಥಳ"
 
 #. Type: text
 #. Description
@@ -595,14 +597,14 @@ msgstr "swap"
 #: ../partman-basicfilesystems.templates:40001
 #: ../partman-basicfilesystems.templates:41001
 msgid "Mount options:"
-msgstr ""
+msgstr "ಏರಿಸುವ ಆಯ್ಕೆಗಳು:"
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:41001
 msgid "Mount options can tune the behavior of the file system."
-msgstr ""
+msgstr "ಏರು ಆಯ್ಕೆಗಳು ಕಡತ ವ್ಯವಸ್ಥೆಯ ಲಕ್ಷಣಗಳನ್ನು ಬದಲಿಸಬಹುದು."
 
 #. Type: text
 #. Description
@@ -629,7 +631,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "nodev - do not support character or block special devices"
-msgstr ""
+msgstr "nodev - ಯಾವುದೇ ಅಕ್ಷರಿಕ ಅಥವಾ ವಿಶೇಷ ವಿಭಾಗೀಯ ಸಲಕರಣೆಗಳಿಗೆ ಬೆಂಬಲ ನೀಡದಿರು"
 
 #. Type: text
 #. Description
@@ -647,7 +649,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "noexec - do not allow execution of any binaries"
-msgstr ""
+msgstr "noexec - ದ್ವಿಸಂಕೇತ ಕಡತಗಳನ್ನು ಚಲಾಯಿಸಲು ಅವಕಾಶ ನೀಡದಿರು "
 
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
@@ -662,7 +664,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "ro - mount the file system read-only"
-msgstr ""
+msgstr "ro - ಕಡತ ವ್ಯವಸ್ಥೆಯನ್ನು ಕೇವಲ ಓದುವಂತೆ ಏರಿಸಿ"
 
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
 #  templates.pot (PACKAGE VERSION)#-#-#-#-
@@ -677,7 +679,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "sync - all input/output activities occur synchronously"
-msgstr ""
+msgstr "sync - ಎಲ್ಲ ಇನ್ಪುಟ್/ಔಟ್ಪುಟ್ ಕಾರ್ಯಾಚರಣೆಗಳು ಏಕಕಾಲಕ್ಕೆ ಜರುಗುತ್ತವೆ"
 
 #. Type: text
 #. Description
@@ -686,7 +688,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr ""
+msgstr "usrquota - ಬಳಕೆದಾರನ ಡಿಸ್ಕಿನ ಭಾಗಾಂಶದ ಲೆಕ್ಕಾಚಾರ ಖಾತೆಯನ್ನಿಡಲಾಗಿದೆ"
 
 #. Type: text
 #. Description
@@ -695,7 +697,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr ""
+msgstr "grpquota - ಗುಂಪಿನ ಡಿಸ್ಕಿನ ಭಾಗಾಂಶದ ಲೆಕ್ಕಾಚಾರ ಖಾತೆಯನ್ನಿಡಲಾಗಿದೆ"
 
 #. Type: text
 #. Description
@@ -704,7 +706,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "user_xattr - support user extended attributes"
-msgstr ""
+msgstr "user_xattr - ಬಳಕೆದಾರನ ಹೆಚ್ಚುವರಿ ಗುಣಲಕ್ಷಣಗಳನ್ನು ಬೆಂಬಲಿಸಿ"
 
 #. Type: text
 #. Description
@@ -713,7 +715,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr ""
+msgstr "quiet - ಮಾಲೀಕನನ್ನು ಮತ್ತು ಅನುಮತಿಗಳನ್ನು ಬದಲಾಯಿಸುವುದರಿಂದ ದೋಷಗಳುಂಟಾಗುವುದಿಲ್ಲ"
 
 #. Type: text
 #. Description
@@ -722,7 +724,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "notail - disable packing of files into the file system tree"
-msgstr ""
+msgstr "notail - ಕಡತಗಳನ್ನು ಕಡತ ವ್ಯವಸ್ಥೆ ವೃಕ್ಷದೊಳಗೆ ತುಂಬುವುದನ್ನು ನಿಷೇಧಿಸು"
 
 #. Type: text
 #. Description
