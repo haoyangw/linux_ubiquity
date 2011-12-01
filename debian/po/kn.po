@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kn\n"
 "Report-Msgid-Bugs-To: partman-target@packages.debian.org\n"
 "POT-Creation-Date: 2011-05-26 22:47+0000\n"
-"PO-Revision-Date: 2011-11-18 19:11+0530\n"
+"PO-Revision-Date: 2011-11-27 23:24+0530\n"
 "Last-Translator: Prabodh C P <prabodh@fsmk.org>\n"
 "Language-Team: Kannada <debian-l10n-kannada@lists.debian.org>\n"
 "Language: kn\n"
@@ -153,7 +153,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-target.templates:4001
 msgid "Identical labels for two file systems"
-msgstr ""
+msgstr "ಎರಡೂ ಕಡತ ವ್ಯವಸ್ಥೆಗಳಿಗೆ ಸಮನಾದ ಹಣೆಪಟ್ಟಿಗಳು"
 
 #. Type: error
 #. Description
@@ -164,20 +164,23 @@ msgid ""
 "${PART2}. Since file system labels are usually used as unique identifiers, "
 "this is likely to cause reliability problems later."
 msgstr ""
+"ಎರಡೂ ಕಡತ ವ್ಯವಸ್ಥೆಗಳಿಗೆ (${LABEL}): ${PART1} ಮತ್ತು ${PART2} ಎಂಬ ಒಂದೇ ತಲೆಬರಹ "
+"ನೀಡಲಾಗಿದೆ. ಕಡತ ವ್ಯವಸ್ಥೆಗಳ ತಲೆಬರಹಗಳನ್ನು ಅನನ್ಯ ನಾಮಗಳನ್ನಾಗಿ ಬಳಸುವುದರಿಂದ ಇದು ಮುಂದೆ "
+"ವಿಶ್ವಾಸಾರ್ಹತಾ ತೊಂದರೆಗಳನ್ನುಂಟು ಮಾಡಬಹುದು."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:4001
 msgid "Please correct this by changing labels."
-msgstr ""
+msgstr "ದಯಮಾಡಿ ಹಣೆಪಟ್ಟಿಗಳನ್ನು ಬದಲಾಯಿಸುವುದರಿಂದ ಇದನ್ನು ಸರಿಮಾಡಿ."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:5001
 msgid "Identical mount points for two file systems"
-msgstr ""
+msgstr "ಎರಡೂ ಕಡತವ್ಯವಸ್ಥೆಗಳಿಗೆ ಸಮನಾದ ಏರು ಬಿಂದುಗಳು"
 
 #. Type: error
 #. Description
@@ -187,27 +190,29 @@ msgid ""
 "Two file systems are assigned the same mount point (${MOUNTPOINT}): ${PART1} "
 "and ${PART2}."
 msgstr ""
+"ಎರಡೂ ಕಡತ ವ್ಯವಸ್ಥೆಗಳಿಗೆ (${MOUNTPOINT}): ${PART1} ಮತ್ತು ${PART2} ಎಂಬ ಒಂದೇ ಏರು "
+"ಬಿಂದುವನ್ನು ನೀಡಲಾಗಿದೆ."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:5001
 msgid "Please correct this by changing mount points."
-msgstr ""
+msgstr "ದಯಮಾಡಿ ಏರು ಬಿಂದುಗಳನ್ನು ಬದಲಿಸುವುದರಿಂದ ಇದನ್ನು ಸರಿಪಡಿಸಿ."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:6001
 msgid "No root file system"
-msgstr ""
+msgstr "ಮೂಲ ಕಡತವ್ಯವಸ್ಥೆ ಇಲ್ಲ"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:6001
 msgid "No root file system is defined."
-msgstr ""
+msgstr "ಯಾವುದೇ ಮೂಲ ಕಡತವ್ಯವಸ್ಥೆಯನ್ನು ವರ್ಣಿಸಲಾಗಿಲ್ಲ."
 
 #. Type: error
 #. Description
@@ -217,14 +222,14 @@ msgstr ""
 #. :sl2:
 #: ../partman-target.templates:6001 ../partman-target.templates:7001
 msgid "Please correct this from the partitioning menu."
-msgstr ""
+msgstr "ದಯಮಾಡಿ ಇದನ್ನು ವಿಭಜನಾ ಆಯ್ಕೆಪಟ್ಟಿಯಿಂದ ಸರಿಪಡಿಸಿ."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:7001
 msgid "Separate file system not allowed here"
-msgstr ""
+msgstr "ಬೇರೊಂದು ಕಡತವ್ಯವಸ್ಥೆಗೆ ಇಲ್ಲಿ ಅನುಮತಿ ಇಲ್ಲ"
 
 #. Type: error
 #. Description
@@ -234,6 +239,8 @@ msgid ""
 "You assigned a separate file system to ${MOUNTPOINT}, but in order for the "
 "system to start correctly this directory must be on the root file system."
 msgstr ""
+"ನೀವು ${MOUNTPOINT}ಗೆ ಪ್ರತ್ಯೇಕವಾದ ಕಡತ ವ್ಯವಸ್ಥೆಯೊಂದನ್ನು ನೇಮಿಸಿದ್ದೀರ, ಆದರೆ ಗಣಕ "
+"ವ್ಯವಸ್ಥೆಯು ಸರಿಯಾಗಿ ಶುರುವಾಗಬೇಕಾದರೆ ಈ ಕಡತಕೋಶವು ಮೂಲ ಕಡತ ವ್ಯವಸ್ಥೆಯ ಮೇಲಿರಬೇಕು."
 
 #. Type: boolean
 #. Description
@@ -250,13 +257,15 @@ msgid ""
 "The attempt to mount a file system with type ${TYPE} in ${DEVICE} at "
 "${MOUNTPOINT} failed."
 msgstr ""
+"${DEVICE}ನಲ್ಲಿಯ ${MOUNTPOINT}ನಲ್ಲಿ ${TYPE} ಬಗೆಯ ಕಡತ ವ್ಯವಸ್ಥೆಯನ್ನು ಏರಿಸುವ ಪ್ರಯತ್ನ "
+"ವಿಫಲವಾಗಿದೆ."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-target.templates:8001
 msgid "You may resume partitioning from the partitioning menu."
-msgstr ""
+msgstr "ನೀವು ವಿಭಜನಾ ಆಯ್ಕೆಪಟ್ಟಿಗೆ ಹಿಂದಿರುಗಿ ವಿಭಜನೆಯನ್ನು ಮುಂದುವರೆಸಬಹುದು."
 
 #. Type: select
 #. Description
@@ -269,4 +278,4 @@ msgstr "ಈ ವಿಭಾಗವನ್ನು ಹೇಗೆ ಉಪಯೋಗಿಸು
 #. :sl2:
 #: ../partman-target.templates:10001
 msgid "Use as:"
-msgstr ""
+msgstr "ಆಗಿ ಬಳಸಿ:"
