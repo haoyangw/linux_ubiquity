@@ -3,30 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of uk.po to Ukrainian
-# translation of uk.po to
-# Ukrainian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Eugeniy Meshcheryakov <eugen@debian.org>, 2005, 2006, 2007, 2010.
-# Євгеній Мещеряков <eugen@debian.org>, 2008.
-# Borys Yanovych <borys@yanovy.ch>, 2010.
-msgid ""
-msgstr ""
-"Project-Id-Version: uk\n"
-"Report-Msgid-Bugs-To: partman-target@packages.debian.org\n"
-"POT-Creation-Date: 2011-05-26 22:47+0000\n"
-"PO-Revision-Date: 2010-11-01 01:29+0200\n"
-"Last-Translator: Borys Yanovych <borys@yanovy.ch>\n"
-"Language-Team: Ukrainian <>\n"
-"Language: uk\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms:  nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-
 #. Type: note
 #. Description
 #. :sl1:
@@ -35,7 +11,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-target.templates:1001 ../partman-target.templates:11001
 msgid "Help on partitioning"
-msgstr "Допомога по розбивці"
+msgstr ""
 
 #. Type: note
 #. Description
@@ -46,16 +22,13 @@ msgid ""
 "to install your new system.  You need to choose which partition(s) will be "
 "used for the installation."
 msgstr ""
-"Розбивка жорсткого диску - це поділ його з метою створення простору, який "
-"потрібен для встановлення нової системи. Вам потрібно вибрати розділи, які "
-"будуть використані для встановлення."
 
 #. Type: note
 #. Description
 #. :sl1:
 #: ../partman-target.templates:1001
 msgid "Select a free space to create partitions in it."
-msgstr "Виберіть вільний простір для створення розділів на ньому."
+msgstr ""
 
 #. Type: note
 #. Description
@@ -65,8 +38,6 @@ msgid ""
 "Select a device to remove all partitions in it and create a new empty "
 "partition table."
 msgstr ""
-"Виберіть пристрій на якому потрібно вилучити всі розділи та створити нову "
-"порожню таблицю розділів."
 
 #. Type: note
 #. Description
@@ -79,12 +50,6 @@ msgid ""
 "partition is a necessity.  \"Swap\" is scratch space for an operating "
 "system, which allows the system to use disk storage as \"virtual memory\"."
 msgstr ""
-"Виберіть розділ, щоб вилучити його або вказати, як він повинен "
-"використовуватися. Як мінімум, потрібен один розділ, який містить кореневу "
-"файлову систему (точкою монтування якого є /). Більшість людей вважають, що "
-"окремий розділ підкачки також необхідний. Розділ підкачки („swap“) - це "
-"область диску, яку операційна система може використовувати як „віртуальну "
-"пам'ять“."
 
 #. Type: note
 #. Description
@@ -95,9 +60,6 @@ msgid ""
 "existing data in the partition.  Partitions that will be used in this way "
 "are marked with \"${KEEP}\" in the main partitioning menu."
 msgstr ""
-"Якщо розділ вже відформатований, ви можете вибрати, чи потрібно зберігати та "
-"використовувати існуючі на цьому розділі дані. Розділи, які будуть "
-"використовуватися таким чином, позначені „${KEEP}“ в головному меню розбивки."
 
 #. Type: note
 #. Description
@@ -110,10 +72,6 @@ msgid ""
 "marked with \"${DESTROY}\" in the main partitioning menu.  Otherwise it will "
 "be marked with \"${FORMAT}\"."
 msgstr ""
-"В загальному випадку ви можете відформатувати розділ. ЗАУВАЖЕННЯ: всі дані "
-"на розділі будуть знищені. Якщо ви вирішите форматувати розділ, який вже "
-"відформатований, то він буде позначений „${DESTROY}“ в головному меню "
-"розбивки. Інакше він буде позначений „${FORMAT}“."
 
 #. Type: text
 #. Description
@@ -126,12 +84,6 @@ msgid ""
 "the bootable flag for it. Such a partition will be marked with "
 "\"${BOOTABLE}\" in the main partitioning menu."
 msgstr ""
-"Щоб запустити вашу нову систему, потрібно використати так званий системний "
-"завантажувач. Він може бути встановлений або у головний завантажувальний "
-"запис (MBR) першого жорсткого диску, або у розділ. Якщо системний "
-"завантажувач встановлений у розділ, ви повинні встановити помітку "
-"„завантажувальний“ на ньому. Такий розділ буде позначений „${BOOTABLE}“ у "
-"головному меню розбивки."
 
 #. Type: text
 #. Description
@@ -143,17 +95,13 @@ msgid ""
 "partition.  Such a partition will be marked with \"${BOOTABLE}\" in the main "
 "partitioning menu."
 msgstr ""
-"Щоб запустити вашу нову систему, використовується так званий системний "
-"завантажувач. Він встановлений у завантажувальний розділ. Ви повинні "
-"встановити помітку „завантажувальний“ на ньому. Такий розділ буде позначений "
-"„${BOOTABLE}“ у головному меню розбивки."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:4001
 msgid "Identical labels for two file systems"
-msgstr "Однакові мітки для двох файлових систем"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -164,24 +112,20 @@ msgid ""
 "${PART2}. Since file system labels are usually used as unique identifiers, "
 "this is likely to cause reliability problems later."
 msgstr ""
-"Для двох файлових систем встановлено однакову мітку (${LABEL}): ${PART1} та "
-"${PART2}. Оскільки в якості міток для файлових систем зазвичай "
-"використовуються унікальні ідентифікатори, пізніше це може призвести до "
-"проблем з надійністю."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:4001
 msgid "Please correct this by changing labels."
-msgstr "Будь ласка, виправте це, змінивши мітки."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:5001
 msgid "Identical mount points for two file systems"
-msgstr "Однакові точки монтування для двох файлових систем"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -191,29 +135,27 @@ msgid ""
 "Two file systems are assigned the same mount point (${MOUNTPOINT}): ${PART1} "
 "and ${PART2}."
 msgstr ""
-"Однакова точка монтування (${MOUNTPOINT}) призначена для двох файлових "
-"систем: ${PART1} та ${PART2}."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:5001
 msgid "Please correct this by changing mount points."
-msgstr "Будь ласка, виправте точки монтування."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:6001
 msgid "No root file system"
-msgstr "Немає кореневої файлової системи"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:6001
 msgid "No root file system is defined."
-msgstr "Не визначено кореневу файлову систему."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -223,14 +165,14 @@ msgstr "Не визначено кореневу файлову систему."
 #. :sl2:
 #: ../partman-target.templates:6001 ../partman-target.templates:7001
 msgid "Please correct this from the partitioning menu."
-msgstr "Виправте це в меню розбивки."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:7001
 msgid "Separate file system not allowed here"
-msgstr "Тут не можна використовувати окрему файлову систему"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -240,15 +182,13 @@ msgid ""
 "You assigned a separate file system to ${MOUNTPOINT}, but in order for the "
 "system to start correctly this directory must be on the root file system."
 msgstr ""
-"Ви призначили окрему файлову систему для ${MOUNTPOINT}, але для того, щоб "
-"система коректно стартувала, ця тека має бути на кореневій файловій системі."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-target.templates:8001
 msgid "Do you want to resume partitioning?"
-msgstr "Чи хочете ви продовжити розбивку?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -258,25 +198,23 @@ msgid ""
 "The attempt to mount a file system with type ${TYPE} in ${DEVICE} at "
 "${MOUNTPOINT} failed."
 msgstr ""
-"Не вдалося змонтувати файлову систему типу ${TYPE} на пристрої ${DEVICE} в "
-"${MOUNTPOINT}."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-target.templates:8001
 msgid "You may resume partitioning from the partitioning menu."
-msgstr "Ви можете продовжити розбивку з меню розбивки."
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-target.templates:9001
 msgid "How to use this partition:"
-msgstr "Як використовувати цей розділ:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-target.templates:10001
 msgid "Use as:"
-msgstr "Використовувати як:"
+msgstr ""
