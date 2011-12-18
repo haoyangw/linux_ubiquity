@@ -3,61 +3,33 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of uk.po to Ukrainian
-# translation of uk.po to
-# Ukrainian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-#
-# Translations from iso-codes:
-# Eugeniy Meshcheryakov <eugen@debian.org>, 2005, 2006, 2007, 2010.
-# Євгеній Мещеряков <eugen@debian.org>, 2008.
-# Borys Yanovych <borys@yanovy.ch>, 2010, 2011.
-# Maxim V. Dziumanenko <dziumanenko@gmail.com>, 2010.
-# Yuri Chornoivan <yurchor@ukr.net>, 2010, 2011.
-msgid ""
-msgstr ""
-"Project-Id-Version: uk\n"
-"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2011-09-19 07:23+0300\n"
-"Last-Translator: Borys Yanovych <borys@yanovy.ch>\n"
-"Language-Team: Ukrainian <>\n"
-"Language: uk\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms:  nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr "Нерозподілені фізичні томи:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr "Групи томів:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr "Використовує фізичний том:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr "Надає логічний том:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -68,7 +40,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr "відсутня"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -79,7 +51,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr "відсутня"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -90,7 +62,7 @@ msgstr "відсутня"
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr "Налаштувати менеджер логічних томів"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -98,7 +70,7 @@ msgstr "Налаштувати менеджер логічних томів"
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr "PV"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -106,7 +78,7 @@ msgstr "PV"
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr "Використовується групою томів LVM ${VG}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -115,7 +87,7 @@ msgstr "Використовується групою томів LVM ${VG}"
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr "Показати детальну конфігурацію"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -124,7 +96,7 @@ msgstr "Показати детальну конфігурацію"
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr "Створити групу томів"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -133,7 +105,7 @@ msgstr "Створити групу томів"
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr "Вилучити групу томів"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -142,7 +114,7 @@ msgstr "Вилучити групу томів"
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr "Розширити групу томів"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -151,7 +123,7 @@ msgstr "Розширити групу томів"
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr "Зменшити групу томів"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -160,7 +132,7 @@ msgstr "Зменшити групу томів"
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr "Створити логічний том"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -169,7 +141,7 @@ msgstr "Створити логічний том"
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr "Вилучити логічний том"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -178,14 +150,14 @@ msgstr "Вилучити логічний том"
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr "Завершити"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Записати зміни на диски та налаштувати LVM?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -196,8 +168,6 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Перед налаштуванням менеджера логічних томів необхідно записати поточну "
-"схему розділів на диск. Ці зміни неможливо буде відмінити."
 
 #. Type: boolean
 #. Description
@@ -209,16 +179,13 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"Після налаштування менеджера логічних томів, не можна робити додаткові зміни "
-"до розділів на дисках з фізичними томами під час встановлення. Перед "
-"продовженням впевніться, що ви задоволені поточною конфігурацією розділів."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr "Залишити поточні таблиці розділів та налаштувати LVM?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -230,37 +197,34 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"Після налаштування менеджера логічних томів, не можна робити зміни до "
-"розділів на дисках з фізичними томами. Перед продовженням впевніться, що ви "
-"задоволені поточною конфігурацією розділів на цих дисках."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr "Не вдалося налаштувати LVM"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
-msgstr "Виникла помилка під час запису змін на диски."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Налаштування менеджера логічних томів було перервано."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr "фізичний том для LVM"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -268,21 +232,21 @@ msgstr "фізичний том для LVM"
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr "lvm"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr "Дія по налаштуванню LVM:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr "Огляд поточних налаштувань LVM:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -294,31 +258,27 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
-" Вільні фізичні томи:      ${FREE_PVS}\n"
-" Використані фізичні томи: ${USED_PVS}\n"
-" Групи томів:              ${VGS}\n"
-" Логічні томи:             ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr "Поточні налаштування LVM:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr "Пристрої для нової групи томів:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr "Виберіть пристрій для нової групи томів."
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -332,21 +292,21 @@ msgstr "Виберіть пристрій для нової групи томі�
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr "Ви можете вибрати один чи декілька пристроїв."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr "Назва групи томів:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr "Введіть назву, яке ви бажаєте використовувати для нової групи томів."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -360,7 +320,7 @@ msgstr "Введіть назву, яке ви бажаєте використо
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr "Фізичні томи не вибрані"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -370,28 +330,27 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
-"Не були вибрані фізичні томи. Створення нової групи томів було перервано."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr "Назва групи томів не була введена"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr "Назва групи томів не була введена. Введіть назву групи томів."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr "Група томів з такою назвою вже існує"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -400,14 +359,14 @@ msgstr "Група томів з такою назвою вже існує"
 msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
-msgstr "Вибрана назва групи томів вже використовується. Виберіть іншу назву."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr "Назва групи томів конфліктує з назвою пристрою"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -417,8 +376,6 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
-"Вибрана назва групи томів конфліктує з існуючою назвою пристрою. Виберіть "
-"іншу назву."
 
 #. Type: error
 #. Description
@@ -428,14 +385,14 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:32001 ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr "Помилка при зменшенні групи томів"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr "Неможливо створити групу томів ${VG}"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -456,21 +413,21 @@ msgstr "Неможливо створити групу томів ${VG}"
 #: ../partman-lvm.templates:53001 ../partman-lvm.templates:57001
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
-msgstr "Подробиці дивіться в /var/log/syslog або на віртуальній консолі 4."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr "Група томів для вилучення:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr "Виберіть групу томів для вилучення."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -487,7 +444,7 @@ msgstr "Виберіть групу томів для вилучення."
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr "Не знайдена група томів"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -501,35 +458,35 @@ msgstr "Не знайдена група томів"
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr "Відсутні групи томів."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr "Ця група томів, можливо, вже вилучена."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr "Ви дійсно хочете вилучити групу томів?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr "Підтвердить вилучення групи томів ${VG}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr "Помилка при вилученні групи томів"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -539,43 +496,41 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
-"Вказана група томів не може бути вилучена. Можливо один або декілька "
-"логічних томів все ще використовуються."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr "Жодна група томів не може бути вилучена."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr "Група томів для розширення:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr "Виберіть групу томів, яку ви бажаєте розширити:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr "Пристрої для додавання до групи томів:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
-msgstr "Виберіть пристрої, які ви бажаєте додати до групи томів."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -584,14 +539,14 @@ msgstr "Виберіть пристрої, які ви бажаєте додат
 msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
-msgstr "Фізичні томи не були вибрані. Розширення групи томів перервано."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr "Помилка при розширенні групи томів"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -600,42 +555,42 @@ msgstr "Помилка при розширенні групи томів"
 msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
-msgstr "Не вдалося додати фізичний том ${PARTITION} до вибраної групи томів."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr "Жодна група томів не може бути зменшена."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr "Група томів для зменшення:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr "Виберіть групу томів, яку ви бажаєте зменшити."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr "Пристрої для вилучення з групи томів:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr "Виберіть пристрої, які ви бажаєте Вилучити з групи томів."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -643,7 +598,7 @@ msgstr "Виберіть пристрої, які ви бажаєте Вилуч
 #: ../partman-lvm.templates:45001
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
-msgstr "Фізичні томи не були вибрані. Зменшення групи томів перервано."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -652,7 +607,7 @@ msgstr "Фізичні томи не були вибрані. Зменшення
 msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
-msgstr "Не вдалося додати фізичний том ${PARTITION} до вибраної групи томів."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -663,30 +618,27 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
-"Не знайдені вільні групи томів на яких можна створити новий логічний том. "
-"Створіть, будь ласка, більше фізичних томів та груп томів або зменшіть "
-"існуючу групу томів."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr "Назва логічного тому:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr "Введіть назву, яку бажаєте використовувати для нового логічного тому."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr "Група томів:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -695,21 +647,21 @@ msgstr "Група томів:"
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "Виберіть групу томів, в якій буде створено новий логічний том."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr "Назва логічного тому не була введена."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Назва логічного тому не була введена. Введіть назву."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -719,7 +671,7 @@ msgstr "Назва логічного тому не була введена. В�
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr "Помилка при створенні нового логічного тому."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -729,15 +681,13 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
-"Назва ${LV} вже використовується іншим логічним томом в цій групі томів "
-"(${VG})."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr "Розмір логічного тому:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -748,9 +698,6 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
-"Введіть розмір нового логічного тому. Розмір може бути введений в наступних "
-"форматах: 10K (кілобайти), 10M (мегабайти), 10G (гігабайти), 10T "
-"(терабайти). За замовчанням використовуються мегабайти."
 
 #. Type: error
 #. Description
@@ -760,63 +707,62 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
-"Не вдалося створити новий логічний том (${LV}) в ${VG} з розміром ${SIZE}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr "Не знайдені логічні томи"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr "Не знайдено жодного логічного тому. Спочатку створіть логічний том."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr "Логічний том:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr "Виберіть, будь ласка, логічний том для вилучення."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr "у VG ${VG}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr "Помилка при вилученні логічного тому"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "Неможливо вилучити логічний том (${LV}) групи ${VG}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr "Не знайдені фізичні томи, які можна використати"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -827,16 +773,13 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"Не вдалося знайти жодного фізичного тому (тобто розділу) в вашій системі. "
-"Можливо, всі фізичні томи вже використовуються. Можливо, вам необхідно "
-"завантажити необхідні модулі ядра або перерозбити жорсткий диски."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr "Менеджер логічних томів недоступний."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -846,29 +789,27 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
-"Поточна конфігурація ядра не підтримує менеджер логічних томів. Можливо, вам "
-"необхідно завантажити модуль lvm-mod."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr "Помилка при ініціалізації фізичного тому"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr "Неможливо ініціалізувати фізичний том ${PV}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr "Недозволена назва логічного тому або групи томів"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -881,25 +822,20 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Назви томів або груп томів можуть складатися тільки з літер латинського "
-"алфавіту, цифр, знаків мінус і плюс, крапок і підкреслювань. Вони не повинні "
-"містити більше 128 знаків і не можуть починатися зі знаку мінус. Імена „.“ і "
-"„..“ не дозволені. Також назви логічних томів не можуть починатися з "
-"„snapshot“."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr "Виберіть, будь ласка, іншу назву."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr "Витерти всі дані про існуючі логічні томи?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -909,29 +845,27 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
-"Вибраний пристрій вже містить логічні томи LVM, групи томів і фізичні томи "
-"які зараз буде вилучено."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr "Логічні томи які будуть вилучені: ${LVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr "Групи томів які будуть вилучені: ${VGTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr "Фізичні томи які будуть вилучені: ${PVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -941,15 +875,13 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
-"Зверніть увагу, що це назавжди знищить всі дані які зараз знаходяться на "
-"логічних томах."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr "Неможливо видалити дані LVM автоматично"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -961,17 +893,13 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
-"Оскільки група(и) томів на вибраному пристрої містить в своєму складі "
-"фізичні томи з іншого пристрою, автоматичне видалення даних LVM може бути "
-"небезпечним. Якщо ви бажаєте здійснити розбиття на розділи цього пристрою, "
-"будь ласка, спершу видаліть з нього дані LVM."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
 msgid "Logical Volume Management"
-msgstr "Менеджер логічних томів (LVM)"
+msgstr ""
 
 #. Type: note
 #. Description
@@ -983,10 +911,6 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
-"Системні адміністратори часто стикаються з ситуацією, коли на одному "
-"дисковому розділі (зазвичай, важливому) бракує місця, в той час коли на "
-"іншому його більш ніж вдосталь. Менеджер логічних томів (LVM) може допомогти "
-"в такій ситуації."
 
 #. Type: note
 #. Description
@@ -1000,12 +924,6 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"За допомогою LVM диски та дискові розділи („фізичні томи“) можна об'єднувати "
-"у віртуальні диски („групи томів“), які в свою чергу можна розбити на "
-"віртуальні розділи („логічні томи“). Групи томів та логічні томи можуть "
-"охоплювати декілька фізичних дисків. Нові фізичні томи можна додавати до "
-"групи томів в будь-який момент, а логічні томи можна розширювати за рахунок "
-"вільного простору з групи томів."
 
 #. Type: note
 #. Description
@@ -1017,7 +935,3 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"Для редагування груп томів та логічних томів скористайтесь відповідними "
-"пунктами меню налаштування LVM. Після того як ви повернетесь до екрану "
-"основного менеджера процесу розбивки на розділи, логічні томи будуть "
-"відображатись як звичайні розділи і працювати з ними потрібно так само."
