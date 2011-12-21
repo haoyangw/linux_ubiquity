@@ -5,14 +5,26 @@
 #
 # translation of ar.po to Arabic
 # Arabic messages for debian-installer. Copyright (C) 2003 Software in the Public Interest, Inc. This file is distributed under the same license as debian-installer. Ossama M. Khayat <okhayat@yahoo.com>, 2005.
+#
+# Translations from iso-codes:
+#     Translations taken from ICU SVN on 2007-09-09
+#   Translations from kde-i18n/desktop.po:
+#
 # Ossama M. Khayat <okhayat@yahoo.com>, 2006, 2007, 2008, 2009, 2010.
+#   Abdulaziz Al-Arfaj <alarfaj0@yahoo.com>, 2004.
+#   Alastair McKinstry <mckinstry@computer.org>, 2002.
+#   Free Software Foundation, Inc., 2002, 2004.
+#   Ossama M. Khayat <okhayat@yahoo.com>, 2006, 2008, 2010.
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#   Mohammad Gamal <f2c2001@yahoo.com>, 2001.
+# Ossama Khayat <okhayat@yahoo.com>, 2011.
 msgid ""
 msgstr ""
 "Project-Id-Version: ar\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-08-22 23:44+0300\n"
-"Last-Translator: Ossama M. Khayat <okhayat@yahoo.com>\n"
+"PO-Revision-Date: 2011-12-21 14:49+0300\n"
+"Last-Translator: Ossama Khayat <okhayat@yahoo.com>\n"
 "Language-Team: American English <support@arabeyes.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
@@ -181,18 +193,11 @@ msgstr "كتابة التغييرات إلى الأقراص و تهيئة LVM؟"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"قبل أن يكون تهيئة مدير الكتل المنطقيّة ممكناً يجب كتابة خطّة التجزئة الحاليّة "
-"للقرص. هذه التّغييرات لا يمكن التّراجع عنها."
 
 #. Type: boolean
 #. Description
@@ -701,11 +706,8 @@ msgstr "لم يدخل اسم كتلةٍ منطقيّة"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "لم يتم إدخال اسمٍ للكتلة المنطقيّة. الرجاء إدخال اسم."
+msgstr "لم تُدخل أي اسم للكتلة المنطقية. رجاءً اكتب اسماً."
 
 #. Type: error
 #. Description
@@ -769,11 +771,8 @@ msgstr "لم يعثر على أيّة كتلةٍ منطقيّة"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr "لم يعثر على أيّة كتلةٍ منطقيّة. رجاءً إنشاء كتلةً منطقيّة أوّلاً."
+msgstr "ليست هناك أية كتل منطقية. رجاءً أنشئ كتلة منطقية أولاً."
 
 #. Type: select
 #. Description
@@ -807,10 +806,8 @@ msgstr "خطأ أثناء حذف الكتلة المنطقيّة"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "تعذّر حذف الكتلة المنطقيّة (${LV}) على (${VG})."
+msgstr "تعذر حذف الكتلة المنطقية ${LV} على ${VG}."
 
 #. Type: error
 #. Description
@@ -875,13 +872,6 @@ msgstr "اسم الكتلة أو مجموعة الكتل المنطقية غير
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -889,10 +879,6 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"يمكن أن تحتوي أسماء الكتل المنطقية أو مجموعات الكتل فقط على الأحرف والأرقام، "
-"والشرطات، وعلامة +، والشركة السفلية. كما يجب أن تكون 128 حرفاً كحد أقصى ولا "
-"يمكن أن تبدأ بعلامة شَرطة. كما لا يسمح باستخدام الاسم \".\" و\"..\" ولا يمكن "
-"أن تبدأ كذلك بكلمة \"snapshot\"."
 
 #. Type: error
 #. Description
