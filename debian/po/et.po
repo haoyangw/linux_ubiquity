@@ -8,25 +8,37 @@
 # This translation is released under the same licence as the debian-installer.
 #
 # Siim Põder <siim@p6drad-teel.net>, 2007.
-# Mattias Põldaru <mahfiaz@gmail.com>, 2009-2011.
 #
 # Thanks to following Ubuntu Translators for review and fixes:
 #     Laur Mõtus
 #     Heiki Nooremäe
 #     tabbernuk
 #
+#
+# Translations from iso-codes:
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#   Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
+#   Free Software Foundation, Inc., 2000, 2004, 2006
+#   Hasso Tepper <hasso@estpak.ee>, 2006.
+#   Margus Väli <mvali@hot.ee>, 2000.
+#   Siim Põder <windo@p6drad-teel.net>, 2006.
+#   Tõivo Leedjärv <leedjarv@interest.ee>, 2000, 2001, 2008.
+# Mattias Põldaru <mahfiaz@gmail.com>, 2009-2011, 2012.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2011-03-20 17:54+0300\n"
+"PO-Revision-Date: 2012-01-25 02:09+0200\n"
 "Last-Translator: Mattias Põldaru <mahfiaz@gmail.com>\n"
-"Language-Team: Eesti\n"
-"Language: \n"
+"Language-Team: Estonian <>\n"
+"Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+"Content-Transfer-Encoding: 8bits\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
 
 #. Type: text
 #. Description
@@ -188,19 +200,14 @@ msgstr "Kas kirjutada muudatused kettale ja seadistada LVM?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Enne kui saab seadistada Loogiliste köidete haldurit, tuleb praegune "
-"paritsioneerimisskeem kettale kirjutada. Neid muudatusi pole võimalik tagasi "
-"võtta."
+"Enne Loogiliste köidete halduri seadistamist tuleb praegune "
+"partitsioneerimisskeem kettale kirjutada. Neid muudatusi pole võimalik "
+"tagasi võtta."
 
 #. Type: boolean
 #. Description
@@ -719,9 +726,6 @@ msgstr "Ei sisestatud loogilise köite nime"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "Loogilisele köitele ei ole sisestatud nime. Palun sisesta nimi."
 
@@ -787,9 +791,6 @@ msgstr "Ei leitud ühtki loogilist köidet"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
 "Ei leitud ühtki loogilist köidet. Palun loo kõigepealt üks loogiline köide."
@@ -826,8 +827,6 @@ msgstr "Loogilise köite kustutamisel ilmnes viga"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "Loogilist köidet ${LV} pole võimalik ${VG} pealt kustutada."
 
@@ -894,13 +893,6 @@ msgstr "Sobimatu loogilise köite või köitegrupi nimi"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -908,11 +900,10 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Loogilise köite ja köitegrupi nimed võivad sisaldada vaid alfanumbrilisi "
-"märgendeid, sidekriipsu, plussi, punkti ning alakriipsu. Nad peavad olema "
-"128 või vähem märki pikad ega tohi alata sidekriipsuga. Nimed \".\" ja \".."
-"\" pole lubatud. Lisaks sellele, ei tohi loogiliste köidete nimed alata "
-"tähejadaga \"snapshot\"."
+"Loogilise köite ja köitegrupi nimi võib sisaldada ainult tähti, numbreid, "
+"sidekriipsu, plussi, punkti ja alakriipsu. Nimi ei  tohi olla pikem kui 128 "
+"märki ega tohi alata sidekriipsuga. Nimed \".\" ja \"..\" pole lubatud. "
+"Lisaks sellele ei tohi loogiliste köidete nimed alata sõnaga \"snapshot\"."
 
 #. Type: error
 #. Description
