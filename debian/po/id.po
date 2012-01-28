@@ -16,14 +16,24 @@
 # * I Gede Wijaya S (gwijayas@yahoo.com), 2004.
 # * Arief S F (arief@gurame.fisika.ui.ac.id), 2004-2007.
 # * Setyo Nugroho (setyo@gmx.net), 2004.
-# Arief S Fitrianto <arief@gurame.fisika.ui.ac.id>, 2008.
+# Arief S Fitrianto <arief@gurame.fisika.ui.ac.id>, 2008-2011.
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@computer.org>, 2002.
+#   Andhika Padmawan <andhika.padmawan@gmail.com>, 2010,2011.
+#   Arief S Fitrianto <arief@gurame.fisika.ui.ac.id>, 2004-2006.
+#   Erwid M Jadied <jadied@gmail.com>, 2008.
+#   Free Software Foundation, Inc., 2002,2004
+#   Translations from KDE:
+#   Ahmad Sofyan <fade@2bl.ac>, 2001.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer (level1)\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-10-21 02:05+0700\n"
-"Last-Translator: Arief S Fitrianto <arief@gurame.fisika.ui.ac.id>\n"
+"PO-Revision-Date: 2012-01-26 18:55+0700\n"
+"Last-Translator: Mahyuddin Susanto <udienz@ubuntu.com>\n"
 "Language-Team: Bahasa Indonesia <debian-l10n-id@gurame.fisika.ui.ac.id>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
@@ -90,7 +100,7 @@ msgstr "tidak ada"
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr "Mengonfigurasi Logical Volume Manager"
+msgstr "Mengatur Logical Volume Manager"
 
 #. Type: text
 #. Description
@@ -115,7 +125,7 @@ msgstr "Sedang digunakan oleh volume grup LVM: ${VG}"
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr "Tampilkan rincian konfigurasi"
+msgstr "Tampilkan rincian pengaturan"
 
 #. Type: text
 #. Description
@@ -185,24 +195,19 @@ msgstr "Selesai"
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Tulis perubahan ke harddisk dan konfigurasi LVM?"
+msgstr "Tulis perubahan ke harddisk dan pengaturan LVM?"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Sebelum Logical Volume Manager dapat dikonfigurasikan, pola partisi saat ini "
-"harus dituliskan ke harddisk. Perubahan ini tidak dapat dikembalikan."
+"Sebelum Logical Volume Manager dapat diatur, pola partisi saat ini harus "
+"dituliskan ke harddisk. Perubahan ini tidak dapat dikembalikan."
 
 #. Type: boolean
 #. Description
@@ -214,17 +219,17 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"Setelah Pengelola Volum Logikal dikonfigurasi, tidak diperbolehkan adanya "
-"perubahan tambahan pada partisi yang berisikan volum fisik selama "
-"pemasangan. Sebelum melanjutkan ke langkah berikutnya, pastikan Anda puas "
-"dengan pola partisi saat ini."
+"Setelah Pengelola Volum Logikal diatur, tidak diperbolehkan adanya perubahan "
+"tambahan pada partisi yang berisikan volum fisik selama pemasangan. Sebelum "
+"melanjutkan ke langkah berikutnya, pastikan Anda puas dengan pola partisi "
+"saat ini."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr "Gunakan pola partisi yang ada dan konfigurasi LVM?"
+msgstr "Gunakan pola partisi yang ada dan pengaturan LVM?"
 
 #. Type: boolean
 #. Description
@@ -236,17 +241,17 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"Setelah Pengelola Volum Logikal dikonfigurasi, tidak diperbolehkan adanya "
-"perubahan tambahan pada partisi yang berisikan volum fisik. Sebelum "
-"melanjutkan ke langkah berikutnya, pastikan Anda puas dengan pola partisi di "
-"harddisk saat ini."
+"Setelah Pengelola Volum Logikal diatur, tidak diperbolehkan adanya perubahan "
+"tambahan pada partisi yang berisikan volum fisik. Sebelum melanjutkan ke "
+"langkah berikutnya, pastikan Anda puas dengan pola partisi di harddisk saat "
+"ini."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr "Konfigurasi LVM gagal"
+msgstr "Pengaturan LVM gagal"
 
 #. Type: error
 #. Description
@@ -260,7 +265,7 @@ msgstr "Terjadi kesalahan saat menuliskan perubahan ke hard disk."
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Proses konfigurasi Pengelola Volum Logikal  telah dibatalkan."
+msgstr "Proses pengaturan Pengelola Volum Logikal telah dibatalkan."
 
 #. Type: text
 #. Description
@@ -282,14 +287,14 @@ msgstr "lvm"
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr "Tindakan untuk konfigurasi LVM:"
+msgstr "Tindakan untuk pengaturan LVM:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr "Ringkasan konfigurasi LVM saat ini:"
+msgstr "Ringkasan pengaturan LVM saat ini:"
 
 #. Type: select
 #. Description
@@ -311,7 +316,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr "Konfigurasi LVM saat ini:"
+msgstr "Pengaturan LVM saat ini:"
 
 #. Type: multiselect
 #. Description
@@ -721,11 +726,9 @@ msgstr "Nama Volum Logikal tidak dimasukkan"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Nama Volum Logikal tidak dimasukkan. Silakan masukkan sebuah nama."
+msgstr ""
+"Tidak ada masukan nama untuk volum logikal. Silakan masukkan sebuah nama."
 
 #. Type: error
 #. Description
@@ -790,11 +793,9 @@ msgstr "Volum Logikal tidak ditemukan"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr "Volum Logikal tidak ditemukan. Silakan buat sebuah Volum Logikal dulu."
+msgstr ""
+"Volum Logikal tidak ditemukan. Silakan membuat sebuah Volum Logikal dulu."
 
 #. Type: select
 #. Description
@@ -828,8 +829,6 @@ msgstr "Terjadi kesalahan saat menghapus Volum Logikal"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "Volum Logikal (${LV}) di ${VG} tidak dapat dihapus."
 
@@ -896,13 +895,6 @@ msgstr "Nama grup volum atau volum logikal tidak sah. "
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -912,9 +904,9 @@ msgid ""
 msgstr ""
 "Nama grup volum atau volum logikal hanya dapat berisi karekter angka, huruf, "
 "tanda hubung, tambah, titik, dan garis bawah. Nama harus kurang dari 128 "
-"karakter dan tidak boleh didahului tanda-hubung. Nama dengan \".\" dan \".."
-"\" tidak boleh. Khusus nama volum logikal tidak boleh diawali dengan "
-"\"snapshot\"."
+"karakter atau kurang dan tidak boleh didahului tanda-hubung. Nama dengan \"."
+"\" dan \"..\" tidak boleh. Selain itu, volum logikal tidak boleh diawali "
+"dengan \"snapshot\"."
 
 #. Type: error
 #. Description
@@ -1046,7 +1038,7 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"Menu konfigurasi LVM dapat digunakan untuk menyunting grop volum dan volum "
+"Menu pengaturan LVM dapat digunakan untuk menyunting grop volum dan volum "
 "logikal. Setelah Anda kembali ke menu utama pengelolaan partisi, volum "
 "logikal akan ditampilkan dengan cara yang sama seperti partisi biasa dan "
 "diperlakukan sama pula."
