@@ -487,12 +487,14 @@ static int choose_country(void) {
 			debconf_set(debconf, DEBCONF_BASE "country", country);
 		}
 	} else {
-		country = debconf->value;
+		country = strdup(debconf->value);
 	}
 
 	/* Ensure 'country' is set to something. */
-	if (country == NULL || *country == 0)
-		country = "US";
+	if (country == NULL || *country == 0) {
+		free(country);
+		country = strdup("US");
+	}
 
 	char *countries;
 	countries = add_protocol("countries");
