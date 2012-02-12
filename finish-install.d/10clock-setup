@@ -107,6 +107,8 @@ else
 	OPT="--localtime"
 fi
 
+[ "$(udpkg --print-os)" != hurd ] || OPT="$OPT --directisa"
+
 # Only update the hardware clock if the system clock was updated using rdate
 db_get clock-setup/system-time-changed
 if [ "$RET" = true ]; then

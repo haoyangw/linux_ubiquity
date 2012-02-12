@@ -1,3 +1,9 @@
+clock-setup (0.111) UNRELEASED; urgency=low
+
+  * Pass --directisa to hwlock on hurd.
+
+ -- Samuel Thibault <sthibault@debian.org>  Sun, 12 Feb 2012 23:05:52 +0100
+
 clock-setup (0.110) unstable; urgency=low
 
   * /etc/default/hwclock supersedes /etc/default/rcS as the location
