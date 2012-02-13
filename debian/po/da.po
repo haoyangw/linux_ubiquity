@@ -6,6 +6,8 @@
 # translation of debian-installer_packages_po_sublevel1_da.po to
 # Danish messages for debian-installer.
 # This file is distributed under the same license as debian-installer.
+# Joe Hansen <joedalton2@yahoo.dk>, 2011, 2012.
+# Ask Hjorth Larsen <asklarsen@gmail.com>, 2010.
 # Mads Bille Lundby <lundbymads@gmail.com, 2009.
 # Henrik Christian Grove <debian@3001.dk>, 2008.
 # Jesper Dahl Nyerup <debian@jespernyerup.dk>, 2008.
@@ -15,14 +17,31 @@
 #
 # Volume er oversat til diskenhed. Ret hvis Dansk-gruppen finder en anbefaling.
 #
+# Translations from iso-codes:
+# Alastair McKinstry <mckinstry@computer.org>, 2001.
+# Claus Hindsgaul <claus.hindsgaul@gmail.com>, 2006.
+# Claus Hindsgaul <claus_h@image.dk>, 2004, 2005, 2006.
+# Computeroversættelse Tobias Toedter <t.toedter@gmx.net>, 2007.
+# Copyright (C) Free Software Foundation, Inc., 2006.
+# Frederik 'Freso' S. Olesen <freso.dk@gmail.com>, 2008.
+# Free Software Foundation, Inc., 2000, 2004, 2005.
+# Joe Hansen <joedalton2@yahoo.dk>, 2009, 2010, 2011.
+# Keld Simonsen <keld@dkuug.dk>, 2000, 2001.
+# Kenneth Christiansen <kenneth@gnu.org>, 2000.
+# Ole Laursen <olau@hardworking.dk>, 2001.
+#
+# vedrørende russisk:
+# (bogstavet й bliver normalt til j på dansk og y på engelsk.  Der er
+# også nogle forskelle med de mange s/sh-agtige lyde)
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_da\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-08-05 10:48+0200\n"
-"Last-Translator: Jacob Sparre Andersen <jacob@jacob-sparre.dk>\n"
-"Language-Team: Danish <debian-l10n-danish@lists.debian.org>\n"
+"PO-Revision-Date: 2012-01-03 20:12+0200\n"
+"Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
+"Language-Team: <dansk@dansk-gruppen.dk>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -189,17 +208,12 @@ msgstr "Skriv ændringerne til diskene og sæt den logiske arkivhåndtering op?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Den valgte partitionering skal skrives til diskene før den logiske "
+"Den valgte partitionering skal skrives til disken før den logiske "
 "arkivhåndtering kan sættes op. Disse ændringer kan ikke fortrydes."
 
 #. Type: boolean
@@ -722,12 +736,9 @@ msgstr "Der er ikke angivet noget navn til det logiske arkiv"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr ""
-"Der er ikke angivet noget navn til det logiske arkiv. Angiv venligst et navn."
+"Der er ikke angivet noget navn for det logiske arkiv. Angiv venligst et navn."
 
 #. Type: error
 #. Description
@@ -792,9 +803,6 @@ msgstr "Fandt ingen logiske arkiver"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "Fandt ingen logiske arkiver. Opret et logisk arkiv først."
 
@@ -830,10 +838,8 @@ msgstr "Fejl under sletning af logisk arkiv"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "Det logiske arkiv (${LV}) på ${VG} kunne ikke slettes."
+msgstr "Det logiske arkiv ${LV} på ${VG} kunne ikke slettes."
 
 #. Type: error
 #. Description
@@ -899,13 +905,6 @@ msgstr "Ugyldigt navn på logisk arkiv eller arkivgruppe"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -913,11 +912,11 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Navne på logiske arkiver eller arkivgrupper må kun indeholde bogstaver, tal, "
-"bindestreger, plus, punktum og understreger. De skal være 128 tegn eller "
-"kortere, og må ikke starte med en bindestreg. Navnene \".\" og \"..\" er "
-"ikke tilladte. Desuden må navne på logiske arkiver ikke starte med \"snapshot"
-"\"."
+"Navne på logiske arkiver eller arkivgrupper må kun indeholde alfanumeriske "
+"tegn, bindestreger, plus, punktum og understreger. De skal være 128 tegn "
+"eller kortere, og må ikke starte med en bindestreg. Navnene \".\" og \"..\" "
+"er ikke tilladte. Desuden må navne på logiske arkiver ikke starte med "
+"\"snapshot\"."
 
 #. Type: error
 #. Description
