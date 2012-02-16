@@ -1,6 +1,10 @@
 clock-setup (0.111) UNRELEASED; urgency=low
 
+  [ Samuel Thibault ]
   * Pass --directisa to hwlock on hurd.
+
+  [ Joey Hess ]
+  * Set UTC or LOCAL in /etc/adjtime for systemd. Closes: #660093
 
  -- Samuel Thibault <sthibault@debian.org>  Sun, 12 Feb 2012 23:05:52 +0100
 
