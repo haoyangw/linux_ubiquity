@@ -31,7 +31,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2010-08-20 22:02+0200\n"
-"PO-Revision-Date: 2012-01-25 02:09+0200\n"
+"PO-Revision-Date: 2012-02-17 22:38+0200\n"
 "Last-Translator: Mattias Põldaru <mahfiaz@gmail.com>\n"
 "Language-Team: Estonian <>\n"
 "Language: et\n"
@@ -640,7 +640,7 @@ msgstr "noatime - ära uuenda igal pöördumisel inode'i pöördusaega"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:43001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - uuenda inode'i pöördusaega sõltuvana muutmisajast"
+msgstr "relatime - uuenda inode'i pöördusaega koos muutmisajaga"
 
 #. Type: text
 #. Description
@@ -694,7 +694,7 @@ msgstr "sync - kõik sisend/väljund tegevused toimuvad sünkroonselt"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - kasutajate kettakvootide arvestamise luba"
+msgstr "usrquota - kasutajate kettakvootide arvestamine"
 
 #. Type: text
 #. Description
@@ -703,7 +703,7 @@ msgstr "usrquota - kasutajate kettakvootide arvestamise luba"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - gruppide kettakvootide arvestamise luba"
+msgstr "grpquota - gruppide kettakvootide arvestamine"
 
 #. Type: text
 #. Description
@@ -721,7 +721,7 @@ msgstr "user_xattr - kasutaja laiendatud atribuutide tugi"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - omaniku ja lubade muutmine ei tagasta vigasid"
+msgstr "quiet - omaniku ja õiguste muutmine ei tagasta vigasid"
 
 #. Type: text
 #. Description
