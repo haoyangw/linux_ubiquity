@@ -1,3 +1,11 @@
+hw-detect (1.89) UNRELEASED; urgency=low
+
+  * check-missing-firmware.sh: Use 'readlink -f' rather than 'realpath',
+    since this is one of only two places using realpath in d-i at the
+    moment.
+
+ -- Colin Watson <cjwatson@debian.org>  Tue, 06 Mar 2012 11:52:01 +0000
+
 hw-detect (1.88) unstable; urgency=low
 
   [ Milan Kupcevic ]

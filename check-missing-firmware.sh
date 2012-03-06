@@ -23,9 +23,9 @@ get_module () {
 	local devpath=$1
 
 	if [ -d $devpath/driver ]; then
-		# The realpath of the destination of the driver/module
+		# The real path of the destination of the driver/module
 		# symlink should be something like "/sys/module/e100"
-		basename $(realpath $devpath/driver/module) || true
+		basename $(readlink -f $devpath/driver/module) || true
 	elif [ -e $devpath/modalias ]; then
 		modalias="$(cat $devpath/modalias)"
 		# Take the last module returned by modprobe
