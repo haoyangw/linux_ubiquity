@@ -11,6 +11,7 @@
 # shashi kiran <shashi859@gmail.com>, 2010, 2011.
 # Prabodh CP <prabodhcp@gmail.com>, 2011.
 #
+# Credits: Thanks to contributions from Free Software Movement Karnataka (FSMK), 2011.
 #
 # Translations from iso-codes:
 #   Shankar Prasad <svenkate@redhat.com>, 2009.
@@ -19,9 +20,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kn\n"
 "Report-Msgid-Bugs-To: user-setup@packages.debian.org\n"
-"POT-Creation-Date: 2009-04-28 22:50+0000\n"
-"PO-Revision-Date: 2011-11-01 23:07+0530\n"
-"Last-Translator: vignesh prabhu <stove311987@gmail.com>\n"
+"POT-Creation-Date: 2012-02-16 22:49+0000\n"
+"PO-Revision-Date: 2012-03-05 22:29+0530\n"
+"Last-Translator: Prabodh C P <prabodh@fsmk.org>\n"
 "Language-Team: Kannada <debian-l10n-kannada@lists.debian.org>\n"
 "Language: kn\n"
 "MIME-Version: 1.0\n"
@@ -43,6 +44,9 @@ msgid ""
 "If you choose not to allow root to log in, then a user account will be "
 "created and given the power to become root using the 'sudo' command."
 msgstr ""
+"ನೀವು ಮೂಲ ಬಳಕೆದಾರನಿಗೆ ಪ್ರವೇಶ ನೀಡಬಾರದೆಂದು ಆಯ್ಕೆ ಮಾಡಿದರೆ, ಆಗ ಹೊಸದೊಂದು ಬಳಕೆದಾರ "
+"ಖಾತೆಯನ್ನು ನಿರ್ಮಿಸಲಾಗುವುದು ಮತ್ತು 'sudo' ಸನ್ನೆಯ ಮೂಲಕ ಮೂಲ ಬಳಕೆದಾರನಾಗುವ ಶಕ್ತಿಯನ್ನು "
+"ನೀಡಲಾಗುವುದು."
 
 #. Type: password
 #. Description
@@ -62,6 +66,11 @@ msgid ""
 "It should not be a word found in dictionaries, or a word that could be "
 "easily associated with you."
 msgstr ""
+"ನೀವು ರೂಟ್(ಗಣಕ ನಿರ್ವಾಹಕ ಖಾತೆ)ಗೆ ಒಂದು ಗುಪ್ತಪದವನ್ನು ಹೊಂದಿಸ ಬೇಕಾಗುತ್ತದೆ."
+"ದುರುದ್ದೇಶವುಳ್ಳ ಅಥವಾ ಅಯೋಗ್ಯ್ ಬಳಕೆದಾರನಿಗೆ ಮೂಲ ಬಳಕೆದಾರನ ಪ್ರವೇಶಾವಕಾಶ ದೊರೆತೆರೆ ಹಾನಿಕರ "
+"ಪರಿಣಾಮಗಳುಂಟಾಗಬಹುದು, ಆದ್ದರಿಂದ ನೀವು ಎಚ್ಚರಿಕೆಯಿಂದ ಸುಲಭವಾಗಿ ಊಹಿಸಲಾಗದ ಗುಪ್ತಪದವನ್ನು "
+"ಮೂಲ ಬಳಕೆದಾರ ಖಾತೆಗೆ ಆಯ್ಕೆಮಾಡಿ. ಈ ಗುಪ್ತಪದವು ಶಬ್ಧಕೋಶದಲ್ಲಿರುವ ಪದವಾಗಿರಬಾರದು ಅಥವಾ ಈ "
+"ಪದವು ನಿಮ್ಮೊಂದಿಗೆ ಸುಲಭವಾಗಿ ಸಂಬಂಧಿಸುವಂತಾಗಿರಬಾರದು."
 
 #. Type: password
 #. Description
@@ -74,6 +83,8 @@ msgid ""
 "A good password will contain a mixture of letters, numbers and punctuation "
 "and should be changed at regular intervals."
 msgstr ""
+"ಒಂದು ಉತ್ತಮವಾದ ಗುಪ್ತಪದವು ಅಕ್ಷರ, ಅಂಕಿ ಹಾಗು ವಿರಾಮ ಚಿಹ್ನೆಗಳ ಮಿಶ್ರಣವನ್ನು ಹೊಂದಿರುತ್ತದೆ "
+"ಮತ್ತು ಅದನ್ನು ಕಾಲಕಾಲಕ್ಕೆ ಬದಲಿಸುತ್ತಿರಬೇಕು. "
 
 #. Type: password
 #. Description
@@ -84,6 +95,9 @@ msgid ""
 "the root account will be disabled and the system's initial user account will "
 "be given the power to become root using the \"sudo\" command."
 msgstr ""
+"ಮೂಲ ಬಳಕೆದಾರನ ಗುಪ್ತಪದ ಖಾಲಿಯಿರಬಾರದು. ಹಾಗೆ ಖಾಲಿ ಬಿಟ್ಟಲ್ಲಿ ಮೂಲ ಬಳಕೆದಾರ ಖಾತೆಯನ್ನು "
+"ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ ಗಣಕದ ಮೊದಲ ಬಳಕೆದಾರ ಖಾತೆಗೆ \"sudo\" ಆಜ್ಞೆಯೊಂದಿಗೆ ಮೂಲ ಬಳಕೆದಾರನಾಗುವ "
+"ಶಕ್ತಿಯನ್ನು ನೀಡಲಾಗುವುದು."
 
 #. Type: password
 #. Description
@@ -130,6 +144,9 @@ msgid ""
 "result in disaster. You should create a normal user account to use for those "
 "day-to-day tasks."
 msgstr ""
+"ದೈನಂದಿನ ಚಟುವಟಿಕೆಗಳಿಗೆ (ಉದಾಹರಣೆಗೆ ಇ-ಅಂಚೆ ಓದುವುದು) ಮೂಲ ಬಳಕೆದಾರ ಖಾತೆಯನ್ನು "
+"ಬಳಸುವುದು ಉತ್ತಮ ಅಭ್ಯಾಸವಲ್ಲ ಏಕೆಂದರೆ ಒಂದು ಸಣ್ಣ ತಪ್ಪು ಕೂಡ ವಿಪತ್ತನ್ನುಂಟು ಮಾಡಬಹುದು. "
+"ಆದ್ದರಿಂದ ನೀವು ದೈನಂದಿನ ಕಾರ್ಯಗಳಿಗೆ ಸಾಮಾನ್ಯ ಬಳಕೆದಾರ ಖಾತೆಯನ್ನು ಸೃಷ್ಟಿಸುವುದು ಉತ್ತಮ."
 
 #. Type: boolean
 #. Description
@@ -140,6 +157,9 @@ msgid ""
 "typing 'adduser <username>' as root, where <username> is an username, like "
 "'imurdock' or 'rms'."
 msgstr ""
+"ನೀವು ಮೂಲ ಬಳಕೆದಾರನಾಗಿ 'adduser <username>' ಅಜ್ಞೆಯನ್ನು ನೀಡುವುದರಿಂದ ಅದನ್ನು "
+"ನಂತರದಲ್ಲಿ ನಿರ್ಮಿಸಬಹುದು (ಅಲ್ಲದೆ ಇನ್ನಾವುದಾದರೂ ಹೆಚ್ಚುವರಿ ಖಾತೆಯನ್ನು ಸಹ), ಇಲ್ಲಿ "
+"<username> ಬಳಕೆದಾರ ನಾಮವಾಗಿದೆ, ಉದಾಹರಣೆಗೆ 'ಐಮುರ್ಡೊಕ್' ಅಥವಾ 'ಆರ್ಎಮ್ಎಸ್'."
 
 #. Type: string
 #. Description
@@ -156,6 +176,8 @@ msgid ""
 "A user account will be created for you to use instead of the root account "
 "for non-administrative activities."
 msgstr ""
+"ಆಡಳಿತಾತ್ಮಕವಲ್ಲದ ಕಾರ್ಯಗಳಿಗಾಗಿ ಮೂಲ ಬಳಕೆದಾರ ಖಾತೆಯ ಬದಲಾಗಿ ಹೊಸದೊಂದು ಬಳಕೆದಾರ ಖಾತೆಯನ್ನು "
+"ನಿರ್ಮಿಸಲಾಗುವುದು."
 
 #. Type: string
 #. Description
@@ -167,6 +189,9 @@ msgid ""
 "program which displays or uses the user's real name. Your full name is a "
 "reasonable choice."
 msgstr ""
+"ದಯಮಾಡಿ ಬಳಕೆದಾರರ ನಿಜವಾದ ಹೆಸರನ್ನು ನಮೂದಿಸಿ. ಈ ಮಾಹಿತಿಯನ್ನು ಉದಾಹರಣೆಗೆ ಬಳಕೆದಾರರು "
+"ಕಳುಹಿಸುವ ಈ-ಅಂಚೆಗಳ ಪೂರ್ವ ನಿರ್ಧಾರಿತ ಮೂಲವಾಗಿ ಅಥವಾ ಬಳಕೆದಾರರ ನಿಜ ನಾಮವನ್ನು ಪ್ರದರ್ಶಿಸುವ "
+"ಅಥವಾ ಬಳಸುವ ಯಾವುದೇ ಗಣಕ ಪ್ರೋಗ್ರಾಂ. ಇದಕ್ಕೆ ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರು ಉತ್ತಮ ಆಯ್ಕೆಯಾಗಿರುತ್ತದೆ."
 
 #. Type: string
 #. Description
@@ -184,6 +209,9 @@ msgid ""
 "choice. The username should start with a lower-case letter, which can be "
 "followed by any combination of numbers and more lower-case letters."
 msgstr ""
+"ಹೊಸ ಖಾತೆಗೆ ಬಳಕೆದಾರ ನಾಮವೊಂದನ್ನು ಆಯ್ಕೆ ಮಾಡಿ. ನಿಮ್ಮ ಹೆಸರು ಕೂಡ ಉತ್ತಮ ಆಯ್ಕೆಯಾಗಬಹುದು. "
+"ಬಳಕೆದಾರರ ಹೆಸರು ಯಾವುದಾದರೂ ಅಕ್ಷರದಿಂದ ಶುರುವಾಗಿ ನಂತರ ಅಂಕಿ ಹಾಗು ಅಕ್ಷರಗಳ ಯಾವುದೇ "
+"ಸಂಯೋಜನೆಯೊಂದಿಗೆ ಮುಂದುವರೆಯಬಹುದು."
 
 #. Type: error
 #. Description
@@ -199,15 +227,18 @@ msgstr "ಬಳಕೆದಾರರ ಹೆಸರು ಸರಿಯಿಲ್ಲ"
 msgid ""
 "The username you entered is invalid. Note that usernames must start with a "
 "lower-case letter, which can be followed by any combination of numbers and "
-"more lower-case letters."
-msgstr "ನೀವು  ದಾಖಲಿಸಿದ  ಬಳಕೆದಾರನ ಹೆಸರು ಸರಿಯಾಗಿಲ್ಲ. "
+"more lower-case letters, and must be no more than 32 characters long."
+msgstr ""
+"ನೀವು ದಾಖಲಿಸಿದ ಬಳಕೆದಾರನ ಹೆಸರು ಸರಿಯಾಗಿಲ್ಲ. ಗಮನಿಸಿ ಬಳಕೆದಾರ ನಾಮಗಳು ಲೋವರ್ ಕೇಸ್ "
+"ಅಕ್ಷರಗಳಿಂದ ಪ್ರಾರಂಭವಾಗಿರಬೇಕು ಮತ್ತು ನಂತರ ಅಂಕಿಗಳು ಹಾಗು ಲೋವರ್ ಕೇಸ್ ಅಕ್ಷರಗಳ ಯಾವುದೇ "
+"ಸಂಯೋಜನೆಯೊಂದಿಗೆ ಮುಂದುವರೆಯಬಹುದು ಮತ್ತು ಒಟ್ಟು ೩೨ ಅಕ್ಷರಗಳನ್ನು ಮೀರದಂತಿರಬೇಕು."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../user-setup-udeb.templates:12001
 msgid "Reserved username"
-msgstr ""
+msgstr "ಕಾಯ್ದಿರಿಸಲಾದ ಬಳಕೆದಾರ ಹೆಸರು"
 
 #. Type: error
 #. Description
@@ -217,6 +248,8 @@ msgid ""
 "The username you entered (${USERNAME}) is reserved for use by the system. "
 "Please select a different one."
 msgstr ""
+"ನೀವು ಕೊಟ್ಟ್ ಬಳಕೆದಾರ ನಾಮ (${USERNAME}) ಗಣಕವು ತನ್ನ ಬಳಕೆಗಾಗಿ ಕಾಯ್ದಿರಿಸಿಕೊಂಡಿದೆ. "
+"ದಯಮಾಡಿ ಬೇರೊಂದನ್ನು ಆಯ್ಕೆ ಮಾಡಿ."
 
 #. Type: password
 #. Description
@@ -240,9 +273,8 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../user-setup-udeb.templates:15001
-#, fuzzy
 msgid "Password input error"
-msgstr "<big><b>ಅಯ್ಯೋ... ಒಂದು ದೋಷ ಉಂಟಾಗಿದೆ</b></big>"
+msgstr "ಗುಪ್ತಪದ ದಾಖಲಿಸುವಲ್ಲಿ ದೋಷ"
 
 #. Type: error
 #. Description
@@ -250,6 +282,7 @@ msgstr "<big><b>ಅಯ್ಯೋ... ಒಂದು ದೋಷ ಉಂಟಾಗಿದ�
 #: ../user-setup-udeb.templates:15001
 msgid "The two passwords you entered were not the same. Please try again."
 msgstr ""
+"ನೀವು ದಾಕಲಿಸಿದ ಎರಡೂ ಗುಪ್ತಪದಗಳು ಒಂದನ್ನೊಂದು ಹೋಲುತ್ತಿಲ್ಲ. ದಯಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
 
 #. Type: error
 #. Description
@@ -266,13 +299,15 @@ msgid ""
 "You entered an empty password, which is not allowed. Please choose a non-"
 "empty password."
 msgstr ""
+"ನೀವು ಗುಪ್ತಪದವನ್ನು ಖಾಲಿ ಬಿಟ್ಟಿದ್ದೀರಿ, ಇದನ್ನು ಗಣಕವು ಸಮ್ಮತಿಸುವುದಿಲ್ಲ. ದಯಮಾಡಿ ಖಾಲಿಯಲ್ಲದ "
+"ಗುಪ್ತಪದವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../user-setup-udeb.templates:17001
 msgid "Enable shadow passwords?"
-msgstr ""
+msgstr "ಛಾಯಾ ಗುಪ್ತಪದಗಳನ್ನು ಸಾಧ್ಯಗೊಳಿಸುವುದೆ?"
 
 #. Type: boolean
 #. Description
@@ -284,6 +319,11 @@ msgid ""
 "can only be read by special programs. The use of shadow passwords is "
 "strongly recommended, except in a few cases such as NIS environments."
 msgstr ""
+"ಶ್ಯಾಡೊ ಗುಪ್ತಪದಗಳು ನಿಮ್ಮ ಗಣಕವನ್ನು ಹೆಚ್ಚು ಸುರಕ್ಷಿತವನ್ನಾಗಿ ಮಾಡುತ್ತದೆ ಏಕೆಂದರೆ ಯಾರೂ ಕೂಡ "
+"ಗೂಢಲಿಪೀಕರಿಸಿದ ಗುಪ್ತ ಪದಗಳನ್ನೂ ಸಹ ನೋಡಲಾರರು. ಗುಪ್ತ ಪದಗಳನ್ನು ಕೇವಲ ವಿಶೇಷ ಪ್ರೋಗ್ರಾಂಗಳು "
+"ಓದಬಲ್ಲಂತಹ ಒಂದು ಪ್ರತ್ಯೇಕವಾದ ಕಡತದಲ್ಲಿ ಸಂಗ್ರಹಿಸಲಾಗಿಡುತ್ತದೆ. ಕೆಲವು ವಿಶೇಷ ಸಂಧರ್ಭಗಳನ್ನು "
+"ಬಿಟ್ಟು, ಉದಾಹರಣೆಗೆ NIS ಪರಿಸರದಲ್ಲಿ, ಎಲ್ಲೆಡೆ ಶ್ಯಾಡೊ ಗುಪ್ತಪದಗಳ ಬಳಕೆಯನ್ನು ಬಲವಾಗಿ "
+"ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ."
 
 #. Type: title
 #. Description
