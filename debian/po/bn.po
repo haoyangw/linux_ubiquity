@@ -17,14 +17,22 @@
 # Md. Rezwan Shahid <rezwan@ankur.org.bd>, 2009.
 # Sadia Afroz <sadia@ankur.org.bd>, 2010.
 # Israt Jahan <israt@ankur.org.bd>, 2010.
+# Zenat Rahnuma <zenat@ankur.org.bd>, 2011.
+#
+# Translations from iso-codes:
+#   Debian Foundation, 2005.
+#   Progga <progga@BengaLinux.Org>, 2005.
+#   Jamil Ahmed <jamil@bengalinux.org>, 2006.
+#   Md. Rezwan Shahid <rezwan@ankur.org.bd>, 2009.
+#   Israt Jahan <israt@ankur.org.bd>, 2010.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: bn\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-11-07 17:52+0600\n"
-"Last-Translator: Israt Jahan <israt@ankur.org.bd>\n"
+"PO-Revision-Date: 2012-03-08 11:10+0600\n"
+"Last-Translator: Ayesha Akhtar <ayesha@ankur.org.bd>\n"
 "Language-Team: Bengali <ankur-bd-l10n@googlegroups.com>\n"
 "Language: bn\n"
 "MIME-Version: 1.0\n"
@@ -192,18 +200,13 @@ msgstr "ডিস্কে পরিবর্তন লেখা হবে ক�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"লজিকাল ভলিউম ব্যবস্থাপককে কনফিগার করার পূর্বে বর্তমান পার্টিশন বিন্যাসকে ডিস্কে "
-"লিখতে হবে। এই পরিবর্তনগুলোকে পরে আর বাতিল করা যাবে না।"
+"যৌক্তিক ভলিউম ব্যবস্থাপককে কনফিগার করার পূর্বে, বর্তমান পার্টিশন স্কীম ডিস্কে লিখতে "
+"হবে। এই পরিবর্তন অসম্পাদিত করা যাবেনা।"
 
 #. Type: boolean
 #. Description
@@ -721,11 +724,8 @@ msgstr "কোন লজিকাল ভলিউমের নাম লেখ�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "লজিকাল ভলিউমের জন্য কোন নাম লেখা হয়নি। অনুগ্রহপূর্বক একটি নাম লিখুন।"
+msgstr "প্রবেশকৃত যৌক্তিক ভলিউমের জন্য কোন নাম নেই। অনুগ্রহ করে একটি নাম দিন।"
 
 #. Type: error
 #. Description
@@ -788,12 +788,9 @@ msgstr "কোন লজিকাল ভলিউম খুঁজে যায় �
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
-"কোন লজিকাল ভলিউম পাওয়া যায় নি। অনুগ্রহপূর্বক প্রথমে একটি লজিকাল ভলিউম তৈরি করুন।"
+"কোন যৌক্তিক ভলিউম পাওয়া যায় নি। অনুগ্রহ করে প্রথমে একটি যৌক্তিক ভলিউম তৈরি করুন।"
 
 #. Type: select
 #. Description
@@ -827,10 +824,8 @@ msgstr "লজিকাল ভলিউম মুছে ফেলার সম�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "${VG}-তে (${LV}) লজিকাল ভলিউমটি মুছে ফেলা যাচ্ছে না।"
+msgstr "${VG} তে (${LV}) যৌক্তিক ভলিউমটি মুছে ফেলা যাবেনা।"
 
 #. Type: error
 #. Description
@@ -895,13 +890,6 @@ msgstr "অবৈধ লজিক্যাল ভলিউম বা ভলি�
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -909,10 +897,10 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"লজিক্যাল ভলিউম গ্রুপ বা ভলিউম গ্রুপ নামে শুধু অক্ষর, সংখ্যা, হাইফেন, যোগচিহ্ন, বিন্দু "
-"এবং আন্ডারস্কোর থাকতে পারে। নাম অবশ্যই ১২৮ অক্ষর বা তার কম হতে হবে, এবং হাইফেন "
-"দিয়ে শুরু হবে না। \".\" এবং \"..\" নাম সমর্থিত নয়। তদুপরি, লজিক্যাল ভলিউমের নাম "
-"\"snapshot\" দিয়ে শুরু হতে পারবে না।"
+"যৌক্তিক ভলিউম অথবা ভলিউম গ্রুপের নাম শুধুমাত্র আলফানিউমেরিক অক্ষর, হাইফেন, যোগ, "
+"সময়কাল এবং আন্ডারস্কোর ধারণ করে। এটি অবশ্যই ১২৮ অক্ষর অথবা তার কম হতে হবে এবং "
+"হাইফেন দিয়ে শুরু হবে না। \".\" এবং \"..\" নাম অনুমোদিত নয়। উপরন্তু, যৌক্তিক "
+"ভলিউমের নাম \"স্ন্যাপশট\" দিয়ে শুরু হতে পারবে না।"
 
 #. Type: error
 #. Description
