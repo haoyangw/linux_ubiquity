@@ -166,9 +166,13 @@ auto_lvm_prepare() {
 		bail_out unusable_recipe
 	fi
 
-	# Make sure a boot partition isn't marked as lvmok
+	# Make sure a boot partition isn't marked as lvmok, unless the user
+	# has told us it is ok for /boot to reside on a logical volume
 	if echo "$scheme" | grep lvmok | grep -q "[[:space:]]/boot[[:space:]]"; then
-		bail_out unusable_recipe
+		db_input critical partman-auto-lvm/no_boot || true
+		db_go || return 255
+		db_get partman-auto-lvm/no_boot || true
+		[ "$RET" = true ] || bail_out unusable_recipe
 	fi
 
 	# This variable will be used to store the partitions that will be LVM
