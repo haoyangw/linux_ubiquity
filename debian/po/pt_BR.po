@@ -7,13 +7,23 @@
 # This file is distributed under the same license as debian-installer.
 #
 # Felipe Augusto van de Wiel (faw) <faw@debian.org>, 2008-2010.
+#
+# Translations from iso-codes:
+# Alastair McKinstry <mckinstry@computer.org>, 2001, 2002.
+# Free Software Foundation, Inc., 2000
+# Juan Carlos Castro y Castro <jcastro@vialink.com.br>, 2000,2005.
+# Leonardo Ferreira Fontenelle <leonardof@gnome.org>, 2006-9.
+# Lisiane Sztoltz <lisiane@conectiva.com.br>
+# Tobias Quathamer <toddy@debian.org>, 2007.
+#   Translations taken from ICU SVN on 2007-09-09
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2010-08-20 22:02+0200\n"
-"PO-Revision-Date: 2010-11-19 15:52-0200\n"
-"Last-Translator: Felipe Augusto van de Wiel <faw@debian.org>\n"
+"PO-Revision-Date: 2012-03-31 20:46-0300\n"
+"Last-Translator: Felipe Augusto van de Wiel (faw) <faw@debian.org>\n"
 "Language-Team: Brazilian Portuguese <debian-l10n-portuguese@lists.debian."
 "org>\n"
 "Language: pt_BR\n"
@@ -140,7 +150,7 @@ msgstr ""
 "(swap). Habilitar área de troca (swap) é recomendado para que o sistema "
 "possa fazer melhor uso da memória física disponível e para que o mesmo possa "
 "se comportar melhor quando a memória física é escassa. Você pode enfrentar "
-"problemas de instalação caso você não possua memória física o bastante."
+"problemas de instalação caso não possua memória física suficiente."
 
 #. Type: boolean
 #. Description
@@ -531,7 +541,7 @@ msgstr "nenhum"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "sistema de arquivos ext2"
+msgstr "Sistema de arquivos ext2"
 
 #. Type: text
 #. Description
@@ -546,7 +556,7 @@ msgstr "ext2"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "sistema de arquivos FAT16"
+msgstr "Sistema de arquivos FAT16"
 
 #. Type: text
 #. Description
@@ -561,7 +571,7 @@ msgstr "fat16"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "sistema de arquivos FAT32"
+msgstr "Sistema de arquivos FAT32"
 
 #. Type: text
 #. Description
@@ -579,7 +589,7 @@ msgstr "fat32"
 #: ../partman-basicfilesystems.templates:36001
 #: ../partman-basicfilesystems.templates:38001
 msgid "swap area"
-msgstr "área de troca (swap)"
+msgstr "Área de troca (swap)"
 
 #. Type: text
 #. Description
@@ -619,7 +629,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:42001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - não atualizar datas de acesso aos inodes a cada acesso"
+msgstr "noatime - não atualizar datas de acesso dos inodes a cada acesso"
 
 #. Type: text
 #. Description
@@ -709,7 +719,7 @@ msgstr "user_xatrr - suporte a atributos estendidos de usuários"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - a mudança de dono e de permissões não retorna erros"
+msgstr "quiet - mudança de dono e de permissões não retorna erros"
 
 #. Type: text
 #. Description
