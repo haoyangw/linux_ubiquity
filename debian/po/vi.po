@@ -10,14 +10,20 @@
 # Vũ Quang Trung <vu.quang.trung@auf.org>
 # Trịnh Minh Thành <tmthanh@yahoo.com>
 # Clytie Siddall <clytie@riverland.net.au>, 2005-2010
+# Hai-Nam Nguyen <hainam@jcisio.com>, 2012
+#
+# Translations from iso-codes:
+# Clytie Siddall <clytie@riverland.net.au>, 2005-2009.
+# Copyright © 2009 Free Software Foundation, Inc.
+# Nguyễn Hùng Vũ <vuhung16@bigfoot.com>, 2001.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer Level 1\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-09-28 18:01+0930\n"
-"Last-Translator: Clytie Siddall <clytie@riverland.net.au>\n"
+"PO-Revision-Date: 2012-04-11 00:58+0100\n"
+"Last-Translator: Hai-Nam Nguyen <hainam@jcisio.com>\n"
 "Language-Team: Vietnamese <vi-VN@googlegroups.com>\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
@@ -185,17 +191,12 @@ msgstr "Ghi các thay đổi vào đĩa và cấu hình LVM không?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Trước khi có thể cấu hình bộ quản lý khối tin hợp lý (LVM), lược đồ phân "
+"Trước khi có thể cấu hình bộ quản lí khối tin luận lí (LVM), lược đồ phân "
 "vùng hiện thời phải được ghi vào đĩa. Không thể hoàn tác những thay đổi này."
 
 #. Type: boolean
@@ -714,11 +715,8 @@ msgstr "Chưa nhập tên khối tin hợp lý"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Chưa nhập tên cho khối tin hợp lý. Hãy nhập một tên."
+msgstr "Chưa nhập tên cho khối tin luận lí. Hãy nhập một tên."
 
 #. Type: error
 #. Description
@@ -787,12 +785,9 @@ msgstr "Không tìm thấy khối tin hợp lý"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
-"Không tìm thấy khối tin hợp lý. Hãy tạo một khối tin hợp lý trước tiên."
+"Không tìm thấy khối tin luận lí. Hãy tạo một khối tin luận lí trước tiên."
 
 #. Type: select
 #. Description
@@ -826,10 +821,8 @@ msgstr "Gặp lỗi khi xóa khối tin hợp lý."
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "Không thể xóa khối tin hợp lý ${LV} trên ${VG}."
+msgstr "Không thể xóa khối tin luận lí ${LV} trên ${VG}."
 
 #. Type: error
 #. Description
@@ -894,13 +887,6 @@ msgstr "Khối tin hợp lý hoặc nhóm khối tin có tên không hợp lệ"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -908,10 +894,10 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Khối tin hợp lý hoặc nhóm khối tin có tên phải chứa chỉ các ký tự chữ số, "
+"Khối tin luận lí hoặc nhóm khối tin có tên phải chứa chỉ các ký tự chữ số, "
 "dấu trừ, dấu cộng, dấu chấm và/hay dấu gạch chân. Độ dài tên tối đa là 128 "
 "ký tự, và ký tự đầu không thể là dấu trừ. Không cho phép tên « . » (một dấu "
-"chấm) hay « .. » (hai dấu chấm). Hơn nữa, tên khối tin hợp lý không thể bắt "
+"chấm) hay « .. » (hai dấu chấm). Hơn nữa, tên khối tin luận lí không thể bắt "
 "đầu với từ « snapshot » (ảnh chụp)."
 
 #. Type: error
