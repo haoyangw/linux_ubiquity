@@ -3,6 +3,8 @@ partman-base (154) UNRELEASED; urgency=low
   * Merge from Ubuntu:
     - Handle /dev/zram* the same way as /dev/ramzswap* (exclude from
       partitioning, and don't disable swap devices there).
+  * Be more careful about printing translated visuals, in case a translation
+    starts with "-" (which the zh_TW translation of "FREE SPACE" does).
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 03 Jan 2012 15:50:31 +0000
 
