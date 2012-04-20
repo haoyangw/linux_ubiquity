@@ -1,3 +1,36 @@
+console-setup (1.76) unstable; urgency=low
+
+  [ Peter Eisentraut ]
+  * Added support for "status" action to init scripts, closes: #651461.
+
+  [ Samuel Thibault ]
+  * Remove kbdnames.gz from console-setup-udeb, it is not used any more.
+
+  [ Christian Perrier ]
+  * Add Sindhi as "pk(snd)" to the list of keymap choices
+  * Change "Slovakian" (incorrect spelling) to "Slovak"
+  * Change "Slovene" (incorrect spelling) to "Slovenian"
+
+  [ Samuel Thibault ]
+  * Fix Norwegian Nynorsk vs Persian keymap inversion. Closes: #665874.
+
+  [ Robert Millan ]
+  * Add Catalan to the list of languages that can be represented with
+    Lat15. Closes: #667986
+
+  [ Anton Zinoviev ]
+  * setupcon: exit with error message if the kernel is neither Linux, nor
+    FreeBSD.
+  * setupcon: do not load font with UTF-8 on FreeBSD (the support of UTF-8
+    on FreeBSD is very limited).  Thanks to Robert Millan, closes: #666542
+  * Only include the debconf-selectable layouts in the udebs.  Based on a
+    patch by Samuel Thibault with changes.  Closes: #658668.
+  * config: handle XkbLayout of the form us(intl),cz(qwerty) when guesing
+    default values from xorg.conf.  Thanks to Nathan Cutler,
+    closes: #658020.
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Fri, 20 Apr 2012 17:42:22 +0300
+
 console-setup (1.75) unstable; urgency=low
 
   * Team upload

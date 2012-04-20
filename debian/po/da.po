@@ -6,6 +6,7 @@
 # translation of debian-installer_packages_po_sublevel1_da.po to
 # Danish messages for debian-installer.
 # This file is distributed under the same license as debian-installer.
+# Joe Hansen <joedalton2@yahoo.dk>, 2011, 2012.
 # Ask Hjorth Larsen <asklarsen@gmail.com>, 2010.
 # Mads Bille Lundby <lundbymads@gmail.com, 2009.
 # Henrik Christian Grove <debian@3001.dk>, 2008.
@@ -29,13 +30,17 @@
 # Kenneth Christiansen <kenneth@gnu.org>, 2000.
 # Ole Laursen <olau@hardworking.dk>, 2001.
 #
+# vedrørende russisk:
+# (bogstavet й bliver normalt til j på dansk og y på engelsk.  Der er
+# også nogle forskelle med de mange s/sh-agtige lyde)
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_da\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-03 20:43+0200\n"
-"PO-Revision-Date: 2010-10-29 00:05+0200\n"
-"Last-Translator: Ask Hjorth Larsen <asklarsen@gmail.com>\n"
+"POT-Creation-Date: 2012-02-23 17:33+0000\n"
+"PO-Revision-Date: 2012-12-01 05:44+0100\n"
+"Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: <dansk@dansk-gruppen.dk>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
@@ -55,7 +60,7 @@ msgstr "Ændr ikke opstarts/kerne-skrifttypen"
 #. :sl3:
 #: ../console-setup.templates:3001
 msgid "Let the system select a suitable font"
-msgstr ""
+msgstr "Lad systemet vælge en egnet skrifttype"
 
 #. Type: text
 #. Description
@@ -63,7 +68,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:4001
 msgid "framebuffer only"
-msgstr ""
+msgstr "kun framebuffer"
 
 #. Type: select
 #. Choices
@@ -206,9 +211,8 @@ msgstr ". Kombineret - latin; slavisk og ikke-slavisk kyrillisk"
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
-#, fuzzy
 msgid "Guess optimal character set"
-msgstr "Indtast tilfældige tegn"
+msgstr "Gæt optimalt tegnsæt"
 
 #. Type: select
 #. Description
@@ -295,26 +299,26 @@ msgstr "Skriftstørrelse:"
 #. Description
 #. :sl3:
 #: ../console-setup.templates:7001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console. For reference, the font "
 "used when the computer boots has size 8x16."
 msgstr ""
-"Vælg venligst skrifttypens størrelse i Linux-konsollen. Til sammenligning er "
-"den anvendte skrifttypestørrelse 16, når computeren starter op."
+"Vælg venligst skrifttypens størrelse i konsollen. Til sammenligning er den "
+"anvendte skrifttypestørrelse 8x16, når computeren starter op."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../console-setup.templates:8001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console.  For reference, the font "
 "used when the computer boots has size 8x16.  Some font sizes require the kbd "
 "console package (not console-tools) plus framebuffer."
 msgstr ""
-"Vælg venligst skrifttypens størrelse i Linux-konsollen. Til sammenligning er "
-"den anvendte skrifttypestørrelse 16, når computeren starter op."
+"Vælg venligst skrifttypens størrelse i konsollen. Til sammenligning er den "
+"anvendte skrifttypestørrelse 8x16, når computeren starter op. Nogle "
+"skriftstørrelser kræver pakken kbd console (ikke console-tools) samt "
+"framebuffer."
 
 #. Type: select
 #. Description
@@ -913,9 +917,8 @@ msgstr "Arabisk"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Asturian"
-msgstr "Asturien"
+msgstr "Asturiansk"
 
 #. Type: select
 #. Choices
@@ -992,9 +995,8 @@ msgstr "Canadisk flersproget"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Catalan"
-msgstr "Naftalan"
+msgstr "Catalansk"
 
 #. Type: select
 #. Choices
@@ -1057,9 +1059,8 @@ msgstr "Estisk"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Ethiopian"
-msgstr ". Etiopisk"
+msgstr "Etiopisk"
 
 # console-keymaps-acorn, Finnish
 #. Type: select
@@ -1104,7 +1105,7 @@ msgstr "Gujarati"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Gurmukhi"
-msgstr "gurmukhi"
+msgstr "Gurmukhi"
 
 # console-keymaps-acorn, Hebrew
 #. Type: select
@@ -1168,7 +1169,7 @@ msgstr "Kasakhisk"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Khmer"
-msgstr ""
+msgstr "Khmerisk"
 
 #. Type: select
 #. Choices
@@ -1243,9 +1244,8 @@ msgstr "Nepalesisk"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Northern Sami"
-msgstr "Nordlige Samar"
+msgstr "Nordligt samisk"
 
 # console-keymaps-acorn, Norwegian
 #. Type: select
@@ -1277,9 +1277,8 @@ msgstr "Portugisisk"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Punjabi"
-msgstr "Punjab"
+msgstr "Punjabi"
 
 #. Type: select
 #. Choices
@@ -1303,21 +1302,27 @@ msgstr "Serbisk (kyrillisk)"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Sindhi"
+msgstr "Sindhi"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Sinhala"
-msgstr ""
+msgstr "Singalesisk"
 
 # console-keymaps-acorn, Slovakian
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-msgid "Slovakian"
+msgid "Slovak"
 msgstr "Slovakisk"
 
-# console-keymaps-acorn, Slovenian
+# console-keymaps-acorn, Slovakian
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-msgid "Slovene"
+msgid "Slovenian"
 msgstr "Slovensk"
 
 # console-keymaps-acorn, Spanish
@@ -1390,7 +1395,7 @@ msgstr "Ukrainsk"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Uyghur"
-msgstr ""
+msgstr "Uyghur"
 
 #. Type: select
 #. Choices

@@ -3,27 +3,27 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of Debian Installer templates to Brazilian Portuguese.
+# Translation of Debian Installer templates to Brazilian Portuguese.
 # This file is distributed under the same license as debian-installer.
 #
-# Felipe Augusto van de Wiel (faw) <faw@debian.org>, 2008-2010.
+# Felipe Augusto van de Wiel (faw) <faw@debian.org>, 2008-2012.
 #
 # Translations from iso-codes:
-# Alastair McKinstry <mckinstry@computer.org>, 2001, 2002.
-# Free Software Foundation, Inc., 2000
-# Juan Carlos Castro y Castro <jcastro@vialink.com.br>, 2000,2005.
-# Leonardo Ferreira Fontenelle <leonardof@gnome.org>, 2006-9.
-# Lisiane Sztoltz <lisiane@conectiva.com.br>
-# Tobias Quathamer <toddy@debian.org>, 2007.
-#   Translations taken from ICU SVN on 2007-09-09
+#   Alastair McKinstry <mckinstry@computer.org>, 2001-2002.
+#   Free Software Foundation, Inc., 2000
+#   Juan Carlos Castro y Castro <jcastro@vialink.com.br>, 2000-2005.
+#   Leonardo Ferreira Fontenelle <leonardof@gnome.org>, 2006-2009.
+#   Lisiane Sztoltz <lisiane@conectiva.com.br>
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-03 20:43+0200\n"
-"PO-Revision-Date: 2010-11-19 15:52-0200\n"
-"Last-Translator: Felipe Augusto van de Wiel <faw@debian.org>\n"
+"POT-Creation-Date: 2012-02-23 17:33+0000\n"
+"PO-Revision-Date: 2012-04-07 19:57-0300\n"
+"Last-Translator: Felipe Augusto van de Wiel (faw) <faw@debian.org>\n"
 "Language-Team: Brazilian Portuguese <debian-l10n-portuguese@lists.debian."
 "org>\n"
 "Language: pt_BR\n"
@@ -43,7 +43,7 @@ msgstr "Não mude a fonte do kernel/inicialização"
 #. :sl3:
 #: ../console-setup.templates:3001
 msgid "Let the system select a suitable font"
-msgstr ""
+msgstr "Deixe que o sistema selecione uma fonte apropriada"
 
 #. Type: text
 #. Description
@@ -51,7 +51,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:4001
 msgid "framebuffer only"
-msgstr ""
+msgstr "somente framebuffer"
 
 #. Type: select
 #. Choices
@@ -190,9 +190,8 @@ msgstr ". Combinado - Latino; Eslavo e não-Eslavo Cirílico"
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
-#, fuzzy
 msgid "Guess optimal character set"
-msgstr "Informe caracteres aleatórios"
+msgstr "Adivinhar melhor conjunto de caracteres"
 
 #. Type: select
 #. Description
@@ -208,8 +207,8 @@ msgstr "Conjunto de caracteres suportados:"
 msgid ""
 "Please choose the character set that should be supported by the console font."
 msgstr ""
-"Por favor, escolha o conjunto de caracteres que deverá ser suportado pela "
-"fonte do console:"
+"Por favor, escolha o conjunto de caracteres para o qual a fonte do console "
+"deverá ter suporte."
 
 #. Type: select
 #. Description
@@ -264,7 +263,7 @@ msgid ""
 "TerminusBold (if you use a framebuffer) or TerminusBoldVGA (otherwise)."
 msgstr ""
 "Se você prefere uma versão negrito da fonte Terminus, escolha TerminusBold "
-"(se você usa um framebuffer) ou TerminuxBoldVGA (caso contrário)."
+"(se você usa um framebuffer) ou TerminusBoldVGA (caso contrário)."
 
 #. Type: select
 #. Description
@@ -280,26 +279,26 @@ msgstr "Tamanho da fonte:"
 #. Description
 #. :sl3:
 #: ../console-setup.templates:7001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console. For reference, the font "
 "used when the computer boots has size 8x16."
 msgstr ""
-"Por favor, selecione o tamanho da fonte para o console Linux. Para "
-"referência, a fonte usada quando seu computador inicializa tem tamanho 16."
+"Por favor, selecione o tamanho da fonte para o console. Para referência, a "
+"fonte usada quando seu computador inicializa tem tamanho 8x16."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../console-setup.templates:8001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console.  For reference, the font "
 "used when the computer boots has size 8x16.  Some font sizes require the kbd "
 "console package (not console-tools) plus framebuffer."
 msgstr ""
-"Por favor, selecione o tamanho da fonte para o console Linux. Para "
-"referência, a fonte usada quando seu computador inicializa tem tamanho 16."
+"Por favor, selecione o tamanho da fonte para o console. Para referência, a "
+"fonte usada quando seu computador inicializa tem tamanho 8x16. Alguns "
+"tamanhos de fonte requerem que o pacote de console kbd (não o console-tools) "
+"esteja instalado com framebuffer."
 
 #. Type: select
 #. Description
@@ -692,8 +691,8 @@ msgid ""
 "You will need a way to toggle the keyboard between the national layout and "
 "the standard Latin layout."
 msgstr ""
-"Você precisará de uma maneira para mudar o teclado entre o layout nacional e "
-"o layout padrão Latin."
+"Você precisará de uma maneira para alternar o teclado entre o layout "
+"nacional e o layout padrão Latin."
 
 #. Type: select
 #. Description
@@ -757,8 +756,8 @@ msgstr ""
 "Quando o teclado está no modo nacional e você quiser digitar apenas umas "
 "poucas letras Latin, pode ser mais apropriado alternar temporariamente para "
 "o modo Latin. O teclado permanecerá neste modo enquanto a tecla escolhida "
-"for mantida pressionada. Esta tecla também pode ser utilizada para "
-"introduzir letras nacionais quando o teclado está em modo Latin."
+"for mantida pressionada. Esta tecla também pode ser usada para introduzir "
+"letras nacionais quando o teclado está em modo Latin."
 
 #. Type: select
 #. Description
@@ -766,8 +765,7 @@ msgstr ""
 #: ../keyboard-configuration.templates:12002
 msgid "You can disable this feature by choosing \"No temporary switch\"."
 msgstr ""
-"Você pode desabilitar esta funcionalidade escolhendo \"Sem alternador "
-"temporário\"."
+"Você pode desabilitar este recurso escolhendo \"Sem alternador temporário\"."
 
 #. Type: select
 #. Choices
@@ -825,7 +823,7 @@ msgstr ""
 #. :sl2:
 #: ../keyboard-configuration.templates:14001
 msgid "No compose key"
-msgstr "Sem tecla compose"
+msgstr "Sem tecla Compose"
 
 #. Type: select
 #. Description
@@ -843,7 +841,7 @@ msgid ""
 "the next few keystrokes as a combination in order to produce a character not "
 "found on the keyboard."
 msgstr ""
-"A tecla Compose (também conhecida como Multi_tecla) faz com que o computador "
+"A tecla Compose (também conhecida como tecla Multi) faz com que o computador "
 "interprete as próximas teclas como uma combinação para produzir um caractere "
 "não encontrado no teclado."
 
@@ -900,7 +898,7 @@ msgstr "Árabe"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Asturian"
-msgstr ""
+msgstr "Asturiano"
 
 # BD
 #. Type: select
@@ -973,7 +971,7 @@ msgstr "Multilinguagem canadense"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Catalan"
-msgstr ""
+msgstr "Catalão"
 
 #. Type: select
 #. Choices
@@ -1032,9 +1030,8 @@ msgstr "Estoniano"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Ethiopian"
-msgstr ". Etíope"
+msgstr "Etíope"
 
 #. Type: select
 #. Choices
@@ -1076,7 +1073,7 @@ msgstr "Guzerate"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Gurmukhi"
-msgstr "gurmuqui"
+msgstr "Gurmukhi"
 
 #. Type: select
 #. Choices
@@ -1124,7 +1121,7 @@ msgstr "Japonês"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Kannada"
-msgstr ""
+msgstr "Canarês"
 
 #. Type: select
 #. Choices
@@ -1136,7 +1133,7 @@ msgstr "Cazaque"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Khmer"
-msgstr ""
+msgstr "Khmer"
 
 #. Type: select
 #. Choices
@@ -1207,9 +1204,8 @@ msgstr "Nepali"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-#, fuzzy
 msgid "Northern Sami"
-msgstr "América do Norte"
+msgstr "Sami Setentrional"
 
 #. Type: select
 #. Choices
@@ -1239,7 +1235,7 @@ msgstr "Português"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Punjabi"
-msgstr ""
+msgstr "Punjabi"
 
 #. Type: select
 #. Choices
@@ -1262,19 +1258,25 @@ msgstr "Sérvio (cirílico)"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-msgid "Sinhala"
-msgstr ""
+msgid "Sindhi"
+msgstr "Sindi"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-msgid "Slovakian"
+msgid "Sinhala"
+msgstr "Sinhala (cingalês)"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
+msgid "Slovak"
 msgstr "Eslovaco"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-msgid "Slovene"
+msgid "Slovenian"
 msgstr "Esloveno"
 
 #. Type: select
@@ -1341,7 +1343,7 @@ msgstr "Ucraniano"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Uyghur"
-msgstr ""
+msgstr "Uigur"
 
 #. Type: select
 #. Choices
@@ -1353,4 +1355,4 @@ msgstr "Vietnamita"
 #. Description
 #: ../keyboard-configuration.templates:16002
 msgid "Keymap to use:"
-msgstr "Mapa de teclados a ser usado:"
+msgstr "Mapa de teclado a ser usado:"

@@ -27,14 +27,14 @@
 #   QUAD-nrg.net <yodesy@quad-nrg.net>, 2006, 2010.
 #   Simos Xenitellis <simos@hellug.gr>, 2001.
 #   Konstantinos Margaritis <markos@debian.org>, 2004.
-#   Athanasios Lefteris <alefteris@gmail.com>, 2008.
+#   Athanasios Lefteris <alefteris@gmail.com>, 2008, 2012.
 msgid ""
 msgstr ""
 "Project-Id-Version: el\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-03 20:43+0200\n"
-"PO-Revision-Date: 2011-10-31 11:25+0200\n"
-"Last-Translator: galaxico <galaxico@quad-nrg.net>\n"
+"POT-Creation-Date: 2012-02-23 17:33+0000\n"
+"PO-Revision-Date: 2012-02-24 14:04+0200\n"
+"Last-Translator: \n"
 "Language-Team: Greek <debian-l10n-greek@lists.debian.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
@@ -54,7 +54,7 @@ msgstr "Να μην αλλάξει η γραμματοσειρά της εκκί
 #. :sl3:
 #: ../console-setup.templates:3001
 msgid "Let the system select a suitable font"
-msgstr ""
+msgstr "Να γίνει επιλογή μιας κατάλληλης γραμματοσειράς από το σύστημα"
 
 #. Type: text
 #. Description
@@ -62,7 +62,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:4001
 msgid "framebuffer only"
-msgstr ""
+msgstr "μόνο framebuffer"
 
 #. Type: select
 #. Choices
@@ -203,9 +203,8 @@ msgstr ". Συνδυασμένες - Λατινική; Σλαβική και μ�
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
-#, fuzzy
 msgid "Guess optimal character set"
-msgstr "Εισάγετε τυχαίους χαρακτήρες"
+msgstr "Να γίνει εικασία του καλλίτερου συνόλου χαρακτήρων"
 
 #. Type: select
 #. Description
@@ -294,28 +293,27 @@ msgstr "Μέγεθος γραμματοσειράς:"
 #. Description
 #. :sl3:
 #: ../console-setup.templates:7001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console. For reference, the font "
 "used when the computer boots has size 8x16."
 msgstr ""
-"Παρακαλώ επιλέξτε το μέγεθος της γραμματοσειράς για την κονσόλα Linux. Για "
+"Παρακαλώ επιλέξτε το μέγεθος της γραμματοσειράς για την κονσόλα. Για "
 "αναφορά, η γραμματοσειρά που χρησιμοποιείται κατά την εκκίνηση του "
-"υπολογιστή έχει μέγεθος 16."
+"υπολογιστή έχει μέγεθος 8x16."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../console-setup.templates:8001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console.  For reference, the font "
 "used when the computer boots has size 8x16.  Some font sizes require the kbd "
 "console package (not console-tools) plus framebuffer."
 msgstr ""
-"Παρακαλώ επιλέξτε το μέγεθος της γραμματοσειράς για την κονσόλα Linux. Για "
+"Παρακαλώ επιλέξτε το μέγεθος της γραμματοσειράς για την κονσόλα. Για "
 "αναφορά, η γραμματοσειρά που χρησιμοποιείται κατά την εκκίνηση του "
-"υπολογιστή έχει μέγεθος 16."
+"υπολογιστή έχει μέγεθος 8x16. Κάποια μεγέθη γραμματοσειρών απαιτούν το "
+"πακέτο kbd console (όχι το console-tools) και το framebuffer."
 
 #. Type: select
 #. Description
@@ -1283,19 +1281,25 @@ msgstr "Σερβική (Κυριλλική)"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Sindhi"
+msgstr "Σίντι"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Sinhala"
 msgstr "Sinhala"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-msgid "Slovakian"
+msgid "Slovak"
 msgstr "Σλοβακική"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-msgid "Slovene"
+msgid "Slovenian"
 msgstr "Σλοβενική"
 
 #. Type: select

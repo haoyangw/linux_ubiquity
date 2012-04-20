@@ -4,7 +4,7 @@
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
 # Italian messages for debian-installer.
-# Copyright (C) 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011 Software in the Public Interest, Inc.
+# Copyright (C) 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
 # The translation team (for all four levels):
 # Cristian Rigamonti <cri@linux.it>
@@ -32,21 +32,21 @@
 # Marcello Raffa <mrooth@tiscalinet.it>, 2001
 # Tobias Toedter <t.toedter@gmx.net>, 2007.
 # Translations taken from ICU SVN on 2007-09-09
-# Milo Casagrande <milo@ubuntu.com>, 2008, 2009, 2010, 2011.
+# Milo Casagrande <milo@ubuntu.com>, 2008, 2009, 2010, 2011, 2012.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-03 20:43+0200\n"
-"PO-Revision-Date: 2011-08-21 18:53+0200\n"
+"POT-Creation-Date: 2012-02-23 17:33+0000\n"
+"PO-Revision-Date: 2012-03-19 21:05+0100\n"
 "Last-Translator: Milo Casagrande <milo@ubuntu.com>\n"
 "Language-Team: Italian <tp@lists.linux.it>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
 
 #. Type: text
 #. Description
@@ -370,8 +370,8 @@ msgid ""
 "keyboard of this computer."
 msgstr ""
 "La disposizione della tastiera varia a seconda della nazione; a volte "
-"persino nello stesso paese sono in uso varie disposizioni diverse. "
-"Selezionare il paese d'origine della tastiera di questo computer."
+"persino nello stesso Paese sono in uso varie disposizioni diverse. "
+"Selezionare il Paese d'origine della tastiera di questo computer."
 
 #. Type: select
 #. Description
@@ -835,11 +835,11 @@ msgid ""
 "layout, such as foreign currency symbols and accented letters. These are "
 "often printed as an extra symbol on keys."
 msgstr ""
-"Con talune disposizioni di tastiera il tasto Alt destro è usato per inserire "
-"taluni caratteri, essenzialmente quelli che sono inusuali per la lingua "
-"corrispondente alla disposizione della tastiera, come ad esempio simboli di "
-"monete straniere e lettere con le dieresi. Questi vengono spesso mostrati "
-"come simboli addizionali sui tasti."
+"Con alcune disposizioni di tastiera, il tasto AltGr è un tasto modificatore "
+"usato per inserire determinati caratteri (essenzialmente quelli inusuali per "
+"la lingua corrispondente alla disposizione della tastiera) come, per "
+"esempio, simboli di monete straniere e lettere con le dieresi. Questi "
+"vengono spesso mostrati come simboli addizionali sui tasti."
 
 #. Type: select
 #. Choices
@@ -1228,7 +1228,7 @@ msgstr "Nepalese"
 #. Choices
 #: ../keyboard-configuration.templates:16001
 msgid "Northern Sami"
-msgstr "Sami del Nordo"
+msgstr "Sami del Nord"
 
 #. Type: select
 #. Choices
@@ -1281,19 +1281,25 @@ msgstr "Serba (cirillica)"
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
+msgid "Sindhi"
+msgstr "Sindhi"
+
+#. Type: select
+#. Choices
+#: ../keyboard-configuration.templates:16001
 msgid "Sinhala"
 msgstr "Sinhala"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-msgid "Slovakian"
+msgid "Slovak"
 msgstr "Slovacca"
 
 #. Type: select
 #. Choices
 #: ../keyboard-configuration.templates:16001
-msgid "Slovene"
+msgid "Slovenian"
 msgstr "Slovena"
 
 #. Type: select
