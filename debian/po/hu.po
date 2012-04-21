@@ -8,12 +8,24 @@
 # This file is distributed under the same license as debian-installer.
 # coor: SZERVÁC Attila - sas 321hu -- 2006-2008
 #
+#
+# Translations from iso-codes:
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#
+#   Arpad Biro <biro_arpad@yahoo.com>, 2001.
+#   VERÓK István <vi@fsf.hu>, 2004.
+#   SZERVÁC Attila <sas@321.hu>, 2006.
+#   Kálmán Kéménczy <kkemenczy@novell.com>, 2007, 2008.
+#   Gabor Kelemen <kelemeng@gnome.hu>, 2006, 2007.
+#   Kalman Kemenczy <kkemenczy@gmail.com>, 2010.
+#   Andras TIMAR <timar@gnome.hu>, 2000-2001.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-11-08 09:16+0100\n"
+"PO-Revision-Date: 2012-04-21 09:42+0100\n"
 "Last-Translator: SZERVÁC Attila <sas@321.hu>\n"
 "Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
 "org>\n"
@@ -183,18 +195,13 @@ msgstr "Változások lemezre írása és LVM konfigurálása?"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"A logikaikötet-kezelő konfigurálása előtt, a jelenlegi particionálást ki "
-"kell írni a lemezre. E változásokat később nem lehet visszavonni."
+"A Logikai kötet kezelő beállítása előtt, e particionálást lemezre kell írni. "
+"E módosításokat nem lehet visszavonni."
 
 #. Type: boolean
 #. Description
@@ -713,11 +720,8 @@ msgstr "Nincs logikai kötet név"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
-#, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Nincs logikai kötet név. Adj meg egyet."
+msgstr "Nincs még neve a logikai kötetnek. Kérlek, adj meg egyet."
 
 #. Type: error
 #. Description
@@ -781,11 +785,8 @@ msgstr "Nincs logikai kötet"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
-#, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr "Nincs logikai kötet. Előbb létre kell hozni egyet."
+msgstr "Nem találtam logikai kötetet. Előbb létre kell hozni egyet."
 
 #. Type: select
 #. Description
@@ -819,10 +820,8 @@ msgstr "Hiba a logikai kötet törlése közben"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
-#, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "Az ${LV} logikai kötet ${VG} kötetcsoportból törlése sikertelen."
+msgstr "E logikai kötetet: ${LV} itt: ${VG} nem tudtam törölni."
 
 #. Type: error
 #. Description
@@ -887,13 +886,6 @@ msgstr "Érvénytelen logikai kötet vagy kötetcsoport név"
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
-#, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -901,10 +893,10 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"A logikai kötet vagy kötetcsoport nevek csak alfanumerikus karaktereket, "
-"kötőjelet, pluszt, pontot és aláhúzást tartalmazhatnak. Legfeljebb 128 "
-"karakter hosszúak lehetnek és nem kezdődhetnek kötőjellel. A \".\" és \"..\" "
-"nevek tilosak. A logikai kötet nevek nem kezdődhetnek így: \"snapshot\"."
+"A logikai kötet vagy kötetcsoport nevekben csak alfanumerikus karakterek, "
+"kötőjel, plusz, pont és aláhúzás lehetnek. Legfeljebb 128 karakteresek "
+"lehetnek és nem kezdődhetnek kötőjellel. A \".\" és \"..\" nevek tilosak. A "
+"logikai kötet nevek nem kezdődhetnek így: \"snapshot\"."
 
 #. Type: error
 #. Description
