@@ -1,3 +1,9 @@
+partman-auto-lvm (43) UNRELEASED; urgency=low
+
+  * Call update-dev --settle between creating lvs and accessing them
+
+ -- dann frazier <dannf@debian.org>  Wed, 02 May 2012 15:17:23 -0600
+
 partman-auto-lvm (42) unstable; urgency=low
 
   * Allow using a logical volume as /boot when partman-auto-lvm/no_boot=true

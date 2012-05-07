@@ -108,6 +108,8 @@ foreach_partition '
 	printf "%s" "$4" >$dev/size
 	printf "%s" "$VG_name - $lvname" >$dev/model
 
+	update-dev --settle
+
 	cd $dev
 	open_dialog OPEN "$(cat $dev/device)"
 	read_line response
