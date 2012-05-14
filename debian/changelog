@@ -1,8 +1,13 @@
 hw-detect (1.89) UNRELEASED; urgency=low
 
+  [ Colin Watson ]
   * check-missing-firmware.sh: Use 'readlink -f' rather than 'realpath',
     since this is one of only two places using realpath in d-i at the
     moment.
+
+  [ Joey Hess ]
+  * check-missing-firmware: Use udpkg to get the contents of debs,
+    in order to support other compression methods than gz.
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 06 Mar 2012 11:52:01 +0000
 

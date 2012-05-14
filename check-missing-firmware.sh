@@ -184,14 +184,14 @@ ask_load_firmware () {
 }
 
 list_deb_firmware () {
-	ar p "$1" data.tar.gz | tar zt \
+	udpkg -c "$1" 
 		| grep '^\./lib/firmware/' \
 		| sed -e 's!^\./lib/firmware/!!' \
 		| grep -v '^$'
 }
 
 check_deb_arch () {
-	arch=$(ar p "$1" control.tar.gz | tar zxO ./control | grep '^Architecture:' | sed -e 's/Architecture: *//')
+	arch=$(udpkg -f "$1" | grep '^Architecture:' | sed -e 's/Architecture: *//')
 	[ "$arch" = all ] || [ "$arch" = "$(udpkg --print-architecture)" ]
 }
 
