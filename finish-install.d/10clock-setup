@@ -92,11 +92,7 @@ if ! db_go; then
 fi
 
 # Update target system configuration for utc/localtime selection
-if [ -f /target/etc/default/hwclock ]; then
-	utcfile=/target/etc/default/hwclock
-else
-	utcfile=/target/etc/default/rcS
-fi
+utcfile=/target/etc/default/rcS
 
 db_get clock-setup/utc
 if [ "$RET" = true ]; then

@@ -6,7 +6,12 @@ clock-setup (0.111) UNRELEASED; urgency=low
   [ Joey Hess ]
   * Set UTC or LOCAL in /etc/adjtime for systemd. Closes: #660093
 
- -- Samuel Thibault <sthibault@debian.org>  Sun, 12 Feb 2012 23:05:52 +0100
+  [ Roger Leigh ]
+  * Migrate UTC setting from /etc/default/rcS; revert use of
+    /etc/default/hwclock, which is not used for holding the UTC
+    setting.
+
+ -- Roger Leigh <rleigh@debian.org>  Mon, 21 May 2012 20:03:36 +0100
 
 clock-setup (0.110) unstable; urgency=low
 
