@@ -1,12 +1,44 @@
-partman-base (154) UNRELEASED; urgency=low
+partman-base (154) unstable; urgency=low
 
+  [ Colin Watson ]
   * Merge from Ubuntu:
     - Handle /dev/zram* the same way as /dev/ramzswap* (exclude from
       partitioning, and don't disable swap devices there).
   * Be more careful about printing translated visuals, in case a translation
     starts with "-" (which the zh_TW translation of "FREE SPACE" does).
 
- -- Colin Watson <cjwatson@debian.org>  Tue, 03 Jan 2012 15:50:31 +0000
+  [ Updated translations ]
+  * Asturian (ast.po) by Mikel González
+  * Belarusian (be.po) by Pavel Piatruk
+  * Bulgarian (bg.po) by Damyan Ivanov
+  * Bengali (bn.po) by Ayesha Akhtar
+  * Tibetan (bo.po) by Tennom
+  * Catalan (ca.po) by Jordi Mallach
+  * Welsh (cy.po) by Dafydd Tomos
+  * Danish (da.po) by Joe Hansen
+  * Greek, Modern (1453-) (el.po) by galaxico
+  * Estonian (et.po) by Mattias Põldaru
+  * Basque (eu.po) by Piarres Beobide
+  * Finnish (fi.po) by Timo Jyrinki
+  * Galician (gl.po) by Jorge Barreiro
+  * Hebrew (he.po) by Lior Kaplan
+  * Hungarian (hu.po) by SZERVÁC Attila
+  * Indonesian (id.po) by Mahyuddin Susanto
+  * Icelandic (is.po) by Sveinn í Felli
+  * Central Khmer (km.po) by Khoem Sokhem
+  * Kannada (kn.po) by Prabodh C P
+  * Lao (lo.po) by Anousak Souphavanh
+  * Lithuanian (lt.po) by Rimas Kudelis
+  * Latvian (lv.po) by Rūdolfs Mazurs
+  * Macedonian (mk.po) by Arangel Angov
+  * Panjabi (pa.po) by A S Alam
+  * Portuguese (Brazil) (pt_BR.po) by Felipe Augusto van de Wiel (faw)
+  * Romanian (ro.po) by Ioan Eugen Stan
+  * Slovenian (sl.po) by Vanja Cvelbar
+  * Vietnamese (vi.po) by Hai-Nam Nguyen
+  * Traditional Chinese (zh_TW.po) by Yao Wei (魏銘廷)
+
+ -- Christian Perrier <bubulle@debian.org>  Fri, 15 Jun 2012 12:01:48 +0200
 
 partman-base (153) unstable; urgency=low
 
