@@ -184,7 +184,7 @@ ask_load_firmware () {
 }
 
 list_deb_firmware () {
-	udpkg -c "$1" 
+	udpkg -c "$1" \
 		| grep '^\./lib/firmware/' \
 		| sed -e 's!^\./lib/firmware/!!' \
 		| grep -v '^$'
