@@ -1,4 +1,6 @@
-hw-detect (1.89) UNRELEASED; urgency=low
+hw-detect (1.89) unstable; urgency=low
+
+  * Team upload
 
   [ Colin Watson ]
   * check-missing-firmware.sh: Use 'readlink -f' rather than 'realpath',
@@ -9,7 +11,25 @@ hw-detect (1.89) UNRELEASED; urgency=low
   * check-missing-firmware: Use udpkg to get the contents of debs,
     in order to support other compression methods than gz.
 
- -- Colin Watson <cjwatson@debian.org>  Tue, 06 Mar 2012 11:52:01 +0000
+  [ Updated translations ]
+  * Asturian (ast.po) by Mikel González
+  * Bulgarian (bg.po) by Damyan Ivanov
+  * Tibetan (bo.po) by Tennom
+  * Welsh (cy.po) by Dafydd Tomos
+  * Estonian (et.po) by Mattias Põldaru
+  * Basque (eu.po) by Piarres Beobide
+  * Galician (gl.po) by Jorge Barreiro
+  * Indonesian (id.po) by Mahyuddin Susanto
+  * Icelandic (is.po) by Sveinn í Felli
+  * Kannada (kn.po) by Prabodh C P
+  * Lithuanian (lt.po) by Rimas Kudelis
+  * Latvian (lv.po) by Rūdolfs Mazurs
+  * Macedonian (mk.po) by Arangel Angov
+  * Panjabi (pa.po) by A S Alam
+  * Portuguese (Brazil) (pt_BR.po) by Felipe Augusto van de Wiel (faw)
+  * Traditional Chinese (zh_TW.po) by Yao Wei (魏銘廷)
+
+ -- Christian Perrier <bubulle@debian.org>  Fri, 15 Jun 2012 07:21:09 +0200
 
 hw-detect (1.88) unstable; urgency=low
 
