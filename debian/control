@@ -8,7 +8,7 @@ Vcs-Browser: http://git.debian.org/?p=d-i/partman-lvm.git
 Vcs-Git: git://git.debian.org/d-i/partman-lvm.git
 
 Package: partman-lvm
-XC-Package-Type: udeb
+Package-Type: udeb
 Architecture: all
 Depends: ${misc:Depends}, partman-base (>= 134), cdebconf-udeb (>= 0.133), di-utils (>= 1.14), md-modules, lvm2-udeb
 Description: Adds support for LVM to partman
