@@ -8,18 +8,29 @@
 # This file is distributed under the same license as debian-installer.
 #
 #
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@computer.org>, 2001, 2004.
+#   Free Software Foundation, Inc., 2000,2004
+#   Josip Rodin, 2008
+#   Krunoslav Gernhard, 2004
+#   Vladimir Vuksan <vuksan@veus.hr>, 2000.
+#   Vlatko Kosturjak, 2001
+# Tomislav Krznar <tomislav.krznar@gmail.com>, 2012.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Debian-installer 1st-stage master file HR\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2010-07-07 12:30+0200\n"
-"Last-Translator: Josip Rodin <joy+ditrans@linux.hr>\n"
+"PO-Revision-Date: 2012-06-18 16:28+0200\n"
+"Last-Translator: Tomislav Krznar <tomislav.krznar@gmail.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
 "Language: hr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2)\n"
 
 #. Type: text
 #. Description
@@ -182,10 +193,6 @@ msgstr "Zapiši promjene na diskove i podesi ULP?"
 #. :sl3:
 #: ../partman-lvm.templates:18001
 #, fuzzy
-#| msgid ""
-#| "Before the Logical Volume Manager can be configured, the current "
-#| "partitioning scheme has to be written to disk.  These changes cannot be "
-#| "undone."
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
@@ -711,8 +718,6 @@ msgstr "Nije uneseno ime logičkog prostora"
 #. :sl3:
 #: ../partman-lvm.templates:50001
 #, fuzzy
-#| msgid ""
-#| "No name for the logical volume has been entered.  Please enter a name."
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr "Nije uneseno ime logičkog prostora. Molim unesite ime."
 
@@ -780,8 +785,6 @@ msgstr "Nema logičkog prostora"
 #. :sl3:
 #: ../partman-lvm.templates:54001
 #, fuzzy
-#| msgid ""
-#| "No logical volume has been found.  Please create a logical volume first."
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr "Nije pronađen logički prostor. Molim, prvo ga načinite."
 
@@ -818,7 +821,6 @@ msgstr "Pogreška pri brisanju logičkog prostora"
 #. :sl3:
 #: ../partman-lvm.templates:57001
 #, fuzzy
-#| msgid "The logical volume (${LV}) on ${VG} could not be deleted."
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
 msgstr "Logički prostor (${LV}) u grupi ${VG} nije moguće obrisati."
 
@@ -886,12 +888,6 @@ msgstr "Neispravno ime prostorne grupe ili logičkog prostora"
 #. :sl3:
 #: ../partman-lvm.templates:61001
 #, fuzzy
-#| msgid ""
-#| "Logical volume or volume group names may only contain alphanumeric "
-#| "characters, hyphen, plus, period and underscore. They must be 128 "
-#| "characters or less and may not begin with a hyphen. The names \".\" and "
-#| "\"..\" are not allowed. In addition, logical volume names may not begin "
-#| "with \"snapshot\"."
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
