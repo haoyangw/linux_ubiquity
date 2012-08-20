@@ -39,7 +39,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: localechooser@packages.debian.org\n"
 "POT-Creation-Date: 2010-01-08 22:47+0000\n"
-"PO-Revision-Date: 2012-05-06 13:13+0200\n"
+"PO-Revision-Date: 2012-07-14 19:55+0200\n"
 "Last-Translator: Holger Wansing <linux@wansing-online.de>\n"
 "Language-Team: Debian German <debian-l10n-german@lists.debian.org>\n"
 "Language: de\n"
@@ -103,7 +103,7 @@ msgstr "Auswählen des Standorts"
 #. :sl1:
 #: ../localechooser.templates-in:9001
 msgid "Configure locales"
-msgstr "Konfigurieren des Gebietsschemas"
+msgstr "Konfigurieren des Gebietsschemas (locale)"
 
 #. Type: note
 #. Description
@@ -289,8 +289,8 @@ msgid ""
 "country where you live."
 msgstr ""
 "Der hier ausgewählte Standort wird verwendet, um die Zeitzone zu setzen und "
-"auch, um zum Beispiel das System-Gebietsschema zu bestimmen. Normalerweise "
-"sollte dies das Land sein, in dem Sie leben."
+"auch, um zum Beispiel das System-Gebietsschema (locale) zu bestimmen. "
+"Normalerweise sollte dies das Land sein, in dem Sie leben."
 
 #. Type: text
 #. Description
@@ -343,10 +343,10 @@ msgid ""
 "second column."
 msgstr ""
 "Für die Kombination aus Sprache und Land, die Sie gewählt haben, ist kein "
-"Gebietsschema definiert. Sie können jetzt Ihr bevorzugtes Gebietsschema aus "
-"der Liste der Gebietsschemata auswählen, die für die ausgewählte Sprache "
-"verfügbar sind. Das Gebietsschema, das genutzt wird, ist in der zweiten "
-"Spalte aufgelistet."
+"Gebietsschema (locale) definiert. Sie können jetzt Ihr bevorzugtes "
+"Gebietsschema aus der Liste der Gebietsschemata auswählen, die für die "
+"ausgewählte Sprache verfügbar sind. Das Gebietsschema, das genutzt wird, ist "
+"in der zweiten Spalte aufgelistet."
 
 #. Type: text
 #. Description
@@ -358,7 +358,7 @@ msgid ""
 "used is listed in the second column."
 msgstr ""
 "Für die Sprache, die Sie gewählt haben, sind mehrere Gebietsschemata "
-"definiert. Sie können jetzt das von Ihnen bevorzugte Gebietsschema "
+"(locales) definiert. Sie können jetzt das von Ihnen bevorzugte Gebietsschema "
 "auswählen. Das Gebietsschema, das genutzt wird, ist in der zweiten Spalte "
 "aufgelistet."
 
@@ -409,8 +409,9 @@ msgid ""
 "A locale determines character encoding and contains information on for "
 "example currency, date format and alphabetical sort order."
 msgstr ""
-"Ein Gebietsschema bestimmt die Zeichenkodierung und enthält Informationen "
-"zum Beispiel über Währung, Datumsformat und alphabetische Sortierreihenfolge."
+"Ein Gebietsschema (locale) bestimmt die Zeichenkodierung und enthält "
+"Informationen zum Beispiel über Währung, Datumsformat und alphabetische "
+"Sortierreihenfolge."
 
 #: ../../mktemplates.continents:15
 msgid "Africa"
