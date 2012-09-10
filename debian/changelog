@@ -1,3 +1,10 @@
+partman-auto-lvm (47) UNRELEASED; urgency=low
+
+  * After creating partitions, wait for devices to settle and wipe
+    left-over LVM from them. (Closes: #542441) (LP: #154086)
+
+ -- Dmitrijs Ledkovs <dmitrijs.ledkovs@canonical.com>  Mon, 10 Sep 2012 11:37:32 +0100
+
 partman-auto-lvm (46) unstable; urgency=low
 
   * Add myself to Uploaders and remove (now inactive) Anton Zinoviev
