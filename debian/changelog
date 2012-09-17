@@ -1,3 +1,15 @@
+localechooser (2.46) unstable; urgency=low
+
+  [ Samuel Thibault ]
+  * Enable level 4 with network-console installs. Thanks Eugeniy Meshcheryakov
+    for the report and initial patch. Closes: Bug#677931.
+  * Call console-setup font-switch script to support level 2 on bare Linux
+    console.
+  * Do not skip non-ASCII country names by telling gettext they are encoded in
+    UTF-8. Closes: Bug#687249.
+
+ -- Christian Perrier <bubulle@debian.org>  Mon, 17 Sep 2012 07:12:01 +0200
+
 localechooser (2.44) unstable; urgency=low
 
   * Fix accidentally-combined Dutch and Dzongkha entries in languagelist.
