@@ -16,6 +16,8 @@ size=$4
 type=$5
 fs=$6
 path=$7
+shift; shift; shift; shift; shift; shift; shift
+name=$*
 
 cd $dev
 
@@ -37,6 +39,10 @@ while { read_line flag; [ "$flag" ]; }; do
 done
 close_dialog
 
+open_dialog USES_NAMES
+read_line uses_names
+close_dialog
+
 if [ "$method" = efi ] && [ ! -f $id/bootable ]; then
 	open_dialog SET_FLAGS $id
 	write_line "$flags"
@@ -45,6 +51,10 @@ if [ "$method" = efi ] && [ ! -f $id/bootable ]; then
 	close_dialog
 	>$id/bootable
 	>$id/efi_bootable
+	if [ "$uses_names" = yes ] && [ "$fs" = fat32 ]; then
+		open_dialog SET_NAME $id "EFI System Partition"
+		close_dialog
+	fi
 	RET=''
 elif [ "$method" != efi ] && [ -f $id/bootable ] && \
      [ -f $id/efi_bootable ]; then
@@ -54,4 +64,9 @@ elif [ "$method" != efi ] && [ -f $id/bootable ] && \
 	close_dialog
 	rm $id/bootable
 	rm $id/efi_bootable
+	if [ "$uses_names" = yes ] && [ "$fs" = fat32 ] && \
+	   [ "$name" = "EFI System Partition" ]; then
+		open_dialog SET_NAME ""
+		close_dialog
+	fi
 fi

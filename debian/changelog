@@ -1,3 +1,16 @@
+partman-efi (27) UNRELEASED; urgency=low
+
+  * EFI development work, merging code from Ubuntu
+    + format EFI system partition using fat32 on x86/efi, leave fat16 on
+      ia64
+    + label appropriately
+    + check that the EFI system partition is big enough at creation time
+    + don't format things that look like existing EFI system partitions,
+      reuse them instead
+    + fixed a bug in shell variable expansion in lib/partman/lib/base.sh
+
+ -- Steve McIntyre <93sam@debian.org>  Tue, 21 Aug 2012 23:22:01 +0100
+
 partman-efi (26) unstable; urgency=low
 
   * Team upload
