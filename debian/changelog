@@ -1,5 +1,6 @@
-partman-efi (27) UNRELEASED; urgency=low
+partman-efi (27) unstable; urgency=low
 
+  [ Steve McIntyre ]
   * EFI development work, merging code from Ubuntu
     + format EFI system partition using fat32 on x86/efi, leave fat16 on
       ia64
@@ -9,7 +10,7 @@ partman-efi (27) UNRELEASED; urgency=low
       reuse them instead
     + fixed a bug in shell variable expansion in lib/partman/lib/base.sh
 
- -- Steve McIntyre <93sam@debian.org>  Tue, 21 Aug 2012 23:22:01 +0100
+ -- Cyril Brulebois <kibi@debian.org>  Thu, 20 Sep 2012 14:58:22 +0200
 
 partman-efi (26) unstable; urgency=low
 
