@@ -12,13 +12,18 @@
 # in doc/i18n/i18n.txt
 #
 #
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@debian.org>, 2004.
+#   Priti Patil <prithisd@gmail.com>, 2007.
+#   Sampada Nakhare, 2007.
+#   Sandeep Shedmake <sshedmak@redhat.com>, 2009, 2010.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: 2009-01-11 20:50+0530\n"
-"Last-Translator: Sampada <sampadanakhare@gmail.com>\n"
+"Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
+"POT-Creation-Date: 2012-09-20 18:18+0000\n"
+"PO-Revision-Date: 2012-07-14 23:45+0530\n"
+"Last-Translator: sampada <sampadanakhare@gmail.com>\n"
 "Language-Team: Marathi, janabhaaratii, C-DAC, Mumbai, India "
 "<janabhaaratii@cdacmumbai.in>\n"
 "Language: \n"
@@ -83,3 +88,20 @@ msgstr "ईएफआयआरंभ"
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
 msgstr "ईएफआय-फॅट१६"
+
+#. Type: error
+#. Description
+#. :sl6:
+#: ../partman-efi.templates:8001
+#, fuzzy
+msgid "EFI partition too small"
+msgstr "एकत्र करावयाची विभाजनेः"
+
+#. Type: error
+#. Description
+#. :sl6:
+#: ../partman-efi.templates:8001
+msgid ""
+"EFI boot partitions on this architecture cannot be created with a size less "
+"than 35 MB. Please make the EFI boot partition larger."
+msgstr ""

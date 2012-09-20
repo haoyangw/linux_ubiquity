@@ -19,8 +19,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-01-26 07:32+0000\n"
+"Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
+"POT-Creation-Date: 2012-09-20 18:18+0000\n"
 "PO-Revision-Date: 2012-06-14 09:46-0000\n"
 "Last-Translator: Dafydd Tomos <l10n@da.fydd.org>\n"
 "Language-Team: Welsh <>\n"
@@ -88,3 +88,20 @@ msgstr "EFIboot"
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
 msgstr "EFI-fat16"
+
+#. Type: error
+#. Description
+#. :sl6:
+#: ../partman-efi.templates:8001
+#, fuzzy
+msgid "EFI partition too small"
+msgstr "Rhaniadau i adeiladu:"
+
+#. Type: error
+#. Description
+#. :sl6:
+#: ../partman-efi.templates:8001
+msgid ""
+"EFI boot partitions on this architecture cannot be created with a size less "
+"than 35 MB. Please make the EFI boot partition larger."
+msgstr ""

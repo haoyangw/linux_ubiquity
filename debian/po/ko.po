@@ -9,13 +9,27 @@
 #
 # Changwoo Ryu <cwryu@debian.org>, 2010, 2011.
 #
+# Translations from iso-codes:
+# Copyright (C)
+#   Alastair McKinstry <mckinstry@computer.org>, 2001.
+#   Changwoo Ryu <cwryu@debian.org>, 2004, 2008, 2009, 2010, 2011.
+#   Copyright (C) 2000 Free Software Foundation, Inc.
+#   Eungkyu Song <eungkyu@sparcs.org>, 2001.
+#   Free Software Foundation, Inc., 2001,2003
+#   Jaegeum Choe <baedaron@hananet.net>, 2001.
+#   (translations from drakfw)
+#   Kang, JeongHee <Keizi@mail.co.kr>, 2000.
+#   Sunjae Park <darehanl@gmail.com>, 2006-2007.
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: 2011-03-09 02:14+0900\n"
-"Last-Translator: Changwoo Ryu <cwryu@debian.org>\n"
+"Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
+"POT-Creation-Date: 2012-09-20 18:18+0000\n"
+"PO-Revision-Date: 2012-07-18 17:30+0900\n"
+"Last-Translator:  Changwoo Ryu <cwryu@debian.org>\n"
 "Language-Team:  Korean <debian-l10n-korean@lists.debian.org>\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
@@ -79,3 +93,20 @@ msgstr "EFIboot"
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
 msgstr "EFI-fat16"
+
+#. Type: error
+#. Description
+#. :sl6:
+#: ../partman-efi.templates:8001
+#, fuzzy
+msgid "EFI partition too small"
+msgstr "결합할 파티션:"
+
+#. Type: error
+#. Description
+#. :sl6:
+#: ../partman-efi.templates:8001
+msgid ""
+"EFI boot partitions on this architecture cannot be created with a size less "
+"than 35 MB. Please make the EFI boot partition larger."
+msgstr ""

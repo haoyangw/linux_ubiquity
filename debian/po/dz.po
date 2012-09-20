@@ -17,9 +17,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: dDz.po\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: 2011-10-03 17:01+0530\n"
+"Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
+"POT-Creation-Date: 2012-09-20 18:18+0000\n"
+"PO-Revision-Date: 2012-02-29 04:41-0500\n"
 "Last-Translator: Jurmey Rabgay <jrabgay@dit.gov.bt>\n"
 "Language-Team: Dzongkha <pgeyleg@dit.gov.bt>\n"
 "Language: dz\n"
@@ -86,3 +86,20 @@ msgstr "EFI བུཊི།"
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
 msgstr "EFI-fat16"
+
+#. Type: error
+#. Description
+#. :sl6:
+#: ../partman-efi.templates:8001
+#, fuzzy
+msgid "EFI partition too small"
+msgstr "མཉམ་སྒྲིག་འབད་ནིའི་བར་བཅད་:"
+
+#. Type: error
+#. Description
+#. :sl6:
+#: ../partman-efi.templates:8001
+msgid ""
+"EFI boot partitions on this architecture cannot be created with a size less "
+"than 35 MB. Please make the EFI boot partition larger."
+msgstr ""
