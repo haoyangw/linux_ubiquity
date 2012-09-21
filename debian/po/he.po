@@ -35,7 +35,7 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_he\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-09-20 18:18+0000\n"
-"PO-Revision-Date: 2012-09-18 16:54+0300\n"
+"PO-Revision-Date: 2012-09-21 13:10+0300\n"
 "Last-Translator: Omer Zak <w1@zak.co.il>\n"
 "Language-Team: Hebrew <debian-hebrew-common@lists.alioth.debian.org>\n"
 "Language: he\n"
@@ -106,9 +106,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl6:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "מחיצות להרכבה:"
+msgstr "מחיצת EFI קטנה מידי"
 
 #. Type: error
 #. Description
@@ -118,3 +117,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"בארכיטקטורה זו לא ניתן ליצור מחיצת אתחול מסוג EFI בגודל הקטן מ-35MB. יש "
+"לעשות את מחיצת האתחול מסוג EFI גדולה יותר."

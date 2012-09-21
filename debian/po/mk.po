@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_mk\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-09-20 18:18+0000\n"
-"PO-Revision-Date: 2012-07-14 18:03+0200\n"
+"PO-Revision-Date: 2012-09-21 08:19+0200\n"
 "Last-Translator: Arangel Angov <arangel@linux.net.mk>\n"
 "Language-Team: Macedonian <>\n"
 "Language: mk\n"
@@ -96,9 +96,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl6:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "Партиции за составување:"
+msgstr "EFI партицијата е премала"
 
 #. Type: error
 #. Description
@@ -108,3 +107,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"EFI партициите за подигнување на оваа архитектура не можат да бидат креирани "
+"со големина помала од 35 MB. Те молам направи ја EFI партицијата поголема."
