@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: te\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-09-20 18:18+0000\n"
-"PO-Revision-Date: 2012-06-21 11:54+0530\n"
+"PO-Revision-Date: 2012-09-24 16:20+0530\n"
 "Last-Translator: Arjuna Rao Chavala <arjunaraoc@gmail.com>\n"
 "Language-Team: d-i <kde-i18n-doc@kde.org>\n"
 "Language: te\n"
@@ -90,9 +90,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl6:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "విభజనలు (Partitions)  పోగు చేయట:"
+msgstr "EFI విభజన మరీ చిన్నది."
 
 #. Type: error
 #. Description
@@ -102,3 +101,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"35 MB కంటే తక్కువైన EFI బూట్ విభజన ఈ యంత్రశిల్పంలో సృష్టించలేము.  EFI బూట్ విభజననిపెద్దదిగా "
+"చేయండి."
