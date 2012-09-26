@@ -1,3 +1,14 @@
+console-setup (1.83) unstable; urgency=low
+
+  [ Samuel Thibault ]
+  * Add font-switch script to console-setup-linux-fonts-udeb package, remove
+    fonts which are not used by d-i.
+  [ Anton Zinoviev ]
+  * Make setupcon --save-keyboard fail if ckbcomp fails.  Thanks to
+    Michael Prokop for discovering this bug.
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Wed, 26 Sep 2012 22:18:52 +0300
+
 console-setup (1.82) unstable; urgency=low
 
   * Re-upload without .gitignore files in the source package.
