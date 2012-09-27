@@ -24,7 +24,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-09-20 18:18+0000\n"
-"PO-Revision-Date: 2012-07-15 18:25+0700\n"
+"PO-Revision-Date: 2012-09-27 22:16+0700\n"
 "Last-Translator: Theppitak Karoonboonyanan <thep@linux.thai.net>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
 "Language: th\n"
@@ -94,9 +94,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl6:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "พาร์ทิชันที่จะประกอบสร้าง:"
+msgstr "พาร์ทิชัน EFI เล็กเกินไป"
 
 #. Type: error
 #. Description
@@ -106,3 +105,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"ไม่สามารถสร้างพาร์ทิชันบูตแบบ EFI บนเครื่องชนิดนี้ให้มีขนาดเล็กกว่า 35 MB ได้ "
+"กรุณาลดขนาดของพาร์ทิชันบูตแบบ EFI"
