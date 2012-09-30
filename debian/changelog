@@ -1,3 +1,18 @@
+console-setup (1.84) unstable; urgency=low
+
+  * Turn /usr/share/doc/console-setup{,-mini} into symlinks. Thanks to
+    Sven Joachim for the patch, closes: #657904.
+  * Tighten the dependency of console-setup-* on keyboard-configuration as
+    /usr/share/doc/console-setup* are symlinks. Thanks to Sven Joachim for
+    the patch.
+  * postinst: Do not modify /etc/default/{keyboard,console-setup} if
+    either file is a symlink.  Thanks to Martin Ziegler, closes: #671003.
+  * keyboard-setup.init: hide error messages issued by setupcon (those are
+    normal if /usr is unavailable).  Thanks to Miguel Angel, closes: #651229.
+  * Make setupcon --save-keyboard fail if the keyboard model is unknown.
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Sun, 30 Sep 2012 20:15:47 +0300
+
 console-setup (1.83) unstable; urgency=low
 
   [ Samuel Thibault ]
