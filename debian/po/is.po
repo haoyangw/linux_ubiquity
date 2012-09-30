@@ -97,9 +97,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl6:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "Disksneiðar sem á að setja saman:"
+msgstr "EFI disksneið of lítil"
 
 #. Type: error
 #. Description
@@ -109,3 +108,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"EFI ræsidisksneiðar minni en 35 MB er ekki hægt að búa til á þessari tegund "
+"kerfis. Endilega stækkaðu EFI disksneiðina."
