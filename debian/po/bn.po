@@ -25,14 +25,15 @@
 #   Jamil Ahmed <jamil@bengalinux.org>, 2006.
 #   Md. Rezwan Shahid <rezwan@ankur.org.bd>, 2009.
 #   Israt Jahan <israt@ankur.org.bd>, 2010.
-#   Ayesha Akhtar <ayesha@ankur.org.bd>, 2012. 
+#   Ayesha Akhtar <ayesha@ankur.org.bd>, 2012.
+#   Robin Mehdee (রবিন মেহদী) <robin@ankur.org.bd>, 2012.
 msgid ""
 msgstr ""
 "Project-Id-Version: bn\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2012-07-15 12:19+0600\n"
-"Last-Translator: Ayesha Akhtar <ayesha@ankur.org.bd>\n"
+"PO-Revision-Date: 2012-03-13 19:06+0600\n"
+"Last-Translator: Robin Mehdee (রবিন মেহদী) <robin@ankur.org.bd>\n"
 "Language-Team: Bengali \n"
 "Language: bn\n"
 "MIME-Version: 1.0\n"
@@ -102,9 +103,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "একত্রিত করা হবে এমন পার্টিশন:"
+msgstr "EFI পার্টিশন অত্যধিক ছোট"
 
 #. Type: error
 #. Description
@@ -114,3 +114,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"এই কাঠামোর EFI বুট পার্টিশন ৩৫ মেগাবাইটের কমে তৈরি করা সম্ভব নয়। অনুগ্রহ করে EFI "
+"বুট পার্টিশনের আকৃতি আরও বড় করুন।"

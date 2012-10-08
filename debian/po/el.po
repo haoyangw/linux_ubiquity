@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: el\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2012-09-19 18:15+0300\n"
+"PO-Revision-Date: 2012-10-08 16:37+0300\n"
 "Last-Translator: galaxico <galaxico@quad-nrg.net>\n"
 "Language-Team: Greek <debian-l10n-greek@lists.debian.org>\n"
 "Language: el\n"
@@ -106,9 +106,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "Κατατμήσεις προς συνάθροιση:"
+msgstr "Η κατάτμηση EFI είναι πολύ μικρή:"
 
 #. Type: error
 #. Description
@@ -118,3 +117,6 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"Δεν μπορούν να δημιουργηθούν κατατμήσεις EFI για την αρχιτεκτονική αυτή με "
+"μέγεθος μικρότερο από 35 MB. Παρακαλούμε δημιουργήστε μια μεγαλύτερη "
+"κατάτμηση EFI."
