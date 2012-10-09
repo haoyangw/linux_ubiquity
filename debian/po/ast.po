@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2012-04-02 18:31+0100\n"
+"PO-Revision-Date: 2012-10-09 13:08+0100\n"
 "Last-Translator: ivarela <ivarela@ubuntu.com>\n"
 "Language-Team: Softastur\n"
 "Language: ast\n"
@@ -41,7 +41,7 @@ msgid ""
 "the same hard disk that holds the root file system."
 msgstr ""
 "El firmware del sistema Itanium tien de cargar el cargador d'arranque de la "
-"partición privada EFI nel discu duru pa poder arrancar el so nuevu sistema. "
+"partición privada EFI nel discu duru pa poder arrancar el to nuevu sistema. "
 "El cargador d'arranque cargará dempués el sistema operativu d'esa mesma "
 "partición. Una partición EFI tien de tar formateada con un sistema de "
 "ficheros FAT16 y tener fixáu l'indicador d'arranque. La mayor parte de les "
@@ -92,9 +92,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "Particiones a ensamblar:"
+msgstr "Partición EFI enforma pequeña"
 
 #. Type: error
 #. Description
@@ -104,3 +103,6 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"Les particiones d'arranque EFI nesta arquiteutura nun puen crease con un "
+"tamañu inferior a a 35 MB. Incrementa'l tamañu de la to partición d'arranque "
+"EFI."
