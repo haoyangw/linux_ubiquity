@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: gl\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2012-06-21 21:39+0200\n"
+"PO-Revision-Date: 2012-10-11 00:57+0200\n"
 "Last-Translator: Jorge Barreiro <yortx.barry@gmail.com>\n"
 "Language-Team: Galician <proxecto@trasno.net>\n"
 "Language: gl\n"
@@ -94,9 +94,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "Particións a usar:"
+msgstr "A partición EFI é demasiado pequena"
 
 #. Type: error
 #. Description
@@ -106,3 +105,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"As particións de arranque EFI en esta arquitectura non poden crearse con un "
+"tamaño menor de 35 MB. Faga a partición de arranque EFI máis grande."
