@@ -8,13 +8,13 @@ Vcs-Browser: http://git.debian.org/?p=d-i/hw-detect.git
 Vcs-Git: git://git.debian.org/d-i/hw-detect.git
 
 Package: hw-detect
-XC-Package-Type: udeb
+Package-Type: udeb
 Architecture: any
 Depends: rootskel (>= 1.30), archdetect, cdebconf-udeb (>= 0.75), di-utils (>= 1.73), pciutils-udeb, udpkg (>= 1.14)
 Description: Detect hardware and load kernel drivers for it
 
 Package: ethdetect
-XC-Package-Type: udeb
+Package-Type: udeb
 Architecture: all
 Priority: optional
 Depends: rootskel (>= 1.30), cdebconf-udeb (>= 0.38), hw-detect, di-utils (>= 1.13), pciutils-udeb
@@ -23,7 +23,7 @@ XB-Installer-Menu-Item: 1700
 Description: Detect network hardware and load kernel drivers for it
 
 Package: disk-detect
-XC-Package-Type: udeb
+Package-Type: udeb
 Architecture: all
 Depends: cdebconf-udeb (>= 0.38), hw-detect, di-utils (>= 1.13), pciutils-udeb
 Priority: optional
@@ -33,7 +33,7 @@ XB-Installer-Menu-Item: 3500
 Description: Detect disk drives
 
 Package: driver-injection-disk-detect
-XC-Package-Type: udeb
+Package-Type: udeb
 Architecture: all
 Depends: cdebconf-udeb (>= 0.38), hw-detect, mountmedia
 Priority: optional
@@ -42,7 +42,7 @@ XB-Installer-Menu-Item: 1500
 Description: Detect OEM driver injection disks
 
 Package: archdetect
-XC-Package-Type: udeb
+Package-Type: udeb
 Architecture: any
 Depends: ${shlibs:Depends}
 Description: Hardware architecture detector
