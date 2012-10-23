@@ -4,13 +4,13 @@
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
 # Serbian/Cyrillic messages for debian-installer.
-# Copyright (C) 2010 Software in the Public Interest, Inc.
+# Copyright (C) 2010-2012 Software in the Public Interest, Inc.
 # Copyright (C) 2008 THE cp6Linux'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the debian-installer package.
-# Karolina Kalic <karolina@resenje.org>, 2010-2011.
-# Janos Guljas <janos@resenje.org>, 2010-2011.
+# Karolina Kalic <karolina@resenje.org>, 2010-2012.
+# Janos Guljas <janos@resenje.org>, 2010-2012.
 # Veselin Mijušković <veselin.mijuskovic@gmail.com>, 2008.
-#
+# Milan Kostic <kosticmilan77@open.telekom.rs>, 2012.
 #
 # Translations from iso-codes:
 #   Aleksandar Jelenak <aleksandar.jelenak@gmail.com>, 2010.
@@ -25,7 +25,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2012-08-13 19:49+0100\n"
+"PO-Revision-Date: 2012-10-19 22:10+0100\n"
 "Last-Translator: Karolina Kalic <karolina@resenje.org>\n"
 "Language-Team: Serbian <debian-l10n-serbian@lists.debian.org>\n"
 "Language: \n"
@@ -96,9 +96,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "Партиције за састављање:"
+msgstr "EFI партиција је сувише мала"
 
 #. Type: error
 #. Description
@@ -108,3 +107,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"EFI boot партиције на овој архитектури не могу бити прављене са величином "
+"мањом од 35 МB. Направите ЕFI boot партицију већом."
