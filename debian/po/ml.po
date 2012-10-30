@@ -3,32 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of Debian Installer Level 1 - sublevel 1 to malayalam
-# Copyright (c)  2006-2010 Debian Project
-# Praveen|പ്രവീണ്‍ A|എ <pravi.a@gmail.com>, 2006-2010.
-# Santhosh Thottingal <santhosh00@gmail.com>, 2006.
-# Sreejith :: ശ്രീജിത്ത് കെ <sreejithk2000@gmail.com>, 2006.
-# Credits:  V Sasi Kumar, Sreejith N, Seena N, Anivar Aravind, Hiran Venugopalan and Suresh P
-#
-# Debian Installer master translation file template
-# Don't forget to properly fill-in the header of PO files
-# Debian Installer translators, please read the D-I i18n documentation
-# in doc/i18n/i18n.txt#
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: Debian Installer Level 1\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2010-08-20 22:02+0200\n"
-"PO-Revision-Date: 2010-11-21 02:13+0530\n"
-"Last-Translator: Praveen Arimbrathodiyil <pravi.a@gmail.com>\n"
-"Language-Team: Debian Malayalam <debian-l10n-malayalam@lists.debian.org>\n"
-"Language: \n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -36,14 +10,13 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ ${TYPE} ഫയല്‍ സിസ്റ്റം പരിശോധിച്ചുകൊണ്ടിരിയ്ക്കുന്നു..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ സ്വാപ് സ്ഥലം പരിശോധിച്ചുകൊണ്ടിരിയ്ക്കുന്നു..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -51,7 +24,6 @@ msgstr "${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ സ്വാപ് 
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ ${TYPE} ഫയല്‍ സിസ്റ്റം സൃഷ്ടിച്ചു കൊണ്ടിരിയ്ക്കുന്നു..."
 
 #. Type: text
 #. Description
@@ -61,8 +33,6 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"${MOUNT_POINT} ന് വേണ്ടി ${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ ${TYPE} ഫയല്‍ സിസ്റ്റം "
-"സൃഷ്ടിച്ചു് കൊണ്ടിരിയ്ക്കുന്നു..."
 
 #. Type: text
 #. Description
@@ -70,7 +40,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ സ്വാപ് സ്ഥലം ഫോര്‍മാറ്റ് ചെയ്തു കൊണ്ടിരിയ്ക്കുന്നു..."
 
 #. Type: boolean
 #. Description
@@ -81,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "മെനുവില്‍ തിരിച്ചു് പോയി പിഴവുകള്‍ തിരുത്തണോ?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -91,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ ${TYPE} ഫയല്‍ സിസ്റ്റത്തിന്റെ പരിശോധനയില്‍ "
-"തിരുത്താത്ത തെറ്റുകള്‍ കണ്ടു."
 
 #. Type: boolean
 #. Description
@@ -106,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"നിങ്ങള്‍ വിഭജന മെനുവില്‍ തിരിച്ചു് പോയി ഈ പിഴവുകള്‍ തിരുത്തിയില്ലെങ്കില്‍ ഭാഗം അങ്ങനെ തന്നെ "
-"ഉപയോഗിക്കുന്നതായിരിയ്ക്കും."
 
 #. Type: boolean
 #. Description
@@ -117,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ സ്വാപ് സ്പേയ്സിന്റെ പരിശോധനയില്‍ തിരുത്താത്ത പിഴവുകള്‍ "
-"കണ്ടു."
 
 #. Type: boolean
 #. Description
@@ -129,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "വിഭജന മെനുവിലേയ്ക്കു് തിരിച്ചു് പോകണോ?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -142,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"നിങ്ങള്‍ സ്വാപ് സ്പേയ്സായി ഉപയോഗിക്കാനായി ഒരു ഭാഗവും തെരഞ്ഞെടുത്തിട്ടില്ല. ഭൌതിക മെമറി "
-"വിരളമായിരിക്കുന്ന അവസരത്തില്‍ നല്ല രീതിയില്‍ പെരുമാറുന്നതിനായി സിസ്റ്റത്തിനു് ലഭ്യമായിട്ടുള്ള "
-"ഭൌതിക മെമറി നല്ല രീതിയില്‍ ഉപയോഗിക്കുന്നതിമായി സ്വാപ് സ്പേയ്സ് ഇനേബിള്‍ ചെയ്യുന്നത് ശുപാര്‍ശ "
-"ചെയ്തിരിയ്ക്കുന്നു. വേണ്ടത്ര ഭൌതിക മെമറി നിങ്ങള്‍ക്കില്ലെങ്കില്‍ നിങ്ങള്‍ക്കു് ഇന്‍സ്റ്റലേഷന്‍ പ്രശ്നങ്ങള്‍ "
-"അനുഭവിക്കേണ്ടതായി വന്നേയ്ക്കാം."
 
 #. Type: boolean
 #. Description
@@ -156,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"നിങ്ങള്‍ വിഭജന മെനുവില്‍ തിരിച്ചു് പോയി ഒരു സ്വാപ് ഭാഗം അനുവദിച്ചില്ലെങ്കില്‍ സ്വാപ് സ്പേയ്സ് "
-"ഇല്ലാതെ ഇന്‍സ്റ്റലേഷന്‍ തുടരുന്നതായിരിയ്ക്കും."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "ഒരു ഫയല്‍ സിസ്റ്റം സൃഷ്ടിക്കുന്നതില്‍ പരാജയപ്പെട്ടു"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -174,14 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ ${TYPE} ഫയല്‍ സിസ്റ്റത്തിന്റെ  സൃഷ്ടി പരാജയപ്പെട്ടു."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "ഒരു സ്വാപ് സ്പേയ്സ് സൃഷ്ടിക്കുന്നതില്‍ പരാജയപ്പെട്ടു"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -189,7 +144,7 @@ msgstr "ഒരു സ്വാപ് സ്പേയ്സ് സൃഷ്ടി
 #: ../partman-basicfilesystems.templates:10001
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
-msgstr "${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ സ്വാപ് സ്പേയ്സിന്റെ സൃഷ്ടി പരാജയപ്പെട്ടു."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -199,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"${DEVICE} ലെ #${PARTITION} ഭാഗത്തെ ${FILESYSTEM} ഫയല്‍ സിസ്റ്റത്തിനു് മൌണ്ട് "
-"പോയിന്റൊന്നും അനുവദിച്ചിട്ടില്ല."
 
 #. Type: boolean
 #. Description
@@ -210,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"നിങ്ങള്‍ വിഭജന മെനുവില്‍ തിരിച്ചു് പോയി അവിടെ വച്ച് ഒരു മൌണ്ട് പോയിന്റൊന്നും അനുവദിച്ചില്ലെങ്കില്‍ "
-"ഈ ഭാഗം ഉപയോഗിയ്ക്കുകയേ ഇല്ല."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "ഈ മൌണ്ട് പോയിന്റിനായി അസാധുവായ ഫയല്‍ സിസ്റ്റം"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -229,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"${FILESYSTEM} തരം ഫയല്‍ സിസ്റ്റം ${MOUNTPOINT} മൌണ്ട് പോയിന്റില്‍ മൌണ്ട് ചെയ്യാന്‍ പറ്റില്ല, "
-"കാരണം ഇതൊരു മുഴുവന്‍-പ്രവര്‍ത്തനസജ്ജമായ യുണിക്സ് ഫയല്‍ സിസ്റ്റം അല്ല. ദയവായി ${EXT2} പോലുള്ള "
-"വേറൊരു ഫയല്‍ സിസ്റ്റം തെരഞ്ഞെടുക്കുക."
 
 #. Type: select
 #. Choices
@@ -241,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - റൂട്ട് ഫയല്‍ സിസ്റ്റം"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -251,7 +199,7 @@ msgstr "/ - റൂട്ട് ഫയല്‍ സിസ്റ്റം"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - ബൂട്ട് ലോഡറിനു് വേണ്ട സ്ഥിര ഫയലുകള്‍"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -261,7 +209,7 @@ msgstr "/boot - ബൂട്ട് ലോഡറിനു് വേണ്ട സ�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - ഉപയോക്താക്കളുടെ തട്ടകങ്ങള്‍"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -271,7 +219,7 @@ msgstr "/home - ഉപയോക്താക്കളുടെ തട്ടകങ
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - താല്കാലിക ഫയലുകള്‍"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -281,7 +229,7 @@ msgstr "/tmp - താല്കാലിക ഫയലുകള്‍"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - സ്ഥിര ഡാറ്റ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -291,7 +239,7 @@ msgstr "/usr - സ്ഥിര ഡാറ്റ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - മാറുന്ന ഡാറ്റ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -301,7 +249,7 @@ msgstr "/var - മാറുന്ന ഡാറ്റ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - ഈ സിസ്റ്റം നല്കുന്ന സേവനങ്ങളുടെ ഡാറ്റ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -311,7 +259,7 @@ msgstr "/srv - ഈ സിസ്റ്റം നല്കുന്ന സേവ�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - കൂട്ടിചേര്‍ക്കുന്ന പ്രയോഗ സോഫ്റ്റ്‌വെയര്‍ പാക്കേജുകള്‍"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -321,7 +269,7 @@ msgstr "/opt - കൂട്ടിചേര്‍ക്കുന്ന പ്ര�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - പ്രാദേശിക അധികാരശ്രേണി"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -335,7 +283,7 @@ msgstr "/usr/local - പ്രാദേശിക അധികാരശ്രേ�
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "മാന്വലായി നല്‍കുക"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -349,7 +297,7 @@ msgstr "മാന്വലായി നല്‍കുക"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "ഇതു് മൌണ്ട് ചെയ്യരുത്"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -362,56 +310,56 @@ msgstr "ഇതു് മൌണ്ട് ചെയ്യരുത്"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "ഈ ഭാഗത്തിന്റെ മൌണ്ട് പോയിന്റ്:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "അസാധുവായ മൌണ്ട് പോയിന്റ്"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "നിങ്ങള്‍ നല്‍കിയ മൌണ്ട് പോയിന്റ് അസാധുവാണു്."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "മൌണ്ട് പോയിന്റുകള്‍ \"/\" വച്ച് തുടങ്ങണം. അവ സ്പേയ്സുകള്‍ ഉള്‍​ക്കൊള്ളുന്നതാകരുത്."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "ഈ ഭാഗത്തെ ഫയല്‍ സിസ്റ്റത്തിനു് വേണ്ട ലേബല്‍:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "സ്വാപ് ഏരിയ ഫോര്‍മാറ്റ് ചെയ്യുക:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -419,7 +367,7 @@ msgstr "സ്വാപ് ഏരിയ ഫോര്‍മാറ്റ് ചെ
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "ശരി"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -427,7 +375,7 @@ msgstr "ശരി"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "വേണ്ട"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -435,7 +383,7 @@ msgstr "വേണ്ട"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "ലേബല്‍:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -446,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "ഒന്നുമില്ല"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -454,14 +402,14 @@ msgstr "ഒന്നുമില്ല"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "നീക്കി വച്ച ബ്ലോക്കുകള്‍:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "സൂപര്‍-ഉപയോക്താവിന് നീക്കി വച്ച ഫയല്‍ സിസ്റ്റം ബ്ലോക്കുകളുടെ ശതമാനം:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -469,7 +417,7 @@ msgstr "സൂപര്‍-ഉപയോക്താവിന് നീക്ക�
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "സാധാരണ ഉപയോഗം:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -477,13 +425,13 @@ msgstr "സാധാരണ ഉപയോഗം:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "സ്റ്റാന്‍ഡേര്‍ഡ്"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "ഈ ഭാഗത്തിന്റെ സാധാരണ ഉപയോഗം:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -492,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"ദയവായി എങ്ങനെയാണു് ഫയല്‍ സിസ്റ്റം ഉപയോഗിയ്ക്കാന്‍ പോകുന്നതു് എന്നു് വ്യക്തമാക്കിയാല്‍ ആ ഉപയോഗത്തിനു് "
-"അനുയോജ്യമായ സിസ്റ്റം പരാമീറ്ററുകള്‍ തെരഞ്ഞെടുക്കാന്‍ സാധിയ്ക്കും."
 
 #. Type: select
 #. Description
@@ -502,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"സ്റ്റാന്‍ഡേര്‍ഡ് = സ്റ്റാന്‍ഡേര്‍ഡ് പരാമീറ്ററുകള്‍, ന്യൂസ് = 4KB ബ്ലോക്കിന് ഒരു inode, വലിയഫയല്‍ = "
-"മെഗാബൈറ്റിനു് ഒരു inode, വലിയഫയല്‍4 = 4 മെഗാബൈറ്റിനു് ഒരു inode."
 
 #. Type: text
 #. Description
@@ -511,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "മൌണ്ട് പോയിന്റ്:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -522,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "ഒന്നുമില്ല"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Ext2 ഫയല്‍ സിസ്റ്റം"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -537,14 +481,14 @@ msgstr "Ext2 ഫയല്‍ സിസ്റ്റം"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "FAT16 ഫയല്‍ സിസ്റ്റം"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -552,14 +496,14 @@ msgstr "FAT16 ഫയല്‍ സിസ്റ്റം"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "FAT32 ഫയല്‍ സിസ്റ്റം"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -567,7 +511,7 @@ msgstr "FAT32 ഫയല്‍ സിസ്റ്റം"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -577,7 +521,7 @@ msgstr "fat32"
 #: ../partman-basicfilesystems.templates:36001
 #: ../partman-basicfilesystems.templates:38001
 msgid "swap area"
-msgstr "സ്വാപ് ഏരിയ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -590,7 +534,7 @@ msgstr "സ്വാപ് ഏരിയ"
 #: ../partman-basicfilesystems.templates:37001
 #: ../partman-basicfilesystems.templates:39001
 msgid "swap"
-msgstr "സ്വാപ്"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -600,14 +544,14 @@ msgstr "സ്വാപ്"
 #: ../partman-basicfilesystems.templates:40001
 #: ../partman-basicfilesystems.templates:41001
 msgid "Mount options:"
-msgstr "മൌണ്ടിന് തെരഞ്ഞെടുക്കാവുന്ന വിലകള്‍:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:41001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "മൌണ്ടിന് തെരഞ്ഞെടുക്കാവുന്ന വിലകള്‍ക്ക് സിസ്റ്റത്തിന്റെ  പെരുമാറ്റത്തെ മെരുക്കാന്‍ കഴിയും."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -616,7 +560,7 @@ msgstr "മൌണ്ടിന് തെരഞ്ഞെടുക്കാവു�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:42001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - ഓരോ സമീപനത്തിലും inode സമീപന സമയം പുതുക്കേണ്ട"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -626,7 +570,6 @@ msgstr "noatime - ഓരോ സമീപനത്തിലും inode സമീ
 #: ../partman-basicfilesystems.templates:43001
 msgid "relatime - update inode access times relative to modify time"
 msgstr ""
-"relatime - ഐനോഡ് (inode) സമീപന സമയങ്ങള്‍ മാറ്റം വരുത്തിയ സമയത്തിനു് അപേക്ഷികമായി പുതുക്കുക"
 
 #. Type: text
 #. Description
@@ -635,7 +578,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - കാരക്ടര്‍ അല്ലെങ്കില്‍ ബ്ലോക് പ്രത്യേക ഉപകരണങ്ങളെ സപ്പോര്‍ട്ട് ചെയ്യേണ്ട"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -645,8 +588,6 @@ msgstr "nodev - കാരക്ടര്‍ അല്ലെങ്കില്‍
 #: ../partman-basicfilesystems.templates:45001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
 msgstr ""
-"nosuid - set-user-identifier അല്ലെങ്കില്‍ set-group-identifier എന്നീ ബിറ്റുകള്‍ "
-"അവഗണിക്കുക"
 
 #. Type: text
 #. Description
@@ -655,7 +596,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - ഒരു ബൈനറികളുടേയും പ്രവര്‍ത്തനം അനുവദിക്കരുത്"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -664,7 +605,7 @@ msgstr "noexec - ഒരു ബൈനറികളുടേയും പ്രവ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "ro - mount the file system read-only"
-msgstr "ro - വായനക്ക് മാത്രമായി ഫയല്‍ സിസ്റ്റം മൌണ്ട് ചെയ്യുക"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -673,7 +614,7 @@ msgstr "ro - വായനക്ക് മാത്രമായി ഫയല്�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - എല്ലാ ഇന്‍പുട്ട്/ഔട്ട്പുട്ട് നടപടികളും ഒരേ സമയത്തു് നടക്കും"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -682,7 +623,7 @@ msgstr "sync - എല്ലാ ഇന്‍പുട്ട്/ഔട്ട്പ
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - ഉപയോക്തൃ ഡിസ്ക് ആനുപാതിക പങ്ക് കണക്ക് വെയ്പ് ഇനേബിള്‍ ചെയ്യുക"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -691,7 +632,7 @@ msgstr "usrquota - ഉപയോക്തൃ ഡിസ്ക് ആനുപാ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - ഗ്രൂപ്പ് ഡിസ്ക് ആനുപാതിക പങ്ക്  കണക്ക് വെയ്പ് ഇനേബിള്‍ ചെയ്യുക"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -700,7 +641,7 @@ msgstr "grpquota - ഗ്രൂപ്പ് ഡിസ്ക് ആനുപാ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - ഉപയോക്തൃ വികസിത ഗുണങ്ങളെ പിന്തുണക്കുക"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -709,7 +650,7 @@ msgstr "user_xattr - ഉപയോക്തൃ വികസിത ഗുണങ്
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - ഉടമസ്തനെയും അനുമതികളും മാറ്റുന്നത് തെറ്റുകള്‍ തിരിച്ചു് തരില്ല"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -718,7 +659,7 @@ msgstr "quiet - ഉടമസ്തനെയും അനുമതികളും
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - ഫയല്‍ സിസ്റ്റം ട്രീയിലേക്ക് ഫയലുകള്‍ പാക്ക് ചെയ്യുന്നത് കഴിയാത്തതാക്കുക"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -727,7 +668,7 @@ msgstr "notail - ഫയല്‍ സിസ്റ്റം ട്രീയില�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - POSIX.1e ആക്സസ് കണ്ട്രോള്‍ ലിസ്റ്റ്"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -736,4 +677,4 @@ msgstr "acls - POSIX.1e ആക്സസ് കണ്ട്രോള്‍ ലി
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - പഴയ എംഎസ്-ഡോസ് 8.3 ശൈലിയിലുള്ള ഫയലിന്റെ പേരുകള്‍ മാത്രം ഉപയോഗിയ്ക്കുക"
+msgstr ""
