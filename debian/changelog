@@ -1,3 +1,12 @@
+partman-target (87) UNRELEASED; urgency=low
+
+  * Do not create /var/run and /var/lock directories in /target. Nowadays
+    those are supposed to be symlinks and their existence hurts more than
+    helps. Closes: #652946
+    Thanks to Rui Bernardo and Michael Tokarev for the investigations.
+
+ -- Raphaël Hertzog <hertzog@debian.org>  Thu, 06 Dec 2012 16:45:54 +0100
+
 partman-target (86) unstable; urgency=low
 
   [ Updated translations ]
@@ -1515,6 +1524,3 @@ partman-target (2) unstable; urgency=low
 
  -- Anton Zinoviev <zinoviev@debian.org>  Wed, 10 Dec 2003 12:54:40 +0200
 
-Local Variables:
-coding: utf-8
-End:
