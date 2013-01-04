@@ -2,6 +2,8 @@ partman-auto-lvm (49) UNRELEASED; urgency=low
 
   * After creating partitions, wait for devices to settle and wipe
     left-over LVM from them. (Closes: #542441) (LP: #154086)
+  * Append "-vg" to VG names derived from hostname. (LP: #1091788)
+  * Ask for a different VG name, if it clashes with a device name. (Closes: #565947)
 
  -- Dmitrijs Ledkovs <dmitrijs.ledkovs@canonical.com>  Mon, 10 Sep 2012 11:37:32 +0100
 
