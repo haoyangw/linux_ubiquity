@@ -25,6 +25,7 @@ templates:=$(templates) debian/choose-mirror-bin.templates.both-in
 OBJS=$(subst .c,.o,$(wildcard *.c))
 BIN=choose-mirror
 LIBS=-ldebconfclient -ldebian-installer
+STRIP=strip
 
 # Derivative distributions may want to change these.
 MIRRORLISTURL=http://anonscm.debian.org/viewvc/webwml/webwml/english/mirror/Mirrors.masterlist?revision=HEAD
@@ -79,7 +80,7 @@ $(BIN): $(OBJS)
 	$(CC) -o $(BIN) $(OBJS) $(LIBS) $(LDFLAGS)
 
 strip: $(BIN)
-	strip --remove-section=.comment --remove-section=.note $(BIN)
+	$(STRIP) --remove-section=.comment --remove-section=.note $(BIN)
 
 # Size optimized and stripped binary target.
 small: CFLAGS:=-Os $(CFLAGS) -DSMALL
