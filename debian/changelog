@@ -1,3 +1,13 @@
+partman-base (164) UNRELEASED; urgency=low
+
+  * Skip load_extra on GNU/kFreeBSD and GNU/Hurd to avoid loading extra
+    components which cannot work due to missing dependencies (notably
+    partman-*lvm is missing lvm2-udeb on non-Linux architectures); this
+    should avoid running out of space on the (non-resizable) rootfs on
+    GNU/kFreeBSD (Closes: #699704). Thanks, Steven Chamberlain!
+
+ -- Cyril Brulebois <kibi@debian.org>  Tue, 05 Mar 2013 21:39:39 +0100
+
 partman-base (163) unstable; urgency=low
 
   * Revert "add debhelper token to postinst"
