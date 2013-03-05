@@ -1,4 +1,4 @@
-partman-base (164) UNRELEASED; urgency=low
+partman-base (164) unstable; urgency=low
 
   * Skip load_extra on GNU/kFreeBSD and GNU/Hurd to avoid loading extra
     components which cannot work due to missing dependencies (notably
@@ -6,7 +6,7 @@ partman-base (164) UNRELEASED; urgency=low
     should avoid running out of space on the (non-resizable) rootfs on
     GNU/kFreeBSD (Closes: #699704). Thanks, Steven Chamberlain!
 
- -- Cyril Brulebois <kibi@debian.org>  Tue, 05 Mar 2013 21:39:39 +0100
+ -- Cyril Brulebois <kibi@debian.org>  Tue, 05 Mar 2013 22:05:41 +0100
 
 partman-base (163) unstable; urgency=low
 
