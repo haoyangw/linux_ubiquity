@@ -1,3 +1,12 @@
+localechooser (2.53) unstable; urgency=low
+
+  [ Steve Langasek ]
+  * languagelist: Use 'Bangla' as the preferred name for the language of
+    Bangladesh, for consistency with iso-codes; thanks to Gunnar Hjalmarsson
+    <gunnarhj@ubuntu.com> for the patch.  LP: #991002.
+
+ -- Christian Perrier <bubulle@debian.org>  Sat, 23 Mar 2013 08:48:28 +0100
+
 localechooser (2.52) unstable; urgency=low
 
   * Fix default locale for Northern Sami (se_NO.UTF-8 no longer exists)
