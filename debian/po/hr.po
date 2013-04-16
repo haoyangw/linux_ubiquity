@@ -15,14 +15,14 @@
 #   Krunoslav Gernhard, 2004
 #   Vladimir Vuksan <vuksan@veus.hr>, 2000.
 #   Vlatko Kosturjak, 2001
-# Tomislav Krznar <tomislav.krznar@gmail.com>, 2012.
+# Tomislav Krznar <tomislav.krznar@gmail.com>, 2012, 2013.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Debian-installer 1st-stage master file HR\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2010-08-20 22:02+0200\n"
-"PO-Revision-Date: 2012-10-20 09:31+0200\n"
+"PO-Revision-Date: 2013-04-16 05:30+0200\n"
 "Last-Translator: Tomislav Krznar <tomislav.krznar@gmail.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
 "Language: hr\n"
@@ -30,7 +30,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2)\n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 #. Type: text
 #. Description
@@ -493,7 +493,7 @@ msgstr "uobičajeni"
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Tipični način uporabe ove particije:"
+msgstr "Tipični način korištenja ove particije:"
 
 #. Type: select
 #. Description
@@ -502,8 +502,8 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Molim odredite kako će datotečni sustav biti rabljen, kako bi mogle biti "
-"određene najbolje datotečne postavke za njega."
+"Molim odredite kako će se koristiti datotečni sustav kako bi se mogle "
+"odrediti najbolje datotečne postavke za njega."
 
 #. Type: select
 #. Description
@@ -512,8 +512,9 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"uobičajeni = uobičajene odrednice, novosti = jedna inoda za blok od 4KB, "
-"veledatoteka = jedna inoda za 1 MB, veledatoteka4 = jedna inoda za 4 MB"
+"uobičajeni = uobičajene odrednice, novosti = jedan indeksni čvor (inode) za "
+"blok od 4KB, veledatoteka = jedan indeksni čvor za 1 MB, veledatoteka4 = "
+"jedan indeksni čvor za 4 MB"
 
 #. Type: text
 #. Description
