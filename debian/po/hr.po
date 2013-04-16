@@ -15,14 +15,14 @@
 #   Krunoslav Gernhard, 2004
 #   Vladimir Vuksan <vuksan@veus.hr>, 2000.
 #   Vlatko Kosturjak, 2001
-# Tomislav Krznar <tomislav.krznar@gmail.com>, 2012.
+# Tomislav Krznar <tomislav.krznar@gmail.com>, 2012, 2013.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Debian-installer 1st-stage master file HR\n"
 "Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
 "POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: 2013-03-29 17:33+0100\n"
+"PO-Revision-Date: 2013-04-16 05:30+0200\n"
 "Last-Translator: Tomislav Krznar <tomislav.krznar@gmail.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
 "Language: hr\n"
@@ -30,7 +30,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2)\n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 #. Type: text
 #. Description
@@ -112,9 +112,9 @@ msgid ""
 "partition table."
 msgstr ""
 "Ovo je pregled vaših trenutnih particija i točaka montiranja. Izaberite "
-"particiju da promijenite njezine postavke (datotečni sustav, točku "
-"montiranja itd.), slobodan prostor da načinite particije ili cijeli uređaj "
-"da podesite njegovu particijsku tablicu."
+"particiju za promjenu njenih postavki (datotečni sustav, točku montiranja "
+"itd.), slobodan prostor za izradu particija ili cijeli uređaj za podešavanje "
+"njegove particijske tablice."
 
 #. Type: boolean
 #. Description
@@ -165,8 +165,8 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
-"Ako nastavite, dolje popisane promjene bit će zapisane na diskove.Ako ne, "
-"moći ćete napraviti daljnje promjene ručno."
+"Ako nastavite, dolje popisane promjene će se zapisati na diskove. Ako ne, "
+"moći ćete ručno napraviti daljnje promjene."
 
 #. Type: boolean
 #. Description
@@ -177,7 +177,7 @@ msgid ""
 "well as on the partitions that are going to be formatted."
 msgstr ""
 "POZOR: to će uništiti sve podatke na particijama koje ste uklonili, kao i na "
-"particijama koje će biti formatirane."
+"particijama koje će se formatirati."
 
 #. Type: text
 #. Description
@@ -416,7 +416,7 @@ msgstr "IDE%s gazda (%s)"
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr "IDE%s rob (%s)"
+msgstr "IDE%s sluga (%s)"
 
 #. Type: text
 #. Description
@@ -434,7 +434,7 @@ msgstr "IDE%s gazda, particija br. %s (%s)"
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr "IDE%s rob, particija br. %s (%s)"
+msgstr "IDE%s sluga, particija br. %s (%s)"
 
 #. Type: text
 #. Description
