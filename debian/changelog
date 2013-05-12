@@ -1,10 +1,21 @@
+console-setup (1.93) unstable; urgency=low
+
+  [ Samuel Thibault ]
+  * Do not fail keyboard configuration on hurd console not running.
+
+  [ Updated translations ]
+  * Croatian (hr.po) by Tomislav Krznar
+
+ -- Christian Perrier <bubulle@debian.org>  Sun, 12 May 2013 19:17:40 +0200
+
 console-setup (1.92) unstable; urgency=low
 
+  [ Anton Zinoviev ]
   * keyboard-configuration.config: when in d-i properly update $STATE
     during the missing variant question.  This was causing an endless
     loop.  Thanks to Brian Potkin, closes: #697449.
 
- -- Anton Zinoviev <zinoviev@debian.org>  Sat, 05 Jan 2013 20:54:26 +0200
+ -- Christian Perrier <bubulle@debian.org>  Sat, 30 Mar 2013 11:32:22 +0100
 
 console-setup (1.91) unstable; urgency=low
 
