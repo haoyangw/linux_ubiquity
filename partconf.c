@@ -50,7 +50,8 @@ build_part_choices(struct partition *parts[], const int part_count)
 {
     char *list[part_count];
     char *tmp, *tmp2;
-    int i, max_len, len;
+    int i;
+    size_t max_len, len;
 
     //printf("part_count=%d\n", part_count);
     if (part_count <= 0)
