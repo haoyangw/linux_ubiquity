@@ -8,6 +8,7 @@ partconf (1.41) UNRELEASED; urgency=low
   * Use correct compiler and strip when cross-building.
   * Avoid use of nested functions, fixing build with clang.
   * Fix -Wsign-compare warnings in build_part_choices.
+  * Remove unnecessary comparison which triggered a -Wtype-limits warning.
 
  -- Milan Kupcevic <milan@physics.harvard.edu>  Thu, 02 May 2013 11:03:19 -0400
 

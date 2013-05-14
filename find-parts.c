@@ -151,7 +151,7 @@ is_cdrom(const char * const device_name)
         }
     }
 
-    if (minor(st.st_rdev) >= 0 && minor(st.st_rdev) <= 3) {
+    if (minor(st.st_rdev) <= 3) {
         switch (major(st.st_rdev)) {
             case 25: /* First Matsushita (Panasonic/SoundBlaster: CD-ROM */
             case 26: /* Second Matsushita (Panasonic/SoundBlaster: CD-ROM */
