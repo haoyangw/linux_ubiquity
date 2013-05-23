@@ -1,4 +1,4 @@
-partman-auto-lvm (49) UNRELEASED; urgency=low
+partman-auto-lvm (49) unstable; urgency=low
 
   * After creating partitions, wait for devices to settle and wipe
     left-over LVM from them. (Closes: #542441) (LP: #154086)
@@ -9,7 +9,7 @@ partman-auto-lvm (49) UNRELEASED; urgency=low
   * Bump compat to 9 (drops useless pysupport calls).
   * Add myself to uploaders.
 
- -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Thu, 23 May 2013 11:46:35 +0100
+ -- Dmitrijs Ledkovs <dmitrijs.ledkovs@canonical.com>  Thu, 23 May 2013 11:51:04 +0100
 
 partman-auto-lvm (48) unstable; urgency=low
 
