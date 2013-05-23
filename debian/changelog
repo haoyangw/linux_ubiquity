@@ -1,4 +1,4 @@
-partman-lvm (84) UNRELEASED; urgency=low
+partman-lvm (84) unstable; urgency=low
 
   * Move apt-install call from post-base-installer.d to finish.d, in case
     post-base-installer is not run at all (as is the case in ubiquity) or
