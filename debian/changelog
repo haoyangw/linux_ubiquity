@@ -3,6 +3,8 @@ partman-lvm (84) UNRELEASED; urgency=low
   * Move apt-install call from post-base-installer.d to finish.d, in case
     post-base-installer is not run at all (as is the case in ubiquity) or
     otherwise failed to run.
+  * Bump debehlper compat to 9.
+  * Use standard VCS URLs.
 
  -- Dmitrijs Ledkovs <dmitrijs.ledkovs@canonical.com>  Thu, 23 May 2013 13:43:28 +0100
 
