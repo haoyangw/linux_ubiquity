@@ -6,6 +6,6 @@ if grep -q " device-mapper$" /proc/misc; then
 	export LVM_SUPPRESS_FD_WARNINGS=1
 
 	if pvdisplay | grep -iq "physical volume ---"; then
-		apt-install lvm2
+		apt-install lvm2 || true
 	fi
 fi
