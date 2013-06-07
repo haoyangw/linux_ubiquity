@@ -5,6 +5,8 @@
 #include <stdarg.h>
 #include <sys/mount.h>
 
+#include "xasprintf.h"
+
 char *
 size_desc(long long bytes)
 {
@@ -46,7 +48,7 @@ modprobe(const char *mod)
         fputs("0\n", fp);
         fclose(fp);
     }
-    asprintf(&cmd, "modprobe %s >>/var/log/messages 2>&1", mod);
+    cmd = xasprintf("modprobe %s >>/var/log/messages 2>&1", mod);
     system(cmd);
     free(cmd);
     if ((fp = fopen("/proc/sys/kernel/printk", "w")) != NULL) {
@@ -67,7 +69,7 @@ check_proc_mounts(const char *mntpoint)
 
     if ((fp = fopen("/proc/mounts", "r")) == NULL)
         return 0;
-    asprintf(&tmp, "/target%s", mntpoint);
+    tmp = xasprintf("/target%s", mntpoint);
     while (fgets(buf, sizeof(buf), fp) != NULL) {
         sscanf(buf, "%*s %s", mnt);
         if (strcmp(tmp, mnt) == 0) {
