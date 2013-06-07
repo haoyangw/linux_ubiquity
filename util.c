@@ -39,12 +39,14 @@ modprobe(const char *mod)
     FILE *fp;
     char *cmd;
     char printk[1024] = "";
+    int got_printk = 0;
 
     if ((fp = fopen("/proc/sys/kernel/printk", "r")) != NULL) {
-        fgets(printk, sizeof(printk), fp);
+        if (fgets(printk, sizeof(printk), fp) != NULL)
+	    got_printk = 1;
         fclose(fp);
     }
-    if ((fp = fopen("/proc/sys/kernel/printk", "w")) != NULL) {
+    if (got_printk && (fp = fopen("/proc/sys/kernel/printk", "w")) != NULL) {
         fputs("0\n", fp);
         fclose(fp);
     }
@@ -53,7 +55,7 @@ modprobe(const char *mod)
         /* ignore failures */
     }
     free(cmd);
-    if ((fp = fopen("/proc/sys/kernel/printk", "w")) != NULL) {
+    if (got_printk && (fp = fopen("/proc/sys/kernel/printk", "w")) != NULL) {
         fputs(printk, fp);
         fclose(fp);
     }
@@ -96,7 +98,9 @@ check_proc_swaps(const char *dev)
 
     if ((fp = fopen("/proc/swaps", "r")) == NULL)
         return 0;
-    fgets(buf, sizeof(buf), fp);
+    if (fgets(buf, sizeof(buf), fp) == NULL) {
+	/* ignore failures; we'll get them again on the next line */
+    }
     while (fgets(buf, sizeof(buf), fp) != NULL) {
         if (strstr(buf, dev) == buf) {
             fclose(fp);
