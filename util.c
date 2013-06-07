@@ -49,7 +49,9 @@ modprobe(const char *mod)
         fclose(fp);
     }
     cmd = xasprintf("modprobe %s >>/var/log/messages 2>&1", mod);
-    system(cmd);
+    if (system(cmd) != 0) {
+        /* ignore failures */
+    }
     free(cmd);
     if ((fp = fopen("/proc/sys/kernel/printk", "w")) != NULL) {
         fputs(printk, fp);

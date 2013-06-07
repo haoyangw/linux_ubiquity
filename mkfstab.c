@@ -275,7 +275,9 @@ int main(int argc ATTRIBUTE_UNUSED, char *argv[] ATTRIBUTE_UNUSED) {
 	printf("W: using local mode!\n\n");
 #endif
 
-	system("modprobe floppy 1>/dev/null 2>&1");
+	if (system("modprobe floppy 1>/dev/null 2>&1") != 0) {
+		/* ignore failures */
+	}
 
 	get_filesystems();
 	get_swapspaces();
