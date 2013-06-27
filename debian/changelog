@@ -1,8 +1,11 @@
 clock-setup (0.116) UNRELEASED; urgency=low
 
+  [ Dmitrijs Ledkovs ]
   * Set debian source format to '3.0 (native)'.
   * Bump debhelper compat level to 9.
   * Set Vcs-* to canonical format.
+
+  [ Petter Reinholdtsen ]
   * Syslog the NTP server name passed to rdate (Closes: #714274).
 
  -- Dmitrijs Ledkovs <xnox@debian.org>  Fri, 07 Jun 2013 00:25:40 +0100
