@@ -369,7 +369,8 @@ _Description: shortnames - only use the old MS-DOS 8.3 style filenames
 
 Template: partman-basicfilesystems/boot_not_ext2
 Type: boolean
-Description: Go back to the menu and correct this problem?
+# :sl5:
+_Description: Go back to the menu and correct this problem?
  Your boot partition has not been configured with the ext2
  file system. This is needed by your machine in order to boot. Please go
  back and use the ext2 file system.
@@ -380,7 +381,8 @@ Description: Go back to the menu and correct this problem?
 
 Template: partman-basicfilesystems/boot_not_first_partition
 Type: boolean
-Description: Go back to the menu and correct this problem?
+# :sl5:
+_Description: Go back to the menu and correct this problem?
  Your boot partition is not located on the first partition of your
  hard disk. This is needed by your machine in order to boot.  Please go
  back and use your first partition as a boot partition.
