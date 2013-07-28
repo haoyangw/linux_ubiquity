@@ -28,7 +28,7 @@ msgstr ""
 "Project-Id-Version: fr\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2013-07-28 06:45+0000\n"
-"PO-Revision-Date: 2013-05-23 07:06+0200\n"
+"PO-Revision-Date: 2013-07-28 12:42+0200\n"
 "Last-Translator: Christian Perrier <bubulle@debian.org>\n"
 "Language-Team: French <debian-l10n-french@lists.debian.org>\n"
 "Language: fr\n"
@@ -769,16 +769,14 @@ msgstr "Revenir au menu et corriger ce défaut ?"
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:56001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
 "La partition de démarrage n'a pas été configurée avec un système de fichiers "
-"ext2 ou ext3. Ce système de fichiers est indispensable pour le démarrage de "
-"la machine. Veuillez recommencer et utiliser un système de fichiers ext2 ou "
-"ext3."
+"ext2. Ce système de fichiers est indispensable pour le démarrage de la "
+"machine. Veuillez recommencer et utiliser un système de fichiers ext2."
 
 #. Type: boolean
 #. Description
@@ -801,13 +799,11 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:57001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"La partition de démarrage n'est pas la première partition primaire du "
-"disque. Cela est indispensable pour le démarrage de la machine. Veuillez "
-"recommencer et utiliser la première partition primaire comme partition de "
-"démarrage."
+"La partition de démarrage n'est pas la première partition du disque. Cela "
+"est indispensable pour le démarrage de la machine. Veuillez recommencer et "
+"utiliser la première partition comme partition de démarrage."
