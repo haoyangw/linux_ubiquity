@@ -31,7 +31,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nb\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2010-08-20 22:02+0200\n"
+"POT-Creation-Date: 2013-07-28 06:45+0000\n"
 "PO-Revision-Date: 2012-03-08 23:41+0100\n"
 "Last-Translator: Hans Fredrik Nordhaug <hans@nordhaug.priv.no>\n"
 "Language-Team: Norwegian Bokmål <i18n-nb@lister.ping.uio.no>\n"
@@ -748,3 +748,59 @@ msgstr "acls - støtte for POSIX.1e tilgangskontrolliste"
 #: ../partman-basicfilesystems.templates:55001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
 msgstr "shortnames - bruk kun filnavn i gammel MS-DOS 8.3-stil"
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-basicfilesystems.templates:56001
+#: ../partman-basicfilesystems.templates:57001
+msgid "Go back to the menu and correct this problem?"
+msgstr "Vil du gå tilbake til menyen og rette opp feilen?"
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-basicfilesystems.templates:56001
+#, fuzzy
+msgid ""
+"Your boot partition has not been configured with the ext2 file system. This "
+"is needed by your machine in order to boot. Please go back and use the ext2 "
+"file system."
+msgstr ""
+"Oppstartspartisjonen din er ikke satt opp med det ext2- eller ext3-"
+"filsystemet. Dette er nødvendig for din maskin for at den skal kunne starte "
+"opp. Gå tilbake og bruk enten ext2- eller ext3-filsystemet."
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-basicfilesystems.templates:56001
+#: ../partman-basicfilesystems.templates:57001
+msgid ""
+"If you do not go back to the partitioning menu and correct this error, the "
+"partition will be used as is. This means that you may not be able to boot "
+"from your hard disk."
+msgstr ""
+"Hvis du ikke går tilbake til partisjoneringsmenyen og retter opp disse "
+"feilene, vil partisjonen bli brukt som den er. Dette betyr at du kanskje "
+"ikke vil kunne starte systemet fra harddisken."
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-basicfilesystems.templates:57001
+#, fuzzy
+msgid ""
+"Your boot partition is not located on the first partition of your hard disk. "
+"This is needed by your machine in order to boot.  Please go back and use "
+"your first partition as a boot partition."
+msgstr ""
+"Oppstartspartisjonen din ligger ikke på den første primærpartisjonen på "
+"harddisken. Maskinen trenger dette for å kunne starte opp. Gå tilbake og "
+"bruk den første primærpartisjonen som oppstartspartisjon."
