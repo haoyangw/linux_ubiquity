@@ -27,10 +27,10 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2013-07-28 06:45+0000\n"
-"PO-Revision-Date: 2013-05-26 11:39+0900\n"
+"PO-Revision-Date: 2013-07-31 00:17+0900\n"
 "Last-Translator:  Kenshi Muto <kmuto@debian.org>\n"
 "Language-Team: Debian L10n Japanese <debian-japanese@lists.debian.org>\n"
-"Language: \n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -764,15 +764,14 @@ msgstr "メニューに戻ってこの問題を修正しますか?"
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:56001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"パーティショニングメニューを戻ってこのエラーを修正しないと、パーティションは"
-"そのままにされます。これは、ハードディスクから起動できない可能性があるという"
-"ことを意味します。"
+"ブートパーティションはまだ ext2 ファイルシステムで設定されていません。この作"
+"業はマシンをブートするために必要です。戻って ext2 ファイルシステムを使ってく"
+"ださい。"
 
 #. Type: boolean
 #. Description
@@ -795,13 +794,11 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:57001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"あなたのブートパーティションは、あなたのハードディスクの最初の基本パーティ"
-"ションとして配置されていません。これはあなたのマシンで起動するために必要で"
-"す。戻ってあなたの最初の基本パーティションをブートパーティションとして使って"
-"ください。"
+"あなたのブートパーティションは、あなたのハードディスクの最初のパーティション"
+"として配置されていません。これはあなたのマシンで起動するために必要です。戻っ"
+"てあなたの最初のパーティションをブートパーティションとして使ってください。"
