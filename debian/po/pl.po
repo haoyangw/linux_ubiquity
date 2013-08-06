@@ -31,7 +31,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2013-07-28 06:45+0000\n"
-"PO-Revision-Date: 2013-05-23 20:54+0200\n"
+"PO-Revision-Date: 2013-08-06 19:12+0200\n"
 "Last-Translator: Michał Kułach <michal.kulach@gmail.com>\n"
 "Language-Team: Polish <debian-l10n-polish@lists.debian.org>\n"
 "Language: pl\n"
@@ -769,15 +769,14 @@ msgstr "Powrócić do menu i poprawić ten błąd?"
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:56001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Twoja partycja rozruchowa nie została skonfigurowana do użycia systemu "
-"plików ext2 ilub ext3. Jest to wymagane by system mógł się uruchomić. Proszę "
-"wrócić i użyć któregoś z wymienionych systemów."
+"Obecna partycja rozruchowa nie została skonfigurowana do użycia systemu "
+"plików ext2. Jest to wymagane by system mógł się uruchomić. Proszę wrócić i "
+"użyć systemu plików ext2."
 
 #. Type: boolean
 #. Description
@@ -801,12 +800,11 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:57001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Twoja partycja rozruchowa nie jest pierwszą, podstawową partycją na dysku "
-"twardym. To jest wymagane by uruchomić komputer. Proszę wrócić i użyć "
-"pierwszej, podstawowej partycji jako partycji rozruchowej."
+"Obecna partycja rozruchowa nie jest pierwszą partycją na dysku twardym. To "
+"jest wymagane by uruchomić komputer. Proszę wrócić i użyć pierwszej partycji "
+"jako partycji rozruchowej."
