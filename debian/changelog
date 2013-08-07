@@ -1,10 +1,10 @@
-partman-lvm (86) UNRELEASED; urgency=low
+partman-lvm (86) unstable; urgency=low
 
   * Mark apt-install executable in finish.d. Otherwise it's not executed,
     not run, and doesn't install lvm2 utilities in the target system and
     dependent libraries for device mapper.
 
- -- Dmitrijs Ledkovs <xnox@debian.org>  Wed, 07 Aug 2013 15:28:08 +0100
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Wed, 07 Aug 2013 15:30:17 +0100
 
 partman-lvm (85) unstable; urgency=low
 
