@@ -29,8 +29,9 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partconf.templates:1001
+#, fuzzy
 msgid "No partitions found"
-msgstr "Ягон қисмбандӣ ёфт нашудааст"
+msgstr "Медиаи қисмбандишаванда нест"
 
 #. Type: error
 #. Description
@@ -40,15 +41,14 @@ msgid ""
 "No partitions were found in your system. You may need to partition your hard "
 "drives or load additional kernel modules."
 msgstr ""
-"Дар системаи шумо ягон қисмбандӣ ёфт нашуд. Эҳтимол аст, ки шумо бояд "
-"дискҳои сахти худро қисмбандӣ кунед, ё ки модулҳои иловагии мағзро бор кунед."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:2001
+#, fuzzy
 msgid "No file systems found"
-msgstr "Ягон системаи файлӣ ёфт нашуд"
+msgstr "Ягон системаи файлии root муайян нашудааст."
 
 #. Type: error
 #. Description
@@ -58,22 +58,21 @@ msgid ""
 "No usable file systems were found. You may need to load additional kernel "
 "modules."
 msgstr ""
-"Ягон системаи файлии истифодашаванда ёфт нашуд. Эҳтимол аст, ки шумо бояд "
-"модулҳои иловагии мағзро бор кунед."
 
 #. Type: select
 #. Choices
 #. :sl5:
 #: ../partconf.templates:3001
+#, fuzzy
 msgid "Finish"
-msgstr "Тайёр"
+msgstr "Финнӣ"
 
 #. Type: select
 #. Choices
 #. :sl5:
 #: ../partconf.templates:3001
 msgid "Abort"
-msgstr "Қатъ кардан"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -112,8 +111,9 @@ msgstr ""
 #. below a 65 columns limit (which means 65 characters
 #. in single-byte languages)
 #: ../partconf.templates:4001
+#, fuzzy
 msgid "Leave the file system intact"
-msgstr "Ба системаи файлӣ таъсир нарасонед"
+msgstr "Барчасп барои системаи файлӣ дар ин қисмбандӣ:"
 
 #. Type: select
 #. Choices
@@ -129,8 +129,9 @@ msgstr "Ба системаи файлӣ таъсир нарасонед"
 #. below a 65 columns limit (which means 65 characters
 #. in single-byte languages)
 #: ../partconf.templates:4001 ../partconf.templates:5001
+#, fuzzy
 msgid "Create swap space"
-msgstr "Эҷод кардани мубодилаи нав"
+msgstr "Эҷодкунии фазои мубодила қатъ карда шуд"
 
 #. Type: select
 #. Description
@@ -140,7 +141,7 @@ msgstr "Эҷод кардани мубодилаи нав"
 #. :sl5:
 #: ../partconf.templates:4002 ../partconf.templates:5002
 msgid "Action on ${PARTITION}:"
-msgstr "Амалиёт барои ${PARTITION}:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -151,9 +152,6 @@ msgid ""
 "choose to leave this file system intact, create a new file system, or create "
 "swap space."
 msgstr ""
-"Чунин менамояд, ки ин қисмбандӣ аллакай системаи файлӣ дорад (${FSTYPE}). "
-"Шумо метавонед интихоб кунед, ки системаи файлиро норасида сонед, системаи "
-"файлии навро эҷод кунед, ё ки фазои мубодилакуниро эҷод кунед."
 
 #. Type: select
 #. Description
@@ -163,8 +161,6 @@ msgid ""
 "This partition does not seem to have a file system. You can create a file "
 "system or swap space on it."
 msgstr ""
-"Чунин менамояд, ки ин қисмбандӣ ягон системаи файлӣ надорад. Шумо метавонед "
-"системаи файлиро эҷод кунед, ё ки фазои онро мубодила кунед."
 
 #. Type: select
 #. Choices
@@ -175,6 +171,7 @@ msgstr ""
 #. :sl5:
 #. "it" is a partition
 #: ../partconf.templates:6001
+#, fuzzy
 msgid "Don't mount it"
 msgstr "Васл накардан"
 
@@ -198,7 +195,7 @@ msgstr "Ворид кардан ба таври дастӣ"
 #. :sl5:
 #: ../partconf.templates:6002 ../partconf.templates:7001
 msgid "Mount point for ${PARTITION}:"
-msgstr "Нуқтаи васл барои ${PARTITION}:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -209,25 +206,22 @@ msgid ""
 "always need a root (\"/\") partition, and it's often good to have a separate "
 "partition for /home."
 msgstr ""
-"Вақте ки қисмбандӣ васл карда мешавад, он ба корбарони система дастрас "
-"мегардад. Ба шумо ҳамавақт қисмбандии root (\"/\") лозим аст, ва тавсия "
-"мешавад, ки барои /home низ қисмбандии алоҳида мавҷуд бошад."
 
 #. Type: string
 #. Description
 #. :sl5:
 #: ../partconf.templates:7001
+#, fuzzy
 msgid "Please enter where the partition should be mounted."
-msgstr "Лутфан, чоп кунед, ки қисмбанӣ бояд дар куҷо васл карда шавад."
+msgstr "Лутфан, инро аз менюи қисмбандӣ ислоҳ кунед."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:8001
+#, fuzzy
 msgid "Do you want to unmount the partitions so you can make changes?"
-msgstr ""
-"Шумо мехоҳед, ки қисмбандиҳоро ҷудо кунед, то ин ки тавонед тағйирот ворид "
-"кунед?"
+msgstr "Шумо мехоҳед, ки ба менюи қисмбандӣ баргардонед?"
 
 #. Type: boolean
 #. Description
@@ -236,44 +230,46 @@ msgstr ""
 msgid ""
 "Since the partitions have already been mounted, you cannot do any changes."
 msgstr ""
-"Азбаски қисмбандиҳо аллакай васл карда шудаанд, шумо наметавонед ягон "
-"тағйирот ворид кунед."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
+#, fuzzy
 msgid "Failed to unmount partitions"
-msgstr "Васлкунии қисмбандӣ ба анҷом нарасид"
+msgstr "Диски нарм васл карда нашуд"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
+#, fuzzy
 msgid "An unexpected error occurred while unmounting the partitions."
-msgstr "Ҳангоми ҷудо кардани қисмбандиҳо хатогӣ ба вуҷуд омадааст."
+msgstr "Ҳангоми сабти тағйирот ба дастгоҳҳои захирагоҳӣ хато ба вуҷуд омад."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:9001
+#, fuzzy
 msgid "The partition configuration process has been aborted."
-msgstr "Раванди конфигуратсияи қисмбандӣ қатъ карда шуд."
+msgstr "Раванди танзими DHCP қатъ карда шуд."
 
 #. Type: text
 #. Description
 #. :sl5:
 #: ../partconf.templates:10001
-#, no-c-format
+#, fuzzy, no-c-format
 msgid "Create %s file system"
-msgstr "Эҷод кардани системаи файлии %s"
+msgstr "Эҷодкунии системаи файлӣ қатъ карда шуд"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:11001
+#, fuzzy
 msgid "No root partition (/)"
-msgstr "Қисмбандии root (/) нест"
+msgstr "Ягон қисмбандии роҳандозӣ ёфт нашуд"
 
 #. Type: error
 #. Description
@@ -283,15 +279,13 @@ msgid ""
 "You need a root partition. Please assign a partition to the root mount point "
 "before continuing."
 msgstr ""
-"Ба шумо қисмбандии root лозим аст. Лутфан, пеш аз идома додан, қисмбандиро "
-"барои нуқтаи васлкунии root таъин кунед."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:12001
 msgid "Partition assigned to ${MOUNT}"
-msgstr "Қисмбандии таъиншуда барои ${MOUNT}"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -299,15 +293,13 @@ msgstr "Қисмбандии таъиншуда барои ${MOUNT}"
 #: ../partconf.templates:12001
 msgid "Mounting a partition on ${MOUNT} makes no sense. Please change this."
 msgstr ""
-"Васлкунии қисмбандӣ ба ${MOUNT} ягон маъно надорад. Лутфан, инро тағйир "
-"диҳед."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:13001
 msgid "Several partitions assigned to ${MOUNT}"
-msgstr "Ба ${MOUNT} якчанд қисмбандӣ таъин шудааст"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -317,16 +309,14 @@ msgid ""
 "You cannot assign several partitions to the same mount point. Please change "
 "all but one of them."
 msgstr ""
-"Шумо наметавонед якчанд қисмбандиро ба як нуқтаи васлкунӣ таъин кунед. "
-"Лутфан, ҳамаи онҳоро ба ғайр аз яки он тағйир диҳед."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:14001
+#, fuzzy
 msgid "Ready to create file systems and mount partitions?"
-msgstr ""
-"Барои эҷод кардани системаҳои файлӣ ва васл кардани қисмбандиҳо омода ҳастед?"
+msgstr "Барчасп барои системаи файлӣ дар ин қисмбандӣ:"
 
 #. Type: boolean
 #. Description
@@ -334,25 +324,26 @@ msgstr ""
 #: ../partconf.templates:14001
 msgid "File systems will be created and partitions mounted."
 msgstr ""
-"Системаҳои файлӣ эҷод карда мешаванд ва қисмбандиҳо васл карда мешаванд."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partconf.templates:14001
+#, fuzzy
 msgid ""
 "WARNING: This will destroy all data on the partitions you have assigned file "
 "systems to."
 msgstr ""
-"ОГОҲӢ: Ин тамоми иттилооти қисмбандиҳоро, ки шумо ба онҳо системаи файлӣ "
-"таъин кардаед, вайрон мекунад."
+"ОГОҲӢ: Ин тамоми иттилоотро дар қисмбандиҳои тозашуда, ва инчунин дар "
+"қисмбандиҳое, ки бояд формат карда шаванд, вайрон мекунад."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:15001
+#, fuzzy
 msgid "Failed to create swap space on ${PARTITION}"
-msgstr "Фазои мубодилакунӣ дар ${PARTITION} эҷод карда нашуд"
+msgstr "Эҷодкунии фазои мубодила қатъ карда шуд"
 
 #. Type: error
 #. Description
@@ -360,8 +351,6 @@ msgstr "Фазои мубодилакунӣ дар ${PARTITION} эҷод кар�
 #: ../partconf.templates:15001
 msgid "An error occurred when the swap space was created on ${PARTITION}."
 msgstr ""
-"Ҳангоми эҷод кардани фазои мубодилакунӣ дар ${PARTITION} хатогӣ ба вуҷуд "
-"омадааст."
 
 #. Type: error
 #. Description
@@ -381,15 +370,14 @@ msgid ""
 "Please check the error log on the third console or /var/log/messages for "
 "more information."
 msgstr ""
-"Барои маълумоти бештар, лутфан, сабти рӯйдодҳои хатогиҳоро дар сатри фармони "
-"сеюм ё дар /var/log/messages санҷед."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:16001
+#, fuzzy
 msgid "Failed to activate the swap space on ${PARTITION}"
-msgstr "Фазои мубодилакунӣ дар ${PARTITION} фаъол карда нашуд"
+msgstr "Эҷодкунии фазои мубодила қатъ карда шуд"
 
 #. Type: error
 #. Description
@@ -397,15 +385,14 @@ msgstr "Фазои мубодилакунӣ дар ${PARTITION} фаъол ка�
 #: ../partconf.templates:16001
 msgid "An error occurred when the swap space on ${PARTITION} was activated."
 msgstr ""
-"Ҳангоми фаъол шудани фазои мубодилакунӣ дар ${PARTITION} хатогӣ ба вуҷуд "
-"омадааст."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:17001
+#, fuzzy
 msgid "Failed to create ${FS} file system on ${PARTITION}"
-msgstr "Системаи файлии ${FS} дар ${PARTITION} эҷод карда нашуд"
+msgstr "Эҷодкунии системаи файлӣ қатъ карда шуд"
 
 #. Type: error
 #. Description
@@ -414,15 +401,13 @@ msgstr "Системаи файлии ${FS} дар ${PARTITION} эҷод кар�
 msgid ""
 "An error occurred when the ${FS} file system was created on ${PARTITION}."
 msgstr ""
-"Вақте ки системаи файлии ${FS} дар ${PARTITION} эҷод карда шуд, хатогӣ ба "
-"вуҷуд омадааст."
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partconf.templates:18001
 msgid "Failed to mount ${PARTITION} on ${MOUNT}"
-msgstr "${PARTITION} дар ${MOUNT} васл карда нашуд"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -430,12 +415,12 @@ msgstr "${PARTITION} дар ${MOUNT} васл карда нашуд"
 #: ../partconf.templates:18001
 msgid "An error occurred when ${PARTITION} was mounted on ${MOUNT}."
 msgstr ""
-"Ҳангоми ба ${MOUNT} васл кардани ${PARTITION} хатогӣ ба вуҷуд омадааст."
 
 #. Type: text
 #. Description
 #. Main menu item
 #. :sl5:
 #: ../partconf.templates:19001
+#, fuzzy
 msgid "Configure and mount partitions"
-msgstr "Танзим ва васл кардани қисмбандӣ"
+msgstr "Эҷод кардани қисмбандии нав"
