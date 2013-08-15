@@ -37,13 +37,6 @@ msgid ""
 "Most installations place the EFI partition on the first primary partition of "
 "the same hard disk that holds the root file system."
 msgstr ""
-"Барои оғоз кардани системаи нави худ, нармафзори дарунсохти системаи Itanium "
-"худроҳандозиро аз қисмбандии махфии EFI-и худ дар диски сахт бор мекунад.  "
-"Он гоҳ худроҳандозӣ системаи омилро аз ҳамон қисмбандӣ бор мекунад.  "
-"Қисмбандии EFI дорои системаи файлии формати FAT16 мебошад, ки байрақчаи "
-"роҳандозии он таъин шудааст. Қисми зиёди насбкуниҳо қисмбандии EFI-ро ба "
-"қисмбандии аввалини асосии ҳамон диски сахте, ки дорои системаи файлии root "
-"мебошад, ҷойгир мекунанд."
 
 #. Type: text
 #. Description
@@ -52,22 +45,25 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
+#, fuzzy
 msgid "EFI boot partition"
-msgstr "Қисмбандии роҳандозии EFI"
+msgstr "Ягон қисмбандии роҳандозӣ ёфт нашуд"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
+#, fuzzy
 msgid "Go back to the menu and resume partitioning?"
-msgstr "Ба меню баргашта эҷодкунии қисмбандиҳоро дубора оғоз медиҳед?"
+msgstr "Ба меню бармегардед ва хатоҳоро ислоҳ мекунед?"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
+#, fuzzy
 msgid "No EFI partition was found."
-msgstr "Ягон қисмбандии EFI ёфт нашуд."
+msgstr "Ягон медиаи қисмбандишаванда ёфт нашудааст"
 
 #. Type: text
 #. Description
@@ -76,21 +72,23 @@ msgstr "Ягон қисмбандии EFI ёфт нашуд."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "EFIboot"
-msgstr "EFIboot"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:7001
+#, fuzzy
 msgid "EFI-fat16"
-msgstr "EFI-fat16"
+msgstr "fat16"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
+#, fuzzy
 msgid "EFI partition too small"
-msgstr "Қисмбандии EFI хеле хурд аст"
+msgstr "Қисмбандиҳо барои эҷодкунӣ:"
 
 #. Type: error
 #. Description
