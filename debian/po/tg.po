@@ -736,7 +736,7 @@ msgstr "notail - файлҳоро ба дарахти система дар ба
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - бо дастгирии Рӯйхати идоракунии дастрасии POSIX.1e"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -746,7 +746,6 @@ msgstr "acls - бо дастгирии Рӯйхати идоракунии да�
 #: ../partman-basicfilesystems.templates:55001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
 msgstr ""
-"shortnames - истифода бурдани танҳо номҳои файлҳои кӯҳнаи сабки MS-DOS 8.3"
 
 #. Type: boolean
 #. Description
@@ -763,11 +762,15 @@ msgstr "Ба меню бармегардед ва ин мушкилиро ҳал
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:56001
+#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
+"Қисмбандии роҳандозии шумо бо системаи файлии ext2 ё ext3 конфигуратсия "
+"нашудааст. Ин ба компютери шумо барои роҳандозӣ лозим аст. Лутфан, ба қафо "
+"баргардед, ва системаи файлии ext2 ё ext3-ро истифода баред."
 
 #. Type: boolean
 #. Description
@@ -790,8 +793,13 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:57001
+#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
+"Қисмбандии роҳандозии шумо дар қисмбандии аввалини асосии диски сахти шумо "
+"ҷойгир намебошад. Ин ба компютери шумо барои роҳандозӣ лозим аст.  Лутфан, "
+"ба қафо баргардед, ва қисмбандии аввалини асосии худро ҳамчун қисмбандии "
+"роҳандозӣ истифода баред."
