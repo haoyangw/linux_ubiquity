@@ -63,7 +63,7 @@ msgstr ""
 #. :sl3:
 #: ../ethdetect.templates:2001
 msgid "Do you intend to use FireWire Ethernet?"
-msgstr "Шумо мехоҳед, ки FireWire Ethernet-ро истифода баред?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -74,9 +74,6 @@ msgid ""
 "possible, though unlikely, that with the right FireWire hardware connected "
 "to it, this could be your primary Ethernet interface."
 msgstr ""
-"Ягон корти Ethernet ёфт нашуд, аммо интерфейси FireWire мавҷуд аст. Эҳтимол "
-"аст, ки агар шумо сахтафзори мувофиқро ба он пайваст кунед, он метавонад "
-"инттерфейси асосии Ethernet-и шумо гардад."
 
 #. Type: error
 #. Description
@@ -276,7 +273,7 @@ msgstr "Аксарияти сахтафзор муайян кардани таф
 #. :sl3:
 #: ../hw-detect.templates:8001
 msgid "Additional parameters for module ${MODULE}:"
-msgstr "Параметрҳои иловагӣ барои модули ${MODULE}:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -289,23 +286,18 @@ msgid ""
 "cannot be determined from the hardware. An example string looks something "
 "like \"irq=7 io=0x220\""
 msgstr ""
-"Модули ${MODULE} бор карда нашуд. Эҳтимол аст, ки ба шумо лозим мешавад, ки "
-"барои ба кор даровардани модул ба он параметрҳоро фиристонед; ин бо "
-"сахтафзори кӯҳнатар умумӣ мебошад. Ин параметрҳо одатан рақамҳои порти I/O "
-"ва IRQ мебошанд, ки дар байни компютерҳои тағйир меёбанд, ва наметавонанд аз "
-"сахтафзор муайян карда шаванд. Сатри намунавӣ ба чунин зерин монанд аст: "
-"\"irq=7 io=0x220\""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../hw-detect.templates:8001
+#, fuzzy
 msgid ""
 "If you don't know what to enter, consult your documentation, or leave it "
 "blank to not load the module."
 msgstr ""
-"Агар шумо надонед, ки чиро бояд ворид кунед, ҳуҷҷатҳои худро санҷед, ё ки "
-"онро холӣ монед, то ин ки модулро бор накунед."
+"Агар шумо надонед, ки чиро бояд истифода баред, ба маъмури шабакаи худ "
+"муроҷиат намоед."
 
 #. Type: error
 #. Description
@@ -384,14 +376,15 @@ msgstr "Санҷиши нармафзори дастгоҳ..."
 #. :sl3:
 #: ../driver-injection-disk-detect.templates:1001
 msgid "Detect virtual driver disks from hardware manufacturer"
-msgstr "Муайян кардани дискҳои драйви виртуалӣ аз истеҳсолкунандаи сахтафзор"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../driver-injection-disk-detect.templates:2001
+#, fuzzy
 msgid "Load drivers from internal virtual driver disk?"
-msgstr "Драйверҳоро аз диски дохилии виртуалии драйверҳо насб мекунед?"
+msgstr "Драйверҳоро аз медиаи ҷудошавандаи дигар бор мекунед?"
 
 #. Type: boolean
 #. Description
@@ -401,5 +394,3 @@ msgid ""
 "Installing on this hardware may require some drivers provided by the "
 "manufacturer to be loaded from the built-in driver injection disk."
 msgstr ""
-"Насбкунӣ дар ин сахтафзор метавонад талаб кунад, ки баъзе драйверҳои аз "
-"тарафи истеҳсолкунанда таъминшуда аз диски дарунсохти тазриқ бор шаванд."
