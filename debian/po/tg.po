@@ -16,8 +16,8 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2013-08-15 16:26+0500\n"
-"Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
 "MIME-Version: 1.0\n"
@@ -58,24 +58,22 @@ msgstr ""
 #. :sl3:
 #. "none" here == "No Physical Volumes"
 #: ../partman-lvm.templates:5001
-#, fuzzy
 msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr "ҳеҷ"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #. "none" here == "No Volume Groups"
 #: ../partman-lvm.templates:6001
-#, fuzzy
 msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr "ҳеҷ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -112,7 +110,7 @@ msgstr ""
 #: ../partman-lvm.templates:10001
 #, fuzzy
 msgid "Display configuration details"
-msgstr "Мушкилии танзими apt"
+msgstr "  apt"
 
 #. Type: text
 #. Description
@@ -158,7 +156,7 @@ msgstr ""
 #: ../partman-lvm.templates:15001
 #, fuzzy
 msgid "Create logical volume"
-msgstr "Танзим кардани Мудири ҳаҷми мантиқӣ"
+msgstr "    "
 
 #. Type: text
 #. Description
@@ -175,9 +173,8 @@ msgstr ""
 #. Menu entry
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
-#, fuzzy
 msgid "Finish"
-msgstr "Финнӣ"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -185,7 +182,7 @@ msgstr "Финнӣ"
 #: ../partman-lvm.templates:18001
 #, fuzzy
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Тағйироти қаблиро ба диск сабт мекунед ва идома медиҳед?"
+msgstr "        ?"
 
 #. Type: boolean
 #. Description
@@ -232,7 +229,7 @@ msgstr ""
 #: ../partman-lvm.templates:20001
 #, fuzzy
 msgid "LVM configuration failure"
-msgstr "Конфигуратсияи худкори шабакавӣ бо нокомӣ дучор шудааст"
+msgstr "      "
 
 #. Type: error
 #. Description
@@ -240,7 +237,7 @@ msgstr "Конфигуратсияи худкори шабакавӣ бо нок
 #: ../partman-lvm.templates:20001
 #, fuzzy
 msgid "An error occurred while writing the changes to the disks."
-msgstr "Ҳангоми сабти тағйирот ба дастгоҳҳои захирагоҳӣ хато ба вуҷуд омад."
+msgstr "         ."
 
 #. Type: error
 #. Description
@@ -248,7 +245,7 @@ msgstr "Ҳангоми сабти тағйирот ба дастгоҳҳои з�
 #: ../partman-lvm.templates:20001
 #, fuzzy
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Раванди танзими DHCP қатъ карда шуд."
+msgstr "  DHCP   ."
 
 #. Type: text
 #. Description
@@ -271,7 +268,7 @@ msgstr ""
 #: ../partman-lvm.templates:24001
 #, fuzzy
 msgid "LVM configuration action:"
-msgstr "Усули танзими шабака:"
+msgstr "  :"
 
 #. Type: select
 #. Description
@@ -297,7 +294,7 @@ msgstr ""
 #: ../partman-lvm.templates:25001
 #, fuzzy
 msgid "Current LVM configuration:"
-msgstr "Эҷодкунии танзимоти CoLo"
+msgstr "  CoLo"
 
 #. Type: multiselect
 #. Description
@@ -305,7 +302,7 @@ msgstr "Эҷодкунии танзимоти CoLo"
 #: ../partman-lvm.templates:26001
 #, fuzzy
 msgid "Devices for the new volume group:"
-msgstr "Номи ҳақиқии шумо барои корбари нав:"
+msgstr "     :"
 
 #. Type: multiselect
 #. Description
@@ -313,7 +310,7 @@ msgstr "Номи ҳақиқии шумо барои корбари нав:"
 #: ../partman-lvm.templates:26001
 #, fuzzy
 msgid "Please select the devices for the new volume group."
-msgstr "Лутфан, модели клавиатураро дар ин компютер интихоб кунед."
+msgstr ",       ."
 
 #. Type: multiselect
 #. Description
@@ -342,7 +339,7 @@ msgstr ""
 #: ../partman-lvm.templates:27001
 #, fuzzy
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr "Лутфан, гузарвожаро барои ҳаҷми рамзгузоришудаи ${DEVICE} ворид кунед."
+msgstr ",     ${DEVICE}  ."
 
 #. Type: error
 #. Description
@@ -569,7 +566,7 @@ msgstr ""
 #: ../partman-lvm.templates:39001
 #, fuzzy
 msgid "Please select the devices you wish to add to the volume group."
-msgstr "Лутфан, модели клавиатураро дар ин компютер интихоб кунед."
+msgstr ",       ."
 
 #. Type: error
 #. Description
@@ -616,7 +613,7 @@ msgstr ""
 #: ../partman-lvm.templates:43001
 #, fuzzy
 msgid "Please select the volume group you wish to reduce."
-msgstr "Лутфан, модели клавиатураро дар ин компютер интихоб кунед."
+msgstr ",       ."
 
 #. Type: multiselect
 #. Description
@@ -665,7 +662,7 @@ msgstr ""
 #: ../partman-lvm.templates:48001
 #, fuzzy
 msgid "Logical volume name:"
-msgstr "Танзим кардани Мудири ҳаҷми мантиқӣ"
+msgstr "    "
 
 #. Type: string
 #. Description
@@ -673,9 +670,7 @@ msgstr "Танзим кардани Мудири ҳаҷми мантиқӣ"
 #: ../partman-lvm.templates:48001
 #, fuzzy
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr ""
-"Лутфан, он пароли корбарро як маротибаи дигар ворид кунед, то ин ки тасдиқ "
-"кунед, ки шумо онро ба таври дуруст чоп кардед."
+msgstr ",        ,     ,        ."
 
 #. Type: select
 #. Description
@@ -770,9 +765,8 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
-#, fuzzy
 msgid "Logical volume:"
-msgstr "Мантиқӣ"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -825,7 +819,7 @@ msgstr ""
 #: ../partman-lvm.templates:59001
 #, fuzzy
 msgid "Logical Volume Manager not available"
-msgstr "Плагири терминал дастрас нест"
+msgstr "   "
 
 #. Type: error
 #. Description
@@ -875,7 +869,7 @@ msgstr ""
 #: ../partman-lvm.templates:61001
 #, fuzzy
 msgid "Please choose a different name."
-msgstr "Лутфан, оинаи муайяншударо санҷед ё оинаи дигареро кӯшиш кунед."
+msgstr ",        ."
 
 #. Type: boolean
 #. Description
@@ -947,7 +941,7 @@ msgstr ""
 #: ../partman-lvm.templates:64001
 #, fuzzy
 msgid "Logical Volume Management"
-msgstr "Танзим кардани Мудири ҳаҷми мантиқӣ"
+msgstr "    "
 
 #. Type: note
 #. Description
