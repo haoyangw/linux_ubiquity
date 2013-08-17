@@ -16,8 +16,8 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: hw-detect@packages.debian.org\n"
 "POT-Creation-Date: 2010-06-01 22:47+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
+"PO-Revision-Date: 2013-08-18 00:02+0500\n"
+"Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
 "MIME-Version: 1.0\n"
@@ -63,7 +63,7 @@ msgstr ""
 #. :sl3:
 #: ../ethdetect.templates:2001
 msgid "Do you intend to use FireWire Ethernet?"
-msgstr ""
+msgstr "Шумо мехоҳед, ки FireWire Ethernet-ро истифода баред?"
 
 #. Type: boolean
 #. Description
@@ -74,6 +74,9 @@ msgid ""
 "possible, though unlikely, that with the right FireWire hardware connected "
 "to it, this could be your primary Ethernet interface."
 msgstr ""
+"Ягон корти Ethernet ёфт нашуд, аммо интерфейси FireWire мавҷуд аст. Эҳтимол "
+"аст, ки агар шумо сахтафзори мувофиқро ба он пайваст кунед, он метавонад "
+"инттерфейси асосии Ethernet-и шумо гардад."
 
 #. Type: error
 #. Description
@@ -273,7 +276,7 @@ msgstr "Аксарияти сахтафзор муайян кардани таф
 #. :sl3:
 #: ../hw-detect.templates:8001
 msgid "Additional parameters for module ${MODULE}:"
-msgstr ""
+msgstr "Параметрҳои иловагӣ барои модули ${MODULE}:"
 
 #. Type: string
 #. Description
@@ -286,16 +289,23 @@ msgid ""
 "cannot be determined from the hardware. An example string looks something "
 "like \"irq=7 io=0x220\""
 msgstr ""
+"Модули ${MODULE} бор карда нашуд. Эҳтимол аст, ки ба шумо лозим мешавад, ки "
+"барои ба кор даровардани модул ба он параметрҳоро фиристонед; ин бо "
+"сахтафзори кӯҳнатар умумӣ мебошад. Ин параметрҳо одатан рақамҳои порти I/O "
+"ва IRQ мебошанд, ки дар байни компютерҳои тағйир меёбанд, ва наметавонанд аз "
+"сахтафзор муайян карда шаванд. Сатри намунавӣ ба чунин зерин монанд аст: "
+"\"irq=7 io=0x220\""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../hw-detect.templates:8001
-#, fuzzy
 msgid ""
 "If you don't know what to enter, consult your documentation, or leave it "
 "blank to not load the module."
-msgstr "  ,     ,      ."
+msgstr ""
+"Агар шумо надонед, ки чиро бояд ворид кунед, ҳуҷҷатҳои худро санҷед, ё ки "
+"онро холӣ монед, то ин ки модулро бор накунед."
 
 #. Type: error
 #. Description
@@ -374,15 +384,14 @@ msgstr "Санҷиши нармафзори дастгоҳ..."
 #. :sl3:
 #: ../driver-injection-disk-detect.templates:1001
 msgid "Detect virtual driver disks from hardware manufacturer"
-msgstr ""
+msgstr "Муайян кардани дискҳои драйви виртуалӣ аз истеҳсолкунандаи сахтафзор"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../driver-injection-disk-detect.templates:2001
-#, fuzzy
 msgid "Load drivers from internal virtual driver disk?"
-msgstr "      ?"
+msgstr "Драйверҳоро аз диски дохилии виртуалии драйверҳо насб мекунед?"
 
 #. Type: boolean
 #. Description
@@ -392,3 +401,5 @@ msgid ""
 "Installing on this hardware may require some drivers provided by the "
 "manufacturer to be loaded from the built-in driver injection disk."
 msgstr ""
+"Насбкунӣ дар ин сахтафзор метавонад талаб кунад, ки баъзе драйверҳои аз "
+"тарафи истеҳсолкунанда таъминшуда аз диски дарунсохти тазриқ бор шаванд."
