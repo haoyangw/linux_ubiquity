@@ -16,8 +16,8 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
 "POT-Creation-Date: 2008-08-16 22:50+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
+"PO-Revision-Date: 2013-08-18 00:02+0500\n"
+"Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
 "MIME-Version: 1.0\n"
@@ -41,7 +41,7 @@ msgstr "Идорашаванда - тамоми дискро истифода б
 #. :sl3:
 #: ../partman-auto-lvm.templates:2001 ../partman-auto-lvm.templates:3001
 msgid "Name of the volume group for the new system:"
-msgstr ""
+msgstr "Номи гурӯҳи ҳаҷмҳо барои системаи нав:"
 
 #. Type: string
 #. Description
@@ -50,6 +50,8 @@ msgstr ""
 msgid ""
 "The selected volume group name is already in use. Please choose another name."
 msgstr ""
+"Номи интихобшудаи гурӯҳи ҳаҷмҳо аллакай истифода мешавад. Лутфан, номи "
+"дигареро интихоб кунед."
 
 #. Type: error
 #. Description
@@ -62,19 +64,19 @@ msgstr "Қисмбандии диски интихобшуда қатъ шуда
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:4001
-#, fuzzy
 msgid ""
 "This happened because the selected recipe does not contain any partition "
 "that can be created on LVM volumes."
-msgstr " ,      ,          () ."
+msgstr ""
+"Ин аз он сабаб ба вуҷуд омад, ки нақшаи интихобшуда ягон қисмбандиро дар бар "
+"намегирад, ки метавонад дар ҳаҷмҳои LVM эҷод карда шавад."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:5001
-#, fuzzy
 msgid "Continue installation without /boot partition?"
-msgstr "  ?"
+msgstr "Насбкуниро бе қисмбандии /boot идома медиҳед?"
 
 #. Type: boolean
 #. Description
@@ -84,6 +86,9 @@ msgid ""
 "The recipe you selected does not contain a separate partition for /boot. "
 "This is normally needed to allow you to boot the system when using LVM."
 msgstr ""
+"Нақшае, ки шумо интихоб кардед, қисмбандии алоҳидаро барои /boot дар бар "
+"намегирад. Одатан, ин барои он лозим аст, ки шумо системаро ҳангоми "
+"истифодаи LVM роҳандозӣ кунед."
 
 #. Type: boolean
 #. Description
@@ -93,13 +98,16 @@ msgid ""
 "You can choose to ignore this warning, but that may result in a failure to "
 "reboot the system after the installation is completed."
 msgstr ""
+"Шумо метавонед интихоб кунед, ки ин огоҳиро нодида гузаронед, аммо ин "
+"метавонад сабаби он гардад, ки баъд аз ба анҷом расидани насбкунӣ система "
+"бозоғозӣ намешавад."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:6001
 msgid "Volume group name already in use"
-msgstr ""
+msgstr "Номи гурӯҳи ҳаҷм аллакай истифода шудааст"
 
 #. Type: error
 #. Description
@@ -110,13 +118,16 @@ msgid ""
 "in use. Lowering the priority for configuration questions will allow you to "
 "specify an alternative name."
 msgstr ""
+"Номи гурӯҳи ҳаҷмҳое, ки барои қисмгузории худкор тавассути LVM истифода "
+"шудааст, аллакай истифода мешавад. Паст кардани аввалият барои саволҳои "
+"конфигуратсия ба шумо иҷозат медиҳад, ки номи дигарро муайян кунед."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:7001
 msgid "Unexpected error while creating volume group"
-msgstr ""
+msgstr "Ҳангоми эҷодкунии гурӯҳи ҳаҷм, хатои ногаҳон ба вуҷуд омад"
 
 #. Type: error
 #. Description
@@ -126,6 +137,8 @@ msgid ""
 "Autopartitioning using LVM failed because an error occurred while creating "
 "the volume group."
 msgstr ""
+"Қисмбандии худкор тавассути LVM бо нокомӣ дучор шуд, чунки ҳангоми эҷодкунии "
+"гурӯҳи ҳаҷм хатогӣ дучор шуд."
 
 #. Type: error
 #. Description
@@ -142,14 +155,14 @@ msgstr ""
 #: ../partman-auto-lvm.templates:8001
 #, no-c-format
 msgid "Multiple disks (%s)"
-msgstr ""
+msgstr "Якчанд диск (%s)"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:9001
 msgid "Non-existing physical volume"
-msgstr ""
+msgstr "Ҳаҷми физикии мавҷуднабуда"
 
 #. Type: error
 #. Description
@@ -159,6 +172,7 @@ msgid ""
 "A volume group definition contains a reference to a non-existing physical "
 "volume."
 msgstr ""
+"Тавсифи гурӯҳи ҳаҷм дорои истинод ба ҳаҷми мавҷуднабудаи физикӣ мебошад."
 
 #. Type: error
 #. Description
@@ -168,13 +182,15 @@ msgid ""
 "Please check that all devices are properly connected. Alternatively, please "
 "check the automatic partitioning recipe."
 msgstr ""
+"Лутфан, санҷед, ки ҳамаи дастгоҳҳо ба таври дуруст пайваст карда шудаанд. "
+"Илова бар ин, лутфан, дастури қисмгузории худкорро санҷед."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:10001
 msgid "No physical volume defined in volume group"
-msgstr ""
+msgstr "Ягон ҳаҷми физикӣ дар гурӯҳи ҳаҷмҳо муайян карда нашудааст"
 
 #. Type: error
 #. Description
@@ -184,11 +200,12 @@ msgid ""
 "The automatic partitioning recipe contains the definition of a volume group "
 "that does not contain any physical volume."
 msgstr ""
+"Нақшаи худкори қисмгузорӣ дорои таърифи гурӯҳи ҳаҷмҳо мебошад, ки ягон ҳаҷми "
+"физикиро дар бар намегирад."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-auto-lvm.templates:10001
-#, fuzzy
 msgid "Please check the automatic partitioning recipe."
-msgstr ",      ."
+msgstr "Лутфан, дастури қисмбандии худкорро санҷед."
