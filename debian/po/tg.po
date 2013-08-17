@@ -16,8 +16,8 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
 "POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
+"PO-Revision-Date: 2013-08-18 00:02+0500\n"
+"Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
 "MIME-Version: 1.0\n"
@@ -470,18 +470,18 @@ msgstr "SCSI, қисмбандии # ()"
 #. For example MMC/SD card #1 (mmcblk0)
 #. :sl3:
 #: ../partman-base.templates:51001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "SCSI,  # ()"
+msgstr "Корти MMC/SD #%s (%s)"
 
 #. Type: text
 #. Description
 #. For example MMC/SD card #1, partition #2 (mmcblk0p2)
 #. :sl3:
 #: ../partman-base.templates:52001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "SCSI,  # ()"
+msgstr "Корти MMC/SD #%s, қисмбандии #%s (%s)"
 
 #. Type: text
 #. Description
@@ -489,7 +489,7 @@ msgstr "SCSI,  # ()"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr ""
+msgstr "Дастгоҳи RAID%s #%s"
 
 #. Type: text
 #. Description
@@ -497,25 +497,25 @@ msgstr ""
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr ""
+msgstr "Ҳаҷми рамздор (%s)"
 
 #. Type: text
 #. Description
 #. For example: Serial ATA RAID isw_dhiiedgihc_Volume0 (mirror)
 #. :sl3:
 #: ../partman-base.templates:55001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr "ATA ()"
+msgstr "ATA RAID сериягӣ: %s (%s)"
 
 #. Type: text
 #. Description
 #. For example: Serial ATA RAID isw_dhiiedgihc_Volume01 (partition #1)
 #. :sl3:
 #: ../partman-base.templates:56001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "ATA,  # ()"
+msgstr "ATA RAID сериягӣ: %s (қисмбандӣ #%s)"
 
 #. Type: text
 #. Description
@@ -534,15 +534,15 @@ msgstr "ATA,  # ()"
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr ""
+msgstr "Бисёрмасир %s (WWID %s)"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-base.templates:58001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "ATA,  # ()"
+msgstr "Бисёрмасир %s (қисмбандӣ #%s)"
 
 #. Type: text
 #. Description
@@ -550,7 +550,7 @@ msgstr "ATA,  # ()"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr ""
+msgstr "LVM VG %s, LV %s"
 
 #. Type: text
 #. Description
@@ -558,7 +558,7 @@ msgstr ""
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr ""
+msgstr "Ҳавзаи ZFS %s, ҳаҷми %s"
 
 #. Type: text
 #. Description
@@ -566,23 +566,23 @@ msgstr ""
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr ""
+msgstr "Ҳалқа (loop%s)"
 
 #. Type: text
 #. Description
 #. :sl5:
 #: ../partman-base.templates:62001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "DASD %s (%s)"
-msgstr "ATA ()"
+msgstr "DASD %s (%s)"
 
 #. Type: text
 #. Description
 #. :sl5:
 #: ../partman-base.templates:63001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "SCSI (,,),  # ()"
+msgstr "DASD %s (%s), қисмбандии #%s"
 
 #. Type: text
 #. Description
@@ -591,16 +591,16 @@ msgstr "SCSI (,,),  # ()"
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr ""
+msgstr "Диски виртуалии %s (%s)"
 
 #. Type: text
 #. Description
 #. eg. Virtual disk 1, partition #1 (xvda1)
 #. :sl4:
 #: ../partman-base.templates:65001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "ATA,  # ()"
+msgstr "Диски виртуалии %s, қисмбандии #%s (%s)"
 
 #. Type: text
 #. Description
