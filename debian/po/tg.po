@@ -16,8 +16,8 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2013-07-28 06:45+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
+"PO-Revision-Date: 2013-08-18 00:02+0500\n"
+"Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
 "MIME-Version: 1.0\n"
@@ -736,7 +736,7 @@ msgstr "notail - файлҳоро ба дарахти система дар ба
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr ""
+msgstr "acls - бо дастгирии Рӯйхати идоракунии дастрасии POSIX.1e"
 
 #. Type: text
 #. Description
@@ -746,6 +746,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:55001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
 msgstr ""
+"shortnames - истифода бурдани танҳо номҳои файлҳои кӯҳнаи сабки MS-DOS 8.3"
 
 #. Type: boolean
 #. Description
@@ -762,12 +763,14 @@ msgstr "Ба меню бармегардед ва ин мушкилиро ҳал
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:56001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
-msgstr "      ext2  ext3  .        . ,   ,    ext2  ext3-  ."
+msgstr ""
+"Қисмбандии роҳандозии шумо бо системаи файлии ext2 конфигуратсия нашудааст. "
+"Ин барои роҳандозии компютери шумо лозим аст. Лутфан, баргардед ва системаи "
+"файлии ext2 истифода баред."
 
 #. Type: boolean
 #. Description
@@ -790,9 +793,11 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:57001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
-msgstr "           .        .  ,   ,          ."
+msgstr ""
+"Қисмбандии роҳандозии шумо дар қисмбандии аввалини диски компютерии шумо "
+"ҷойгир нашудааст. Ин барои роҳандозии компютери шумо лозим аст. Лутфан, "
+"баргардед ва системаи файлии ext2 истифода баред."
