@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2013-08-18 00:02+0500\n"
+"PO-Revision-Date: 2013-08-20 00:10+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
@@ -190,6 +190,8 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
+"Пеш аз имкони танзим кардани мудири ҳаҷми мантиқӣ, нақшаи қисмбандии ҷорӣ "
+"бояд ба диск сабт карда шавад. Ин тағйирот ботил сохта намешавад."
 
 #. Type: boolean
 #. Description
@@ -727,6 +729,7 @@ msgstr "Ягон номи ҳаҷми мантиқӣ ворид нашудаас�
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr ""
+"Ягон ном барои ҳаҷми мантиқӣ ворид нашудааст. Лутфан, номеро ворид кунед."
 
 #. Type: error
 #. Description
@@ -793,6 +796,7 @@ msgstr "Ягон диски мантиқӣ ёфт нашуд"
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
+"Ягон ҳаҷми мантиқӣ ёфт нашудааст. Лутфан, аввал ҳаҷми мантиқиро эҷод кунед."
 
 #. Type: select
 #. Description
@@ -827,7 +831,7 @@ msgstr "Ҳангоми несткунии ҳаҷми мантиқӣ хатогӣ
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr ""
+msgstr "Ҳаҷми мантиқии ${LV} дар ${VG} нест карда намешавад."
 
 #. Type: error
 #. Description
@@ -900,6 +904,11 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
+"Номҳои ҳаҷми ҷисмонӣ ё гурӯҳи ҳаҷм метавонанд танҳо ҳарфҳои алифбои англисӣ, "
+"рақамҳо, тире, аломати ҷамъ, нуқта ва тиреи поёнро дар бар гиранд. Онҳо бояд "
+"на зиёда аз 128 аломат бошанд ва дар аввали ном аломати тиреро дар бар "
+"нагиранд. Номҳои \".\" ва \"..\" иҷозат намешаванд. Илова бар ин, номҳои "
+"ҳаҷми мантиқӣ бояд дар аввали ном калимаи \"snapshot\"-ро дар бар нагиранд."
 
 #. Type: error
 #. Description
