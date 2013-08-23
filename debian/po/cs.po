@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2013-07-28 06:45+0000\n"
-"PO-Revision-Date: 2013-05-25 14:39+0200\n"
+"PO-Revision-Date: 2013-08-23 16:44+0200\n"
 "Last-Translator:  Miroslav Kure <kurem@debian.cz>\n"
 "Language-Team:  Czech <provoz@debian.cz>\n"
 "Language: cs\n"
@@ -751,15 +751,14 @@ msgstr "Vrátit se zpět do menu a opravit tento problém?"
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:56001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Zaváděcí oblast nemá nastaven souborový systém ext2 nebo ext3, což je na "
-"vašem počítači nutný předpoklad pro správné zavádění systému. Vraťte se "
-"prosím zpět a použijte buď souborový systém ext2 nebo ext3."
+"Zaváděcí oblast nepoužívá souborový systém ext2, což je na tomto počítači "
+"nutný předpoklad pro správné zavádění systému. Vraťte se prosím zpět a "
+"použijte souborový systém ext2."
 
 #. Type: boolean
 #. Description
@@ -782,12 +781,11 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:57001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Zaváděcí oblast není umístěna na první primární oblasti pevného disku, což "
-"je na vašem počítači nutný předpoklad pro správné zavádění systému. Vraťte "
-"se prosím zpět a použijte pro zavádění první primární oblast."
+"Zaváděcí oblast není umístěna na první oblasti pevného disku, což je na "
+"tomto počítači nutný předpoklad pro správné zavádění systému. Vraťte se "
+"prosím zpět a použijte pro zavádění první oblast."
