@@ -4,6 +4,9 @@ hw-detect (1.96) UNRELEASED; urgency=low
     - Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
     - Load xenbus_probe_frontend if we're running under the Xen hypervisor
       (LP: #857662).
+    - Redirect update-dev output to /dev/null, as it is in principle
+      possible for it to write to stdout and that would interfere with
+      debconf.
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 05 Sep 2013 14:45:45 +0100
 
