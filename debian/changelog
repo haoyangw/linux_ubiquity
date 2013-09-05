@@ -2,6 +2,8 @@ hw-detect (1.96) UNRELEASED; urgency=low
 
   * Merge from Ubuntu:
     - Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
+    - Load xenbus_probe_frontend if we're running under the Xen hypervisor
+      (LP: #857662).
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 05 Sep 2013 14:45:45 +0100
 
