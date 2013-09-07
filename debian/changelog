@@ -1,5 +1,6 @@
-hw-detect (1.96) UNRELEASED; urgency=low
+hw-detect (1.97) unstable; urgency=low
 
+  [ Colin Watson ]
   * Merge from Ubuntu:
     - Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
     - Load xenbus_probe_frontend if we're running under the Xen hypervisor
@@ -8,7 +9,10 @@ hw-detect (1.96) UNRELEASED; urgency=low
       possible for it to write to stdout and that would interfere with
       debconf.
 
- -- Colin Watson <cjwatson@debian.org>  Thu, 05 Sep 2013 14:45:45 +0100
+  [ Updated translations ]
+  * Tajik (tg.po) by Victor Ibragimov
+
+ -- Christian Perrier <bubulle@debian.org>  Sat, 07 Sep 2013 07:43:20 +0200
 
 hw-detect (1.95) unstable; urgency=low
 
