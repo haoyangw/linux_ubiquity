@@ -12,7 +12,8 @@ CROSS := CC=$(DEB_HOST_GNU_TYPE)-gcc STRIP=$(DEB_HOST_GNU_TYPE)-strip
 endif
 
 override_dh_auto_build:
-	$(MAKE) small $(CROSS)
+	# Don't try to sync the mirror masterlist during the build:
+	$(MAKE) small $(CROSS) ONLINE=n
 
 override_dh_auto_clean:
 	rm -rf debian/locales debian/sort-tmp

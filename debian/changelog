@@ -10,6 +10,8 @@ choose-mirror (2.50) UNRELEASED; urgency=low
     to the said file, and warns if it's older than 2 weeks, providing
     instructions to sync the said file, and waiting a few seconds to draw
     attention.
+  * Export ONLINE=n when building. Fetching stuff from internet during
+    build isn't too nice, especially when failure is allowed.
 
  -- Cyril Brulebois <kibi@debian.org>  Sat, 12 Oct 2013 17:02:00 +0200
 
