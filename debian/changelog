@@ -4,6 +4,12 @@ choose-mirror (2.50) UNRELEASED; urgency=low
     building the source package:
     - Sync it as of 2013-10-12.
     - Remove it from .gitignore accordingly.
+  * Update debian/rules to run clean then check-masterlist instead of
+    clean then Mirrors.masterlist; this new target checks (when the .git
+    directory is present and git available) the date of the last update
+    to the said file, and warns if it's older than 2 weeks, providing
+    instructions to sync the said file, and waiting a few seconds to draw
+    attention.
 
  -- Cyril Brulebois <kibi@debian.org>  Sat, 12 Oct 2013 17:02:00 +0200
 

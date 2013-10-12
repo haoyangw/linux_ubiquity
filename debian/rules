@@ -16,7 +16,7 @@ override_dh_auto_build:
 
 override_dh_auto_clean:
 	rm -rf debian/locales debian/sort-tmp
-	$(MAKE) clean Mirrors.masterlist
+	$(MAKE) clean check-masterlist
 
 override_dh_installdebconf:
 	dh_installdebconf
