@@ -1,4 +1,4 @@
-choose-mirror (2.50) UNRELEASED; urgency=low
+choose-mirror (2.50) unstable; urgency=low
 
   * Start tracking Mirrors.masterlist instead of only including it when
     building the source package:
@@ -13,7 +13,7 @@ choose-mirror (2.50) UNRELEASED; urgency=low
   * Export ONLINE=n when building. Fetching stuff from internet during
     build isn't too nice, especially when failure is allowed.
 
- -- Cyril Brulebois <kibi@debian.org>  Sat, 12 Oct 2013 17:02:00 +0200
+ -- Cyril Brulebois <kibi@debian.org>  Sat, 12 Oct 2013 21:06:29 +0200
 
 choose-mirror (2.49) unstable; urgency=low
 
