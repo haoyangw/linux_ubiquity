@@ -64,6 +64,9 @@ check-masterlist:
 			sleep 5; \
 		fi; \
 	fi
+else
+check-masterlist:
+	:
 endif
 
 debian/iso_3166.tab:

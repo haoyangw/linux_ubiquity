@@ -1,3 +1,9 @@
+choose-mirror (2.51) UNRELEASED; urgency=low
+
+  * Make check-masterlist a no-op target if MIRRORLISTURL is undefined.
+
+ -- Colin Watson <cjwatson@debian.org>  Tue, 22 Oct 2013 17:36:57 +0100
+
 choose-mirror (2.50) unstable; urgency=low
 
   * Start tracking Mirrors.masterlist instead of only including it when
