@@ -81,7 +81,7 @@ case `udpkg --print-os` in
 		populate_media cdrom cd9660 ro,noauto $CDDEVICES
 		;;
 	hurd)
-		populate_media cdrom iso9660fs noauto $CDDEVICES
+		populate_media cdrom iso9660 noauto $CDDEVICES
 		;;
 esac
 
@@ -101,7 +101,7 @@ case `udpkg --print-os` in
 		populate_media floppy auto rw,noauto $FDDEVICES
 		;;
 	hurd)
-		populate_media floppy fatfs rw,noauto $FDDEVICES
+		populate_media floppy auto rw,noauto $FDDEVICES
 		;;
 esac
 
@@ -165,6 +165,6 @@ case `udpkg --print-os` in
 		populate_media usb auto rw,noauto $USBDEVICES
 		;;
 	hurd)
-		populate_media usb fatfs rw,noauto $USBDEVICES
+		populate_media usb auto rw,noauto $USBDEVICES
 		;;
 esac
