@@ -10,13 +10,24 @@
 #
 # Safir Secerovic <sapphire@linux.org.ba>, 2006.
 # Armin Besirovic <armin@linux.org.ba>, 2008.
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
+#   Free Software Foundation, Inc., 2001,2002,2003,2004
+#   Safir Šećerović <sapphire@linux.org.ba>, 2004,2006.
+#   Vedran Ljubovic <vljubovic@smartnet.ba>, 2001
+#   (translations from drakfw).
+#   Translations from KDE:
+#   Nesiren Armin <bianchi@lugbih.org>, 2002
+#   Vedran Ljubovic <vljubovic@smartnet.ba>, 2002
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_bs\n"
 "Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
 "POT-Creation-Date: 2010-10-26 22:47+0000\n"
-"PO-Revision-Date: 2010-07-27 18:25+0100\n"
-"Last-Translator: Armin Beširović <armin@linux.org.ba>\n"
+"PO-Revision-Date: 2012-03-16 13:07+0100\n"
+"Last-Translator: Armin Besirovic <armin@linux.org.ba>\n"
 "Language-Team: Bosnian <lokal@linux.org.ba>\n"
 "Language: bs\n"
 "MIME-Version: 1.0\n"
@@ -198,8 +209,9 @@ msgstr "Izaberite mirror Debian arhiva"
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
+#, fuzzy
 msgid "enter information manually"
-msgstr "unesite informaciju ručno"
+msgstr "Unesite informaciju ručno"
 
 #. Type: select
 #. Default
@@ -220,7 +232,7 @@ msgstr "unesite informaciju ručno"
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr "DE"
+msgstr "US[ Default valuta za http]"
 
 #. Type: select
 #. Description
@@ -274,7 +286,7 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
-"Molim odaberite Mirror Debian arhiva. Trebate odabrati mirror u vašoj zemlji "
+"Molim odaberite mirror Debian arhiva. Trebate odabrati mirror u vašoj zemlji "
 "ili regionu ako ne znate koji mirror ima najbolju Internet konekciju ka vama."
 
 #. Type: select
@@ -319,11 +331,13 @@ msgstr "Unesite hostname mirrora s kojeg će se preuzimati Debian."
 #. :sl2:
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
+#, fuzzy
 msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
 msgstr ""
-"Drugi port može biti naznačen koristeći standardni oblik [hostname]:[port]."
+"Alternativni port može biti naznačen koristeći standardni oblik [hostname]:"
+"[port]."
 
 #. Type: string
 #. Description
@@ -358,8 +372,8 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"Ako koristite http proxy za pristup vanjskoj mreži, unesite informaciju o "
-"proxy serveru ovdje. U suprotnom, ostavite prazno."
+"Ako Vam je potrebno da koristite http proxy za pristup vanjskoj mreži, "
+"unesite informaciju o proxy serveru ovdje. U suprotnom, ostavite prazno."
 
 #. Type: string
 #. Description
