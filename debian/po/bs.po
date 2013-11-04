@@ -10,13 +10,24 @@
 #
 # Safir Secerovic <sapphire@linux.org.ba>, 2006.
 # Armin Besirovic <armin@linux.org.ba>, 2008.
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
+#   Free Software Foundation, Inc., 2001,2002,2003,2004
+#   Safir Šećerović <sapphire@linux.org.ba>, 2004,2006.
+#   Vedran Ljubovic <vljubovic@smartnet.ba>, 2001
+#   (translations from drakfw).
+#   Translations from KDE:
+#   Nesiren Armin <bianchi@lugbih.org>, 2002
+#   Vedran Ljubovic <vljubovic@smartnet.ba>, 2002
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_bs\n"
 "Report-Msgid-Bugs-To: hw-detect@packages.debian.org\n"
 "POT-Creation-Date: 2010-06-01 22:47+0000\n"
-"PO-Revision-Date: 2010-07-27 18:25+0100\n"
-"Last-Translator: Armin Beširović <armin@linux.org.ba>\n"
+"PO-Revision-Date: 2012-03-16 13:07+0100\n"
+"Last-Translator: Armin Besirovic <armin@linux.org.ba>\n"
 "Language-Team: Bosnian <lokal@linux.org.ba>\n"
 "Language: bs\n"
 "MIME-Version: 1.0\n"
@@ -96,7 +107,7 @@ msgstr "Mrežna kartica nije pronađena na sistemu."
 #. :sl1:
 #: ../ethdetect.templates:4001
 msgid "Detecting network hardware"
-msgstr "Detektiram mrežni hardware"
+msgstr "Detektiranje mrežnog hardware-a"
 
 #. Type: text
 #. Description
@@ -104,7 +115,7 @@ msgstr "Detektiram mrežni hardware"
 #. :sl1:
 #: ../ethdetect.templates:6001
 msgid "Detect network hardware"
-msgstr "Detektuj mrežni hardware"
+msgstr "Detektiranje mrežnog hardware-a"
 
 #. Type: text
 #. Description
@@ -112,14 +123,14 @@ msgstr "Detektuj mrežni hardware"
 #. :sl1:
 #: ../disk-detect.templates:1001
 msgid "Detect disks"
-msgstr "Detektuj diskove"
+msgstr "Detektiranje diskova"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../disk-detect.templates:2001
 msgid "Detecting disks and all other hardware"
-msgstr "Detektujem diskove i sav drugi hardware"
+msgstr "Detektiranje diskova i svog drugog hardware-a"
 
 #. Type: select
 #. Choices
@@ -172,21 +183,21 @@ msgstr "Molim provjerite da li je hard disk priključen na ovu mašinu."
 #. :sl1:
 #: ../hw-detect.templates:1001
 msgid "Detecting hardware, please wait..."
-msgstr "Detektiram hardware, molim pričekajte..."
+msgstr "Detektiranje hardware-a, molim pričekajte..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../hw-detect.templates:2001
 msgid "Loading module '${MODULE}' for '${CARDNAME}'..."
-msgstr "Učitavam modul '${MODULE}' za '${CARDNAME}'..."
+msgstr "Učitavanje modula '${MODULE}' za '${CARDNAME}'..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../hw-detect.templates:3001
 msgid "Starting PC card services..."
-msgstr "Pokrećem PC card servise..."
+msgstr "Pokretanje PC card servisa..."
 
 #. Type: text
 #. Description
