@@ -10,13 +10,24 @@
 #
 # Safir Secerovic <sapphire@linux.org.ba>, 2006.
 # Armin Besirovic <armin@linux.org.ba>, 2008.
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
+#   Free Software Foundation, Inc., 2001,2002,2003,2004
+#   Safir Šećerović <sapphire@linux.org.ba>, 2004,2006.
+#   Vedran Ljubovic <vljubovic@smartnet.ba>, 2001
+#   (translations from drakfw).
+#   Translations from KDE:
+#   Nesiren Armin <bianchi@lugbih.org>, 2002
+#   Vedran Ljubovic <vljubovic@smartnet.ba>, 2002
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_bs\n"
 "Report-Msgid-Bugs-To: localechooser@packages.debian.org\n"
 "POT-Creation-Date: 2010-01-08 22:47+0000\n"
-"PO-Revision-Date: 2010-07-27 18:25+0100\n"
-"Last-Translator: Armin Beširović <armin@linux.org.ba>\n"
+"PO-Revision-Date: 2012-03-16 13:07+0100\n"
+"Last-Translator: Armin Besirovic <armin@linux.org.ba>\n"
 "Language-Team: Bosnian <lokal@linux.org.ba>\n"
 "Language: bs\n"
 "MIME-Version: 1.0\n"
@@ -33,7 +44,7 @@ msgstr ""
 #. :sl1:
 #: ../localechooser.templates-in:1001
 msgid "Choose language"
-msgstr "Izaberite jezik/Choose language"
+msgstr "Izaberite jezik"
 
 #. Type: select
 #. Description
@@ -73,7 +84,7 @@ msgstr "Odaberite jezik"
 #. :sl1:
 #: ../localechooser.templates-in:8001
 msgid "Select your location"
-msgstr "Odaberite vašu lokaciju"
+msgstr "Odaberite vaše mjesto"
 
 #. Type: title
 #. Description
@@ -81,7 +92,7 @@ msgstr "Odaberite vašu lokaciju"
 #. :sl1:
 #: ../localechooser.templates-in:9001
 msgid "Configure locales"
-msgstr "Podesi lokalizaciju"
+msgstr "Podesite mjesto"
 
 #. Type: note
 #. Description
@@ -99,7 +110,7 @@ msgid ""
 "installation, but you can still change the country or locale."
 msgstr ""
 "U ovom trenutku više nije moguće promijeniti jezik instalacije, ali još "
-"uvijek možete promijeniti državu i lokalitet"
+"uvijek možete promijeniti državu ili mjesto"
 
 #. Type: note
 #. Description
@@ -110,7 +121,7 @@ msgid ""
 "reboot the installer."
 msgstr ""
 "Da izaberete drugi jezik morate zatvoriti ovu instalaciju i ponovo pokrenuti "
-"installer."
+"instaler."
 
 #. Type: boolean
 #. Description
@@ -128,7 +139,7 @@ msgstr "Nastaviti instalaciju u odabranom jeziku?"
 #: ../localechooser.templates-in:13001
 msgid ""
 "The translation of the installer is incomplete for the selected language."
-msgstr "Prevod instalacije je nedovršen za odabrani jezik."
+msgstr "Prijevod instalacije je nedovršen za odabrani jezik."
 
 #. Type: boolean
 #. Description
@@ -137,7 +148,7 @@ msgstr "Prevod instalacije je nedovršen za odabrani jezik."
 msgid ""
 "The translation of the installer is not fully complete for the selected "
 "language."
-msgstr "Prevod instalacije nije potpuno dovršen za odabrani jezik."
+msgstr "Prijevod instalacije nije potpuno dovršen za odabrani jezik."
 
 #. Type: text
 #. Description
@@ -172,7 +183,7 @@ msgid ""
 msgstr ""
 "Ako nastavite sa instalacijom u odabranom jeziku, većina dijaloga bi trebala "
 "biti prikazana ispravno ali - posebno ako koristite naprednije opcije "
-"installera - neki bi mogli biti prikazani na Engleskom."
+"instalera - neki bi mogli biti prikazani na Engleskom."
 
 #. Type: text
 #. Description
@@ -185,7 +196,7 @@ msgid ""
 "displayed in English instead."
 msgstr ""
 "Ako nastavite sa instalacijom u odabranom jeziku, dijalozi bi trebali biti "
-"prikazano ispravno ali - posebno ako koristite naprednije opcije instalacije "
+"prikazani ispravno ali - posebno ako koristite naprednije opcije instalacije "
 "- postoji mala šansa da će neki biti prikazani na Engleskom."
 
 #. Type: text
@@ -197,8 +208,8 @@ msgid ""
 "into the selected language is extremely small, but it cannot be ruled out "
 "completely."
 msgstr ""
-"Šansa da ćete naletiti na nepreveden dijalog u odabranom jeziku su veoma "
-"male, ali je moguće."
+"Šansa da ćete naići na nepreveden dijalog u odabranom jeziku su veoma male, "
+"ali je moguće."
 
 #. Type: text
 #. Description
@@ -209,7 +220,7 @@ msgid ""
 "recommended to either select a different language or abort the installation."
 msgstr ""
 "Ukoliko ne poznajete dobro alternativni jezik, preporučuje se da ili "
-"odaberete drugi jezik ili prekinete instalaciju."
+"odaberete drugi jezik ili prekinete instaliranje."
 
 #. Type: text
 #. Description
@@ -219,8 +230,8 @@ msgid ""
 "If you choose not to continue, you will be given the option of selecting a "
 "different language, or you can abort the installation."
 msgstr ""
-"Ako ne želite nastaviti, imati ćete opciju da odaberetedrugi jezik ili "
-"prekinete instalaciju."
+"Ako ne želite nastaviti, imat ćete opciju da odaberete drugi jezik ili "
+"prekinete instaliranje."
 
 #. Type: select
 #. Choices
@@ -238,7 +249,7 @@ msgstr "drugo"
 #. :sl1:
 #: ../localechooser.templates-in:23001
 msgid "Country, territory or area:"
-msgstr "Država, teritorija ili područje:"
+msgstr "Država, teritorij ili područje:"
 
 #. Type: text
 #. Description
@@ -257,7 +268,7 @@ msgid ""
 "country where you live."
 msgstr ""
 "Odabrane lokacije će se koristiti za postavljanje vaše vremenske zone i za, "
-"primjerice, pomoć pri postavljanju sistemske lokalizacije. Normalno, ovo bi "
+"npr., pomoć pri postavljanju sistemske lokalizacije. Normalno, ovo bi "
 "trebala biti država u kojoj živite."
 
 #. Type: text
@@ -288,7 +299,7 @@ msgid ""
 "Listed are locations for: %s. Use the <Go Back> option to select a different "
 "continent or region if your location is not listed."
 msgstr ""
-"Prikazane su lokacije za: %s. Upotrijebite <Idi nazad> opciju da odaberete "
+"Prikazane lokacije su za: %s. Upotrijebite <Idi nazad> opciju da odaberete "
 "drugi kontinent ili regiju ako vaša lokacija nije prikazana."
 
 #. Type: select
