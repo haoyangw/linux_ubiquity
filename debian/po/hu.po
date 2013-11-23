@@ -8,16 +8,32 @@
 # This file is distributed under the same license as debian-installer.
 # coor: SZERVÁC Attila - sas 321hu -- 2006-2008
 #
+#
+# Translations from iso-codes:
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#
+#   Arpad Biro <biro_arpad@yahoo.com>, 2001.
+#   VERÓK István <vi@fsf.hu>, 2004.
+#   SZERVÁC Attila <sas@321.hu>, 2006.
+#   Kálmán Kéménczy <kkemenczy@novell.com>, 2007, 2008.
+#   Gabor Kelemen <kelemeng@gnome.hu>, 2006, 2007.
+#   Kalman Kemenczy <kkemenczy@gmail.com>, 2010.
+#   Andras TIMAR <timar@gnome.hu>, 2000-2001.
+# SZERVÁC Attila <sas@321.hu>, 2012.
+# Dr. Nagy Elemér Károly <eknagy@omikk.bme.hu>, 2012.
+# Judit Gyimesi <judit.gyimesi.x@gmail.com>, 2013.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
 "POT-Creation-Date: 2010-10-26 22:47+0000\n"
-"PO-Revision-Date: 2010-11-08 09:16+0100\n"
-"Last-Translator: SZERVÁC Attila <sas@321.hu>\n"
+"PO-Revision-Date: 2013-11-18 21:15+0100\n"
+"Last-Translator: Judit Gyimesi <judit.gyimesi.x@gmail.com>\n"
 "Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
 "org>\n"
-"Language: \n"
+"Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -64,7 +80,7 @@ msgstr "Debian-tükör ellenőrzése"
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr "'Release' fájlok letöltése..."
+msgstr "Release fájlok letöltése..."
 
 #. Type: boolean
 #. Description
@@ -186,7 +202,7 @@ msgstr "instabil"
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr "Válassz egy Debian-tükröt"
+msgstr "Válasszon egy Debian-tükröt"
 
 #. Type: select
 #. Choices
@@ -268,8 +284,8 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
-"Válassz egy Debian-tükröt. Ha amúgy nincs jobb kapcsolat, érdemes egy saját "
-"országban lévőt választani."
+"Válasszon egy Debian-tükröt. Ha amúgy nincs jobb kapcsolat, érdemes egy "
+"saját országban lévőt választani."
 
 #. Type: select
 #. Description
@@ -303,7 +319,7 @@ msgstr "Debian-tükör gépneve:"
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr "Add meg a Debian letöltéséhez használt tükör gépnevét."
+msgstr "Adja meg a Debian letöltéséhez használt tükör gépnevét."
 
 #. Type: string
 #. Description
@@ -316,7 +332,7 @@ msgstr "Add meg a Debian letöltéséhez használt tükör gépnevét."
 msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
-msgstr "Más port is megadható a szabvány [gazdagépnév]:[port] formában."
+msgstr "Más port is megadható a szabványos [gazdagépnév]:[port] formában."
 
 #. Type: string
 #. Description
@@ -341,7 +357,7 @@ msgstr "Add meg a Debian-tükröt tartalmazó könyvtárat."
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr "HTTP-proxy adatok (hagyd üresen, ha nincs):"
+msgstr "HTTP-proxy adatok (hagyja üresen, ha nincs):"
 
 #. Type: string
 #. Description
@@ -351,8 +367,8 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"Ha a külvilág eléréséhez HTTP-proxy használata szükséges, itt add meg "
-"adatait. Amúgy hagyd üresen."
+"Ha a külvilág eléréséhez HTTP-proxy használata szükséges, itt adja meg "
+"adatait. Egyébként hagyja üresen."
 
 #. Type: string
 #. Description
