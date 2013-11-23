@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_bs\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2012-04-11 12:57+0100\n"
+"PO-Revision-Date: 2012-03-16 13:07+0100\n"
 "Last-Translator: Armin Besirovic <armin@linux.org.ba>\n"
 "Language-Team: Bosnian <lokal@linux.org.ba>\n"
 "Language: bs\n"
@@ -39,6 +39,7 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:1001
+#, fuzzy
 msgid ""
 "In order to start your new system, the firmware on your Itanium system loads "
 "the boot loader from its private EFI partition on the hard disk.  The boot "
@@ -47,9 +48,9 @@ msgid ""
 "Most installations place the EFI partition on the first primary partition of "
 "the same hard disk that holds the root file system."
 msgstr ""
-"Kako biste pokrenuli vaš novi sistem, firmware na vašem Itanium sistemu "
-"učitava boot loader sa njegove zasebne EFI particije na hard disku.  Boot "
-"loader onda učitava operativni sistem sa te iste particije. EFI particija je "
+"Kako biste pokrenuli vaš novi sistem, firmware na Vašem Itanium sistemu "
+"učitava boot loader s njegove zasebne EFI particije na hard disku. Boot "
+"loader onda učitava operativni sistem s te iste particije. EFI particija je "
 "formatirana sa FAT16 datotečnim sistemom i postavljena kao aktivna. Većina "
 "instalacija postavlja EFI particiju kao prvu primarnu particiju na istom "
 "hard disku na kojem je i root datotečni sistem."
@@ -98,9 +99,8 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "Particije za sastavljanje:"
+msgstr "EFI particij je premala"
 
 #. Type: error
 #. Description
@@ -110,3 +110,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
+"EFI boot particije na ovoj arhitekturi se ne mogu kreirati s veličine manje "
+"od 35 MB. Molimo vas da povećate boot particiju EFI. "
