@@ -1,3 +1,11 @@
+partman-base (171) UNRELEASED; urgency=low
+
+  [ Miquel van Smoorenbur ]
+  * init.d/parted: Skip devices that are part of a mdraid device. (Closes:
+    #699432)
+
+ -- Dmitrijs Ledkovs <xnox@ubuntu.com>  Mon, 02 Dec 2013 10:36:38 +0000
+
 partman-base (170) unstable; urgency=low
 
   [ Updated translations ]
