@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_bs\n"
 "Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
 "POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: 2013-11-27 21:12+0100\n"
+"PO-Revision-Date: 2013-11-29 19:21+0100\n"
 "Last-Translator: Amila Valjevčić <valjevcic.amila@gmail.com>\n"
 "Language-Team: Bosnian <lokal@linux.org.ba>\n"
 "Language: bs\n"
@@ -85,7 +85,7 @@ msgstr "Podešavanje sata"
 #. :sl2:
 #: ../clock-setup.templates:5001
 msgid "Set the clock using NTP?"
-msgstr "Postavi sat pomoću NTPa?"
+msgstr "Postavi sat koristeći NTP?"
 
 #. Type: boolean
 #. Description
@@ -96,7 +96,7 @@ msgid ""
 "installation process works best with a correctly set clock."
 msgstr ""
 "Mrežni vremenski protokol (NTP) se može iskoristiti za postavljanje "
-"sistemskog sata. Instalacioni process najbolje radi sa tačno postavljenim "
+"sistemskog sata. Instalacioni proces najbolje radi sa tačno postavljenim "
 "satom."
 
 #. Type: string
@@ -104,7 +104,7 @@ msgstr ""
 #. :sl2:
 #: ../clock-setup.templates:6001
 msgid "NTP server to use:"
-msgstr "Koji NTP server upotrijebiti:"
+msgstr "NTP server za upotrebu:"
 
 #. Type: string
 #. Description
@@ -149,9 +149,9 @@ msgid ""
 "program used to set the clock may have problems talking to the hardware "
 "clock."
 msgstr ""
-"Postavljanje hardverskog sata traje duže nego očekivano. Program 'hwclock', "
-"korišten da se postavi  sat možda ima problema u komunikaciji sa hardverskim "
-"satom."
+"Postavljanje hardverskog sata traje duže nego očekivano. Program 'hwclock' "
+"korišten za postavljanje sata možda ima problema u komunikaciji sa "
+"hardverskim satom."
 
 #. Type: boolean
 #. Description
@@ -159,7 +159,7 @@ msgstr ""
 #: ../clock-setup.templates:9001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
-"Provjerite /var/log/messages ili pogledajte virtuelnu konzolu 4 za detalje."
+"Provjerite /var/log/syslog ili pogledajte virtualnu konzolu 4 za detalje."
 
 #. Type: boolean
 #. Description
