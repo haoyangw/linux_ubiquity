@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_bs\n"
 "Report-Msgid-Bugs-To: partman-target@packages.debian.org\n"
 "POT-Creation-Date: 2011-05-26 22:47+0000\n"
-"PO-Revision-Date: 2013-11-27 21:12+0100\n"
+"PO-Revision-Date: 2013-11-29 19:21+0100\n"
 "Last-Translator: Amila Valjevčić <valjevcic.amila@gmail.com>\n"
 "Language-Team: Bosnian <lokal@linux.org.ba>\n"
 "Language: bs\n"
@@ -160,7 +160,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-target.templates:4001
 msgid "Identical labels for two file systems"
-msgstr "Identične labele za dva datotečna sistema"
+msgstr "Identične oznake za dva datotečna sistema"
 
 #. Type: error
 #. Description
@@ -171,16 +171,16 @@ msgid ""
 "${PART2}. Since file system labels are usually used as unique identifiers, "
 "this is likely to cause reliability problems later."
 msgstr ""
-"Oba file sistema su dodijeljena istu labelu (${LABEL}): ${PART1} i ${PART2}. "
-"Pošto se file sistemske labele obično koriste kao jedinstvene oznake, ovo će "
-"vrlo vjerovatno izazvati probleme kasnije."
+"Dvjema datotečnim sistemima je dodijeljena ista oznaka (${LABEL}): ${PART1} "
+"i ${PART2}. Pošto se oznake datotečnog sistema obično koriste kao "
+"jedinstvene, ovo će vjerovatno izazvati probleme kasnije."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:4001
 msgid "Please correct this by changing labels."
-msgstr "Molim ispravite ovo mijenjanjem labela."
+msgstr "Molim ispravite ovo mijenjanjem oznaka."
 
 #. Type: error
 #. Description
@@ -247,8 +247,8 @@ msgid ""
 "system to start correctly this directory must be on the root file system."
 msgstr ""
 "Dodijelili ste odvojen datotečni sistem na ${MOUNTPOINT}, ali da bi se "
-"sistem pravilno startao ovaj direktorij mora na biti na glavnom (root) "
-"datotečnom sistemu."
+"sistem pravilno pokrenuo ovaj direktorij mora biti na root datotečnom "
+"sistemu."
 
 #. Type: boolean
 #. Description
