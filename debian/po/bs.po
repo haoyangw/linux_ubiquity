@@ -26,14 +26,14 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_bs\n"
 "Report-Msgid-Bugs-To: localechooser@packages.debian.org\n"
 "POT-Creation-Date: 2010-01-08 22:47+0000\n"
-"PO-Revision-Date: 2012-03-16 13:07+0100\n"
-"Last-Translator: Armin Besirovic <armin@linux.org.ba>\n"
+"PO-Revision-Date: 2013-11-29 19:21+0100\n"
+"Last-Translator: Amila Valjevčić <valjevcic.amila@gmail.com>\n"
 "Language-Team: Bosnian <lokal@linux.org.ba>\n"
 "Language: bs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: 3\n"
+"Plural-Forms: 3;\n"
 
 #. Type: text
 #. Description
@@ -110,7 +110,7 @@ msgid ""
 "installation, but you can still change the country or locale."
 msgstr ""
 "U ovom trenutku više nije moguće promijeniti jezik instalacije, ali još "
-"uvijek možete promijeniti državu ili mjesto"
+"uvijek možete promijeniti državu ili mjesto."
 
 #. Type: note
 #. Description
@@ -148,7 +148,7 @@ msgstr "Prijevod instalacije je nedovršen za odabrani jezik."
 msgid ""
 "The translation of the installer is not fully complete for the selected "
 "language."
-msgstr "Prijevod instalacije nije potpuno dovršen za odabrani jezik."
+msgstr "Prijevod instalacije nije u potpunosti završen za odabrani jezik."
 
 #. Type: text
 #. Description
@@ -159,7 +159,7 @@ msgid ""
 "displayed in English instead."
 msgstr ""
 "Ovo znači da postoji velika šansa da će neki dijalozi biti prikazani na "
-"Engleskom."
+"engleskom."
 
 #. Type: text
 #. Description
@@ -170,7 +170,7 @@ msgid ""
 "chance that some dialogs will be displayed in English instead."
 msgstr ""
 "Ako probate bilo šta osim potpuno pretkonfigurisane instalacije, postoji "
-"realna šansa da će neki dijalozi biti prikazani na Engleskom."
+"realna šansa da će neki dijalozi biti prikazani na engleskom."
 
 #. Type: text
 #. Description
@@ -183,7 +183,7 @@ msgid ""
 msgstr ""
 "Ako nastavite sa instalacijom u odabranom jeziku, većina dijaloga bi trebala "
 "biti prikazana ispravno ali - posebno ako koristite naprednije opcije "
-"instalera - neki bi mogli biti prikazani na Engleskom."
+"instalera - neki bi mogli biti prikazani na engleskom."
 
 #. Type: text
 #. Description
@@ -197,7 +197,7 @@ msgid ""
 msgstr ""
 "Ako nastavite sa instalacijom u odabranom jeziku, dijalozi bi trebali biti "
 "prikazani ispravno ali - posebno ako koristite naprednije opcije instalacije "
-"- postoji mala šansa da će neki biti prikazani na Engleskom."
+"- postoji mala šansa da će neki biti prikazani na engleskom."
 
 #. Type: text
 #. Description
@@ -230,8 +230,8 @@ msgid ""
 "If you choose not to continue, you will be given the option of selecting a "
 "different language, or you can abort the installation."
 msgstr ""
-"Ako ne želite nastaviti, imat ćete opciju da odaberete drugi jezik ili "
-"prekinete instaliranje."
+"Ako ne želite nastaviti, imat ćete opciju da odaberete drugi jezik, ili "
+"možete prekinuti instaliranje."
 
 #. Type: select
 #. Choices
@@ -267,9 +267,9 @@ msgid ""
 "example to help select the system locale. Normally this should be the "
 "country where you live."
 msgstr ""
-"Odabrane lokacije će se koristiti za postavljanje vaše vremenske zone i za, "
-"npr., pomoć pri postavljanju sistemske lokalizacije. Normalno, ovo bi "
-"trebala biti država u kojoj živite."
+"Odabrane lokacije će se koristiti za postavljanje Vaše vremenske zone i za, "
+"npr. pomoć pri postavljanju sistemske lokalizacije. Normalno, ovo bi trebala "
+"biti država u kojoj živite."
 
 #. Type: text
 #. Description
@@ -280,7 +280,7 @@ msgid ""
 "\"other\" if your location is not listed."
 msgstr ""
 "Ovo je kratka lista lokacija bazirana na jeziku koji ste odabrali. Izaberite "
-"\"ostalo\" ako vaša lokacija nije prikazana."
+"\"ostalo\" ako Vaša lokacija nije prikazana."
 
 #. Type: text
 #. Description
@@ -300,7 +300,7 @@ msgid ""
 "continent or region if your location is not listed."
 msgstr ""
 "Prikazane lokacije su za: %s. Upotrijebite <Idi nazad> opciju da odaberete "
-"drugi kontinent ili regiju ako vaša lokacija nije prikazana."
+"drugi kontinent ili regiju ako Vaša lokacija nije prikazana."
 
 #. Type: select
 #. Description
@@ -319,8 +319,8 @@ msgid ""
 "for the selected language. The locale that will be used is listed in the "
 "second column."
 msgstr ""
-"Nema definisane lokalizacije za kombinaciju jezika i države koje se "
-"izabrali. Možete odabrati vaše postavke iz lokalizacija dostupnih za "
+"Nema definisane lokalizacije za kombinaciju jezika i države koje ste "
+"izabrali. Možete odabrati Vaše postavke iz lokalizacija dostupnih za "
 "odabrani jezik. Lokalizacija koja će se koristiti je prikazana u drugoj "
 "koloni."
 
@@ -333,7 +333,7 @@ msgid ""
 "can now select your preference from those locales. The locale that will be "
 "used is listed in the second column."
 msgstr ""
-"Postoji više lokalizacija za jezik koji ste odabrali. Možete odabrati vaše "
+"Postoji više lokalizacija za jezik koji ste odabrali. Možete odabrati Vaše "
 "postavke iz tih lokalizacija. Lokalizacija koja će se koristiti je prikazana "
 "u drugoj koloni."
 
@@ -352,7 +352,7 @@ msgid ""
 "Based on your previous choices, the default locale currently selected for "
 "the installed system is '${LOCALE}'."
 msgstr ""
-"Na osnovu vaših prethodnih odabira, glavna lokalizacije trenutno postavljena "
+"Na osnovu Vaših prethodnih odabira, glavna lokalizacija trenutno postavljena "
 "za instalirani sistem je '${LOCALE}'."
 
 #. Type: multiselect
@@ -364,7 +364,7 @@ msgid ""
 "available, you may choose additional locales to be installed. If you are "
 "unsure it is best to just use the selected default."
 msgstr ""
-"Ako želite odabrati drugu glavnu ili imati više lokalizacija dostupno, "
+"Ako želite odabrati drugu glavnu ili imati više lokalizacija dostupnih, "
 "možete izabrati dodatne lokalizacije za instalaciju. Ako niste sigurni "
 "najbolje je da koristite odabranu."
 
@@ -383,8 +383,8 @@ msgid ""
 "A locale determines character encoding and contains information on for "
 "example currency, date format and alphabetical sort order."
 msgstr ""
-"Lokalizacija određuje enkoding karaktera i sadrži informacije za, "
-"primjerice, novčanu valutu, format daruma i abecedu po kojoj se sortira."
+"Lokalizacija određuje enkoding karaktera i sadrži informacije za, npr. "
+"novčanu valutu, format datuma i abecedu po kojoj se sortira."
 
 #: ../../mktemplates.continents:15
 msgid "Africa"

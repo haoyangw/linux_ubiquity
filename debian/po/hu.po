@@ -8,16 +8,32 @@
 # This file is distributed under the same license as debian-installer.
 # coor: SZERVÁC Attila - sas 321hu -- 2006-2008
 #
+#
+# Translations from iso-codes:
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#
+#   Arpad Biro <biro_arpad@yahoo.com>, 2001.
+#   VERÓK István <vi@fsf.hu>, 2004.
+#   SZERVÁC Attila <sas@321.hu>, 2006.
+#   Kálmán Kéménczy <kkemenczy@novell.com>, 2007, 2008.
+#   Gabor Kelemen <kelemeng@gnome.hu>, 2006, 2007.
+#   Kalman Kemenczy <kkemenczy@gmail.com>, 2010.
+#   Andras TIMAR <timar@gnome.hu>, 2000-2001.
+# SZERVÁC Attila <sas@321.hu>, 2012.
+# Dr. Nagy Elemér Károly <eknagy@omikk.bme.hu>, 2012.
+# Judit Gyimesi <judit.gyimesi.x@gmail.com>, 2013.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: localechooser@packages.debian.org\n"
 "POT-Creation-Date: 2010-01-08 22:47+0000\n"
-"PO-Revision-Date: 2010-11-08 09:16+0100\n"
-"Last-Translator: SZERVÁC Attila <sas@321.hu>\n"
+"PO-Revision-Date: 2013-11-18 21:15+0100\n"
+"Last-Translator: Judit Gyimesi <judit.gyimesi.x@gmail.com>\n"
 "Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
 "org>\n"
-"Language: \n"
+"Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -32,7 +48,7 @@ msgstr ""
 #. :sl1:
 #: ../localechooser.templates-in:1001
 msgid "Choose language"
-msgstr "Válassz nyelvet/Choose language"
+msgstr "Válasszon nyelvet"
 
 #. Type: select
 #. Description
@@ -62,7 +78,7 @@ msgstr "Nyelv eltárolása..."
 #. :sl1:
 #: ../localechooser.templates-in:7001
 msgid "Select a language"
-msgstr "Válassz egy nyelvet"
+msgstr "Válasszon egy nyelvet"
 
 #. Type: title
 #. Description
@@ -70,7 +86,7 @@ msgstr "Válassz egy nyelvet"
 #. :sl1:
 #: ../localechooser.templates-in:8001
 msgid "Select your location"
-msgstr "Válassz területet"
+msgstr "Válassza ki a helyét"
 
 #. Type: title
 #. Description
@@ -78,7 +94,7 @@ msgstr "Válassz területet"
 #. :sl1:
 #: ../localechooser.templates-in:9001
 msgid "Configure locales"
-msgstr "Helyi értékek beállítása"
+msgstr "Területi beállítások konfigurálása"
 
 #. Type: note
 #. Description
@@ -96,7 +112,7 @@ msgid ""
 "installation, but you can still change the country or locale."
 msgstr ""
 "Innentől már nem lehet a telepítés nyelvét módosítani, de még mindig "
-"módosítható az ország és helyi beállítás."
+"módosítható az ország és a területi beállítások."
 
 #. Type: note
 #. Description
@@ -116,7 +132,7 @@ msgstr ""
 #. :sl1:
 #: ../localechooser.templates-in:13001 ../localechooser.templates-in:14001
 msgid "Continue the installation in the selected language?"
-msgstr "A telepítést a kijelölt nyelven folytatod?"
+msgstr "A telepítést a kijelölt nyelven folytatja?"
 
 #. Type: boolean
 #. Description
@@ -142,7 +158,7 @@ msgstr "A telepítő honosítása nem készült el teljesen a kijelölt nyelvre.
 msgid ""
 "This means that there is a significant chance that some dialogs will be "
 "displayed in English instead."
-msgstr "Így egyes párbeszédek jó eséllyel angolul jelennek meg."
+msgstr "Így egyes szövegek jó eséllyel angolul jelennek majd meg."
 
 #. Type: text
 #. Description
@@ -152,8 +168,8 @@ msgid ""
 "If you do anything other than a purely default installation, there is a real "
 "chance that some dialogs will be displayed in English instead."
 msgstr ""
-"Ha eltérsz az alap telepítéstől, lehet, hogy egyes párbeszédek angolul "
-"jelennek meg."
+"Ha eltér az alap telepítéstől, jó eséllyel egyes szövegek angolul jelennek "
+"majd meg."
 
 #. Type: text
 #. Description
@@ -164,8 +180,8 @@ msgid ""
 "should be displayed correctly but - especially if you use the more advanced "
 "options of the installer - some may be displayed in English instead."
 msgstr ""
-"Ha a telepítést a kijelölt nyelven folytatod, a legtöbb párbeszéd e nyelven "
-"jelenik meg, de - főleg ha a telepítő különleges lehetőségeit használod - "
+"Ha a telepítést a kijelölt nyelven folytatja, a legtöbb szöveg e nyelven "
+"jelenik meg, de - főleg ha a telepítő különleges lehetőségeit használja - "
 "egyesek angolul jelenhetnek meg."
 
 #. Type: text
@@ -178,9 +194,9 @@ msgid ""
 "advanced options of the installer - there is a slight chance some may be "
 "displayed in English instead."
 msgstr ""
-"Ha a telepítést a kijelölt nyelven folytatod, a párbeszédek e nyelven "
-"jelenik meg, de - főleg ha a telepítő különleges lehetőségeit használod - "
-"egyesek angolul jelenhetnek meg."
+"Ha a telepítést a kijelölt nyelven folytatja, a szövegek e nyelven jelennek "
+"meg, de - főleg ha a telepítő különleges lehetőségeit használja - kis "
+"eséllyel néhány angolul jelenhet meg."
 
 #. Type: text
 #. Description
@@ -191,7 +207,7 @@ msgid ""
 "into the selected language is extremely small, but it cannot be ruled out "
 "completely."
 msgstr ""
-"Az esély, hogy le nem fordított párbeszéd fordul elő rendkívül kicsi, de "
+"Az esély, hogy le nem fordított szöveg fordul elő rendkívül kicsi, de "
 "megeshet."
 
 #. Type: text
@@ -202,8 +218,8 @@ msgid ""
 "Unless you have a good understanding of the alternative language, it is "
 "recommended to either select a different language or abort the installation."
 msgstr ""
-"Az alternatív nyelv jó megértése nélkül hasznos más nyelv választása vagy a "
-"telepítés megszakítása."
+"Ha nem ismeri jól az alternatív nyelvet, javasolt más nyelv választása vagy "
+"a telepítés megszakítása."
 
 #. Type: text
 #. Description
@@ -213,8 +229,8 @@ msgid ""
 "If you choose not to continue, you will be given the option of selecting a "
 "different language, or you can abort the installation."
 msgstr ""
-"Ha nemet mondasz, lehetőség nyílik más nyelvet választani vagy megszakítani "
-"a telepítést."
+"Ha úgy dönt, hogy nem folytatja, lehetőség nyílik más nyelvet választani "
+"vagy megszakítani a telepítést."
 
 #. Type: select
 #. Choices
@@ -232,14 +248,14 @@ msgstr "egyéb"
 #. :sl1:
 #: ../localechooser.templates-in:23001
 msgid "Country, territory or area:"
-msgstr "Országot, tartomány vagy területe:"
+msgstr "Ország, tartomány vagy terület:"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../localechooser.templates-in:24001
 msgid "Continent or region:"
-msgstr "Földrészt vagy régió:"
+msgstr "Földrész vagy régió:"
 
 #. Type: text
 #. Description
@@ -251,8 +267,8 @@ msgid ""
 "country where you live."
 msgstr ""
 "Az itt kiválasztott helyet használjuk az időzóna beállítására és például a "
-"rendszer helyi beállításainak meghatározására. Általában ez az ország, ahol "
-"élsz."
+"rendszer helyi beállításainak meghatározására. Általában ez az az ország, "
+"ahol él."
 
 #. Type: text
 #. Description
@@ -262,15 +278,15 @@ msgid ""
 "This is a shortlist of locations based on the language you selected. Choose "
 "\"other\" if your location is not listed."
 msgstr ""
-"Ez egy rövid lista a választott nyelv alapján. Válaszd a \"más\" "
-"lehetőséget, ha a helyed nincs a listában."
+"Ez egy rövid lista a választott nyelv alapján. Válassza a \"más\" "
+"lehetőséget, ha a helye nincs a listában."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../localechooser.templates-in:27001
 msgid "Select the continent or region to which your location belongs."
-msgstr "Válaszd ki a helyzetednek megfelelő földrészt vagy régiót."
+msgstr "Válassza ki a helyének megfelelő földrészt vagy régiót."
 
 #. Type: text
 #. Description
@@ -282,8 +298,8 @@ msgid ""
 "Listed are locations for: %s. Use the <Go Back> option to select a different "
 "continent or region if your location is not listed."
 msgstr ""
-"Helyek listája ehhez: %s. Használd a <Vissza> lehetőséget más földrészhez "
-"vagy régióhoz ha a helyed nincs a listában."
+"Helyek listája ehhez: %s. Használja a <Vissza> lehetőséget más földrészhez "
+"vagy régióhoz, ha a helye nincs a listában."
 
 #. Type: select
 #. Description
@@ -303,8 +319,8 @@ msgid ""
 "second column."
 msgstr ""
 "Nincs ismert helyi beállítás a kijelölt nyelv és ország párosára. Most "
-"kiválaszthatsz egyet a kijelölt nyelv alapján. A használandó helyi beállítás "
-"a második oszlopban van."
+"kiválaszthat egyet a kijelölt nyelv alapján. A használandó helyi beállítás a "
+"második oszlopban van."
 
 #. Type: text
 #. Description
@@ -315,7 +331,7 @@ msgid ""
 "can now select your preference from those locales. The locale that will be "
 "used is listed in the second column."
 msgstr ""
-"Több helyi beállítás van a kijelölt nyelvre. Most kiválaszthatod a kívántat "
+"Több helyi beállítás van a kijelölt nyelvre. Most kiválaszthatja a kívántat "
 "ezek közül. A használandó helyi beállítás a második oszlopban van."
 
 #. Type: multiselect
