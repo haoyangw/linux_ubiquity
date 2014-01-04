@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2013-08-18 00:02+0500\n"
+"PO-Revision-Date: 2013-12-03 12:47+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
@@ -38,11 +38,11 @@ msgid ""
 "the same hard disk that holds the root file system."
 msgstr ""
 "Барои оғоз кардани системаи нави худ, нармафзори дарунсохти системаи Itanium "
-"худроҳандозиро аз қисмбандии махфии EFI-и худ дар диски сахт бор мекунад.  "
-"Он гоҳ худроҳандозӣ системаи омилро аз ҳамон қисмбандӣ бор мекунад.  "
-"Қисмбандии EFI дорои системаи файлии формати FAT16 мебошад, ки байрақчаи "
-"роҳандозии он таъин шудааст. Қисми зиёди насбкуниҳо қисмбандии EFI-ро ба "
-"қисмбандии аввалини асосии ҳамон диски сахте, ки дорои системаи файлии root "
+"худроҳандозиро аз қисми диски махфии EFI-и худ дар диски сахт бор мекунад.  "
+"Он гоҳ худроҳандозӣ системаи омилро аз ҳамон қисми диск бор мекунад.  Қисми "
+"диски EFI дорои системаи файлии формати FAT16 мебошад, ки байрақчаи "
+"роҳандозии он таъин шудааст. Қисми зиёди насбкуниҳо қисми диски EFI-ро ба "
+"қисми диски аввалини асосии ҳамон диски сахте, ки дорои системаи файлии root "
 "мебошад, ҷойгир мекунанд."
 
 #. Type: text
@@ -53,21 +53,21 @@ msgstr ""
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
 msgid "EFI boot partition"
-msgstr "Қисмбандии роҳандозии EFI"
+msgstr "Қисми диски роҳандозии EFI"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "Go back to the menu and resume partitioning?"
-msgstr "Ба меню баргашта эҷодкунии қисмбандиҳоро дубора оғоз медиҳед?"
+msgstr "Ба меню баргашта раванди қисмбандиро идома медиҳед?"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
-msgstr "Ягон қисмбандии EFI ёфт нашуд."
+msgstr "Ягон қисми диски EFI ёфт нашуд."
 
 #. Type: text
 #. Description
@@ -90,7 +90,7 @@ msgstr "EFI-fat16"
 #. :sl5:
 #: ../partman-efi.templates:8001
 msgid "EFI partition too small"
-msgstr "Қисмбандии EFI хеле хурд аст"
+msgstr "Қисми диски EFI хеле хурд аст"
 
 #. Type: error
 #. Description
@@ -100,5 +100,5 @@ msgid ""
 "EFI boot partitions on this architecture cannot be created with a size less "
 "than 35 MB. Please make the EFI boot partition larger."
 msgstr ""
-"Қисмбандиҳои роҳандозии EFI дар ин сохтор бо андозаи кам аз 35 МБ эҷод карда "
-"намешавад. Лутфан, Қисмбандии роҳандозии EFI-ро калонтар кунед."
+"Қисми диски роҳандозии EFI дар ин сохтор бо андозаи кам аз 35 МБ эҷод карда "
+"намешавад. Лутфан, Қисми диски роҳандозии EFI-ро калонтар кунед."
