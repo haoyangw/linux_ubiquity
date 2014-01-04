@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2013-11-29 20:50+0000\n"
-"PO-Revision-Date: 2013-09-12 16:35+0500\n"
+"PO-Revision-Date: 2013-12-03 12:47+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
@@ -32,8 +32,8 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Санҷиши системаи файлии ${TYPE} дар қисмбандии #${PARTITION}-и ${DEVICE} "
-"рафта истодааст..."
+"Санҷиши системаи файлии ${TYPE} дар қисми диски #${PARTITION} дар ${DEVICE} "
+"иҷро шуда истодааст..."
 
 #. Type: text
 #. Description
@@ -41,8 +41,8 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Фазои мубодилакунӣ дар қисмбандии #${PARTITION}-и ${DEVICE} санҷида шуда "
-"истодааст..."
+"Санҷиши фазои мубодилакунӣ дар қисми диски #${PARTITION} дар ${DEVICE} иҷро "
+"шуда истодааст..."
 
 #. Type: text
 #. Description
@@ -50,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Эҷодкунии системаи файлии ${TYPE} дар қисмбандии #${PARTITION} дастгоҳи "
+"Эҷодкунии системаи файлии ${TYPE} дар қисми диски #${PARTITION} дар дастгоҳи "
 "${DEVICE}..."
 
 #. Type: text
@@ -61,8 +61,8 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Эҷодкунии системаи файлии ${TYPE} барои ${MOUNT_POINT} дар қисмбандии #"
-"${PARTITION} дастгоҳи ${DEVICE}..."
+"Эҷодкунии системаи файлии ${TYPE} барои ${MOUNT_POINT} дар қисми диски #"
+"${PARTITION} дар дастгоҳи ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -70,7 +70,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Форматкунии фазои мубодилакунӣ дар қисмбандии #${PARTITION}-и ${DEVICE}..."
+"Форматкунии фазои мубодилакунӣ дар қисми диски #${PARTITION} дар ${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -91,7 +91,7 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Санҷиши системаи файлии намуди ${TYPE} дар қисмбандии #${PARTITION}-и "
+"Санҷиши системаи файлии намуди ${TYPE} дар қисми диски #${PARTITION} дар "
 "${DEVICE} хатогиҳои ислоҳнашударо пайдо кард."
 
 #. Type: boolean
@@ -106,8 +106,8 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Агар шумо ба менюи қисмбандиҳо бар нагардед, ва ин хатогиҳоро ислоҳ накунед, "
-"қисмбандӣ чӣ хеле ки мебошад, истифода мешавад."
+"Агар шумо ба менюи қисмбандӣ бар нагардед, ва ин хатогиҳоро ислоҳ накунед, "
+"ин қисми диск чӣ хеле ки ҳаст, истифода мешавад."
 
 #. Type: boolean
 #. Description
@@ -117,7 +117,7 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Санҷиши фазои мубодилакунӣ дар қисмбандии #${PARTITION}-и ${DEVICE} "
+"Санҷиши фазои мубодилакунӣ дар қисми диски #${PARTITION} дар ${DEVICE} "
 "хатогиҳои ислоҳнашударо пайдо кард."
 
 #. Type: boolean
@@ -142,7 +142,7 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Шумо ягон қисмбандиро барои истифода ҳамчун фазои мубодилакунӣ интихоб "
+"Шумо ягон қисми дискро барои истифода ҳамчун фазои мубодилакунӣ интихоб "
 "накардед. Фаъолкунии фазои мубодилакунӣ тавсия мешавад, то ин ки система "
 "ҳофизаи дастраси физикиро хубтар истифода барад, ва ҳангоми кам шудани "
 "ҳофизаи дастрас рафтори он беҳтар гардад. Агар миқдори ҳофизаи физикии шумо "
@@ -156,7 +156,7 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Агар шумо ба менюи қисмбандиҳо бар нагардед, ва қисмбандии мубодилакуниро "
+"Агар шумо ба менюи қисмбандӣ бар нагардед, ва қисми диски мубодилакуниро "
 "таъин накунед, насбкунӣ бе фазои мубодилакунӣ идома медиҳад."
 
 #. Type: error
@@ -174,8 +174,8 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Эҷодкунии системаи файлии ${TYPE} дар қисмбандии #${PARTITION}-и ${DEVICE} "
-"ба анҷом нарасид."
+"Эҷодкунии системаи файлии ${TYPE} дар қисми диски #${PARTITION} дар "
+"${DEVICE} ба анҷом нарасид."
 
 #. Type: error
 #. Description
@@ -191,8 +191,8 @@ msgstr "Эҷодкунии фазои мубодила қатъ карда шу�
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Эҷодкунии фазои мубодила дар қисмбандии #${PARTITION}-и ${DEVICE} бо нокомӣ "
-"дучор шуд."
+"Эҷодкунии фазои мубодила дар қисми диски #${PARTITION} дар ${DEVICE} бо "
+"нокомӣ дучор шуд."
 
 #. Type: boolean
 #. Description
@@ -202,8 +202,8 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Барои системаи файлии ${FILESYSTEM} дар қисмбандии #${PARTITION}-и ${DEVICE} "
-"ягон нуқтаи васлкунӣ таъин нашудааст."
+"Барои системаи файлии ${FILESYSTEM} дар қисми диски #${PARTITION} дар "
+"${DEVICE} ягон нуқтаи васлкунӣ таъин нашудааст."
 
 #. Type: boolean
 #. Description
@@ -213,8 +213,8 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Агар шумо ба менюи қисмбандиҳо бар нагардед, ва аз он ҷо нуқтаи васлкуниро "
-"таъин накунед, ин қисмбандӣ тамоман истифода намешавад."
+"Агар шумо ба менюи қисмбандӣ бар нагардед, ва аз он ҷо нуқтаи васлкуниро "
+"таъин накунед, ин қисми диск тамоман истифода намешавад."
 
 #. Type: error
 #. Description
@@ -365,7 +365,7 @@ msgstr "Васл накардан"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Васл кардани нуқта барои ин қисмбандӣ:"
+msgstr "Васл кардани нуқта барои ин қисми диск:"
 
 #. Type: select
 #. Choices
@@ -409,7 +409,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Барчасп барои системаи файлӣ дар ин қисмбандӣ:"
+msgstr "Барчасп барои системаи файлӣ дар ин қисми диск:"
 
 #. Type: text
 #. Description
@@ -489,7 +489,7 @@ msgstr "стандартӣ"
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Истифодабарии намунавӣ барои ин қисмбандӣ:"
+msgstr "Истифодабарии намунавӣ барои ин қисми диск:"
 
 #. Type: select
 #. Description
@@ -633,7 +633,6 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:43001
 #, fuzzy
-#| msgid "noatime - do not update inode access times at each access"
 msgid "nodiratime - do not update directory inode access times"
 msgstr ""
 "noatime - вақтҳои дастрасии inode-ро дар ҳар як дастрасӣ навсозӣ накунед"
@@ -789,7 +788,7 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Қисмбандии роҳандозии шумо бо системаи файлии ext2 конфигуратсия нашудааст. "
+"Қисми диски роҳандозии шумо бо системаи файлии ext2 конфигуратсия нашудааст. "
 "Ин барои роҳандозии компютери шумо лозим аст. Лутфан, баргардед ва системаи "
 "файлии ext2 истифода баред."
 
@@ -806,8 +805,8 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Агар шумо ба менюи қисмгузорӣ бар нагардед, ва ин хатогиро ислоҳ накунед, "
-"қисмбандӣ чӣ хеле ки мебошад, истифода мешавад. Ин маънои онро дорад, ки "
+"Агар шумо ба менюи қисмбандӣ бар нагардед, ва ин хатогиро ислоҳ накунед, ин "
+"қисми диск чӣ хеле ки ҳаст, истифода мешавад. Ин маънои онро дорад, ки "
 "эҳтимолан шумо аз диски сахти худ роҳандозӣ намекунед."
 
 #. Type: boolean
@@ -819,6 +818,6 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Қисмбандии роҳандозии шумо дар қисмбандии аввалини диски компютерии шумо "
+"Қисми диски роҳандозии шумо дар қисми диски аввалини диски компютерии шумо "
 "ҷойгир нашудааст. Ин барои роҳандозии компютери шумо лозим аст. Лутфан, "
 "баргардед ва системаи файлии ext2 истифода баред."
