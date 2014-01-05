@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2011-08-01 22:50+0000\n"
-"PO-Revision-Date: 2013-12-03 12:47+0500\n"
+"PO-Revision-Date: 2014-01-05 13:26+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
@@ -44,7 +44,7 @@ msgstr "Гурӯҳҳои ҳаҷм:"
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr "Ҳаҷми физикии зеринро истифода мебарад:"
+msgstr "Ҳаҷми ҷисмонии зеринро истифода мебарад:"
 
 #. Type: text
 #. Description
@@ -358,7 +358,7 @@ msgstr ""
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr "Ягон ҳаҷми физикӣ интихоб нашудааст"
+msgstr "Ягон ҳаҷми ҷисмонӣ интихоб нашудааст"
 
 #. Type: error
 #. Description
@@ -368,7 +368,7 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
-"Ягон ҳаҷми физикӣ интихоб карда нашуд. Эҷодкунии гурӯҳи нави ҳаҷмҳо қатъ "
+"Ягон ҳаҷми ҷисмонӣ интихоб карда нашуд. Эҷодкунии гурӯҳи нави ҳаҷмҳо қатъ "
 "карда шуд."
 
 #. Type: error
@@ -591,7 +591,7 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
-"Ягон ҳаҷми физикӣ интихоб нашудааст. Густаришдиҳии гурӯҳи ҳаҷмҳо қатъ карда "
+"Ягон ҳаҷми ҷисмонӣ интихоб нашудааст. Густаришдиҳии гурӯҳи ҳаҷмҳо қатъ карда "
 "шуд."
 
 #. Type: error
@@ -609,7 +609,7 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
-"Қисмбандии физикии ${PARTITION} ба гурӯҳи интихобшудаиҳаҷмҳо илова карда "
+"Қисмбандии ҷисмонии ${PARTITION} ба гурӯҳи интихобшудаиҳаҷмҳо илова карда "
 "нашуд."
 
 #. Type: error
@@ -656,7 +656,7 @@ msgstr ""
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
-"Ягон ҳаҷми физикӣ интихоб нашудааст. Камкунии гурӯҳи ҳаҷмҳо қатъ карда шуд."
+"Ягон ҳаҷми ҷисмонӣ интихоб нашудааст. Камкунии гурӯҳи ҳаҷмҳо қатъ карда шуд."
 
 #. Type: error
 #. Description
@@ -666,7 +666,7 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
-"Ҳаҷми физикии ${PARTITION} аз гурӯҳи ҳаҷмҳои интихобшуда тоза карда "
+"Ҳаҷми ҷисмонии ${PARTITION} аз гурӯҳи ҳаҷмҳои интихобшуда тоза карда "
 "намешавад."
 
 #. Type: error
@@ -679,8 +679,8 @@ msgid ""
 "group."
 msgstr ""
 "Ягон гурӯҳи озоди ҳаҷмҳо барои эҷод кардани ҳаҷми мантиқии нав ёфт нашуд. "
-"Лутфан, ҳаҷмҳои физикӣ ва гурӯҳҳои ҳаҷмҳои физикии бештарро эҷод кунед, ё ки "
-"гурӯҳи мавҷудбудаи ҳаҷмро кам кунед."
+"Лутфан, ҳаҷмҳои ҷисмонӣ ва гурӯҳҳои ҳаҷмҳои ҷисмонии бештарро эҷод кунед, ё "
+"ки гурӯҳи мавҷудбудаи ҳаҷмро кам кунед."
 
 #. Type: string
 #. Description
@@ -838,7 +838,7 @@ msgstr "Ҳаҷми мантиқии ${LV} дар ${VG} нест карда на�
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr "Ягон ҳаҷми физикии истифодашаванда ёфт нашуд"
+msgstr "Ягон ҳаҷми ҷисмонии истифодашаванда ёфт нашуд"
 
 #. Type: error
 #. Description
@@ -849,10 +849,10 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"Дар системаи шумо ягон ҳаҷми физикӣ (масалан, қисми диск) ёфт нашуд. Эҳтимол "
-"аст, ки ҳамаи ҳаҷмҳои физикӣ аллакай истифода мешаванд. Ба шумо метавонад "
-"лозим шавад, ки баъзе модулҳои лозимии ҳастаро бор кунед, ё ки дискҳои "
-"сахтро аз нав қисмбандӣ кунед."
+"Дар системаи шумо ягон ҳаҷми ҷисмонӣ (масалан, қисми диск) ёфт нашуд. "
+"Эҳтимол аст, ки ҳамаи ҳаҷмҳои ҷисмонӣ аллакай истифода мешаванд. Ба шумо "
+"метавонад лозим шавад, ки баъзе модулҳои лозимии ҳастаро бор кунед, ё ки "
+"дискҳои сахтро аз нав қисмбандӣ кунед."
 
 #. Type: error
 #. Description
@@ -884,7 +884,7 @@ msgstr "Ҳангоми омодасозии ҳаҷми ҷисмонӣ хатог
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr "Ҳаҷми физикии ${PV} оғоз дода намешавад."
+msgstr "Ҳаҷми ҷисмонии ${PV} оғоз дода намешавад."
 
 #. Type: error
 #. Description
@@ -933,7 +933,7 @@ msgid ""
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
 "Дастгоҳи интихобшуда аллакай ҳаҷмҳои мантиқии LVM, гурӯҳҳои ҳаҷмҳо ва "
-"ҳаҷмҳои физикиеро, ки бояд тоза карда шаванд, дар бар мегирад:"
+"ҳаҷмҳои ҷисмониеро, ки бояд тоза карда шаванд, дар бар мегирад:"
 
 #. Type: boolean
 #. Description
@@ -954,7 +954,7 @@ msgstr "Гурӯҳ(ҳо)и ҳаҷме, ки нест мешавад: ${VGTARGETS
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr "Ҳаҷм(ҳо)и физикӣ барои тозакунӣ: ${PVTARGETS}"
+msgstr "Ҳаҷм(ҳо)и ҷисмонӣ барои тозакунӣ: ${PVTARGETS}"
 
 #. Type: boolean
 #. Description
@@ -984,7 +984,7 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
-"Азбаски гурӯҳ(ҳо)и ҳаҷмҳои дастгоҳи интихобшуда инчунин аз ҳаҷмҳои физикӣ "
+"Азбаски гурӯҳ(ҳо)и ҳаҷмҳои дастгоҳи интихобшуда инчунин аз ҳаҷмҳои ҷисмонӣ "
 "дар дастгоҳҳои дигар иборат мебошанд, тозакунии худкори иттилооти LVM-и он "
 "бехатар намебошад. Агар шумо хоҳед, ки ин дастгоҳро барои қисмбандӣ истифода "
 "баред, лутфан, аввал иттилооти LVM-и онро тоза кунед."
@@ -1022,11 +1022,11 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"LVM иҷозат медиҳад, ки дискҳо ё дастгоҳҳои қисмбандӣ (\"ҳаҷмҳои физикӣ\") "
+"LVM иҷозат медиҳад, ки дискҳо ё дастгоҳҳои қисмбандӣ (\"ҳаҷмҳои ҷисмонӣ\") "
 "барои сохтани диски виртуалӣ (\"гурӯҳи ҳаҷмҳо\") якҷоя карда шаванд, ва он "
 "диски виртуалӣ метавонад баъдтар ба қисмҳои диски виртуалӣ (\"ҳаҷмҳои мантиқӣ"
 "\") тақсим карда шавад. Гурӯҳҳои ҳаҷмҳо ва ҳаҷмҳои мантиқӣ метавонанд якчанд "
-"диски физикиро истифода баранд. Ҳаҷмҳои нави физикӣ метавонанд дар вақти "
+"диски ҷисмониро истифода баранд. Ҳаҷмҳои нави ҷисмонӣ метавонанд дар вақти "
 "дилхоҳ ба гурӯҳи ҳаҷмҳо илова карда шаванд, ва андозаи ҳаҷмҳои мантиқӣ "
 "метавонад то миқдори фазои тахсиснашудаи гурӯҳи ҳаҷмҳо танзим карда шавад."
 
