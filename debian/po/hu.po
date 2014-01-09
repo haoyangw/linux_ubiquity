@@ -154,6 +154,9 @@ msgstr ""
 "települ, melyen be kell állítani a boot zászlót. Az ilyen partíciók a "
 "\"${BOOTABLE}\" jelet kapják a fő partícináló menüben."
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -161,6 +164,9 @@ msgstr ""
 msgid "Identical labels for two file systems"
 msgstr "Azonos címke 2 fájlrendszerhez"
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -170,17 +176,23 @@ msgid ""
 "${PART2}. Since file system labels are usually used as unique identifiers, "
 "this is likely to cause reliability problems later."
 msgstr ""
-"2 fájlrendszer azonos címkével: (${LABEL}): ${PART1} és ${PART2}. Mivel a "
-"fájlrendszer címkéket általában egyedi azonosítóként használjuk, ez később "
-"megbízhatósági gondokat okozhat."
+"2 fájlrendszerhez (${PART1} és ${PART2}) azonos címke lett rendelve "
+"(${LABEL}). Mivel a fájlrendszer címkéket általában egyedi azonosítóként "
+"használjuk, ez később megbízhatósági gondokat okozhat."
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:4001
 msgid "Please correct this by changing labels."
-msgstr "Javítsd ki a címkék módosításával."
+msgstr "Kérem javítsa a címkék módosításával."
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -188,6 +200,9 @@ msgstr "Javítsd ki a címkék módosításával."
 msgid "Identical mount points for two file systems"
 msgstr "Azonos csatolási pont 2 fájlrendszerhez"
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -195,15 +210,23 @@ msgstr "Azonos csatolási pont 2 fájlrendszerhez"
 msgid ""
 "Two file systems are assigned the same mount point (${MOUNTPOINT}): ${PART1} "
 "and ${PART2}."
-msgstr "${PART1} és ${PART2} egy csatolási ponthoz rendelt (${MOUNTPOINT})."
+msgstr ""
+"2 fájlrendszerhez (${PART1} és ${PART2}) azonos csatolási pont lett rendelve "
+"(${MOUNTPOINT})."
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:5001
 msgid "Please correct this by changing mount points."
-msgstr "Módosítsd a megadott csatolási pontokat."
+msgstr "Kérem javítsa a csatolási pontok módosításával."
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -211,6 +234,9 @@ msgstr "Módosítsd a megadott csatolási pontokat."
 msgid "No root file system"
 msgstr "Nincs gyökér-fájlrendszer"
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -218,6 +244,12 @@ msgstr "Nincs gyökér-fájlrendszer"
 msgid "No root file system is defined."
 msgstr "Nincs gyökér-fájlrendszer megadva"
 
+# Type: error
+# Description
+# :sl2:
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -226,15 +258,21 @@ msgstr "Nincs gyökér-fájlrendszer megadva"
 #. :sl2:
 #: ../partman-target.templates:6001 ../partman-target.templates:7001
 msgid "Please correct this from the partitioning menu."
-msgstr "A particionáló menüben adj meg egyet."
+msgstr "A particionáló menüben adjon meg egyet."
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-target.templates:7001
 msgid "Separate file system not allowed here"
-msgstr "Más fájlrendszer itt nem választható"
+msgstr "Külön fájlrendszer itt nem választható"
 
+# Type: error
+# Description
+# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -243,16 +281,22 @@ msgid ""
 "You assigned a separate file system to ${MOUNTPOINT}, but in order for the "
 "system to start correctly this directory must be on the root file system."
 msgstr ""
-"Külön fájlrendszert választottál ehhez: ${MOUNTPOINT}, de a rendszer sikeres "
-"indulásához a könyvtárnak a gyökér fájlrendszeren kell lennie."
+"Külön fájlrendszert választott ehhez: ${MOUNTPOINT}, de a rendszer sikeres "
+"indulásához e könyvtárnak a gyökér fájlrendszeren kell lennie."
 
+# Type: boolean
+# Description
+# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-target.templates:8001
 msgid "Do you want to resume partitioning?"
-msgstr "Folytatod a particionálást?"
+msgstr "Folytatja a particionálást?"
 
+# Type: boolean
+# Description
+# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -263,12 +307,15 @@ msgid ""
 msgstr ""
 "${DEVICE} ${TYPE} fájlrendszere ${MOUNTPOINT} pontra csatolása meghiúsult."
 
+# Type: boolean
+# Description
+# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-target.templates:8001
 msgid "You may resume partitioning from the partitioning menu."
-msgstr "A particionálást a particionáló-menüben folytathatod."
+msgstr "A particionálást a particionáló menüből folytathatja."
 
 #. Type: select
 #. Description
@@ -276,6 +323,9 @@ msgstr "A particionálást a particionáló-menüben folytathatod."
 msgid "How to use this partition:"
 msgstr "Partíció felhasználása:"
 
+# Type: text
+# Description
+# :sl2:
 #. Type: text
 #. Description
 #. :sl2:
