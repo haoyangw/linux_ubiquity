@@ -84,13 +84,19 @@ msgstr "Óra-szabályok beállítása..."
 msgid "Setting up the clock"
 msgstr "Óra beállítása"
 
+# Type: boolean
+# Description
+# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../clock-setup.templates:5001
 msgid "Set the clock using NTP?"
-msgstr "Beállítod az órát NTP alapján?"
+msgstr "Beállítja az órát NTP alapján?"
 
+# Type: boolean
+# Description
+# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -102,6 +108,9 @@ msgstr ""
 "A Network Time Protocol (NTP) segítségével beállítható a rendszer órája. "
 "Telepítéskor fontos a helyesen beállított idő."
 
+# Type: string
+# Description
+# :sl2:
 #. Type: string
 #. Description
 #. :sl2:
@@ -109,6 +118,9 @@ msgstr ""
 msgid "NTP server to use:"
 msgstr "Használt NTP szerver:"
 
+# Type: string
+# Description
+# :sl2:
 #. Type: string
 #. Description
 #. :sl2:
@@ -117,8 +129,7 @@ msgid ""
 "The default NTP server is almost always a good choice, but if you prefer to "
 "use another NTP server, you can enter it here."
 msgstr ""
-"Az alap NTP kiszolgáló szinte mindig megfelelő, de egy másikat is megadhatsz "
-"itt."
+"Az alap NTP kiszolgáló szinte mindig megfelelő, de másikat is megadhat itt."
 
 #. Type: text
 #. Description
@@ -136,6 +147,9 @@ msgstr "Idő lekérdezése egy hálózati idő-kiszolgálótól..."
 msgid "Setting the hardware clock..."
 msgstr "Hardver óra beállítása..."
 
+# Type: boolean
+# Description
+# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -143,6 +157,9 @@ msgstr "Hardver óra beállítása..."
 msgid "Wait another 30 seconds for hwclock to set the clock?"
 msgstr "Várjunk még 30 másodpercet, hogy a hwclock beállítsa az órát?"
 
+# Type: boolean
+# Description
+# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -153,15 +170,122 @@ msgid ""
 "clock."
 msgstr ""
 "A hardver óra beállítása a vártnál tovább tart. Az óra beállítására használt "
-"'hwclock' program gondban van a hardver óra elérésével."
+"'hwclock' programnak gondja lehet a hardver óra elérésével."
 
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl2:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: boolean
+# Description
+# :sl2:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl2:
+# Type: error
+# Description
+# :sl2:
+# Type: error
+# Description
+# :sl2:
+# Type: error
+# Description
+# :sl2:
+# Type: error
+# Description
+# :sl2:
+# Type: error
+# Description
+# :sl2:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl4:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl4:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl4:
+# Type: error
+# Description
+# :sl4:
+# Type: error
+# Description
+# :sl4:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl4:
+# Type: error
+# Description
+# :sl4:
+# Type: error
+# Description
+# :sl4:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl3:
+# #-#-#-#-#  templates.pot (partman-zfs)  #-#-#-#-#
+# Type: error
+# Description
+# :sl4:
+# Type: error
+# Description
+# :sl4:
+# Type: error
+# Description
+# :sl4:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl3:
+# Type: error
+# Description
+# :sl3:
+# Type: error
+# Description
+# :sl3:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl3:
+# Type: error
+# Description
+# :sl3:
+# Type: error
+# Description
+# :sl3:
+# Type: error
+# Description
+# :sl3:
+# Type: error
+# Description
+# :sl3:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl3:
+# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
+# Type: error
+# Description
+# :sl3:
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../clock-setup.templates:9001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
-msgstr "A /var/log/syslog vagy a 4. virtuális konzol adja a részleteket."
+msgstr ""
+"Részletek a /var/log/syslog-ban vagy a 4. virtuális konzolon találhatók."
 
+# Type: boolean
+# Description
+# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -170,4 +294,4 @@ msgid ""
 "If you choose to not wait for hwclock to finish setting the clock, this "
 "system's clock may not be set correctly."
 msgstr ""
-"Ha nem várjuk meg a hwclock eredményét, a rendszer órája pontatlan maradhat."
+"Ha nem várja meg a hwclock eredményét, a rendszer órája pontatlan maradhat."
