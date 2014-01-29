@@ -64,7 +64,7 @@ Comment: Automatically selects geographically close, load balanced mirror
 
 Site: ftp.us.debian.org
 Alias: http.us.debian.org
-Includes: mirrors.kernel.org debian.osuosl.org debian.lcs.mit.edu mirror.mycre.ws debian.gtisc.gatech.edu
+Includes: mirrors.kernel.org debian.osuosl.org debian.csail.mit.edu mirror.mycre.ws debian.gtisc.gatech.edu
 Type: Push-Primary
 Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
 Archive-http: /debian/
@@ -992,7 +992,7 @@ Sponsor: KFKI Central Research Institute for Physics Computer Networking Center 
 IPv6: yes
 
 Site: ftp.hk.debian.org
-X-Alias: ftp.debian.org.hk
+Includes: ftp.debian.org.hk
 Type: leaf
 Archive-architecture: amd64 i386
 Archive-ftp: /debian/
@@ -1002,7 +1002,22 @@ Archive-upstream: ftp.de.debian.org
 X-CDImage-ftp: /debian-cd/
 X-CDImage-http: /debian-cd/
 X-CDImage-rsync: debian-cd/
-Maintainer: Roy Hiu-yeung Chan <hychan@debian.org.hk>, Anthony Wong <ypwong@debian.org.hk>, ypwong@gmail.com, Roy Hiu-yeung Chan <roy.the.geek@gmail.com>
+Country: HK Hong Kong
+Location: Hong Kong
+Sponsor: Hong Kong Debian enthusiasts http://www.debian.org.hk/
+IPv6: no
+
+Site: ftp.debian.org.hk
+Type: leaf
+Archive-architecture: amd64 i386
+Archive-ftp: /debian/
+Archive-http: /debian/
+Archive-rsync: debian/
+Archive-upstream: ftp.de.debian.org
+X-CDImage-ftp: /debian-cd/
+X-CDImage-http: /debian-cd/
+X-CDImage-rsync: debian-cd/
+Maintainer: Roy Hiu-yeung Chan <hychan@debian.org.hk>, Anthony Wong <ypwong@debian.org.hk>, ypwong@gmail.com, Roy Hiu-yeung Chan <roy.the.geek@gmail.com>, foka@debian.org
 Country: HK Hong Kong
 Location: Hong Kong
 Sponsor: Hong Kong Debian enthusiasts http://www.debian.org.hk/
@@ -1711,15 +1726,15 @@ Location: S&atilde;o Paulo
 Sponsor: University of Sao Paulo State - AI http://www.unesp.br/ai
 IPv6: yes
 
-Site: debian.lcs.mit.edu
-Alias: debian.csail.mit.edu
+Site: debian.csail.mit.edu
+Alias: debian.lcs.mit.edu
 Type: Push-Primary
 Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: syncproxy.wna.debian.org
-Maintainer: Noah Meyerhans <noahm@lcs.mit.edu>
+Maintainer: Steve Jahl <jahl@csail.mit.edu>, dsa-contact@csail.mit.edu
 Country: US United States
 Location: Cambridge, Massachusetts
 Sponsor: MIT Computer Science and Artificial Intelligence Laboratory http://www.csail.mit.edu/
@@ -3398,7 +3413,7 @@ Ports-http: /debian-ports/
 Ports-rsync: debian-ports/
 Ports-upstream: ftp.debian-ports.org
 Maintainer: Jaeho Shin <ftp@ftp.kaist.ac.kr>
-Country: KR Korea
+Country: KR Korea, Republic of
 Location: Daejeon
 Sponsor: Korea Advanced Institute of Science and Technology http://www.kaist.ac.kr/
 Sponsor: SPARCS http://sparcs.kaist.ac.kr/
@@ -3472,22 +3487,27 @@ Location: Curitiba
 Sponsor: Pontif&iacute;cia Universidade Cat&oacute;lica do Paran&aacute; http://www.pucpr.br/
 IPv6: no
 
-Site: debian.mines.inpl-nancy.fr
-Alias: ftp.mines.inpl-nancy.fr
+Site: debian.univ-lorraine.fr
+Alias: debian.mines.inpl-nancy.fr
 Type: Push-Secondary
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-upstream: ftp.fr.debian.org
+Archive-method: push 
+Backports-ftp: /debian-backports/                                                                                                                         
+Backports-http: /debian-backports/
+Backports-upstream: ftp.fr.debian.org
 CDImage-ftp: /debian-cd/
 CDImage-http: /debian-cd/
 CDImage-architecture: amd64 i386 multi-arch
-Archive-upstream: ftp.fr.debian.org
-Maintainer: Arnaud Gavara <ftp@mines.inpl-nancy.fr>
+CDImage-upstream: ftp.fr.debian.org
+Maintainer: DN Infra <debian-contact@univ-lorraine.fr>
 Country: FR France
 Location: Nancy
-Sponsor: Ecole Nationale Superieure des Mines de Nancy http://www.mines.inpl-nancy.fr/
-Comment: Connected via two 100Mbit NICs.
+Sponsor: Université de Lorraine http://www.univ-lorraine.fr/
 IPv6: no
+Bandwidth: 1Gbps
 
 Site: ftp.uni-bayreuth.de
 Alias: btr0x2.rz.uni-bayreuth.de
@@ -4754,10 +4774,10 @@ Country: SK Slovakia
 IPv6: no
 
 Site: ftp.debian.sk
-Alias: debian.sk
-Alias: mirrors.nextra.sk
-Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Aliases: debian.sk
+Aliases: mirrors.gts.sk
+Type: Push-Secondary
+Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -4768,16 +4788,11 @@ Backports-http: /debian-backports/
 Backports-rsync: debian-backports/
 Backports-upstream: syncproxy3.eu.debian.org
 Backports-method: push
-Volatile-ftp: /debian-volatile/
-Volatile-http: /debian-volatile/
-Volatile-rsync: debian-volatile/
-Volatile-upstream: kassia.debian.org
-Backports-method: push
-Maintainer: Matus UHLAR - fantomas <ftpmaster@nextra.sk>
+Maintainer: Matus UHLAR - fantomas <ftpmaster@debian.sk>
 Country: SK Slovakia
-Location: Bratislava
-Sponsor: GTS Nextra http://www.gtsnextra.sk/
-Updates: twice
+Location: Bratislava, Slovakia
+Sponsor: GTS Slovakia http://www.gts.sk/
+Updates: push
 Bandwidth: 100Mbps
 IPv6: no
 
@@ -5246,7 +5261,7 @@ IPv6: no
 Archive-upstream: ftp1.us.debian.org
 CDImage-upstream: cdimage.debian.org
 Updates: four
-Maintainer: James Paussa <james@overthewire.com.au>
+Maintainer: noc@overthewire.com.au
 Country: AU Australia
 Sponsor: Over The Wire http://www.overthewire.com.au
 Bandwidth: 1Gbps
@@ -5373,9 +5388,9 @@ Security-http: /debian-security/
 Security-rsync: /debian-security/
 Security-upstream: security.debian.org
 IPv6: no
-Maintainer: Kurt Roeckx <kurt@roeckx.be>
+Maintainer: Kurt Roeckx <kurt@roeckx.be>, mirror-admin@as35701.net
 Country: BE Belgium
-Sponsor: Globalaxs http://www.globalaxs.com/
+Sponsor: Bart Champagne http://www.as35701.net/
 Bandwidth: 1Gbps
 
 Site: mirror.in.th
@@ -5892,8 +5907,8 @@ Archive-http: /debian/
 IPv6: no
 Archive-upstream: ftp.kr.debian.org
 Maintainer: Sang-Kil Park <likejazz@gmail.com>
-Country: KR Korea
-Location: Seoul, Korea
+Country: KR Korea, Republic of
+Location: Seoul
 Sponsor: Daum Communications Corp. http://www.daum.net/
 Bandwidth: 1Gbps
 
@@ -6511,22 +6526,24 @@ Maintainer: Ondrej Zuffa <linux@superhosting.cz>
 Country: CZ Czech Republic
 Bandwidth: 100Mbps
 
-Site: debian.md
+Site: mirror.as43289.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 powerpc
+Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
+Archive-upstream: ftp.de.debian.org
+Archive-method: push
 Security-ftp: /debian-security/
 Security-rsync: debian-security/
 Security-http: /debian-security/
-IPv6: no
-Archive-upstream: ftp.ua.debian.org
-Security-upstream: ftp.ua.debian.org
-Maintainer: Vitalie Lazu <vitalie.lazu@gmail.com>
+Security-upstream: ftp.de.debian.org
+IPv6: yes
+Maintainer: Sven Wiese <noc@trabia.net>
 Country: MD Moldova
-Location: Chi&#537;in&#259;u
-Sponsor: WEB NG SRL http://www.webng.md/
+Location: Chisinau
+Sponsor: Trabia-Network http://www.trabia.net
+Bandwidth: 1Gps
 
 Site: mirror.debian.mn
 Type: leaf
@@ -7024,15 +7041,18 @@ Site: debian.cc.lehigh.edu
 Type: Push-Secondary
 Archive-architecture: amd64 i386
 Archive-http: /debian/
+Archive-rsync: debian/
 Archive-upstream: debian.lcs.mit.edu
+Backports-http: /debian-backports/
+Backports-rsync: debian-backports/
+Backports-upstream: ftp.at.debian.org
 IPv6: no
-X-Backports-http: /debian-backports/
-X-Backports-upstream: mirror.csclub.uwaterloo.ca
-Updates: once
-Maintainer: Keith Erekson <keith.erekson@gmail.com>, keith@lehigh.edu, hostmaster@lehigh.edu
+Updates: push
+Maintainer: Keith Erekson <keith.erekson@gmail.com>, hostmaster@lehigh.edu
 Country: US United States
-Location: Bethlehem, PA (USA)
-Comment: 300Mbps, Internet2
+Location: Bethlehem, Pennsylvania
+Sponsor: Lehigh University http://www.lehigh.edu/
+Comment: 1Gbps, multiple ISPs including Internet2
 
 Site: mirror.buildd.net
 Type: Push-Secondary
@@ -7053,20 +7073,24 @@ Bandwidth: 100Mbps
 
 Site: ftp.lecl.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 armel armhf i386 ia64
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-method: push
 Archive-upstream: ftp.ru.debian.org
+Backports-ftp: /debian-backports/
+Backports-http: /debian-backports/
+Backports-rsync: debian-backports/
+Backports-upstream: ftp.ru.debian.org
 CDImage-ftp: /debian-cd/
 CDImage-http: /debian-cd/
 CDImage-rsync: debian-cd/
 CDImage-upstream: ftp.ru.debian.org
-IPv6: no
-Maintainer: Lee YeoSong <mirroradmin@lecl.net>
-Country: KR Korea
-Location: Seoul, South Korea
+IPv6: yes
+Maintainer: Lee Yeosong <mirroradmin@lecl.net>
+Country: KR Korea, Republic of
+Location: Seoul
 Sponsor: Love-Angel Electronic-Computation Laboratory http://www.lecl.net/
 Bandwidth: 100Mbps shared
 
@@ -8239,7 +8263,7 @@ IPv6: no
 Archive-upstream: ftp.jp.debian.org
 Updates: four
 Maintainer: peter jang <ftpadm@neowiz.com>
-Country: KR Korea
+Country: KR Korea, Republic of
 Location: Seoul
 Sponsor: NeowizGames http://www.pmang.com
 Bandwidth: 1Gbps
@@ -8694,6 +8718,7 @@ Maintainer: Steve Noorderbroek <debian@telsatbb.vu>
 Country: VU Vanuatu
 Sponsor: Telsat Broadband Ltd. http://www.telsatbb.vu
 Bandwidth: 100Mbps
+Restricted-to: country
 
 Site: debian.univ-tlse2.fr
 Type: leaf
@@ -8894,3 +8919,78 @@ Country: AU Australia
 Location: Melbourne, Australia
 Sponsor: Hostcentral http://www.hostcentral.net.au/
 Bandwidth: 1Gbps
+
+Site: debian.os6.org
+Aliases: debian.os6.org
+Type: leaf
+CDImage-http: /debian-cd/
+CDImage-rsync: debian-cd/
+IPv6: yes
+CDImage-upstream: mirrors.kernel.org
+Updates: four
+Maintainer: Shaun <debianmirror@os6.org>
+Country: US United States
+Location: Irvine, CA
+Sponsor: http://os6.org http://os6.org
+Bandwidth: 1Gbps
+
+Site: mirror.zol.co.zw
+Type: leaf
+Archive-architecture: amd64 armel armhf i386
+Archive-ftp: /debian/
+Archive-http: /debian/
+Archive-rsync: debian/
+Backports-ftp: /debian-backports/
+Backports-http: /debian-backports/
+Backports-rsync: debian-backports/
+IPv6: no
+Archive-upstream: ftp.uk.debian.org
+Backports-upstream: ftp.uk.debian.org
+Updates: four
+Maintainer: Anthony Somerset <webmaster@somersettechsolutions.co.uk>
+Country: ZW Zimbabwe
+Location: Harare, Zimbabwe
+Sponsor: Zimbabwe Online http://www.zol.co.zw
+Comment: international bandwith is limited to 100mbps, but within Zimbabwe it is connected at up to 1gbps
+Bandwidth: 1Gbps
+
+Site: buaya.klas.or.id
+Type: leaf
+Archive-architecture: amd64 armel armhf i386 kfreebsd-amd64 kfreebsd-i386
+Archive-ftp: /debian/
+Archive-http: /debian/
+Archive-rsync: debian/
+Archive-upstream: ftp.kr.debian.org
+Backports-architecture: amd64 armel armhf i386 kfreebsd-amd64 kfreebsd-i386
+Backports-ftp: /debian-backports/
+Backports-http: /debian-backports/
+Backports-rsync: debian-backports/
+Backports-upstream: mirror.unej.ac.id
+CDImage-ftp: /debian-cd/
+CDImage-http: /debian-cd/
+CDImage-rsync: debian-cd/
+Backports-upstream: cdimage.debian.org
+IPv6: yes
+Updates: four
+Maintainer: Mahyuddin Susanto <ftpmaster@buaya.klas.or.id>
+Country: ID Indonesia
+Location: Surabaya, East Java, Indonesia
+Sponsor: PT Rahajasa Media Internet (RADNET) http://www.rad.net.id
+Bandwidth: 1Gbps
+Comment: 100Mbps international
+
+Site: debian.asis.io
+Aliases: ftp.asis.io
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-ftp: /debian/
+Archive-http: /debian/
+Archive-rsync: debian/
+IPv6: no
+Archive-upstream: ftp2.de.debian.org
+Updates: four
+Maintainer: factoreal <factoreal@riseup.net>
+Country: IR Iran, Islamic Republic of
+Location: Tehran, Iran
+Sponsor: ASIS Security Group http://asis.io
+Bandwidth: 100Mbps
