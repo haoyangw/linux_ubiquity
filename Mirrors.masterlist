@@ -1283,7 +1283,7 @@ Site: glua.ua.pt
 Alias: ftp.ua.pt
 Alias: debian.ua.pt
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 i386
 Archive-ftp: /mirrors/distro/debian/archive/
 Archive-http: /mirrors/distro/debian/archive/
 Archive-upstream: ftp.de.debian.org
@@ -4906,7 +4906,7 @@ Old-ftp: /debian-archive/
 Old-http: /debian-archive/
 Old-rsync: debian-archive/
 Old-upstream: archive.debian.org
-Ports-architecture: alpha arm64 hppa m68k powerpcspe ppc64 sh4 sparc64 x32
+Ports-architecture: alpha hppa m68k powerpcspe ppc64 sh4 sparc64
 Ports-ftp: /debian-ports/
 Ports-http: /debian-ports/
 Ports-rsync: debian-ports/
@@ -4935,9 +4935,9 @@ IPv6: no
 
 Site: cesium.di.uminho.pt
 Type: leaf
-Archive-ftp: /pub/debian/
-Archive-http: /pub/debian/
-Archive-rsync: debian/
+X-Archive-ftp: /pub/debian/
+X-Archive-http: /pub/debian/
+X-Archive-rsync: debian/
 Archive-upstream: ftp.ch.debian.org
 Archive-architecture: amd64 i386
 Maintainer: Ruben Fonseca <caos@di.uminho.pt>
@@ -5823,7 +5823,7 @@ Bandwidth: 1Gbps
 
 Site: debian.univ-reims.fr
 Type: leaf
-Archive-architecture: amd64 armhf i386 kfreebsd-amd64 kfreebsd-i386 s390x
+Archive-architecture: amd64 i386
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.fr.debian.org
@@ -6695,8 +6695,8 @@ Bandwidth: 1Gbps
 Site: mirror.transact.net.au
 Type: leaf
 Archive-architecture: amd64 armel armhf i386 kfreebsd-amd64 kfreebsd-i386 s390x
-Archive-ftp: /debian/
-Archive-http: /debian/
+X-Archive-ftp: /debian/
+X-Archive-http: /debian/
 IPv6: no
 Archive-upstream: mirror.linux.org.au
 Updates: once
@@ -6704,6 +6704,7 @@ Maintainer: Network Operations <noc@transact.net.au>
 Country: AU Australia
 Location: Canberra, ACT, Australia
 Sponsor: TransACT Communications http://www.transact.com.au/
+Comment: mirror is gone. iinet's mirror is in the same network
 
 Site: mirrors.modwest.com
 Type: leaf
@@ -6770,7 +6771,7 @@ Volatile-http: /debian-volatile/
 Volatile-rsync: debian-volatile/
 Volatile-upstream: kassia.debian.org
 Volatile-method: push
-Ports-architecture: alpha arm64 hppa m68k powerpcspe ppc64 sh4 sparc64 x32
+Ports-architecture: alpha hppa m68k powerpcspe ppc64 sh4 sparc64 x32
 Ports-ftp: /debian-ports/
 Ports-http: /debian-ports/
 Ports-rsync: debian-ports/
@@ -6786,7 +6787,7 @@ Bandwidth: 1Gbps
 
 Site: mirrors.bloomu.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf i386 ia64 kfreebsd-amd64 kfreebsd-i386 powerpc
+Archive-architecture: amd64 armel armhf i386 kfreebsd-amd64 kfreebsd-i386 powerpc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7803,7 +7804,7 @@ Bandwidth: 1Gbps
 
 Site: mirrors.serverhost.ro
 Type: leaf
-Archive-architecture: amd64 armhf i386 kfreebsd-amd64 kfreebsd-i386 s390x
+Archive-architecture: amd64 armhf i386 s390x
 Archive-http: /debian/
 IPv6: no
 Archive-upstream: ftp.ro.debian.org
@@ -7915,7 +7916,7 @@ Bandwidth: 100Mbps
 
 Site: debian.mirror.netelligent.ca
 Type: leaf
-Archive-architecture: amd64 i386 ia64 kfreebsd-amd64 kfreebsd-i386
+Archive-architecture: amd64 i386
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8491,26 +8492,6 @@ Location: Surabaya, East Java, Indonesia
 Sponsor: DATAUTAMA-NET-ID http://datautama.net.id/
 Bandwitdh: 100Mbps
 Comment: 100Mbps global, 1Gbps IIX-JI (Indonesia Internet Exchange - Jawa Timur), 1Gbps ODIX (Omadata Internet Exchange)
-
-Site: mirror.stshosting.co.uk
-Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
-Archive-ftp: /debian/
-Archive-http: /debian/
-Archive-rsync: debian/
-Backports-ftp: /debian-backports/
-Backports-http: /debian-backports/
-Backports-rsync: debian-backports/
-IPv6: no
-Archive-upstream: ftp.uk.debian.org
-Backports-upstream: ftp.uk.debian.org
-Updates: push
-Maintainer: Anthony Somerset <contact@somersettechsolutions.co.uk>
-Country: GB United Kingdom
-Location: Coventry, United Kingdom
-Sponsor: Somerset Technical Solutions LTD http://www.somersettechsolutions.co.uk
-Comment: Working to add IPv6
-Bandwidth: 100Mbps
 
 Site: mirrors.advancedhosters.com
 Type: leaf
