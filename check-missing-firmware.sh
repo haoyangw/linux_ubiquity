@@ -246,15 +246,6 @@ check_for_firmware() {
 }
 
 while check_missing && ask_load_firmware; do
-	# If LOOPMOUNT is used, check the (busy) device from which the ISO is loaded
-	db_get cdrom-detect/cdrom_loopdev || true
-	if [ "$RET" ]; then
-		log "Check on /loop for firmware"
-		if [ -d /loop/firmware ]; then
-			check_for_firmware /loop/firmware/*.deb /loop/firmware/*.udeb
-		fi
-	fi
-
 	# first, check if needed firmware (u)debs are available on the
 	# PXE initrd or the installation CD.
 	if [ -d /firmware ]; then
