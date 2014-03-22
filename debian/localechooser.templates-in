@@ -53,7 +53,6 @@ _Description: Configure locales
 
 Template: localechooser/languagelist
 Type: select
-Choices-C: ${CODES}
 Choices: ${NAMES_EN}
 Choices-en.UTF-8: ${NAMES_BOTH}
 Default: en
@@ -186,7 +185,6 @@ _Description: Listed are locations for: %s. Use the <Go Back> option to select a
 
 Template: localechooser/preferred-locale
 Help: localechooser/help/locale
-Choices-C: ${CHOICES-C}
 Choices: ${CHOICES}
 Type: select
 #flag:translate!:2
