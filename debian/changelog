@@ -1,12 +1,13 @@
 partman-basicfilesystems (96) UNRELEASED; urgency=low
 
-  * Use only mkswap instead of parted to format swap, since this is no
-    longer supported in parted3.
-  * Remove parted-based swap checking, as there is no such thing as fscking
-    swap.
-  * Use dosfstools to format and check fat filesystems rather than
-    libparted.
-  * Use mke2fs instead of libparted.
+  * Remove reliance on libparted's filesystem handling (closes: #738922):
+    - Use only mkswap instead of parted to format swap, since this is no
+      longer supported in parted3.
+    - Remove parted-based swap checking, as there is no such thing as
+      fscking swap.
+    - Use dosfstools to format and check fat filesystems rather than
+      libparted.
+    - Use mke2fs instead of libparted.
 
  -- Phillip Susi <psusi@ubuntu.com>  Wed, 12 Feb 2014 15:56:24 -0500
 
