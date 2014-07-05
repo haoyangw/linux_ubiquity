@@ -4,6 +4,8 @@ partman-basicfilesystems (96) UNRELEASED; urgency=low
     longer supported in parted3.
   * Remove parted-based swap checking, as there is no such thing as fscking
     swap.
+  * Use dosfstools to format and check fat filesystems rather than
+    libparted.
 
  -- Phillip Susi <psusi@ubuntu.com>  Wed, 12 Feb 2014 15:56:24 -0500
 
