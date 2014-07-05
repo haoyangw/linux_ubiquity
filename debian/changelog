@@ -6,6 +6,7 @@ partman-basicfilesystems (96) UNRELEASED; urgency=low
     swap.
   * Use dosfstools to format and check fat filesystems rather than
     libparted.
+  * Use mke2fs instead of libparted.
 
  -- Phillip Susi <psusi@ubuntu.com>  Wed, 12 Feb 2014 15:56:24 -0500
 
