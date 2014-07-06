@@ -1,5 +1,6 @@
-partman-basicfilesystems (96) UNRELEASED; urgency=low
+partman-basicfilesystems (96) unstable; urgency=low
 
+  [ Phillip Susi ]
   * Remove reliance on libparted's filesystem handling (closes: #738922):
     - Use only mkswap instead of parted to format swap, since this is no
       longer supported in parted3.
@@ -9,7 +10,7 @@ partman-basicfilesystems (96) UNRELEASED; urgency=low
       libparted.
     - Use mke2fs instead of libparted.
 
- -- Phillip Susi <psusi@ubuntu.com>  Wed, 12 Feb 2014 15:56:24 -0500
+ -- Colin Watson <cjwatson@debian.org>  Sun, 06 Jul 2014 01:32:41 +0100
 
 partman-basicfilesystems (95) unstable; urgency=low
 
