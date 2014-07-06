@@ -1,4 +1,4 @@
-partman-basicfilesystems (97) UNRELEASED; urgency=medium
+partman-basicfilesystems (97) unstable; urgency=medium
 
   * dosfstools has a good deal of Linux-specific code and isn't currently
     buildable on non-Linux architectures, so we can't create or check FAT
@@ -7,7 +7,7 @@ partman-basicfilesystems (97) UNRELEASED; urgency=medium
     Linux-only, and disable relevant features at run-time when it is
     unavailable (closes: #753964).
 
- -- Colin Watson <cjwatson@debian.org>  Sun, 06 Jul 2014 21:47:55 +0100
+ -- Colin Watson <cjwatson@debian.org>  Sun, 06 Jul 2014 21:51:13 +0100
 
 partman-basicfilesystems (96) unstable; urgency=low
 
