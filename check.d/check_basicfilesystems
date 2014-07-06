@@ -4,8 +4,10 @@
 
 if search-path fsck.fat; then
 	FSCK_FAT=fsck.fat
-else
+elif search-path dosfsck; then
 	FSCK_FAT=dosfsck
+else
+	FSCK_FAT=
 fi
 
 for dev in $DEVICES/*; do
@@ -27,6 +29,10 @@ for dev in $DEVICES/*; do
 		filesystem=$(cat $id/acting_filesystem)
 		case $filesystem in
 		    fat16|fat32)
+			# We can't check FAT filesystems if dosfstools is
+			# unavailable (i.e. on non-Linux architectures), but
+			# it's probably OK to just allow mounting them.
+			[ "$FSCK_FAT" ] || continue
 			log "Check the file system in $dev/$id"
 			template=partman-basicfilesystems/progress_checking
 			RET=''
