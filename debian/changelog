@@ -1,3 +1,10 @@
+partman-base (174) UNRELEASED; urgency=low
+
+  * parted_server: Remove support for filesystem create/check/copy, which is
+    no longer supported in parted 3 (closes: #738923).
+
+ -- Phillip Susi <psusi@ubuntu.com>  Sun, 13 Jul 2014 01:30:54 +0100
+
 partman-base (173) unstable; urgency=medium
 
   [ Updated translations ]
