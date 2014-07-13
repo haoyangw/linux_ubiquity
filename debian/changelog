@@ -8,6 +8,8 @@ partman-base (174) UNRELEASED; urgency=low
   * Convert to autoconf/automake, allowing us to detect whether libparted >=
     3.1 is present at build time and only link with -lparted-fs-resize in
     that case.
+  * Remove support for CHECK_FILE_SYSTEM, CREATE_FILE_SYSTEM, and
+    COPY_PARTITION from partman-command, matching changes to parted_server.
 
  -- Phillip Susi <psusi@ubuntu.com>  Sun, 13 Jul 2014 01:30:54 +0100
 
