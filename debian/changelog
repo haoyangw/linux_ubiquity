@@ -1,4 +1,4 @@
-partman-base (174) UNRELEASED; urgency=low
+partman-base (174) unstable; urgency=low
 
   [ Phillip Susi ]
   * parted_server: Remove support for filesystem create/check/copy, which is
@@ -11,7 +11,7 @@ partman-base (174) UNRELEASED; urgency=low
   * Remove support for CHECK_FILE_SYSTEM, CREATE_FILE_SYSTEM, and
     COPY_PARTITION from partman-command, matching changes to parted_server.
 
- -- Phillip Susi <psusi@ubuntu.com>  Sun, 13 Jul 2014 01:30:54 +0100
+ -- Colin Watson <cjwatson@debian.org>  Mon, 14 Jul 2014 09:41:29 +0100
 
 partman-base (173) unstable; urgency=medium
 
