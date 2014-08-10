@@ -6,7 +6,7 @@
 # translation of debian-installer_packages_po_sublevel1_da.po to
 # Danish messages for debian-installer.
 # This file is distributed under the same license as debian-installer.
-# Joe Hansen <joedalton2@yahoo.dk>, 2011, 2012, 2013.
+# Joe Hansen <joedalton2@yahoo.dk>, 2011, 2012, 2013, 2014.
 # Ask Hjorth Larsen <asklarsen@gmail.com>, 2010.
 # Mads Bille Lundby <lundbymads@gmail.com, 2009.
 # Henrik Christian Grove <debian@3001.dk>, 2008.
@@ -39,7 +39,7 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_da\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2013-11-29 20:50+0000\n"
-"PO-Revision-Date: 2013-10-10 20:12+0200\n"
+"PO-Revision-Date: 2014-08-10 20:20+0200\n"
 "Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: <dansk@dansk-gruppen.dk>\n"
 "Language: da\n"
@@ -418,8 +418,7 @@ msgstr "Det monteringspunkt, du angav, er ugyldigt."
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr ""
-"Monteringspunkter skal starte med \"/\". De må ikke indeholde mellemrum."
+msgstr "Monteringspunkter skal starte med »/«. De må ikke indeholde mellemrum."
 
 #. Type: string
 #. Description
@@ -638,7 +637,7 @@ msgstr "Monteringsvalg kan justere filsystemets opførsel."
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:42001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - opdatér ikke inode-tilgangstider ved hver tilgang"
+msgstr "noatime - opdater ikke inode-tilgangstider ved hver tilgang"
 
 #. Type: text
 #. Description
@@ -646,10 +645,8 @@ msgstr "noatime - opdatér ikke inode-tilgangstider ved hver tilgang"
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:43001
-#, fuzzy
-#| msgid "noatime - do not update inode access times at each access"
 msgid "nodiratime - do not update directory inode access times"
-msgstr "noatime - opdatér ikke inode-tilgangstider ved hver tilgang"
+msgstr "nodiratime - opdater ikke tilgangstider for mappe-inode"
 
 #. Type: text
 #. Description
@@ -658,7 +655,7 @@ msgstr "noatime - opdatér ikke inode-tilgangstider ved hver tilgang"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - opdatér inode-tilgangstider relativt til ændringstider"
+msgstr "relatime - opdater inode-tilgangstider relativt til ændringstider"
 
 #. Type: text
 #. Description
@@ -677,7 +674,7 @@ msgstr "nodev - understøt ikke specielle tegn- eller blok-enhedsfiler"
 #: ../partman-basicfilesystems.templates:46001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
 msgstr ""
-"nosuid - ignorér bittene set-user-identifier eller set-group-identifier"
+"nosuid - ignorer bittene set-user-identifier eller set-group-identifier"
 
 #. Type: text
 #. Description
@@ -758,7 +755,7 @@ msgstr "notail - undlad at mase filer ind i filsystemtræet"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr ""
+msgstr "discard - trim frigjorte blokke fra underliggende blokenhed"
 
 #. Type: text
 #. Description
