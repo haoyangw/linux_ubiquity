@@ -1,3 +1,10 @@
+partman-base (175) UNRELEASED; urgency=medium
+
+  * Make tests cope with parted 3.2 automatically creating a partition when
+    creating a fresh loop label (closes: #757662).
+
+ -- Colin Watson <cjwatson@debian.org>  Sun, 10 Aug 2014 16:34:07 +0100
+
 partman-base (174) unstable; urgency=low
 
   [ Phillip Susi ]
