@@ -1,3 +1,11 @@
+partman-base (176) UNRELEASED; urgency=medium
+
+  * Merge from Ubuntu:
+    - Use the device's logical sector size throughout rather than
+      PED_SECTOR_SIZE_DEFAULT (closes: #474698, LP: #1065281).
+
+ -- Colin Watson <cjwatson@debian.org>  Thu, 28 Aug 2014 19:35:51 +0100
+
 partman-base (175) unstable; urgency=medium
 
   * Make tests cope with parted 3.2 automatically creating a partition when
