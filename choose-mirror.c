@@ -701,9 +701,18 @@ static int validate_mirror(void) {
 	} else {
 		/* check if manually entered mirror is basically ok */
 		debconf_get(debconf, host);
-		if (debconf->value == NULL || strcmp(debconf->value, "") == 0 ||
-		    strchr(debconf->value, '/') != NULL)
+		if (debconf->value == NULL || strcmp(debconf->value, "") == 0)
 			valid = 0;
+		else {
+			const char *host_value = debconf->value;
+			char *scheme_end = strstr(host_value, "://");
+			if (scheme_end != NULL) {
+				host_value = scheme_end + sizeof("://") - 1;
+				debconf_set(debconf, host, host_value);
+			}
+			if (strchr(host_value, '/') != NULL)
+				valid = 0;
+		}
 		debconf_get(debconf, dir);
 		if (debconf->value == NULL || strcmp(debconf->value, "") == 0)
 			valid = 0;

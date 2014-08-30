@@ -1,3 +1,10 @@
+choose-mirror (2.58) UNRELEASED; urgency=medium
+
+  * Strip off any scheme part found at the start of mirror/*/hostname
+    (closes: #706191).
+
+ -- Colin Watson <cjwatson@debian.org>  Sat, 30 Aug 2014 21:47:14 +0100
+
 choose-mirror (2.57) unstable; urgency=medium
 
   [ Paul Wise ]
