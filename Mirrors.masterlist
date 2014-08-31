@@ -1,5 +1,6 @@
 Site: ftp-master.debian.org
 Type: Origin
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-rsync: debian/
 Backports-rsync: debian-backports/
 Country: US United States
@@ -20,6 +21,7 @@ IPv6: no
 Site: leda.debian.net
 Alias: ftp.debian-ports.org
 Type: Origin
+Ports-architecture: alpha arm64 hppa m68k powerpcspe ppc64 sh4 sparc32 x32
 Ports-rsync: debian-ports/
 Country: CA Canada
 IPv6: no
@@ -29,6 +31,7 @@ Type: GeoDNS
 Security-architecture: amd64 armel i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 sparc
 Security-ftp: /debian-security/
 Security-http: /debian-security/
+Security-rsync: debian-security/
 IPv6: yes
 Security-upstream: security-master.debian.org
 Comment: Automatically selects geographically close mirror
@@ -37,7 +40,7 @@ Comment: Automatically selects geographically close mirror
 
 Site: http.debian.net
 Type: GeoDNS
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Backports-http: /debian-backports/
 Security-http: /debian-security/
@@ -53,7 +56,7 @@ Sponsor: http://http.debian.net/
 
 Site: cdn.debian.net
 Type: GeoDNS
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-upstream: ftp-master.debian.org
 IPv6: no
@@ -66,7 +69,7 @@ Site: ftp.us.debian.org
 Alias: http.us.debian.org
 Includes: mirrors.kernel.org debian.osuosl.org debian.csail.mit.edu mirror.mycre.ws debian.gtisc.gatech.edu
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-ftp: /debian/
 Archive-rsync: debian/
@@ -126,7 +129,7 @@ IPv6: no
 Site: syncproxy.wna.debian.org
 Type: Push-Primary
 Alias: rietz.debian.org
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-rsync: debian/
 Archive-upstream: ftp-master.debian.org
 Archive-method: push
@@ -137,7 +140,7 @@ IPv6: no
 Site: syncproxy.eu.debian.org
 Type: Push-Primary
 Includes: debian.carnet.hr
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-rsync: debian/
 Archive-upstream: klecker.debian.org
 Archive-method: push
@@ -147,7 +150,7 @@ IPv6: yes
 Site: syncproxy3.eu.debian.org
 Type: Push-Primary
 Alias: merikanto.debian.org
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-rsync: debian/
 Archive-upstream: kassia.debian.org
 Archive-method: push
@@ -183,7 +186,7 @@ IPv6: yes
 Site: ftp.uk.debian.org
 Includes: free.hands.com
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -196,7 +199,7 @@ Site: free.hands.com
 Alias: debian.hands.com
 Alias: open.hands.com
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -220,7 +223,7 @@ IPv6: yes
 
 Site: mirror.aarnet.edu.au
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 X-Archive-http: /debian/
 Archive-rsync: debian/
@@ -249,7 +252,7 @@ IPv6: no
 
 Site: ftp.nluug.nl
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/os/Linux/distr/debian/
 Archive-http: /pub/os/Linux/distr/debian/
 Archive-upstream: ftp.nl.debian.org
@@ -290,7 +293,7 @@ X-Comment: will be offline Oct 2010: <1266578803.876949.632986167.124793.173@otr
 Site: ftp.dk.debian.org
 Includes: mirrors.dotsrc.org
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -302,7 +305,7 @@ IPv6: yes
 
 Site: mirrors.dotsrc.org
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -322,7 +325,7 @@ IPv6: yes
 Site: ftp.it.debian.org
 Includes: vlad-tepes.bofh.it
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -333,7 +336,7 @@ IPv6: no
 Site: vlad-tepes.bofh.it
 Alias: ftp.bofh.it
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -369,7 +372,7 @@ IPv6: no
 Site: ftp.gtlib.gatech.edu
 Alias: zaphod.gtlib.gatech.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -387,7 +390,7 @@ IPv6: yes
 Site: ftp.egr.msu.edu
 Alias: ike.egr.msu.edu
 Type: Push-Primary
-X-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+X-Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-ftp: /debian/
 X-Archive-http: /debian/
 X-Archive-rsync: debian/
@@ -452,7 +455,7 @@ IPv6: yes
 Site: ftp.tu-clausthal.de
 Alias: pegasus.rz.tu-clausthal.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/linux/debian/
 Archive-http: /pub/linux/debian/
 Archive-upstream: ftp.de.debian.org
@@ -468,7 +471,7 @@ IPv6: no
 Site: ftp.at.debian.org
 Includes: debian.sil.at
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -488,7 +491,7 @@ IPv6: yes
 Site: debian.sil.at
 Alias: ftp.debian.at
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -516,7 +519,7 @@ Site: ftp.de.debian.org
 Alias: ftp1.de.debian.org
 Alias: debian.inf.tu-dresden.de
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -599,7 +602,7 @@ X-Comment: still has debian-amd64
 Site: ftp.bg.debian.org
 Includes: debian.spnet.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -609,7 +612,7 @@ IPv6: yes
 
 Site: debian.spnet.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -622,7 +625,7 @@ IPv6: no
 
 Site: ftp-mirror.internap.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/debian/
 Archive-http: /pub/debian/
 Archive-upstream: ftp.gtlib.gatech.edu
@@ -644,34 +647,13 @@ IPv6: no
 Site: ftp.ru.debian.org
 Includes: mirror.mephi.ru
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: ftp.se.debian.org
 Country: RU Russian Federation
 IPv6: no
-
-Site: ftp.sunet.se
-Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
-Archive-ftp: /pub/Linux/distributions/debian/
-Archive-http: /pub/Linux/distributions/debian/
-Archive-rsync: Debian/
-Archive-upstream: ftp.se.debian.org
-NonUS-http: /pub/Linux/distributions/debian-non-US/
-NonUS-ftp: /pub/Linux/distributions/debian-non-US/
-NonUS-rsync: Debian-non-US/
-NonUS-upstream: non-us.debian.org
-X-CDImage-ftp: /pub/Linux/distributions/debian-cd/
-CDImage-http: /pub/Linux/distributions/debian-cd/
-CDImage-rsync: Debian-cd/
-Maintainer: archive@ftp.sunet.se
-Country: SE Sweden
-Location: Uppsala
-Sponsor: Swedish University Network http://www.sunet.se/
-Sponsor: Uppsala University http://www.uu.se/
-IPv6: yes
 
 Site: freedom.dicea.unifi.it
 Type: leaf
@@ -689,7 +671,7 @@ IPv6: no
 Site: ftp.pl.debian.org
 Includes: ftp.task.gda.pl
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-ftp: /debian/
 Archive-rsync: ftp/site/debian/
@@ -699,7 +681,7 @@ IPv6: yes
 
 Site: ftp.task.gda.pl
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-ftp: /debian/
 Archive-rsync: ftp/site/debian/
@@ -717,7 +699,7 @@ IPv6: yes
 
 Site: debian.inhost.pro
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 IPv6: yes
 Archive-upstream: ftp.pl.debian.org
@@ -755,7 +737,7 @@ IPv6: yes
 Site: ftp.iut-bm.univ-fcomte.fr
 Alias: debian.iut-bm.univ-fcomte.fr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -772,7 +754,7 @@ IPv6: no
 Site: debian.polytech-lille.fr
 Alias: ftp.eudil.fr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -787,7 +769,7 @@ Sponsor: Polytech'Lille http://www.polytech-lille.fr/
 Site: ftp.pt.debian.org
 Alias: ftp.uevora.pt
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-ftp: /debian/
 Archive-rsync: debian/
@@ -820,7 +802,7 @@ IPv6: yes
 Site: ftp.fr.debian.org
 Includes: debian.proxad.net
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -830,7 +812,7 @@ IPv6: yes
 
 Site: debian.proxad.net
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -849,7 +831,7 @@ IPv6: yes
 Site: ftp.tw.debian.org
 Alias: debian.linux.org.tw
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -878,7 +860,7 @@ Alias: ftp.free.fr
 Alias: ftp.online.fr
 Alias: ftp.proxad.fr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /mirrors/ftp.debian.org/
 Archive-http: /mirrors/ftp.debian.org/
 Archive-upstream: ftp.fr.debian.org
@@ -913,7 +895,7 @@ Aliases: ftp.mirrorservice.org
 Aliases: rsync.mirrorservice.org
 Aliases: www.mirrorservice.org
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /sites/ftp.debian.org/debian/
 Archive-ftp: /sites/ftp.debian.org/debian/
 Archive-rsync: ftp.debian.org/debian/
@@ -932,22 +914,9 @@ Location: Canterbury
 Sponsor: University of Kent School of Computing http://www.mirrorservice.org/
 IPv6: no
 
-Site: ftp.dti.ad.jp
-Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
-X-Archive-ftp: /pub/Linux/debian/
-X-Archive-http: /pub/Linux/debian/
-X-Archive-upstream: ftp.jp.debian.org
-NonUS-ftp: /pub/Linux/debian-non-US/
-Maintainer: ftp-admin@dti.ad.jp
-Country: JP Japan
-Location: Tokyo
-Sponsor: Dream Train Internet Inc. http://www.dti.ad.jp/
-IPv6: yes
-
 Site: ftp.esat.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /pub/linux/debian/
 Archive-ftp: /pub/linux/debian/
 Archive-upstream: ftp.ie.debian.org
@@ -977,7 +946,7 @@ IPv6: no
 
 Site: ftp.kfki.hu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/linux/debian/
 Archive-http: /linux/debian/
 Archive-rsync: ftp/linux/debian/
@@ -1026,7 +995,7 @@ IPv6: no
 Site: gd.tuwien.ac.at
 Alias: ftp.tuwien.ac.at
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /opsys/linux/debian/
 Archive-upstream: ftp.de.debian.org
 X-CDImage-http: /opsys/linux/debian-cd/
@@ -1040,7 +1009,7 @@ Site: ftp.no.debian.org
 Alias: ftp.uninett.no
 Alias: ftp.uio.no
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1061,7 +1030,7 @@ IPv6: yes
 Site: ftp.icm.edu.pl
 Alias: sunsite.icm.edu.pl
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/Linux/debian/
 Archive-http: /pub/Linux/debian/
 Archive-rsync: debian/
@@ -1080,7 +1049,7 @@ IPv6: yes
 
 Site: ftp.freenet.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.de.debian.org
@@ -1095,7 +1064,7 @@ Site: mirrors.linux.iu.edu
 Alias: ftp.uwsg.indiana.edu
 Alias: uwsg.iu.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /linux/debian/
 Archive-http: /linux/debian/
 Archive-upstream: debian.osuosl.org
@@ -1109,7 +1078,7 @@ IPv6: no
 Site: ftp.hu.debian.org
 Includes: ftp.fsn.hu
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: linux/debian/
@@ -1135,7 +1104,7 @@ IPv6: no
 Site: ftp.nz.debian.org
 Includes: ftp.citylink.co.nz
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1145,7 +1114,7 @@ IPv6: no
 
 Site: ftp.citylink.co.nz
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1166,7 +1135,7 @@ IPv6: no
 
 Site: ftp.eq.uc.pt
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/software/Linux/debian/
 Archive-http: /software/Linux/debian/
 Archive-upstream: ftp.pt.debian.org
@@ -1194,7 +1163,7 @@ IPv6: yes
 
 Site: ftp.uni-erlangen.de
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.nl.debian.org
@@ -1206,7 +1175,7 @@ IPv6: yes
 
 Site: debian.otenet.gr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/linux/debian/
 Archive-http: /debian/
 Archive-upstream: ftp.fr.debian.org
@@ -1221,7 +1190,7 @@ IPv6: no
 Site: dennou-k.gfd-dennou.org
 Alias: dennou-k.gaia.h.kyoto-u.ac.jp
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1236,7 +1205,7 @@ IPv6: no
 Site: dennou-q.gfd-dennou.org
 Alias: dennou-q.geo.kyushu-u.ac.jp
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: dennou-k.gfd-dennou.org
@@ -1250,7 +1219,7 @@ IPv6: no
 Site: ftp2.fr.debian.org
 Alias: ftp.oleane.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1297,7 +1266,7 @@ IPv6: no
 Site: debian.uchicago.edu
 Alias: linux.uchicago.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.egr.msu.edu
@@ -1322,7 +1291,7 @@ IPv6: no
 Site: ftp.se.debian.org
 Includes: ftp.acc.umu.se
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1334,7 +1303,7 @@ IPv6: yes
 Site: ftp.acc.umu.se
 Alias: churchill.acc.umu.se
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1357,7 +1326,7 @@ IPv6: yes
 Site: carroll.aset.psu.edu
 Alias: carroll.cac.psu.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/linux/distributions/debian/
 Archive-http: /pub/linux/distributions/debian/
 Archive-rsync: debian/
@@ -1375,7 +1344,7 @@ X-Comment: http daemon often reach max connections
 Site: ftp.informatik.rwth-aachen.de
 Alias: sunsite.informatik.rwth-aachen.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/Linux/debian/
 Archive-http: /ftp/pub/Linux/debian/
 Archive-upstream: ftp.de.debian.org
@@ -1405,7 +1374,7 @@ IPv6: no
 Site: ftp.fi.debian.org
 Includes: trumpetti.atm.tut.fi
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1417,7 +1386,7 @@ IPv6: yes
 
 Site: trumpetti.atm.tut.fi
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1433,11 +1402,12 @@ Maintainer: Heikki Vatiainen <ice-mirror@cs.tut.fi>
 Country: FI Finland
 Location: Tampere
 Sponsor: Tampere University of Technology http://www.tut.fi/
+Bandwidth: 1Gbps
 IPv6: yes
 
 Site: ftp-stud.hs-esslingen.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1463,7 +1433,7 @@ Bandwidth: 2Gbps
 Site: debian.sh.cvut.cz
 Alias: ftp.sh.cvut.cz
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-nfs: /debian/
@@ -1490,7 +1460,7 @@ IPv6: no
 
 Site: mirrors.kernel.org
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1507,7 +1477,7 @@ IPv6: no
 
 Site: mirrors.nl.kernel.org
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-ftp: /debian/
 X-Archive-http: /debian/
 X-Archive-rsync: debian/
@@ -1524,7 +1494,7 @@ IPv6: no
 
 Site: mirrors.se.kernel.org
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-ftp: /debian/
 X-Archive-http: /debian/
 X-Archive-rsync: debian/
@@ -1554,7 +1524,7 @@ IPv6: no
 Site: mirrors.xmission.com
 Alias: mirror.xmission.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1570,7 +1540,7 @@ IPv6: yes
 
 Site: ftp.keystealth.org
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-ftp: /debian/
 X-Archive-rsync: debian/
 X-Archive-http: /debian/
@@ -1613,7 +1583,7 @@ IPv6: yes
 Site: debian.ens-cachan.fr
 Alias: ftp.ens-cachan.fr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /ftp/debian/
 Archive-upstream: ftp.de.debian.org
@@ -1631,7 +1601,7 @@ IPv6: no
 Site: ftp.litnet.lt
 Alias: debina.ktu.lt
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1659,7 +1629,7 @@ Bandwidth: 100Mbps
 Site: ftp.ticklers.org
 Alias: rib.ticklers.org
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1685,7 +1655,7 @@ IPv6: no
 
 Site: mirror.lug.udel.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/debian/
 Archive-http: /pub/debian/
 Archive-rsync: pub/debian/
@@ -1700,7 +1670,7 @@ IPv6: no
 
 Site: rsync.lug.udel.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-rsync: debian/
 Archive-upstream: ftp.ndlug.nd.edu
 Maintainer: Bryan Seitz <seitz@lug.udel.edu>
@@ -1713,7 +1683,7 @@ IPv6: no
 
 Site: ftp.rediris.es
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.es.debian.org
@@ -1727,7 +1697,7 @@ IPv6: no
 
 Site: download.unesp.br
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /linux/debian/
 Archive-upstream: ftp.br.debian.org
 NonUS-http: /linux/debian-non-US/
@@ -1741,7 +1711,7 @@ IPv6: yes
 Site: debian.csail.mit.edu
 Alias: debian.lcs.mit.edu
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1754,7 +1724,7 @@ IPv6: no
 
 Site: ftp.u-picardie.fr
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /mirror/debian/
 Archive-http: /mirror/debian/
 Archive-upstream: ftp.fr.debian.org
@@ -1767,7 +1737,7 @@ IPv6: no
 Site: ftp.belnet.be
 Volatile-upstream: kassia.debian.org
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1786,7 +1756,7 @@ IPv6: yes
 
 Site: ftp.surfnet.nl
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/os/Linux/distr/debian/
 Archive-http: /os/Linux/distr/debian/
 Archive-upstream: ftp.nl.debian.org
@@ -1812,7 +1782,7 @@ Bandwidth: 100Mbps
 Site: ftp.debian.nl
 Alias: download.xs4all.nl
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.nl.debian.org
@@ -1869,7 +1839,7 @@ IPv6: no
 Site: ftp.br.debian.org
 Includes: debian.c3sl.ufpr.br
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1880,7 +1850,7 @@ IPv6: yes
 
 Site: debian.c3sl.ufpr.br
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1911,7 +1881,7 @@ IPv6: yes
 
 Site: ftp.carnet.hr
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: debian.carnet.hr
@@ -1929,7 +1899,7 @@ Site: ftp.nl.debian.org
 Alias: ftp.snt.utwente.nl
 Alias: debian.snt.utwente.nl
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -1966,7 +1936,7 @@ X-Comment: still has debian-amd64
 
 Site: mirror.proserve.nl
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: yes
@@ -1976,11 +1946,11 @@ Maintainer: Maarten van der Ster <mvdster@proserve.nl>, Edwin van Vliet <evvliet
 Country: NL Netherlands
 Location: Alblasserdam, Netherlands
 Sponsor: Proserve http://www.proserve.nl
-Bandwidth: 2GBps
+Bandwidth: 2Gbps
 
 Site: ftp.iinet.net.au
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/debian/
 Archive-http: /debian/debian/
 Archive-upstream: ftp.au.debian.org
@@ -2033,7 +2003,7 @@ Bandwidth: 10Mbps
 Site: ftp.fu-berlin.de
 Alias: Hefe.ZEDAT.FU-Berlin.DE
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/unix/linux/mirrors/debian/
 Archive-upstream: ftp.de.debian.org
 Maintainer: ftp-adm@FU-Berlin.DE
@@ -2044,7 +2014,7 @@ IPv6: no
 
 Site: ftp.funet.fi
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/linux/mirrors/debian/
 Archive-http: /pub/linux/mirrors/debian/
 Archive-rsync: ftp/pub/linux/mirrors/debian/
@@ -2079,7 +2049,7 @@ IPv6: no
 
 Site: debian.iskon.hr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 NonUS-ftp: /debian-non-US/
@@ -2093,7 +2063,7 @@ IPv6: no
 
 Site: debian.tu-bs.de
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -2142,7 +2112,7 @@ IPv6: no
 Site: ftp.is.debian.org
 Includes: debian.simnet.is
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -2151,7 +2121,7 @@ Country: IS Iceland
 
 Site: ftp.rhnet.is
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -2161,11 +2131,12 @@ Country: IS Iceland
 Location: Reykjavik
 Sponsor: Icelandic University Research Network http://www.rhnet.is/
 Comment: 100-1000Mbps peering connections within Iceland, 155Mbps to NORDUnet
+Bandwidth: 1Gbps
 IPv6: yes
 
 Site: ftp.debian.skynet.be
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /ftp/debian/
 Archive-upstream: ftp.nl.debian.org
@@ -2197,7 +2168,7 @@ IPv6: yes
 Site: ftp.tu-graz.ac.at
 Alias: ftp.tugraz.at
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /mirror/debian/
 Archive-http: /mirror/debian/
 Archive-upstream: ftp.at.debian.org
@@ -2223,7 +2194,7 @@ IPv6: no
 
 Site: ftp.tiscali.nl
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/mirrors/debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -2290,7 +2261,7 @@ IPv6: no
 Site: ftp.gr.debian.org
 Alias: ftp.ntua.gr
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -2317,7 +2288,7 @@ Alias: ftp.oregonstate.edu
 Alias: ftp.osuosl.org
 Type: Push-Primary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 CDImage-ftp: /debian-cdimage/
 CDImage-http: /debian-cdimage/
@@ -2331,7 +2302,7 @@ IPv6: no
 Site: ftp-nyc.osuosl.org
 Type: Push-Primary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 CDImage-ftp: /debian-cdimage/
 CDImage-http: /debian-cdimage/
@@ -2345,7 +2316,7 @@ IPv6: no
 Site: ftp-chi.osuosl.org
 Type: Push-Primary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 CDImage-ftp: /debian-cdimage/
 CDImage-http: /debian-cdimage/
@@ -2382,7 +2353,7 @@ IPv6: no
 Site: sft.if.usp.br
 Alias: fma.if.usp.br
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Backports-ftp: /debian-backports/
@@ -2434,7 +2405,7 @@ IPv6: no
 
 Site: debian.mirrors.ovh.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: debian.proxad.net
@@ -2446,11 +2417,11 @@ Maintainer: Felix Krohn <mirror@ovh.net>
 Country: FR France
 Location: Roubaix, France
 Sponsor: OVH http://www.ovh.com/welcome/
-Bandwidth: 2GBps
+Bandwidth: 2Gbps
 
 Site: debian.bhs.mirrors.ovh.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -2467,7 +2438,7 @@ Site: ftp.twaren.net
 Alias: linux.cdpa.nsysu.edu.tw
 Type: Push-Secondary
 X-Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-http: /debian/
 CDImage-ftp: /Linux/Debian/debian-cd/
 CDImage-http: /Linux/Debian/debian-cd/
@@ -2483,7 +2454,7 @@ IPv6: yes
 
 Site: mirror.anl.gov
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/debian/
 Archive-http: /debian/
 Archive-upstream: ftp.egr.msu.edu
@@ -2497,7 +2468,7 @@ IPv6: yes
 Site: linorg.usp.br
 Type: leaf
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 X-CDImage-ftp: /iso/debian/
 X-CDImage-http: /iso/debian/
@@ -2513,7 +2484,7 @@ Aliases: koyanet.lv
 Aliases: ftp.koyanet.lv
 Aliases: saule.koyanet.lv
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -2578,7 +2549,7 @@ Site: ftp.tu-chemnitz.de
 Type: leaf
 Archive-ftp: /pub/linux/debian/debian/
 Archive-http: /pub/linux/debian/debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 CDImage-ftp: /pub/linux/debian/debian-cd/
 NonUS-ftp: /pub/linux/debian/debian-non-US/
 Archive-upstream: ftp.de.debian.org
@@ -2592,7 +2563,7 @@ Site: ftp.tr.debian.org
 Alias: debian.lyildirim.net
 Type: Push-Secondary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: ftp.de.debian.org
@@ -2687,7 +2658,7 @@ IPv6: no
 
 Site: mi.mirror.garr.it
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /mirrors/debian/
 Archive-http: /mirrors/debian/
 Archive-rsync: debian/
@@ -2722,7 +2693,7 @@ IPv6: yes
 Site: ftp.hr.debian.org
 Includes: debian.carnet.hr
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-ftp: /debian/
 Archive-rsync: debian/
@@ -2733,7 +2704,7 @@ IPv6: yes
 Site: debian.carnet.hr
 Alias: arrakis.carnet.hr
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-ftp: /debian/
 Archive-rsync: debian/
@@ -2768,7 +2739,7 @@ Alias: debian.unam.mx
 Alias: nisamox.fciencias.unam.mx
 Type: Push-Primary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: syncproxy.wna.debian.org
@@ -2853,7 +2824,7 @@ X-Comment: oudated since 22 Aug 2008, by spaillar Dec 2008
 Site: debian.fastweb.it
 Type: leaf
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 X-CDImage-ftp: /debian-cd/
@@ -2870,7 +2841,7 @@ IPv6: no
 Site: ftp3.nrc.ca
 Alias: ftp3.ca.debian.org
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -2894,7 +2865,7 @@ Site: ftp.ie.debian.org
 Includes: debian.heanet.ie
 Type: Push-Secondary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: kassia.debian.org
@@ -2915,7 +2886,7 @@ Alias: canyonero.heanet.ie
 Alias: rsyncer.ftp.heanet.ie
 Type: Push-Secondary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: kassia.debian.org
@@ -3003,7 +2974,7 @@ IPv6: yes
 
 Site: ftp.linux.org.tr
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3034,7 +3005,7 @@ Bandwidth: 1Gbps
 
 Site: ukdebian.mirror.anlx.net
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3047,7 +3018,7 @@ IPv6: no
 
 Site: mirror.ox.ac.uk
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Volatile-ftp: /debian-volatile/
@@ -3096,7 +3067,7 @@ IPv6: yes
 Site: ftp.ro.debian.org
 Includes: ftp.roedu.net
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3106,7 +3077,7 @@ IPv6: no
 
 Site: ftp.roedu.net
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3125,7 +3096,7 @@ Site: opensource.nchc.org.tw
 Alias: os.nchc.org.tw
 Type: leaf
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-upstream: debian-mirror.cs.umn.edu
 Maintainer: Yu-Chung Chen <julian@opensource.nchc.org.tw>, ftpadmin@opensource.nchc.org.tw
@@ -3136,7 +3107,7 @@ IPv6: no
 
 Site: mirrors.geekbone.org
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-ftp: /debian/
 X-Archive-http: /debian/
 X-Archive-rsync: debian/
@@ -3186,7 +3157,7 @@ IPv6: no
 
 Site: ftp.availo.se
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.fi.debian.org
@@ -3232,7 +3203,7 @@ X-Comment: still has debian-amd64
 Site: mirrors.usc.edu
 Type: leaf
 Archive-ftp: /pub/linux/distributions/debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /pub/linux/distributions/debian/
 Archive-rsync: debian/
 X-CDImage-ftp: /pub/linux/distributions/debian-cd/
@@ -3260,9 +3231,9 @@ Site: ftp.cica.es
 Type: leaf
 Archive-ftp: /debian/
 Archive-http: /debian/
-Archive-architecture: amd64 armhf i386 ia64 kfreebsd-amd64 kfreebsd-i386 powerpc s390x
+Archive-architecture: amd64 i386 ia64 powerpc
 Archive-rsync: debian/
-X-CDImage-ftp: /debian-cd/
+CDImage-ftp: /debian-cd/
 CDImage-http: /debian-cd/
 CDImage-rsync: debian-cd/
 Security-ftp: /debian-security/
@@ -3292,7 +3263,7 @@ IPv6: no
 
 Site: ftp.isu.edu.tw
 Type: leaf
-X-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+X-Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-ftp: /debian/
 X-Archive-http: /debian/
 X-Archive-rsync: debian/
@@ -3317,7 +3288,7 @@ IPv6: no
 
 Site: debian.ihug.co.nz
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-ftp: /debian/
 X-Archive-http: /debian/
 Archive-upstream: ftp.au.debian.org
@@ -3361,7 +3332,7 @@ Bandwidth: 100Mbps
 Site: ftp.ua.debian.org
 Includes: debian.org.ua
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3373,7 +3344,7 @@ Country: UA Ukraine
 Site: debian.org.ua
 Alias: lumpy.3logic.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3410,7 +3381,7 @@ Site: ftp.kr.debian.org
 Alias: ftp.kaist.ac.kr
 Type: Push-Primary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: syncproxy.wna.debian.org
@@ -3526,7 +3497,7 @@ Alias: debian.mines.inpl-nancy.fr
 Type: Push-Secondary
 Archive-ftp: /debian/
 Archive-http: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-upstream: ftp.fr.debian.org
 Archive-method: push
 Backports-ftp: /debian-backports/
@@ -3546,7 +3517,7 @@ Bandwidth: 1Gbps
 Site: ftp.uni-bayreuth.de
 Alias: btr0x2.rz.uni-bayreuth.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 X-CDImage-ftp: /debian-cd/
@@ -3562,7 +3533,7 @@ IPv6: no
 
 Site: rsync.uni-bayreuth.de
 Alias: btr0qx.rz.uni-bayreuth.de
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-rsync: debian/
 CDImage-rsync: debian-cd/
 Type: leaf
@@ -3577,7 +3548,7 @@ IPv6: no
 Site: ftp.ds.karen.hj.se
 Alias: ftp.ds.hj.se
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 X-CDImage-ftp: /debian-cd/
@@ -3605,7 +3576,7 @@ Type: leaf
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-CDImage-ftp: /debian-cd/
 X-CDImage-http: /debian-cd/
 CDImage-rsync: debian-cd/
@@ -3624,7 +3595,7 @@ IPv6: yes
 
 Site: debian.nctu.edu.tw
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3652,7 +3623,7 @@ Alias: ftp.coe.psu.ac.th
 Alias: ftp.v6.coe.psu.ac.th
 Alias: debian.coe.psu.ac.th
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3678,11 +3649,12 @@ Country: TH Thailand
 Location: Songkhla, Thailand
 Sponsor: Computer Engineering Department, Prince of Songkla University, Thailand http://www.coe.psu.ac.th
 IPv6: yes
+Bandwidth: 100Mbps
 Comments: 100Mbps via UniNet
 
 Site: mirror.cpsc.ucalgary.ca
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /mirror/debian.org/debian/
 Archive-rsync: debian/
@@ -3713,7 +3685,7 @@ IPv6: no
 Site: ftp.riken.jp
 Alias: ftp.riken.go.jp
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /Linux/debian/debian/
 Archive-http: /Linux/debian/debian/
 Archive-rsync: debian/
@@ -3758,7 +3730,7 @@ Site: ftp.man.szczecin.pl
 Alias: rubycon.man.szczecin.pl
 Type: leaf
 Archive-ftp: /pub/Linux/debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-upstream: ftp.de.debian.org
 Maintainer: Tomasz Grabowski <mirroring@rubycon.man.szczecin.pl>
 Country: PL Poland
@@ -3787,7 +3759,7 @@ Comment: 25Mbps day hours, 100Mbps night
 Site: ftp5.gwdg.de
 Type: leaf
 Archive-ftp: /pub/linux/debian/debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /pub/linux/debian/debian/
 Archive-rsync: pub/linux/debian/debian/
 CDImage-ftp: /pub/linux/debian/debian-cd/
@@ -3809,7 +3781,7 @@ Alias: ftp.ring.gr.jp
 Alias: aist.ring.gr.jp
 Type: leaf
 X-Archive-ftp: /pub/linux/debian/debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-http: /archives/linux/debian/debian/
 Archive-upstream: ftp.jp.debian.org
 Maintainer: ftpadmin@ring.gr.jp
@@ -3822,7 +3794,7 @@ Site: debian.mirror.rafal.ca
 Alias: mirror.mountaincable.net
 Alias: ftp4.ca.debian.org
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3846,7 +3818,7 @@ IPv6: yes
 Site: debian.mirrors.tds.net
 Type: leaf
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: ftp.se.debian.org
@@ -3861,7 +3833,7 @@ Site: ftp.ch.debian.org
 Includes: debian.ethz.ch
 Type: Push-Primary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: kassia.debian.org
@@ -3872,7 +3844,7 @@ IPv6: yes
 Site: debian.ethz.ch
 Type: Push-Primary
 Archive-ftp: /debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: kassia.debian.org
@@ -3941,7 +3913,7 @@ IPv6: no
 Site: webb.ens-cachan.fr
 Alias: debian.ens-cachan.fr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 X-CDImage-ftp: /debian-cd/
@@ -3959,7 +3931,7 @@ IPv6: no
 
 Site: ftp.jaist.ac.jp
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -3984,7 +3956,7 @@ Site: ftp.by.debian.org
 Alias: ftp.mgts.by
 Aliases: ftp.byfly.by
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -4018,7 +3990,7 @@ X-Comment: generates ISOs localy using jigdo
 
 Site: mirrors.ircam.fr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/debian/
 Archive-http: /pub/debian/
 NonUS-ftp: /pub/debian-non-US/
@@ -4042,7 +4014,7 @@ IPv6: yes
 
 Site: ftp.hosteurope.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /mirror/ftp.debian.org/debian/
 Archive-http: /mirror/ftp.debian.org/debian/
 Archive-rsync: debian/
@@ -4070,7 +4042,7 @@ IPv6: yes
 Site: mirror.optus.net
 Alias: mirror.optusnet.com.au
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.au.debian.org
@@ -4147,7 +4119,7 @@ IPv6: no
 
 Site: debian.telecoms.bg
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.de.debian.org
@@ -4175,7 +4147,7 @@ IPv6: no
 
 Site: mirrors.tummy.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.us.debian.org
@@ -4187,7 +4159,7 @@ IPv6: no
 
 Site: debian.mirror.frontiernet.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -4202,7 +4174,7 @@ IPv6: no
 
 Site: debian.netcologne.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -4244,7 +4216,7 @@ Alias: debian.server4you.de
 Alias: debian.vserver.de
 Alias: debian.plusserver.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian-linux/debian/
 Archive-upstream: ftp.rfc822.org
@@ -4280,7 +4252,7 @@ Type: Push-Secondary
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-upstream: syncproxy.eu.debian.org
 Maintainer: info@gul.uc3m.es
 Country: ES Spain
@@ -4319,7 +4291,7 @@ Alias: petrel.telecom.mipt.ru
 Type: leaf
 Archive-ftp: /debian/
 Archive-rsync: mirror/debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-upstream: mirror.yandex.ru
 Security-ftp: /mirror/debian-security/
 Security-rsync: mirror/debian-security/
@@ -4350,7 +4322,7 @@ IPv6: no
 Site: debian.mirror.iweb.ca
 Alias: ftp2.ca.debian.org
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -4489,7 +4461,7 @@ IPv6: no
 Site: ftp.rrzn.uni-hannover.de
 Type: leaf
 Archive-ftp: /debian/debian/
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 CDImage-ftp: /debian/debian-cd/
 Security-ftp: /debian/debian-security/
 Archive-upstream: ftp.gwdg.de
@@ -4513,7 +4485,7 @@ Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: syncproxy.wna.debian.org
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Maintainer: Columbia Mirror Administrator <mirror-admin@columbia.edu>
 Country: US United States
 Location: New York, NY
@@ -4524,7 +4496,7 @@ IPv6: no
 
 Site: ftp.vectranet.pl
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -4588,7 +4560,7 @@ Type: leaf
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.se.debian.org
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Maintainer: Martin Bagge <brother@bsnet.se>
 Country: SE Sweden
 Location: Ronneby
@@ -4648,7 +4620,7 @@ Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: ftp.tw.debian.org
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-CDImage-ftp: /debian-cd/
 X-CDImage-http: /debian-cd/
 CDImage-rsync: debian-cd/
@@ -4674,7 +4646,7 @@ Site: ftp.jp.debian.org
 Alias: cdn.debian.or.jp
 Includes: dennou-q.gfd-dennou.org dennou-k.gfd-dennou.org dennou-h.gfd-dennou.org www.oyu-net.jp hanzubon.jp ftp.nara.wide.ad.jp
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: hanzubon.jp
@@ -4707,7 +4679,7 @@ IPv6: no
 
 Site: mirrors.nfsi.pt
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.pt.debian.org
@@ -4780,7 +4752,7 @@ IPv6: no
 Site: ftp.sk.debian.org
 Type: Push-Primary
 Includes: ftp.debian.sk
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -4817,7 +4789,7 @@ Type: leaf
 Archive-ftp: /mirrors/linux/debian/
 Archive-http: /mirrors/linux/debian/
 Archive-upstream: ftp.de.debian.org
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Maintainer: Kapetanakis Giannis <mirror@cc.uoc.gr>
 Country: GR Greece
 Location: Crete / Heraklion
@@ -4878,7 +4850,7 @@ Backports-ftp: /debian-backports/
 Backports-http: /debian-backports/
 Backports-rsync: debian-backports/
 Archive-upstream: ftp.de.debian.org
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Maintainer: opensource@yandex-team.ru
 Country: RU Russian Federation
 Location: Moscow
@@ -4901,7 +4873,7 @@ IPv6: no
 
 Site: mirrors.fe.up.pt
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -4941,7 +4913,7 @@ Archive-http: /debian/
 CDImage-ftp: /debian-cd/
 CDImage-http: /debian-cd/
 Archive-upstream: ftp.pl.debian.org
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Maintainer: Wroclaw Centre for Networking and Supercomputing <root@wcss.wroc.pl>
 Country: PL Poland
 Location: Wroclaw
@@ -4978,7 +4950,7 @@ IPv6: no
 
 Site: ftp.debianclub.org
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.th.debian.org
@@ -5011,7 +4983,7 @@ Security-ftp: /debian-security/
 Security-http: /debian-security/
 Security-rsync: debian-security/
 Archive-upstream: ftp.fr.debian.org
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Maintainer: Virgile Aguillon <virgile.aguillon@univ-tours.fr>
 Country: FR France
 Location: Tours
@@ -5021,7 +4993,7 @@ IPv6: no
 
 Site: ftp.plusline.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5041,7 +5013,7 @@ IPv6: yes
 
 Site: ftp.man.poznan.pl
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/linux/debian/debian/
 Archive-http: /pub/linux/debian/debian/
 NonUS-ftp: /pub/linux/debian/debian-non-US/
@@ -5118,7 +5090,7 @@ IPv6: no
 Site: debian.mirrors.easynews.com
 Alias: mirrors.easynews.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /linux/debian/
 Archive-rsync: debian/
 Archive-upstream: ftp.us.debian.org
@@ -5183,7 +5155,7 @@ IPv6: yes
 Site: mirrors.acm.jhu.edu
 Alias: astrolabe.acm.jhu.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-upstream: debian.lcs.mit.edu
 Maintainer: admins@acm.jhu.edu
@@ -5213,7 +5185,7 @@ X-CDImage-http: /debian-cd/
 Security-http: /debian-security/
 Security-architecture: amd64 i386 ia64 powerpc
 Archive-upstream: ftp.pt.debian.org
-Archive-architecture: amd64 i386 ia64 powerpc
+Archive-architecture: amd64 i386
 Maintainer: LabCC <labcc@labcc.dcc.fc.up.pt>
 Country: PT Portugal
 Location: Porto, Campo Alegre
@@ -5241,7 +5213,7 @@ IPv6: no
 Site: ftp.au.debian.org
 Includes: mirror.linux.org.au
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5251,7 +5223,7 @@ Country: AU Australia
 
 Site: mirror.linux.org.au
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5285,7 +5257,7 @@ Bandwidth: 1Gbps
 Site: ftp.ee.debian.org
 Includes: ftp.aso.ee
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5296,7 +5268,7 @@ IPv6: no
 Site: ftp.aso.ee
 Alias: ftp.ria.ee
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5315,7 +5287,7 @@ Bandwidth: 100Mbps
 
 Site: mirror.csclub.uwaterloo.ca
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5368,18 +5340,18 @@ IPv6: no
 Site: ftp.be.debian.org
 Includes: mirror.as35701.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: ftp.nl.debian.org
 Archive-method: push
-IPv6: no
+IPv6: yes
 Country: BE Belgium
 
 Site: mirror.as35701.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5403,7 +5375,7 @@ Security-ftp: /debian-security/
 Security-http: /debian-security/
 Security-rsync: /debian-security/
 Security-upstream: security.debian.org
-IPv6: no
+IPv6: yes
 Maintainer: Kurt Roeckx <kurt@roeckx.be>, mirror-admin@as35701.net
 Country: BE Belgium
 Sponsor: Bart Champagne http://www.as35701.net/
@@ -5446,7 +5418,7 @@ IPv6: no
 Site: ftp.univ-nantes.fr
 Alias: vacuum.univ-nantes.fr
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 X-CDImage-ftp: /debian-cd/
 Archive-upstream: ftp.fr.debian.org
@@ -5488,7 +5460,7 @@ X-Comment: ftp requires login ; spaillar 6 Jan 2009
 Site: debian.lth.se
 Alias: ftp.ddg.lth.se
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: no
@@ -5534,7 +5506,7 @@ Comment: One of the cdn.debian.or.jp backends. Please access via cdn.debian.or.j
 
 Site: ftp.df.lth.se
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /pub/debian/
 Archive-http: /pub/debian/
 Archive-rsync: debian/
@@ -5567,10 +5539,10 @@ IPv6: no
 
 Site: backports.debian.or.at
 Type: Push-Primary
-Backports-http: /debian-backports/
-Backports-rsync: debian-backports/
-Backports-upstream: syncproxy3.eu.debian.org
-Backports-method: push
+X-Backports-http: /debian-backports/
+X-Backports-rsync: debian-backports/
+X-Backports-upstream: syncproxy3.eu.debian.org
+X-Backports-method: push
 Maintainer: Peter Palfrader et al <mirrormaster@asteria.debian.or.at>
 Country: AT Austria
 Sponsor: debian.or.at http://debian.or.at/
@@ -5590,7 +5562,7 @@ IPv6: no
 Site: dennou-h.gfd-dennou.org
 Alias: dennou-h.ees.hokudai.ac.jp
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: hanzubon.jp
@@ -5709,7 +5681,7 @@ Sponsor: WatsonHome http://watson.zp.ua/
 Site: ftp.ca.debian.org
 Includes: debian.mirror.iweb.ca ftp3.nrc.ca debian.mirror.rafal.ca
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-ftp: /debian/
 Archive-rsync: debian/
@@ -5724,7 +5696,7 @@ Site: ftp.antik.sk
 Alias: debian.antik.sk
 Alias: ubuntu.antik.sk
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5865,7 +5837,7 @@ X-Comment: mirrors are ancient
 Site: mirror.mirohost.net
 Alias: deb.mirohost.net
 Type: leaf
-Archive-architecture: amd64 armhf i386 s390x
+Archive-architecture: amd64 i386
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5902,7 +5874,7 @@ Bandwidth: 100Mbps
 
 Site: ftp.daum.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: no
@@ -5915,7 +5887,7 @@ Bandwidth: 1Gbps
 
 Site: mirror.rit.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5947,7 +5919,7 @@ Bandwidth: 1Gbps
 
 Site: ftp2.debian.org.ua
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6028,7 +6000,7 @@ Bandwidth: 1Gbps to academic backbone
 Site: debian.stream.uz
 Alias: debian.uz
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: no
@@ -6042,7 +6014,7 @@ Bandwidth: 30Mbps
 Site: ftp2.de.debian.org
 Includes: ftp.halifax.rwth-aachen.de
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6052,7 +6024,7 @@ Country: DE Germany
 
 Site: ftp.halifax.rwth-aachen.de
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6099,7 +6071,7 @@ Comments: 4Mbps to RUNNet, 100Mbps connection to the regional networks in Chebok
 
 Site: mirror.sim.ul.pt
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-ftp: /debian/
 X-Archive-http: /debian/
 X-Archive-rsync: /debian/
@@ -6130,11 +6102,12 @@ Updates: once
 Maintainer: Mikko Husari <ftp-admin@seclan.com>
 Country: FI Finland
 Sponsor: Seclan http://www.seclan.com/
+Bandwidth: 100Mbps
 
 Site: debian.ignum.cz
 Alias: ucho.ignum.cz
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6153,7 +6126,7 @@ Comment: max 1Gbps, min 100Mbps. Connected to NIX.CZ and DE-CIX
 
 Site: ftp.metu.edu.tr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6188,7 +6161,7 @@ Bandwidth: 100Mbps
 
 Site: debian.cs.binghamton.edu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6208,7 +6181,7 @@ Bandwidth: 350Mbps
 Site: ftp.nc.debian.org
 Includes: debian.nautile.nc
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6219,7 +6192,7 @@ Country: NC New Caledonia
 
 Site: debian.nautile.nc
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6254,7 +6227,7 @@ X-Comment: generates ISOs localy using jigdo
 
 Site: debian.lagis.at
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.at.debian.org
@@ -6278,7 +6251,7 @@ Bandwidth: 200Mbps
 Site: ftp.ba.debian.org
 Includes: mirror.debian.com.ba
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6288,7 +6261,7 @@ Country: BA Bosnia & Herzegovina
 
 Site: mirror.debian.com.ba
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6300,6 +6273,7 @@ Maintainer: Avdija Ahmedhodzic <avdijaa@yahoo.com>, Avdija Ahmedhodzic <avdija@l
 Country: BA Bosnia & Herzegovina
 Location: Sarajevo
 Sponsor: BH Telecom http://www.bhtelecom.ba/
+Bandwidth: 250Mbps
 
 Site: mirror.sov.uk.goscomb.net
 Type: leaf
@@ -6348,7 +6322,7 @@ X-Comment: disabled, no admin at the moment: <AANLkTi=H0K1-fcqxveFVC3RGy6a5nq6Qe
 Site: ftp.cl.debian.org
 Includes: debian.netlinux.cl
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6395,7 +6369,7 @@ Comments: On Internet2
 
 Site: debian.morphium.info
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6422,7 +6396,7 @@ Sponsor: Theodor 'morphium' Reppe http://www.morphium.info/
 
 Site: debian.mirror.dkm.cz
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6446,7 +6420,7 @@ Bandwidth: 2Gbps
 
 Site: mirror.ancl.hawaii.edu
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /linux/debian/
 Archive-http: /linux/debian/
 Archive-rsync: debian/
@@ -6466,7 +6440,7 @@ Bandwidth: 100Mbps
 
 Site: mirror.neolabs.kz
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6477,10 +6451,11 @@ Country: KZ Kazakhstan
 Location: Almaty
 Sponsor: Neolabs LLP http://neolabs.kz/
 Comment: 300Mbps to Kazakhstan, 100Mbps to world
+Bandwidth: 300Mbps
 
 Site: debian.mirror.cambrium.nl
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6529,7 +6504,7 @@ Bandwidth: 100Mbps
 
 Site: mirror.as43289.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6544,7 +6519,7 @@ Maintainer: Sven Wiese <noc@trabia.net>
 Country: MD Moldova
 Location: Chisinau
 Sponsor: Trabia-Network http://www.trabia.net
-Bandwidth: 1Gps
+Bandwidth: 1Gbps
 
 Site: mirror.debian.mn
 Type: leaf
@@ -6567,7 +6542,7 @@ Bandwidth: 2Mbps
 
 Site: mirror.waia.asn.au
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6580,11 +6555,11 @@ Maintainer: Joe Wooller <joe@waia.asn.au>
 Country: AU Australia
 Location: Perth, Western Australia
 Sponsor: Western Australian Internet Association http://www.waia.asn.au/
-Bandwidth: 1Gps peering in Western Australia
+Bandwidth: 1Gbps peering in Western Australia
 
 Site: mirror2.corbina.ru
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: no
@@ -6629,7 +6604,7 @@ Bandwidth: 200Mbps
 Site: mirrors.ucr.ac.cr
 Alias: espejos.ucr.ac.cr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6656,7 +6631,7 @@ Sponsor: Universidad de Costa Rica http://www.ucr.ac.cr/
 
 Site: debian.ipacct.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6680,7 +6655,7 @@ Bandwidth: 1Gbps in Bulgaria
 
 Site: ftp.tku.edu.tw
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 CDImage-ftp: /debian-cd/
@@ -6725,7 +6700,7 @@ Bandwidth: 100Mbps
 
 Site: debian.mirror.root.lu
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6743,7 +6718,7 @@ Bandwidth: 1Gbps
 
 Site: debian.advalem.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6835,7 +6810,7 @@ Bandwidth: 1Gbps
 
 Site: debian.linux.edu.lv
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6861,7 +6836,7 @@ Bandwidth: 1Gbps
 
 Site: debs.pelotas.ifsul.edu.br
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-ftp: /debian/
 Archive-upstream: ftp.br.debian.org
@@ -6891,7 +6866,7 @@ Bandwidth: 8Mbps
 
 Site: mirror.its.dal.ca
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6924,7 +6899,7 @@ Bandwidth: 1Gbps
 Site: ftp.ec-m.fr
 Alias: ftp.centrale-marseille.fr
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: yes
@@ -6934,11 +6909,12 @@ Maintainer: geoffroy desvernay <debianmirror@ec-m.fr>
 Country: FR France
 Location: Marseille
 Sponsor: Centrale Marseille http://www.centrale-marseille.fr/
+Bandwidth: 100Mbps
 Comment: 100Mbps, Renater
 
 Site: mirror.bytemark.co.uk
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6963,7 +6939,7 @@ Bandwidth: 1Gbps
 
 Site: mirror.unitedcolo.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -6991,7 +6967,7 @@ Bandwidth: 80Mbps
 
 Site: mirror.kku.ac.th
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7026,7 +7002,7 @@ Bandwidth: 100Mbps
 
 Site: deb-mir1.naitways.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 IPv6: yes
 Archive-upstream: ftp2.fr.debian.org
@@ -7052,7 +7028,8 @@ Maintainer: Keith Erekson <keith.erekson@gmail.com>, hostmaster@lehigh.edu
 Country: US United States
 Location: Bethlehem, Pennsylvania
 Sponsor: Lehigh University http://www.lehigh.edu/
-Comment: 1Gbps, multiple ISPs including Internet2
+Comment: multiple ISPs including Internet2
+Bandwidth: 1Gbps
 
 Site: mirror.buildd.net
 Type: Push-Secondary
@@ -7116,7 +7093,7 @@ Bandwidth: 34Mbps
 
 Site: mirrors.xservers.ro
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7131,11 +7108,12 @@ Maintainer: Tehnic xServers <tehnic@xservers.ro>
 Country: RO Romania
 Location: Bucharest
 Comment: Romania: 1Gbps, International: 20Mbps
+Bandwidth: 1Gbps
 
 Site: ftp.lt.debian.org
 Includes: debian.mirror.vu.lt
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7146,7 +7124,7 @@ Comment: Primary mirror cluster for Lithuania
 Site: debian.mirror.vu.lt
 Aliases: e450.vu.lt
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7195,7 +7173,7 @@ Bandwidth: 100Mbps
 
 Site: debian.simnet.is
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7259,7 +7237,7 @@ Bandwidth: 100Mbps
 Site: mirror.1und1.de
 Aliases: mirror.eu.oneandone.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7309,7 +7287,7 @@ Comment: maintainer address bounces
 
 Site: debian.unal.edu.co
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7344,7 +7322,7 @@ Bandwidth: 100Mbps
 
 Site: mirror.it.ubc.ca
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-upstream: glinka.debian.org
 Archive-method: push
@@ -7371,7 +7349,7 @@ Sponsor: ENS Lyon http://www.ens-lyon.fr/
 
 Site: shadow.ind.ntou.edu.tw
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7410,7 +7388,7 @@ Bandwidth: 1Gbps
 
 Site: mirror.datacenter.by
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7450,7 +7428,7 @@ Bandwidth: 1Gbps
 
 Site: mirror.mycre.ws
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 X-Archive-ftp: /debian/
 X-Archive-http: /debian/
 X-Archive-rsync: debian/
@@ -7471,7 +7449,7 @@ Bandwidth: 1Gbps
 
 Site: debian.gtisc.gatech.edu
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7513,7 +7491,7 @@ Alias: mirror.bjtu.edu.cn
 Aliases: mirror6.bjtu.edu.cn
 Aliases: ftp.bjtu.edu.cn
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-ftp: /debian/
 Archive-rsync: debian/
@@ -7545,7 +7523,7 @@ Bandwidth: 100Mbps
 
 Site: mirrors.accretive-networks.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7581,7 +7559,7 @@ Bandwidth: 50Mbps
 Site: ftp.cn.debian.org
 Includes: debian.ustc.edu.cn
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7593,7 +7571,7 @@ Site: debian.ustc.edu.cn
 Aliases: mirrors.ustc.edu.cn
 Aliases: debian6.ustc.edu.cn
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7660,7 +7638,7 @@ Bandwidth: 1Gbps
 
 Site: mirror.nl.leaseweb.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7690,7 +7668,7 @@ Bandwidth: 4Gbps
 
 Site: mirror.de.leaseweb.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7719,7 +7697,7 @@ Bandwidth: 4Gbps
 
 Site: mirror.us.leaseweb.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7761,7 +7739,7 @@ Bandwidth: 1Gbps
 
 Site: debian.ec.as6453.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: yes
@@ -7786,7 +7764,7 @@ Bandwidth: 1Gbps
 
 Site: ftp.tsukuba.wide.ad.jp
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 IPv6: yes
@@ -7813,7 +7791,7 @@ Sponsor: Serverhost http://www.serverhost.ro/
 Site: ftp.sv.debian.org
 Includes: debian.salud.gob.sv
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7824,7 +7802,7 @@ Country: SV El Salvador
 Site: debian.salud.gob.sv
 Aliases: mirror.salud.gob.sv
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -7838,7 +7816,7 @@ X-CDImage-http: /debian-cd/
 CDImage-upstream: ftp.ndlug.nd.edu
 IPv6: no
 Updates: twice
-Maintainer: Carlos Juan Martin Perez <cmartin@mspas.gob.sv>, mirror@salud.gob.sv
+Maintainer: Carlos Juan Martin Perez <cmartin@salud.gob.sv>, mirror@salud.gob.sv
 Country: SV El Salvador
 Location: San Salvador
 Sponsor: Ministerio de Salud de El Salvador http://www.salud.gob.sv/
@@ -7860,7 +7838,7 @@ Sponsor: FIT BUT http://www.fit.vutbr.cz
 Site: debian.doratelekom.com
 Aliases: debian.doratelekom.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 IPv6: no
 Archive-upstream: ftp.tr.debian.org
@@ -7932,7 +7910,7 @@ Bandwidth: 100Mbps
 Site: debian.volia.net
 Aliases: mirror.volia.net
 Type: Push-Secondary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8066,7 +8044,7 @@ Bandwidth: 500Mbps
 
 Site: mirror.network.kz
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8089,7 +8067,7 @@ Bandwidth: 1Gbps
 
 Site: mirrors.syringanetworks.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8108,7 +8086,7 @@ Bandwidth: 1Gbps
 
 Site: mirror.i3d.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /pub/debian/
 Archive-ftp: /debian/
 Archive-rsync: debian/
@@ -8150,7 +8128,7 @@ Bandwidth: 1Gbps
 Site: ftp.si.debian.org
 Includes: debmirror.amis.net
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8160,7 +8138,7 @@ Country: SI Slovenia
 
 Site: debmirror.amis.net
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8177,8 +8155,10 @@ Site: mirror.debian.vn
 Type: leaf
 Archive-architecture: amd64 i386
 Archive-http: /debian/
+Archive-upstream: debian.mirror.iweb.ca
+Security-http: /debian-security/
+Security-upstream: debian.mirror.iweb.ca
 IPv6: no
-Archive-upstream: ftp.jp.debian.org
 Updates: four
 Maintainer: Debian.VN <contact@debian.vn>
 Country: VN Viet Nam
@@ -8218,7 +8198,7 @@ Bandwidth: 50Mbps
 
 Site: debian.mirror.uber.com.au
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 IPv6: yes
@@ -8233,7 +8213,7 @@ Bandwidth: 1Gbps
 
 Site: mirror.cogentco.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8252,7 +8232,7 @@ Bandwidth: 1Gbps
 
 Site: ftp.neowiz.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8282,7 +8262,7 @@ Bandwidth: 10Mbps
 
 Site: deb-mirror.de
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8305,7 +8285,7 @@ Bandwidth: 1Gbps
 
 Site: mirrors.dcarsat.com.ar
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 IPv6: no
 Archive-upstream: ftp.br.debian.org
@@ -8318,7 +8298,7 @@ Bandwidth: 60Mbps
 
 Site: mirror.mephi.ru
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8359,7 +8339,7 @@ Bandwidth: 1Gbps
 
 Site: mirror.easyspeedy.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8444,7 +8424,7 @@ Bandwidth: 100Mbps
 
 Site: debian.mirror.constant.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 IPv6: yes
 Archive-upstream: ftp2.us.debian.org
@@ -8470,7 +8450,7 @@ Bandwidth: 100Mbps
 
 Site: kartolo.sby.datautama.net.id
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 Archive-upstream: ftp6.us.debian.org
@@ -8491,7 +8471,7 @@ Comment: 100Mbps global, 1Gbps IIX-JI (Indonesia Internet Exchange - Jawa Timur)
 
 Site: mirrors.advancedhosters.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8529,7 +8509,7 @@ Bandwidth: 100Mbps
 
 Site: debian.serverspace.co.uk
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8544,7 +8524,7 @@ Bandwidth: 100Mbps
 
 Site: mirror.thelinuxfix.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8603,7 +8583,7 @@ Bandwidth: 100Mbps
 
 Site: debian.mirror.ac.ke
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: no
@@ -8617,7 +8597,7 @@ Bandwidth: 100Mbps
 
 Site: mirror.1000mbps.com
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8654,7 +8634,7 @@ Bandwidth: 200Mbps
 
 Site: debian.cse.msu.edu
 Type: Push-Primary
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8685,7 +8665,7 @@ Sponsor: daupheus.com http://www.daupheus.com
 
 Site: debian.telsatbb.vu
 Type: leaf
-Archive-architecture: amd64 i386
+Archive-architecture: amd64 armel i386 powerpc
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: no
@@ -8699,7 +8679,7 @@ Restricted-to: country
 
 Site: debian.univ-tlse2.fr
 Type: leaf
-Archive-architecture: amd64 armel i386
+Archive-architecture: amd64 i386
 Archive-ftp: /debian/
 Archive-http: /debian/
 IPv6: no
@@ -8755,7 +8735,7 @@ Bandwidth: 4Gbps
 
 Site: mirror.nexcess.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: ftp.egr.msu.edu
@@ -8772,7 +8752,7 @@ Bandwitdh: 1Gbps
 
 Site: debian.mirror.gtcomm.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-upstream: mirror.csclub.uwaterloo.ca
@@ -8813,7 +8793,7 @@ Bandwidth: 50Mbps
 
 Site: debian.mirror.uk.sargasso.net
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 IPv6: yes
 Archive-upstream: ukdebian.mirror.anlx.net
@@ -8859,7 +8839,7 @@ IPv6: no
 
 Site: mirrors.tuna.tsinghua.edu.cn
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-upstream: ftp.fi.debian.org
 Backports-http: /debian-backports/
@@ -8933,7 +8913,7 @@ Bandwidth: 1Gbps
 
 Site: buaya.klas.or.id
 Type: leaf
-Archive-architecture: amd64 armel armhf i386 kfreebsd-amd64 kfreebsd-i386
+Archive-architecture: amd64 i386 kfreebsd-amd64 kfreebsd-i386
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -8958,14 +8938,17 @@ Comment: 100Mbps international
 
 Site: debian.asis.io
 Aliases: ftp.asis.io
+Aliases: repo.asis.io
+Aliases: mirror.asis.io
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
+Archive-upstream: ftp.de.debian.org
+Archive-method: push
 IPv6: no
-Archive-upstream: ftp.ro.debian.org
-Updates: four
+Updates: push
 Maintainer: factoreal <factoreal@riseup.net>
 Country: IR Iran, Islamic Republic of
 Location: Tehran, Iran
@@ -9023,9 +9006,12 @@ Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfree
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
-IPv6: no
 Archive-upstream: mirrors.kernel.org
-Backports-upstream: mirrors.kernel.org
+CDImage-ftp: /debian-cd/
+CDImage-http: /debian-cd/
+CDImage-rsync: debian-cd/
+CDImage-upstream: mirrors.kernel.org
+IPv6: no
 Updates: four
 Maintainer: Chris Kuehl <ckuehl@ocf.berkeley.edu>
 Country: US United States
@@ -9074,7 +9060,7 @@ Sponsor: Centarra Networks, Inc http://www.centarra.com/
 
 Site: debian.mirror.serversaustralia.com.au
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 IPv6: no
 Archive-upstream: ftp.au.debian.org
@@ -9086,7 +9072,7 @@ Sponsor: Servers Australia Pty Ltd http://www.serversaustralia.com.au
 
 Site: mirrors.hust.edu.cn
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-http: /debian/
 Archive-rsync: debian/
 CDImage-http: /debian-cd/
@@ -9112,3 +9098,82 @@ Country: PL Poland
 Location: AGH Kraków
 Sponsor: AGH University of Science and Technology http://www.agh.edu.pl
 Bandwidth: 1Gbps
+
+Site: debian.mirror.ate.info
+Type: leaf
+Archive-architecture: amd64 i386
+X-Archive-http: /debian/
+IPv6: no
+Archive-upstream: ftp.fr.debian.org
+Updates: four
+Maintainer: Support ATE <support@ate.info>
+Country: FR France
+Location: Lille
+Sponsor: ATE http://www.ate.info
+Bandwidth: 1Gbps
+X-Comment: dropped sources (seen 26/08/2014)
+
+Site: mirror.one.com
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc
+Archive-ftp: /debian/
+Archive-http: /debian/
+Archive-rsync: debian/
+CDImage-http: /debian-cd/
+CDImage-ftp: /debian-cd/
+CDImage-rsync: debian-cd/
+CDImage-upstream: cdimage.debian.org
+Old-ftp: /debian-archive/
+Old-http: /debian-archive/
+Old-rsync: debian-archive/
+IPv6: yes
+Archive-upstream: ftp.nl.debian.org
+Updates: push
+Maintainer: mirror@one.com, Jesper Nyerup <nyerup@one.com>
+Country: DK Denmark
+Location: Copenhagen
+Sponsor: One.com http://www.one.com/
+Bandwidth: 10Gbps
+
+Site: mirror.poliwangi.ac.id
+Type: leaf
+Archive-architecture: amd64 armel armhf i386
+Archive-http: /debian/
+Archive-upstream: ftp.th.debian.org
+CDImage-http: /debian-cd/
+CDImage-upstream: ftp.th.debian.org
+IPv6: no
+Updates: four
+Maintainer: Agus Priyo Utomo <banksonk@gmail.com>
+Country: ID Indonesia
+Location: Banyuwangi, East Java
+Sponsor: State Polytechnic of Banyuwangi http://www.poliwangi.ac.id
+Bandwidth: 100Mbps
+
+Site: mirrors.cat.pdx.edu
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc
+Archive-http: /debian/
+Archive-rsync: debian/
+Archive-method: push
+IPv6: yes
+Archive-upstream: ftp-osl.osuosl.org
+Updates: push
+Maintainer: Portland State University <mirror@cat.pdx.edu>
+Country: US United States
+Location: Portland, Oregon, USA
+Sponsor: Portland State University http://cat.pdx.edu
+Bandwidth: 1Gbps
+
+Site: debian.xtdv.net
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc
+Archive-http: /debian/
+Archive-upstream: mirrors.kernel.org
+IPv6: no
+Updates: four
+Maintainer: Ta Xuan Truong <truongtx8@xtdv-group.com>
+Country: VN Viet Nam
+Location: Ho Chi Minh city
+Sponsor: XTDV Group http://www.xtdv-group.com
+Bandwidth: 50Mbps
