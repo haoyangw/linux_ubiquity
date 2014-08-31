@@ -94,6 +94,15 @@ for dev in $DEVICES/*; do
 				settrans -pk "/target/$mountpoint" /hurd/fatfs "$path"
 			fi
 			;;
+		    ntfs)
+			[ -f "$id/mountpoint" ] || continue
+			mountpoint=$(cat $id/mountpoint)
+			options=$(get_mountoptions $dev $id)
+			if [ "$utf8" ] && [ ! -f /var/lib/partman/ntfs-3g ]; then
+				options="$options,nls=utf8"
+			fi
+			echo "$path" "$mountpoint" ntfs $options 0 0
+			;;
 		esac
 	done
 	close_dialog

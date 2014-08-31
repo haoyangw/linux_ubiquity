@@ -21,7 +21,7 @@ do_fatmountpoint () {
 			old_mountpoint=/
 		fi
 		case "$filesystem" in
-		    fat16|fat32)
+		    fat16|fat32|ntfs)
 			tpl=partman-basicfilesystems/fat_mountpoint
 			;;
 		    *)
@@ -81,7 +81,7 @@ do_mountpoint_manual () {
 case $1 in
     mountpoint)
 	code=0
-	if [ "$filesystem" = fat16 ] || [ "$filesystem" = fat32 ]; then
+	if [ "$filesystem" = fat16 ] || [ "$filesystem" = fat32 ] || [ "$filesystem" = ntfs ]; then
 		do_fatmountpoint || code=$?
 	else
 		select_mountpoint $dev $id || code=$?

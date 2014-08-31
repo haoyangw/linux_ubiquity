@@ -12,6 +12,12 @@ case `udpkg --print-os` in
 		if [ "$module_name" = vfat ]; then
 			>/var/lib/partman/vfat
 		fi
+		if [ "$module_name" = fuse ]; then
+			>/var/lib/partman/fuse
+		fi
+		if [ "$module_name" = ntfs ]; then
+			>/var/lib/partman/ntfs
+		fi
 	done
 
 	if ! [ -f /var/lib/partman/ext2 ] && \
@@ -24,11 +30,34 @@ case `udpkg --print-os` in
 		>/var/lib/partman/vfat
 	fi
 
+	if ! [ -f /var/lib/partman/fuse ] && \
+	   modprobe fuse  >/dev/null 2>/dev/null
+	then
+		>/var/lib/partman/fuse
+	fi
+
+	if type ntfs-3g >/dev/null 2>&1 && \
+	   [ -f /var/lib/partman/fuse ] && \
+	   grep -q fuseblk /proc/filesystems
+	then
+		>/var/lib/partman/ntfs
+		>/var/lib/partman/ntfs-3g
+	fi
+
+	if ! [ -f /var/lib/partman/ntfs ] && \
+	   modprobe ntfs  >/dev/null 2>/dev/null
+	then
+		>/var/lib/partman/ntfs
+	fi
+
 	if grep -q ext2 /proc/filesystems; then
 		>/var/lib/partman/ext2
 	fi
 	if grep -q vfat /proc/filesystems; then
 		>/var/lib/partman/vfat
+	fi
+	if grep -q ntfs /proc/filesystems; then
+		>/var/lib/partman/ntfs
 	fi
 	;;
 
