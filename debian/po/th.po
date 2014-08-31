@@ -23,8 +23,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2013-11-29 20:50+0000\n"
-"PO-Revision-Date: 2013-12-16 12:15+0700\n"
+"POT-Creation-Date: 2014-08-31 22:00+0000\n"
+"PO-Revision-Date: 2014-04-13 10:34+0700\n"
 "Last-Translator: Theppitak Karoonboonyanan <thep@linux.thai.net>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
 "Language: th\n"
@@ -563,10 +563,26 @@ msgstr "fat32"
 #. Type: text
 #. Description
 #. :sl2:
+#: ../partman-basicfilesystems.templates:36001
+#, fuzzy
+msgid "NTFS journaling file system"
+msgstr "ระบบแฟ้ม journaling JFS"
+
 #. Type: text
 #. Description
-#: ../partman-basicfilesystems.templates:36001
+#. :sl1:
+#. Short file system name (untranslatable in many languages)
+#: ../partman-basicfilesystems.templates:37001
+msgid "ntfs"
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl2:
+#. Type: text
+#. Description
 #: ../partman-basicfilesystems.templates:38001
+#: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
 msgstr "พื้นที่สลับ"
 
@@ -578,8 +594,8 @@ msgstr "พื้นที่สลับ"
 #. Description
 #. :sl1:
 #. Short variant of `swap space'
-#: ../partman-basicfilesystems.templates:37001
 #: ../partman-basicfilesystems.templates:39001
+#: ../partman-basicfilesystems.templates:41001
 msgid "swap"
 msgstr "สลับ"
 
@@ -588,15 +604,15 @@ msgstr "สลับ"
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../partman-basicfilesystems.templates:40001
-#: ../partman-basicfilesystems.templates:41001
+#: ../partman-basicfilesystems.templates:42001
+#: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
 msgstr "ตัวเลือกการเมานท์:"
 
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../partman-basicfilesystems.templates:41001
+#: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
 msgstr "ตัวเลือกการเมานท์สามารถใช้ปรับแต่งการทำงานของระบบแฟ้มได้"
 
@@ -605,7 +621,7 @@ msgstr "ตัวเลือกการเมานท์สามารถใ
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:42001
+#: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
 msgstr "noatime - ไม่ต้องปรับค่าเวลาเข้าใช้ inode ทุกครั้งที่เข้าใช้"
 
@@ -614,7 +630,7 @@ msgstr "noatime - ไม่ต้องปรับค่าเวลาเข�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:43001
+#: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
 msgstr "nodiratime - ไม่ต้องปรับค่าเวลาเข้าใช้ inode ของไดเรกทอรี"
 
@@ -623,7 +639,7 @@ msgstr "nodiratime - ไม่ต้องปรับค่าเวลาเ�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:44001
+#: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
 msgstr "relatime - ปรับค่าเวลาเข้าใช้ inode โดยเทียบกับเวลาที่แก้ไข"
 
@@ -632,7 +648,7 @@ msgstr "relatime - ปรับค่าเวลาเข้าใช้ inode 
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:45001
+#: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
 msgstr "nodev - ไม่ต้องรองรับอุปกรณ์อักขระหรืออุปกรณ์บล็อคแบบพิเศษ"
 
@@ -641,7 +657,7 @@ msgstr "nodev - ไม่ต้องรองรับอุปกรณ์อ�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:46001
+#: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
 msgstr "nosuid - ไม่ใช้บิต set-user-identifier หรือ set-group-identifier"
 
@@ -650,7 +666,7 @@ msgstr "nosuid - ไม่ใช้บิต set-user-identifier หรือ se
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:47001
+#: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
 msgstr "noexec - ไม่อนุญาตให้เรียกใช้โปรแกรมใดๆ"
 
@@ -659,7 +675,7 @@ msgstr "noexec - ไม่อนุญาตให้เรียกใช้โ
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:48001
+#: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
 msgstr "ro - เมานท์ระบบแฟ้มแบบอ่านอย่างเดียว"
 
@@ -668,7 +684,7 @@ msgstr "ro - เมานท์ระบบแฟ้มแบบอ่านอ�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:49001
+#: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
 msgstr "sync - การอ่าน/เขียนเกิดพร้อมกับการเปลี่ยนแปลงในดิสก์เสมอ"
 
@@ -677,7 +693,7 @@ msgstr "sync - การอ่าน/เขียนเกิดพร้อม�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:50001
+#: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
 msgstr "usrquota - เปิดใช้การกำหนดโควตาสำหรับบัญชีผู้ใช้"
 
@@ -686,7 +702,7 @@ msgstr "usrquota - เปิดใช้การกำหนดโควตา�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:51001
+#: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
 msgstr "grpquota - เปิดใช้การกำหนดโควตาสำหรับกลุ่มผู้ใช้"
 
@@ -695,7 +711,7 @@ msgstr "grpquota - เปิดใช้การกำหนดโควตา�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:52001
+#: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
 msgstr "user_xattr - รองรับแอตทริบิวต์ส่วนขยายสำหรับผู้ใช้"
 
@@ -704,7 +720,7 @@ msgstr "user_xattr - รองรับแอตทริบิวต์ส่�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:53001
+#: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
 msgstr "quiet - การเปลี่ยนการอนุญาตสิทธิ์หรือเจ้าของไม่คืนค่าข้อผิดพลาด"
 
@@ -713,7 +729,7 @@ msgstr "quiet - การเปลี่ยนการอนุญาตสิ�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:54001
+#: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
 msgstr "notail - ปิดการอัดแฟ้มเข้าไปในโครงสร้างระบบแฟ้ม"
 
@@ -722,7 +738,7 @@ msgstr "notail - ปิดการอัดแฟ้มเข้าไปใน
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:55001
+#: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
 msgstr "discard - ตัดบล็อคที่ว่างลงออกจากอุปกรณ์แบบบล็อคที่รองรับอยู่"
 
@@ -731,7 +747,7 @@ msgstr "discard - ตัดบล็อคที่ว่างลงออก�
 #. :sl4:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:56001
+#: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
 msgstr "acls - รองรับ Access Control List ตาม POSIX.1e"
 
@@ -740,7 +756,7 @@ msgstr "acls - รองรับ Access Control List ตาม POSIX.1e"
 #. :sl4:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:57001
+#: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
 msgstr "shortnames - ใช้ชื่อแฟ้มในแบบ 7.3 แบบเก่าของ MS-DOS เท่านั้น"
 
@@ -750,15 +766,15 @@ msgstr "shortnames - ใช้ชื่อแฟ้มในแบบ 7.3 แบ
 #. Type: boolean
 #. Description
 #. :sl5:
-#: ../partman-basicfilesystems.templates:58001
-#: ../partman-basicfilesystems.templates:59001
+#: ../partman-basicfilesystems.templates:60001
+#: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
 msgstr "ย้อนกลับไปที่เมนูเพื่อแก้ไขปัญหานี้หรือไม่?"
 
 #. Type: boolean
 #. Description
 #. :sl5:
-#: ../partman-basicfilesystems.templates:58001
+#: ../partman-basicfilesystems.templates:60001
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
@@ -773,8 +789,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #. :sl5:
-#: ../partman-basicfilesystems.templates:58001
-#: ../partman-basicfilesystems.templates:59001
+#: ../partman-basicfilesystems.templates:60001
+#: ../partman-basicfilesystems.templates:61001
 msgid ""
 "If you do not go back to the partitioning menu and correct this error, the "
 "partition will be used as is. This means that you may not be able to boot "
@@ -786,7 +802,7 @@ msgstr ""
 #. Type: boolean
 #. Description
 #. :sl5:
-#: ../partman-basicfilesystems.templates:59001
+#: ../partman-basicfilesystems.templates:61001
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "

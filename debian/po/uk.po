@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: uk\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2013-11-29 20:50+0000\n"
+"POT-Creation-Date: 2014-08-31 22:00+0000\n"
 "PO-Revision-Date: 2014-05-11 20:21+0100\n"
 "Last-Translator: Anton Gladky <gladk@debian.org>\n"
 "Language-Team: Ukrainian <translation-team-uk@lists.sourceforge.net>\n"
@@ -582,10 +582,26 @@ msgstr "fat32"
 #. Type: text
 #. Description
 #. :sl2:
+#: ../partman-basicfilesystems.templates:36001
+#, fuzzy
+msgid "NTFS journaling file system"
+msgstr "файлова система JFS"
+
 #. Type: text
 #. Description
-#: ../partman-basicfilesystems.templates:36001
+#. :sl1:
+#. Short file system name (untranslatable in many languages)
+#: ../partman-basicfilesystems.templates:37001
+msgid "ntfs"
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl2:
+#. Type: text
+#. Description
 #: ../partman-basicfilesystems.templates:38001
+#: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
 msgstr "область резервної пам’яті"
 
@@ -597,8 +613,8 @@ msgstr "область резервної пам’яті"
 #. Description
 #. :sl1:
 #. Short variant of `swap space'
-#: ../partman-basicfilesystems.templates:37001
 #: ../partman-basicfilesystems.templates:39001
+#: ../partman-basicfilesystems.templates:41001
 msgid "swap"
 msgstr "swap"
 
@@ -607,15 +623,15 @@ msgstr "swap"
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../partman-basicfilesystems.templates:40001
-#: ../partman-basicfilesystems.templates:41001
+#: ../partman-basicfilesystems.templates:42001
+#: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
 msgstr "Опції монтування:"
 
 #. Type: multiselect
 #. Description
 #. :sl2:
-#: ../partman-basicfilesystems.templates:41001
+#: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
 msgstr "Опції монтування можуть налаштувати поведінку файлової системи."
 
@@ -624,7 +640,7 @@ msgstr "Опції монтування можуть налаштувати по
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:42001
+#: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
 msgstr "noatime - не оновлювати часи доступу до inode при кожному зверненні"
 
@@ -633,7 +649,7 @@ msgstr "noatime - не оновлювати часи доступу до inode �
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:43001
+#: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
 msgstr "noatime - не оновлювати часи доступу до inode каталогу"
 
@@ -642,7 +658,7 @@ msgstr "noatime - не оновлювати часи доступу до inode �
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:44001
+#: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
 msgstr ""
 "relatime - оновлювати часи доступу до inode відповідно до часу модифікації"
@@ -652,7 +668,7 @@ msgstr ""
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:45001
+#: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
 msgstr "nodev - не підтримувати спеціальні символьні та блокові пристрої"
 
@@ -661,7 +677,7 @@ msgstr "nodev - не підтримувати спеціальні символ�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:46001
+#: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
 msgstr "nosuid - ігнорувати біти SUID та SGID"
 
@@ -670,7 +686,7 @@ msgstr "nosuid - ігнорувати біти SUID та SGID"
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:47001
+#: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
 msgstr "noexec - не дозволяти виконання будь-яких програм"
 
@@ -679,7 +695,7 @@ msgstr "noexec - не дозволяти виконання будь-яких п
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:48001
+#: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
 msgstr "ro - монтувати файлову систему тільки для читання"
 
@@ -688,7 +704,7 @@ msgstr "ro - монтувати файлову систему тільки дл�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:49001
+#: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
 msgstr "sync - весь ввід/вивід буде проходити синхронно"
 
@@ -697,7 +713,7 @@ msgstr "sync - весь ввід/вивід буде проходити синх
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:50001
+#: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
 msgstr "usrquota - дозволити дискові квоти для користувачів"
 
@@ -706,7 +722,7 @@ msgstr "usrquota - дозволити дискові квоти для кори�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:51001
+#: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
 msgstr "grpquota - дозволити дискові квоти груп"
 
@@ -715,7 +731,7 @@ msgstr "grpquota - дозволити дискові квоти груп"
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:52001
+#: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
 msgstr "user_xattr - підтримувати розширені атрибути користувача"
 
@@ -724,7 +740,7 @@ msgstr "user_xattr - підтримувати розширені атрибут�
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:53001
+#: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
 msgstr "quiet - зміна власника та прав доступу не повертатиме помилки"
 
@@ -733,7 +749,7 @@ msgstr "quiet - зміна власника та прав доступу не п
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:54001
+#: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
 msgstr "notail - заборонити упаковування файлів в дерево файлової системи"
 
@@ -742,7 +758,7 @@ msgstr "notail - заборонити упаковування файлів в �
 #. :sl2:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:55001
+#: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
 msgstr "discard - обрізати звільнені блоки з нижчележачого блочного пристрою"
 
@@ -751,7 +767,7 @@ msgstr "discard - обрізати звільнені блоки з нижчел
 #. :sl4:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:56001
+#: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
 msgstr "acls - підтримка списків контролю доступу стандарту POSIX.1e"
 
@@ -760,7 +776,7 @@ msgstr "acls - підтримка списків контролю доступу
 #. :sl4:
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
-#: ../partman-basicfilesystems.templates:57001
+#: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
 msgstr ""
 "shortnames - використовувати назви файлів лише в старому стилі MS-DOS 8.3"
@@ -771,15 +787,15 @@ msgstr ""
 #. Type: boolean
 #. Description
 #. :sl5:
-#: ../partman-basicfilesystems.templates:58001
-#: ../partman-basicfilesystems.templates:59001
+#: ../partman-basicfilesystems.templates:60001
+#: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
 msgstr "Повернутися до меню та виправити цю проблему?"
 
 #. Type: boolean
 #. Description
 #. :sl5:
-#: ../partman-basicfilesystems.templates:58001
+#: ../partman-basicfilesystems.templates:60001
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
@@ -795,8 +811,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #. :sl5:
-#: ../partman-basicfilesystems.templates:58001
-#: ../partman-basicfilesystems.templates:59001
+#: ../partman-basicfilesystems.templates:60001
+#: ../partman-basicfilesystems.templates:61001
 msgid ""
 "If you do not go back to the partitioning menu and correct this error, the "
 "partition will be used as is. This means that you may not be able to boot "
@@ -809,7 +825,7 @@ msgstr ""
 #. Type: boolean
 #. Description
 #. :sl5:
-#: ../partman-basicfilesystems.templates:59001
+#: ../partman-basicfilesystems.templates:61001
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
