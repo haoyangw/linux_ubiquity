@@ -1,6 +1,8 @@
 partman-basicfilesystems (98) UNRELEASED; urgency=medium
 
   * Add minimal support for NTFS partitions using ntfs-3g.
+  * mount.d/basic: Close mount's fd 3 so that it doesn't inherit a debconf
+    file descriptor, to prevent log-output hanging when ntfs-3g is in use.
 
  -- Colin Watson <cjwatson@debian.org>  Sat, 30 Aug 2014 19:18:02 -0700
 
