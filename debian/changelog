@@ -1,4 +1,4 @@
-partman-basicfilesystems (98) UNRELEASED; urgency=medium
+partman-basicfilesystems (98) unstable; urgency=medium
 
   [ Colin Watson ]
   * Add minimal support for NTFS partitions using ntfs-3g.
@@ -9,7 +9,20 @@ partman-basicfilesystems (98) UNRELEASED; urgency=medium
   * Skip commit.d/format_swap on kfreebsd-*, whose swap partitions do
     not need to be formatted (Closes: #757987)
 
- -- Colin Watson <cjwatson@debian.org>  Sat, 30 Aug 2014 19:18:02 -0700
+  [ Updated translations ]
+  * Czech (cs.po) by Miroslav Kure
+  * Danish (da.po) by Joe Hansen
+  * German (de.po) by Holger Wansing
+  * Estonian (et.po) by Mattias Põldaru
+  * French (fr.po) by Christian Perrier
+  * Marathi (mr.po) by sampada
+  * Bokmål, Norwegian (nb.po) by Hans Fredrik Nordhaug
+  * Panjabi (pa.po) by A S Alam
+  * Portuguese (pt.po) by Miguel Figueiredo
+  * Slovak (sk.po) by Ivan Masár
+  * Thai (th.po) by Theppitak Karoonboonyanan
+
+ -- Colin Watson <cjwatson@debian.org>  Thu, 04 Sep 2014 11:52:30 +0100
 
 partman-basicfilesystems (97) unstable; urgency=medium
 
