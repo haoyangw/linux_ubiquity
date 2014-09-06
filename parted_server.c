@@ -1341,9 +1341,11 @@ is_sunxi_system()
 
         if ((cpuinfo_handle = open("/proc/cpuinfo", O_RDONLY)) != -1) {
                 length = read(cpuinfo_handle, buf, sizeof(buf)-1);
-                buf[length]='\0';
-                if (strstr(buf, "Allwinner") != NULL)
-                        result = 1;
+                if (length > 0) {
+                        buf[length]='\0';
+                        if (strstr(buf, "Allwinner") != NULL)
+                                result = 1;
+                }
                 close(cpuinfo_handle);
         }
         return result;
