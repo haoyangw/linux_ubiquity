@@ -38,7 +38,7 @@ partman-lvm (86) unstable; urgency=low
 
   * Mark apt-install executable in finish.d. Otherwise it's not executed,
     not run, and doesn't install lvm2 utilities in the target system and
-    dependent libraries for device mapper.
+    dependent libraries for device mapper (Closes: #680542).
 
  -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Wed, 07 Aug 2013 15:30:17 +0100
 
@@ -53,7 +53,7 @@ partman-lvm (84) unstable; urgency=low
 
   * Move apt-install call from post-base-installer.d to finish.d, in case
     post-base-installer is not run at all (as is the case in ubiquity) or
-    otherwise failed to run.
+    otherwise failed to run (Closes: #680542).
   * Bump debehlper compat to 9.
   * Use standard VCS URLs.
 
