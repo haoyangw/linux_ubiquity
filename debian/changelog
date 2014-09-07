@@ -1,12 +1,16 @@
-partman-efi (44) UNRELEASED; urgency=medium
+partman-efi (44) unstable; urgency=medium
 
+  [ Colin Watson ]
   * Merge changes from Ubuntu to handle non-512-byte logical sectors
     (LP: #1065281):
     - Pass the correct logical sector size to mkdosfs.
     - Pass "-s 1" to mkdosfs if the logical sector size is not equal to 512
       bytes, since mkdosfs has trouble with cluster calculations otherwise.
 
- -- Colin Watson <cjwatson@debian.org>  Sat, 06 Sep 2014 16:05:17 +0100
+  [ Updated translations ]
+  * Estonian (et.po) by Mattias Põldaru
+
+ -- Christian Perrier <bubulle@debian.org>  Sun, 07 Sep 2014 07:51:48 +0200
 
 partman-efi (43) unstable; urgency=low
 
