@@ -4,6 +4,8 @@ partman-lvm (92) UNRELEASED; urgency=low
   * Add '--wipesignatures n' to the lvcreate call in lv_create() to make
     sure the installer do not hang when an old swap or file system
     signature is found when a new logical volume is created (Closes #757818).
+  * Correct error message when unable to create a volume group (Closes:
+    #635438).  Thank you Robert Millan for the tip.
 
  -- Petter Reinholdtsen <pere@debian.org>  Mon, 08 Sep 2014 14:13:39 +0200
 
