@@ -1,10 +1,11 @@
-partman-efi (45) UNRELEASED; urgency=medium
+partman-efi (45) unstable; urgency=medium
 
+  [ Colin Watson ]
   * Change various strings from "EFI boot partition" to the more standard
     "EFI System Partition", and change the short form from "EFIboot" to
     "ESP" (closes: #739824, LP: #1283493).
 
- -- Colin Watson <cjwatson@debian.org>  Sun, 07 Sep 2014 13:25:04 +0100
+ -- Christian Perrier <bubulle@debian.org>  Mon, 08 Sep 2014 06:52:18 +0200
 
 partman-efi (44) unstable; urgency=medium
 
