@@ -27,6 +27,7 @@ fidir=$(DESTDIR)/usr/lib/finish-install.d
 sharedir=$(DESTDIR)/usr/share/hw-detect/
 postbaseinstallerdir=$(DESTDIR)/usr/lib/post-base-installer.d/
 prepkgseldir=$(DESTDIR)/usr/lib/pre-pkgsel.d/
+man1dir=$(DESTDIR)/usr/share/man/man1
 
 INSTALL=install
 INSTALL_DATA = ${INSTALL} -m 644
@@ -90,6 +91,8 @@ install-driver-injection-disk-detect: driver-injection-disk.sh
 install-archdetect: archdetect
 	$(INSTALL) -d $(bindir)
 	$(INSTALL) archdetect $(bindir)
+	$(INSTALL) -d $(man1dir)
+	$(INSTALL) archdetect.1 $(man1dir)
 
 install-archdetect-deb: archdetect
 	$(INSTALL) -d $(bindir)
