@@ -1,3 +1,25 @@
+hw-detect (1.100.0.exp.1) experimental; urgency=low
+
+  * Improve driver injection disk support.  Adjust
+    driver-injection-disk.sh to also probe disks for OEMDRV label (LP:
+    #1332187).  Patch from Kent Baxley and Ubuntu.
+  * Move firmware installation code to pre-pkgsel.d.  Relocate hook to
+    move firmware/injected drivers' .deb packages installation from
+    post-base-installer.d stage to pre-pkgsel.d stage to make sure it
+    is done after any injected drivers are installed in the
+    pre-pkgsel.d step (LP: #1209287, LP: #1216043).  Patch from
+    Dmitrijs Ledkovs and Ubuntu.
+  * Correct email address for Bart Cornelis in changelog to avoid
+    lintian error.
+  * Introduce archdetect deb package and archdetect(1) manual page.
+    This is useful to know what setting d-i uses for architecture.
+    Rename udeb to archdetect-udeb providing archdetect for backward
+    compatibility, and add new archdetect binary package.  Build with
+    hardening flags to ensure binary is hardened.  Based on patch from
+    Colin Watson and Ubuntu.
+
+ -- Petter Reinholdtsen <pere@debian.org>  Tue, 09 Sep 2014 13:00:39 +0200
+
 hw-detect (1.100) unstable; urgency=low
 
   [ Petter Reinholdtsen ]
