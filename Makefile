@@ -91,12 +91,12 @@ install-driver-injection-disk-detect: driver-injection-disk.sh
 install-archdetect: archdetect
 	$(INSTALL) -d $(bindir)
 	$(INSTALL) archdetect $(bindir)
-	$(INSTALL) -d $(man1dir)
-	$(INSTALL) archdetect.1 $(man1dir)
 
 install-archdetect-deb: archdetect
 	$(INSTALL) -d $(bindir)
 	$(INSTALL) archdetect $(bindir)
+	$(INSTALL) -d $(man1dir)
+	$(INSTALL) archdetect.1 $(man1dir)
 
 archdetect: archdetect.o 
 	${CC} ${LDFLAGS} -o $@ $^ -ldebian-installer
