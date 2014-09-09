@@ -1,3 +1,15 @@
+hw-detect (1.100) unstable; urgency=low
+
+  [ Petter Reinholdtsen ]
+  * Correct detection of Macs needing to blacklist snd-aoa
+    modules. This should get sound working out of the box on iMac G5
+    20 and others (Closes: #650588).  Patch from Risto Suominen and
+    Ben Harris.
+  * Remove code trying to install the libc6-sparcv9 package on sparc,
+    as the package no longer exist since wheezy. (Closes: #505829).
+
+ -- Petter Reinholdtsen <pere@debian.org>  Tue, 09 Sep 2014 10:27:24 +0200
+
 hw-detect (1.99) unstable; urgency=medium
 
   [ Updated translations ]
