@@ -15,8 +15,13 @@ CC = gcc
 ifneq ($(DEB_BUILD_GNU_TYPE), $(DEB_HOST_GNU_TYPE))
 export CC=$(DEB_HOST_GNU_TYPE)-gcc
 endif
+CPPFLAGS =
 CFLAGS = -W -Wall -Os -g
 CFLAGS_ARCH = -DCPU_TEXT='"$(DEB_HOST_ARCH)"'
+
+# Use hardening flags too
+CFLAGS += `dpkg-buildflags --get CFLAGS`
+CPPFLAGS += `dpkg-buildflags --get CPPFLAGS`
 
 bindir=$(DESTDIR)/bin/
 hpdir=$(DESTDIR)/etc/hotplug.d
@@ -102,7 +107,7 @@ archdetect: archdetect.o
 	${CC} ${LDFLAGS} -o $@ $^ -ldebian-installer
 
 archdetect.o: %.o:%.c
-	$(CC) $(CFLAGS) $(CFLAGS_ARCH) -c $<
+	$(CC) $(CPPFLAGS) $(CFLAGS) $(CFLAGS_ARCH) -c $<
 
 devnames-static.gz: devnames-static.txt
 	grep -v '^#' $< | gzip -9c > $@
