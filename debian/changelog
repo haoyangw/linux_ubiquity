@@ -1,4 +1,4 @@
-hw-detect (1.102) UNRELEASED; urgency=low
+hw-detect (1.102) unstable; urgency=low
 
   * Revert the archdetect vs. archdetect-udeb change (Closes: #761135).
     Reasons include:
@@ -9,7 +9,7 @@ hw-detect (1.102) UNRELEASED; urgency=low
      - Reusing a package name for a different package-type is a recipe
        for disaster.
 
- -- Cyril Brulebois <kibi@debian.org>  Thu, 11 Sep 2014 08:19:51 +0200
+ -- Cyril Brulebois <kibi@debian.org>  Thu, 11 Sep 2014 08:32:43 +0200
 
 hw-detect (1.101) unstable; urgency=low
 
