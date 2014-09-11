@@ -10,7 +10,7 @@ Vcs-Git: git://anonscm.debian.org/d-i/hw-detect.git
 Package: hw-detect
 Package-Type: udeb
 Architecture: any
-Depends: rootskel (>= 1.30), archdetect-udeb, cdebconf-udeb (>= 0.75), di-utils (>= 1.73), pciutils-udeb, udpkg (>= 1.14)
+Depends: rootskel (>= 1.30), archdetect, cdebconf-udeb (>= 0.75), di-utils (>= 1.73), pciutils-udeb, udpkg (>= 1.14)
 Description: Detect hardware and load kernel drivers for it
 
 Package: ethdetect
@@ -42,18 +42,6 @@ XB-Installer-Menu-Item: 1500
 Description: Detect OEM driver injection disks
 
 Package: archdetect
-Section: utils
-Architecture: any
-Depends: ${misc:Depends}, ${shlibs:Depends}
-Description: Hardware architecture detector
- This package provides the 'archdetect' tool, which displays the current
- machine architecture and subarchitecture.  The architecture corresponds to
- that built into dpkg, and describes the CPU (and possibly kernel) types;
- the subarchitecture distinguishes machines with different boot arrangements
- that require special handling.
-
-Package: archdetect-udeb
-Provides: archdetect
 Package-Type: udeb
 Architecture: any
 Depends: ${shlibs:Depends}
