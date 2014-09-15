@@ -30,7 +30,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_hi\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2012-10-01 22:05+0000\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
 "PO-Revision-Date: 2012-10-02 08:22-0500\n"
 "Last-Translator: Kumar Appaiah\n"
 "Language-Team: American English <kde-i18n-doc@kde.org>\n"
@@ -65,7 +65,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-msgid "EFI boot partition"
+#, fuzzy
+msgid "EFI System Partition"
 msgstr "ईएफआई पार्टिशन"
 
 #. Type: boolean
@@ -85,11 +86,11 @@ msgstr "कोई ईएफआई पार्टिशन नहीं मि�
 #. Type: text
 #. Description
 #. :sl5:
-#. short variant of 'EFI boot partition'
+#. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
-msgid "EFIboot"
-msgstr "ईएफआईबूट"
+msgid "ESP"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -109,8 +110,9 @@ msgstr "EFI पार्टीशन बहुत छोटा"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
+#, fuzzy
 msgid ""
-"EFI boot partitions on this architecture cannot be created with a size less "
-"than 35 MB. Please make the EFI boot partition larger."
+"EFI System Partitions on this architecture cannot be created with a size "
+"less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
 "EFI बूट पार्टीशन 35 MB से कम नहीं हो सकती. कृपया EFI बूट पार्टीशन को बड़ा बनाइये."

@@ -7,7 +7,7 @@
 # Copyright (C) 2003,2004,2005,2008 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
 #
-# Changwoo Ryu <cwryu@debian.org>, 2010, 2011.
+# Changwoo Ryu <cwryu@debian.org>, 2010, 2011, 2012, 2014.
 #
 # Translations from iso-codes:
 # Copyright (C)
@@ -27,8 +27,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2012-09-22 20:10+0900\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
+"PO-Revision-Date: 2014-04-14 12:58+0900\n"
 "Last-Translator: Changwoo Ryu <cwryu@debian.org>\n"
 "Language-Team:  Korean <debian-l10n-korean@lists.debian.org>\n"
 "Language: ko\n"
@@ -61,7 +61,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-msgid "EFI boot partition"
+#, fuzzy
+msgid "EFI System Partition"
 msgstr "EFI 부팅 파티션"
 
 #. Type: boolean
@@ -81,11 +82,11 @@ msgstr "EFI 파티션이 없습니다."
 #. Type: text
 #. Description
 #. :sl5:
-#. short variant of 'EFI boot partition'
+#. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
-msgid "EFIboot"
-msgstr "EFIboot"
+msgid "ESP"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -105,9 +106,10 @@ msgstr "EFI 파티션이 너무 작습니다"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
+#, fuzzy
 msgid ""
-"EFI boot partitions on this architecture cannot be created with a size less "
-"than 35 MB. Please make the EFI boot partition larger."
+"EFI System Partitions on this architecture cannot be created with a size "
+"less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
 "이 아키텍처에서 EFI 부팅 파티션은 35MB보다 작으면 안 됩니다. EFI 부팅 파티션"
 "을 더 크게 만드십시오."

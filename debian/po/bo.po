@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2012-10-01 22:05+0000\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
 "PO-Revision-Date: 2012-04-14 22:12+0600\n"
 "Last-Translator: Tennom <tankola@ymail.com, tennomyathog@gmail.com>\n"
 "Language-Team: bo <translation-team-bo@lists.sourceforge.net>\n"
@@ -39,8 +39,8 @@ msgstr ""
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
 #, fuzzy
-msgid "EFI boot partition"
-msgstr "འགོ་འཛུགས་ཀྱི་གསོག་སྡེར་ཁག་གང་ཡང་ཚོར་རྟོགས་མ་ཐུབ་པ"
+msgid "EFI System Partition"
+msgstr "ཁག་དེའི་རྣམ་བཞག་བརྗེ་བ："
 
 #. Type: boolean
 #. Description
@@ -61,10 +61,10 @@ msgstr "ཁག་བཟོ་རུང་བའི་འཇུག་མཛོད
 #. Type: text
 #. Description
 #. :sl5:
-#. short variant of 'EFI boot partition'
+#. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
-msgid "EFIboot"
+msgid "ESP"
 msgstr ""
 
 #. Type: text
@@ -88,6 +88,6 @@ msgstr "སྒྲིག་འཛུགས་བྱེད་དགོས་པའ
 #. :sl5:
 #: ../partman-efi.templates:8001
 msgid ""
-"EFI boot partitions on this architecture cannot be created with a size less "
-"than 35 MB. Please make the EFI boot partition larger."
+"EFI System Partitions on this architecture cannot be created with a size "
+"less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""

@@ -21,8 +21,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer Level 1\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2012-09-21 07:51+0100\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
+"PO-Revision-Date: 2013-05-22 09:21+0100\n"
 "Last-Translator: Hai-Nam Nguyen <hainam@jcisio.com>\n"
 "Language-Team: Vietnamese <debian-l10n-vietnamese@lists.debian.org>\n"
 "Language: vi\n"
@@ -57,7 +57,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-msgid "EFI boot partition"
+#, fuzzy
+msgid "EFI System Partition"
 msgstr "Phân vùng khởi động EFI"
 
 #. Type: boolean
@@ -77,11 +78,11 @@ msgstr "Không tìm thấy phân vùng EFI."
 #. Type: text
 #. Description
 #. :sl5:
-#. short variant of 'EFI boot partition'
+#. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
-msgid "EFIboot"
-msgstr "pvkđ_EFI"
+msgid "ESP"
+msgstr ""
 
 # Name: don't translate/Tên: đừng dịch
 #. Type: text
@@ -102,9 +103,10 @@ msgstr "Phân vùng EFI quá nhỏ"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
+#, fuzzy
 msgid ""
-"EFI boot partitions on this architecture cannot be created with a size less "
-"than 35 MB. Please make the EFI boot partition larger."
+"EFI System Partitions on this architecture cannot be created with a size "
+"less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
 "Phân vùng khởi động EFI trên kiến trúc này cần nhiều hơn 35 MB. Hãy tăng "
 "kích thước phân vùng khởi động EFI."

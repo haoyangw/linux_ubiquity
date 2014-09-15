@@ -31,7 +31,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bn\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2012-10-01 22:05+0000\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
 "PO-Revision-Date: 2012-03-13 19:06+0600\n"
 "Last-Translator: Robin Mehdee (রবিন মেহদী) <robin@ankur.org.bd>\n"
 "Language-Team: Bengali \n"
@@ -66,7 +66,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-msgid "EFI boot partition"
+#, fuzzy
+msgid "EFI System Partition"
 msgstr "EFI বুট পার্টিশন"
 
 #. Type: boolean
@@ -86,11 +87,11 @@ msgstr "কোনো EFI পার্টিশন খুঁজে পাওয়�
 #. Type: text
 #. Description
 #. :sl5:
-#. short variant of 'EFI boot partition'
+#. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
-msgid "EFIboot"
-msgstr "EFIboot"
+msgid "ESP"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -110,9 +111,10 @@ msgstr "EFI পার্টিশন অত্যধিক ছোট"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
+#, fuzzy
 msgid ""
-"EFI boot partitions on this architecture cannot be created with a size less "
-"than 35 MB. Please make the EFI boot partition larger."
+"EFI System Partitions on this architecture cannot be created with a size "
+"less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
 "এই কাঠামোর EFI বুট পার্টিশন ৩৫ মেগাবাইটের কমে তৈরি করা সম্ভব নয়। অনুগ্রহ করে EFI "
 "বুট পার্টিশনের আকৃতি আরও বড় করুন।"

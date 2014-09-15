@@ -21,8 +21,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ta\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2012-10-01 22:05+0000\n"
-"PO-Revision-Date: 2013-03-29 15:30+0530\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
+"PO-Revision-Date: 2013-03-30 20:36+0530\n"
 "Last-Translator: Dr.T.Vasudevan <drtvasudevan@gmail.com>\n"
 "Language-Team: Tamil <kde-i18n-doc@kde.org>\n"
 "Language: ta\n"
@@ -56,7 +56,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-msgid "EFI boot partition"
+#, fuzzy
+msgid "EFI System Partition"
 msgstr "ஈஎப்ஐ பூட் (துவக்கி) பகிர்வு"
 
 #. Type: boolean
@@ -76,11 +77,11 @@ msgstr "ஈஎப்ஐ பகிர்வு ஏதும் காணவில
 #. Type: text
 #. Description
 #. :sl5:
-#. short variant of 'EFI boot partition'
+#. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
-msgid "EFIboot"
-msgstr "ஈஎப்ஐ பூட்"
+msgid "ESP"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -100,9 +101,10 @@ msgstr "ஈஎஃப்ஐ பகிர்வு மிகச்சிறிய�
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
+#, fuzzy
 msgid ""
-"EFI boot partitions on this architecture cannot be created with a size less "
-"than 35 MB. Please make the EFI boot partition larger."
+"EFI System Partitions on this architecture cannot be created with a size "
+"less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
 "ஈஎஃப்ஐ  துவக்கி பகிர்வுகள் இந்த கட்டுமானத்தில் 35 எம்பி க்கும் குறைவான அளவில் உருவாக்க "
 "முடியாது. ஈஎஃப்ஐ  துவக்கி பகிர்வை இன்னும் பெரியதாக்கவும்."
