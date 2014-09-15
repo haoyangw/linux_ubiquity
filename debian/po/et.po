@@ -30,7 +30,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2011-08-01 22:50+0000\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
 "PO-Revision-Date: 2014-08-23 09:54+0300\n"
 "Last-Translator: Mattias Põldaru <mahfiaz@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -434,12 +434,11 @@ msgstr ""
 #. Type: error
 #. Description
 #. :sl3:
-#. Type: error
-#. Description
-#. :sl3:
-#: ../partman-lvm.templates:32001 ../partman-lvm.templates:46001
-msgid "Error while reducing volume group"
-msgstr "Köitegrupi vähendamisel ilmnes viga"
+#: ../partman-lvm.templates:32001
+#, fuzzy
+#| msgid "Error while deleting volume group"
+msgid "Error while creating volume group"
+msgstr "Köitegrupi kustutamisel ilmnes viga"
 
 #. Type: error
 #. Description
@@ -662,6 +661,13 @@ msgstr "Palun vali seadmed, mida köitegrupist eemaldada soovid."
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr "Ühtki füüsilist köidet ei valitud. Köitegrupi koondamine on peatatud."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-lvm.templates:46001
+msgid "Error while reducing volume group"
+msgstr "Köitegrupi vähendamisel ilmnes viga"
 
 #. Type: error
 #. Description

@@ -23,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2011-08-01 22:50+0000\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
 "PO-Revision-Date: 2011-08-18 17:17+0700\n"
 "Last-Translator: Theppitak Karoonboonyanan <thep@linux.thai.net>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -421,12 +421,11 @@ msgstr "ชื่อกลุ่มโวลุมที่คุณตั้ง
 #. Type: error
 #. Description
 #. :sl3:
-#. Type: error
-#. Description
-#. :sl3:
-#: ../partman-lvm.templates:32001 ../partman-lvm.templates:46001
-msgid "Error while reducing volume group"
-msgstr "เกิดข้อผิดพลาดขณะหดกลุ่มโวลุม"
+#: ../partman-lvm.templates:32001
+#, fuzzy
+#| msgid "Error while deleting volume group"
+msgid "Error while creating volume group"
+msgstr "เกิดข้อผิดพลาดขณะลบกลุ่มโวลุม"
 
 #. Type: error
 #. Description
@@ -640,6 +639,13 @@ msgstr "กรุณาเลือกอุปกรณ์ที่คุณต
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr "คุณไม่ได้เลือกโวลุมจริงไว้ ขอยกเลิกการหดกลุ่มโวลุม"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-lvm.templates:46001
+msgid "Error while reducing volume group"
+msgstr "เกิดข้อผิดพลาดขณะหดกลุ่มโวลุม"
 
 #. Type: error
 #. Description
