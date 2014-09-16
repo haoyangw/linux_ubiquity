@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2014-09-04 09:27+0200\n"
+"PO-Revision-Date: 2014-09-16 09:57+0200\n"
 "Last-Translator: Ivan Masár <helix84@centrum.sk>\n"
 "Language-Team: Slovak <debian-l10n-slovak@lists.debian.org>\n"
 "Language: sk\n"
@@ -61,9 +61,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "Štartovacia EFI oblasť"
+msgstr "Systémová oblasť EFI"
 
 #. Type: boolean
 #. Description
@@ -86,7 +85,7 @@ msgstr "Nebola nájdená žiadna EFI oblasť."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -106,10 +105,9 @@ msgstr "Zavádzacia oblasť EFI je príliš malá"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"Zavádzacie oblasti EFI na tejto architektúre nie je možné vytvoriť s "
-"veľkosťou menšou ako 35 MB. Prosím, zväčšite zavádzaciu oblasť EFI."
+"Systémové oblasti EFI na tejto architektúre nie je možné vytvoriť s "
+"veľkosťou menšou ako 35 MB. Prosím, zväčšite systémovú oblasť EFI."
