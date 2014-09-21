@@ -39,7 +39,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2014-09-09 19:14+0100\n"
+"PO-Revision-Date: 2014-09-21 21:21+0200\n"
 "Last-Translator: Holger Wansing <linux@wansing-online.de>\n"
 "Language-Team: Debian German <debian-l10n-german@lists.debian.org>\n"
 "Language: de\n"
@@ -74,9 +74,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "EFI-Boot-Partition"
+msgstr "EFI-System-Partition"
 
 #. Type: boolean
 #. Description
@@ -99,7 +98,7 @@ msgstr "Es wurde keine EFI-Partition gefunden."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -119,10 +118,9 @@ msgstr "EFI-Partition zu klein"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"EFI-Boot-Partitionen auf dieser Architektur können nicht in einer Größe "
-"unter 35 MB erstellt werden. Bitte vergrößern Sie die EFI-Boot-Partition."
+"EFI-System-Partitionen auf dieser Architektur können nicht in einer Größe "
+"unter 35 MB erstellt werden. Bitte vergrößern Sie die EFI-System-Partition."
