@@ -4,6 +4,11 @@ partman-efi (48) UNRELEASED; urgency=medium
   * Czech (cs.po) by Miroslav Kure
   * Turkish (tr.po) by Mert Dirik
 
+  [ Cyril Brulebois ]
+  * Remove armhf from the list of supported architectures since the
+    efi-modules package isn't yet available on the kernel side yet,
+    meaning an uninstallable partman-efi package on this architecture.
+
  -- Cyril Brulebois <kibi@debian.org>  Sun, 28 Sep 2014 23:22:25 +0200
 
 partman-efi (47) unstable; urgency=low
