@@ -1,3 +1,12 @@
+hw-detect (1.105) UNRELEASED; urgency=low
+
+  * Change check-missing-firmware to look in dmesg for firmware requests
+    as the linux kernel and udev no longer tell us via
+    /dev/.udev/firmware-missing and /run/udev/firmware-missing which
+    firmware files are needed (Closes: #725714).
+
+ -- Petter Reinholdtsen <pere@debian.org>  Wed, 15 Oct 2014 22:07:13 +0200
+
 hw-detect (1.104) unstable; urgency=low
 
   [ Updated translations ]

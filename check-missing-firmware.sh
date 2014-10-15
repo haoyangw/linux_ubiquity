@@ -69,6 +69,28 @@ check_missing () {
 	
 	modules=""
 	files=""
+
+	# The linux kernel and udev no longer let us know via
+	# /dev/.udev/firmware-missing and /run/udev/firmware-missing
+	# which firmware files the kernel drivers look for.  Check
+	# dmesg instead.  See also bug #725714.
+	fwlist=/tmp/check-missing-firmware-dmesg.list
+	dmesg | sed -rn 's/^(\[[^]]*\] )?([^ ]+) [^ ]+: firmware: failed to load ([^ ]+) .*/\2 \3/p' > $fwlist
+	while read module fwfile ; do
+	    log "looking for firmware file $fwfile requested by $module"
+	    if [ ! -e /lib/firmware/$fwfile ] ; then
+		if grep -q "^$fwfile$" $DENIED 2>/dev/null; then
+		    log "listed in $DENIED"
+		    continue
+		fi
+		files="${files:+$files }$fwfile"
+		modules="$module${modules:+ $modules}"
+	    fi
+	done < $fwlist
+
+	# This block looking in $MISSING should be removed when
+	# hw-detect no longer should support installing using older
+	# udev and kernel versions.
 	for missing_dir in $MISSING
 	do
 		if [ ! -d "$missing_dir" ]; then
@@ -121,7 +143,7 @@ check_missing () {
 		log "missing firmware files ($files) for $modules"
 		return 0
 	else
-		log "no missing firmware in $MISSING"
+		log "no missing firmware in loaded kernel modules"
 		return 1
 	fi
 }
