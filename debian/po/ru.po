@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: ru\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2014-09-12 08:45+0400\n"
+"PO-Revision-Date: 2014-10-15 19:14+0400\n"
 "Last-Translator: Yuri Kozlov <yuray@komyakino.ru>\n"
 "Language-Team: Russian <debian-l10n-russian@lists.debian.org>\n"
 "Language: ru\n"
@@ -63,9 +63,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "загрузочный раздел EFI"
+msgstr "системный раздел EFI"
 
 #. Type: boolean
 #. Description
@@ -88,7 +87,7 @@ msgstr "Не найдено разделов EFI."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -108,10 +107,9 @@ msgstr "Раздел EFI слишком мал"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"Загрузочные разделы EFI на этой архитектуре не могут быть менее 35МБ. "
-"Увеличьте размер загрузочного раздела EFI."
+"Системные разделы EFI на этой архитектуре не могут быть менее 35МБ. "
+"Увеличьте размер системного раздела EFI."
