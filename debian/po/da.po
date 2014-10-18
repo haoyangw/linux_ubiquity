@@ -39,7 +39,7 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_da\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2014-08-10 20:20+0200\n"
+"PO-Revision-Date: 2014-10-18 20:20+0200\n"
 "Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: <dansk@dansk-gruppen.dk>\n"
 "Language: da\n"
@@ -74,9 +74,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "EFI-opstartspatition"
+msgstr "EFI-systempatition"
 
 #. Type: boolean
 #. Description
@@ -99,7 +98,7 @@ msgstr "Fandt ingen EFI-partition."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -119,10 +118,9 @@ msgstr "EFI-partition er for lille"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"EFI-opstartspartitionerne på denne arkitektur kan ikke oprettes med en "
-"størrelse på mindre end 35 MB. Gør venligst EFI-opstartspartitionen større."
+"EFI-systempartitionerne på denne arkitektur kan ikke oprettes med en "
+"størrelse på mindre end 35 MB. Gør venligst EFI-systempartitionen større."
