@@ -38,6 +38,7 @@ get_module () {
 # then down any interfaces specified by ethdetect.
 upnics() {
 	for iface in $IFACES; do
+		log "taking network interface $iface up/down"
 		ip link set "$iface" up || true
 		ip link set "$iface" down || true
 	done
@@ -296,6 +297,7 @@ while check_missing && ask_load_firmware; do
 	# than one firmware file (example iwlagn)
 	for module in $(echo $modules | tr " " "\n" | sort -u); do
 		if ! nic_is_configured $module; then
+			log "removing and loading kernel module $module"
 			modprobe -r $module || true
 			modprobe $module || true
 		fi
