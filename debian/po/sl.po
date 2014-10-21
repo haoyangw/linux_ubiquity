@@ -34,7 +34,7 @@ msgstr ""
 "Project-Id-Version: sl\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2012-10-18 12:56+0100\n"
+"PO-Revision-Date: 2014-10-21 14:42+0100\n"
 "Last-Translator: Vanja Cvelbar <cvelbar@gmail.com>\n"
 "Language-Team: Slovenian <gnome-si@googlegroups.com>\n"
 "Language: sl\n"
@@ -70,9 +70,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "Zagonski razdelek EFI"
+msgstr "Sistemski razdelek EFI"
 
 #. Type: boolean
 #. Description
@@ -95,7 +94,7 @@ msgstr "Ni mogoče najti razdelka EFI."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -115,10 +114,9 @@ msgstr "Razdelek EFI je premajhen"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"Zagonski razdelek EFI za to arhitekturo ne sme biti manjši kot 35 MB. "
-"Ustvarite večji zagonski razdelek EFI."
+"Sistemski razdelek EFI za to arhitekturo ne sme biti manjši kot 35 MB. "
+"Ustvarite večji sistemski razdelek EFI."
