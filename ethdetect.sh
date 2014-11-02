@@ -43,17 +43,6 @@ list_modules_dir() {
 
 list_nic_modules() {
 	list_modules_dir /lib/modules/*/kernel/drivers/net
-	if [ -d /lib/modules/$(uname -r)/kernel/drivers/usb/net ]; then
-		list_modules_dir /lib/modules/$(uname -r)/kernel/drivers/usb/net
-	else
-		# usb nic modules not separated from non-nic. List all
-		# usb modules that have an entry in devnames.
-		for module in $(list_modules_dir /lib/modules/*/kernel/drivers/usb); do
-			if [ -n "$(get_static_modinfo $module)" ]; then
-				echo $module
-			fi
-		done
-	fi
 }
 
 snapshot_devs() {
