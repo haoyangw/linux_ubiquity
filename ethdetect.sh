@@ -75,6 +75,8 @@ get_static_modinfo() {
 
 	if grep -q "^${module}:" $TEMP_EXTRACT; then
 		modinfo=$(zcat $DEVNAMES_STATIC | grep "^${module}:" | head -n 1 | cut -d':' -f2-)
+	else
+		modinfo="$(modinfo 2>/dev/null -F description "$module")"
 	fi
 	echo "$modinfo"
 }
