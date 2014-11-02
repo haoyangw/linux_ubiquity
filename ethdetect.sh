@@ -37,12 +37,8 @@ load_module() {
 	module_probe "$module" "$priority"
 }
 
-list_modules_dir() {
-	find $1 -type f | sed 's/\.ko$//; s/.*\///'
-}
-
 list_nic_modules() {
-	list_modules_dir /lib/modules/*/kernel/drivers/net
+	find $1 -name phy -prune -o -type f -print | sed 's/\.ko$//; s/.*\///'
 }
 
 snapshot_devs() {
