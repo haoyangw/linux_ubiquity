@@ -1,3 +1,12 @@
+partman-efi (52) UNRELEASED; urgency=medium
+
+  [ Steve McIntyre ]
+  * Another fix needed to work with the new parted: for the EFI System
+    Partition, set the new "esp" flag as well. That will make parted use
+    the right GUID for the ESP. Closes: #768788
+
+ -- Steve McIntyre <93sam@debian.org>  Mon, 10 Nov 2014 12:40:37 +0000
+
 partman-efi (51) unstable; urgency=low
 
   [ Updated translations ]
