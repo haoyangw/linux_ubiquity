@@ -1,3 +1,13 @@
+partman-efi (53) UNRELEASED; urgency=medium
+
+  [ Steve McIntyre ]
+  * Warn the user if we've booted in UEFI mode but we seem to have only
+    non-UEFI existing OS installations - give them the option to switch
+    the installer to non-UEFI mode from this point forwards so they don't
+    break potential dual-boot setup. Closes: #763127
+
+ -- Steve McIntyre <93sam@debian.org>  Wed, 12 Nov 2014 00:37:44 +0000
+
 partman-efi (52) unstable; urgency=medium
 
   [ Steve McIntyre ]
