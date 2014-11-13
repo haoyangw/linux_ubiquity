@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ar\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-15 22:01+0000\n"
+"POT-Creation-Date: 2014-11-12 22:01+0000\n"
 "PO-Revision-Date: 2013-09-30 11:24+0300\n"
 "Last-Translator: Ossama Khayat <okhayat@gmail.com>\n"
 "Language-Team: American English <okhayat@gmail.com>\n"
@@ -110,3 +110,34 @@ msgid ""
 msgstr ""
 "أجزاء إقلاع EFI على هذه المنصة لا يمكن إنشاؤها بحجم أقل من ٣٥ ميجابايت. رجاءً "
 "تأكد من أن جزء إقلاع EFI أكبر من ذلك."
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-efi.templates:9001
+#, fuzzy
+msgid "Force UEFI installation?"
+msgstr "أوقف التثبيت"
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-efi.templates:9001
+msgid ""
+"Your computer's firmware has started the installer in UEFI mode but it looks "
+"like there may be existing operating systems already installed on your "
+"computer using 'BIOS compatibility mode'. If you continue to install Debian "
+"in UEFI mode, it might be difficult to reboot your computer into any BIOS-"
+"mode operating systems later."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-efi.templates:9001
+msgid ""
+"If you wish to install Debian in UEFI mode and don't care about keeping the "
+"ability to boot one of the existing systems, you have the option to force "
+"that here. If you wish to keep the option to boot an existing operating "
+"system, you should choose NOT to force UEFI installation here."
+msgstr ""
