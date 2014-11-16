@@ -1,4 +1,4 @@
-partman-efi (53) UNRELEASED; urgency=medium
+partman-efi (54) unstable; urgency=medium
 
   [ Steve McIntyre ]
   * Warn the user if we've booted in UEFI mode but we seem to have only
@@ -6,7 +6,18 @@ partman-efi (53) UNRELEASED; urgency=medium
     the installer to non-UEFI mode from this point forwards so they don't
     break potential dual-boot setup. Closes: #763127
 
- -- Steve McIntyre <93sam@debian.org>  Wed, 12 Nov 2014 00:37:44 +0000
+  [ Updated translations ]
+  * Czech (cs.po) by Miroslav Kure
+  * French (fr.po) by Christian Perrier
+  * Galician (gl.po) by Jorge Barreiro
+  * Italian (it.po) by Milo Casagrande
+  * Japanese (ja.po) by Kenshi Muto
+  * Portuguese (pt.po) by Miguel Figueiredo
+  * Slovak (sk.po) by Ivan Masár
+  * Thai (th.po) by Theppitak Karoonboonyanan
+  * Turkish (tr.po) by Mert Dirik
+
+ -- Christian Perrier <bubulle@debian.org>  Sun, 16 Nov 2014 08:46:01 +0100
 
 partman-efi (52) unstable; urgency=medium
 
