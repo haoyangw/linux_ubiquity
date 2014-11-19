@@ -1,3 +1,11 @@
+partman-efi (55) UNRELEASED; urgency=medium
+
+  [ Steve McIntyre ]
+  * Force umask for /boot/efi in mount options. Closes: #770033. Thanks to
+    Marc Deslauriers for the patch.
+
+ -- Steve McIntyre <93sam@debian.org>  Wed, 19 Nov 2014 01:33:01 +0000
+
 partman-efi (54) unstable; urgency=medium
 
   [ Steve McIntyre ]
