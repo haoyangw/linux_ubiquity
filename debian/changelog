@@ -1,11 +1,11 @@
-partman-base (180) UNRELEASED; urgency=low
+partman-base (180) unstable; urgency=low
 
   * Avoid overwriting the bootloader area on more platforms: detect
     Freescale and AM33XX systems along with Allwinner ones, and disable
     ped_disk_clobber on such systems, when the device is /dev/mmcblk0
     (Closes: #770666). With many thanks to Vagrant Cascadian!
 
- -- Cyril Brulebois <kibi@debian.org>  Sun, 23 Nov 2014 12:34:00 +0100
+ -- Cyril Brulebois <kibi@debian.org>  Sun, 23 Nov 2014 12:38:26 +0100
 
 partman-base (179) unstable; urgency=medium
 
