@@ -17,7 +17,7 @@
 # Enrique Matias Sanchez (aka Quique) <cronopios@gmail.com>, 2005
 # Rubén Porras Campo <nahoo@inicia.es>, 2005
 # Omar Campagne <ocampagne@gmail.com>, 2010
-# Javier Fernández-Sanguino <jfs@debian.org>, 2003-2012
+# Javier Fernández-Sanguino <jfs@debian.org>, 2003-2012, 2014
 #
 # Equipo de traducción al español, por favor lean antes de traducir
 # los siguientes documentos:
@@ -59,8 +59,8 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2014-11-13 22:01+0000\n"
-"PO-Revision-Date: 2013-10-07 19:13+0200\n"
-"Last-Translator: Javier Fernández-Sanguino <jfs@debian.org>\n"
+"PO-Revision-Date: 2014-12-03 00:47+0100\n"
+"Last-Translator: Javier Fernández-Sanguino Peña <jfs@debian.org>\n"
 "Language-Team:  Debian Spanish <debian-l10n-spanish@lists.debian.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -94,9 +94,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "Partición de arranque «EFI»"
+msgstr "Partición del sistema «EFI»"
 
 #. Type: boolean
 #. Description
@@ -119,7 +118,7 @@ msgstr "No se encontró ninguna partición «EFI»."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -139,22 +138,20 @@ msgstr "Particiones EFI demasiado pequeñas:"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"Las particiones de arranque EFI en esta arquitectura no pueden crearse con "
-"un tamaño inferior a 35 MB. Incremente el tamaño de su partición de arranque "
+"Las particiones del sistema EFI en esta arquitectura no pueden crearse con "
+"un tamaño inferior a 35 MB. Incremente el tamaño de su partición de sistema "
 "EFI."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:9001
-#, fuzzy
 msgid "Force UEFI installation?"
-msgstr "Interrumpir la instalación"
+msgstr "¿Forzar la instalación UEFI?"
 
 #. Type: boolean
 #. Description
@@ -167,6 +164,11 @@ msgid ""
 "might be difficult to reboot the machine into any BIOS-mode operating "
 "systems later."
 msgstr ""
+"El firmware de esta máquina ha arrancado el instalador en modo UEFI pero "
+"parece que ya hay sistemas operativos instalados utilizando el «Modo de "
+"compatibilidad BIOS». Puede encontrarse con problemas para reiniciar el "
+"equipo y arrancar un sistema operativo que utilice este modo BIOS más "
+"adelante si continúa la instalación de Debian en modo UEFI."
 
 #. Type: boolean
 #. Description
@@ -178,3 +180,7 @@ msgid ""
 "If you wish to keep the option to boot an existing operating system, you "
 "should choose NOT to force UEFI installation here."
 msgstr ""
+"Tiene la opción de forzar esta operación ahora si desea instalar en el modo "
+"UEFI y no le importa perder la posibilidad de arrancar uno de los sistemas "
+"operativos ya instalados. Si desea poder arrancar otros sistemas operativos "
+"existentes, debería escoger NO forzar la instalación UEFI aquí."
