@@ -54,14 +54,10 @@ ARCH="$(archdetect)"
 
 # Experimentally-verified minimum size for a FAT32 filesystem created using
 # libparted.
-case $ARCH in
-    i386/*|amd64/*)
-	if [ "$new_efi_size" ] && longint_le "$new_efi_size" 34091007; then
-		db_input critical partman-efi/too_small_efi || true
-		db_go || true
-		exit 1
-	fi
-	;;
-esac
+if [ "$new_efi_size" ] && longint_le "$new_efi_size" 34091007; then
+	db_input critical partman-efi/too_small_efi || true
+	db_go || true
+	exit 1
+fi
 
 exit 0

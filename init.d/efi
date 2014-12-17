@@ -3,13 +3,14 @@
 # This script sets method "efi" for all fat16/fat32 partitions that
 # have the bootable flag set.
 
+ARCH="$(archdetect)"
+
 # Give the kernel a chance to create /proc/efi if appropriate.
 modprobe efivars >/dev/null 2>&1 || true
 
 if [ -d /proc/efi ] || [ -d /sys/firmware/efi ]; then
 	> /var/lib/partman/efi
 else
-	ARCH="$(archdetect)"
 	case $ARCH in
 	    i386/mac|amd64/mac)
 		# Intel Macs have an EFI partition, regardless of
@@ -86,14 +87,18 @@ done
 log "Found $NUM_ESP ESPs, $NUM_NO non-ESPs"
 
 if [ $NUM_ESP = 0 ] && [ $NUM_NO -gt 0 ]; then
-	db_input critical partman-efi/non_efi_system || true
-	db_go || exit 1
-	db_fset partman-efi/non_efi_system seen true
-	db_get partman-efi/non_efi_system
-	if [ "$RET" = false ]; then
-		log "User chose to ignore UEFI"
-		touch /var/lib/partman/ignore_uefi
-	else
-		log "User chose to continue in UEFI mode"
-	fi
+	case $ARCH in
+		i386/*|amd64/*)
+			db_input critical partman-efi/non_efi_system || true
+			db_go || exit 1
+			db_fset partman-efi/non_efi_system seen true
+			db_get partman-efi/non_efi_system
+			if [ "$RET" = false ]; then
+				log "User chose to ignore UEFI"
+				touch /var/lib/partman/ignore_uefi
+			else
+				log "User chose to continue in UEFI mode"
+			fi
+		;;
+	esac
 fi
