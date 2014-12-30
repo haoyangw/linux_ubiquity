@@ -27,13 +27,13 @@
 #      Jakub Bogusz <qboosh@pld-linux.org>, 2007-2011.
 #      Tomasz Z. Napierala <zen@debian.linux.org.pl>, 2004, 2006.
 # Marcin Owsiany <porridge@debian.org>, 2011.
-# Michał Kułach <michal.kulach@gmail.com>, 2012, 2013.
+# Michał Kułach <michal.kulach@gmail.com>, 2012, 2013, 2014.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
-"POT-Creation-Date: 2013-04-29 22:04+0000\n"
-"PO-Revision-Date: 2012-10-18 16:42+0200\n"
+"POT-Creation-Date: 2014-12-30 22:01+0000\n"
+"PO-Revision-Date: 2014-11-19 23:13+0100\n"
 "Last-Translator: Michał Kułach <michal.kulach@gmail.com>\n"
 "Language-Team: Polish <debian-l10n-polish@lists.debian.org>\n"
 "Language: pl\n"
@@ -468,9 +468,31 @@ msgstr "Aktualizacja /etc/kernel-img.conf..."
 
 #. Type: text
 #. Description
-#. Main menu item
 #. :sl1:
 #: ../grub-installer.templates:25001
+msgid "Checking whether to force usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:26001
+#, fuzzy
+msgid "Mounting filesystems"
+msgstr "Odmontowywanie systemów plików..."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:27001
+msgid "Configuring grub-efi for future usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. Main menu item
+#. :sl1:
+#: ../grub-installer.templates:28001
 msgid "Install the GRUB boot loader on a hard disk"
 msgstr "Zainstaluj program rozruchowy GRUB na dysku twardym"
 
@@ -478,34 +500,87 @@ msgstr "Zainstaluj program rozruchowy GRUB na dysku twardym"
 #. Description
 #. Rescue menu item
 #. :sl2:
-#: ../grub-installer.templates:26001
+#: ../grub-installer.templates:29001
 msgid "Reinstall GRUB boot loader"
 msgstr "Ponowna instalacja programu rozruchowego GRUB"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Failed to mount /target/proc"
 msgstr "Montowanie /target/proc nie powiodło się"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Mounting the proc file system on /target/proc failed."
 msgstr "Zamontowanie systemu plików proc na /target/proc nie powiodło się."
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr "Sprawdź /var/log/messages lub wirtualną konsolę nr 4 po szczegóły."
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Warning: Your system may be unbootable!"
 msgstr "Uwaga: Twój system może się nie uruchamiać!"
+
+#. Type: text
+#. Description
+#. Rescue menu item
+#. :sl2:
+#: ../grub-installer.templates:33001
+msgid "Force GRUB installation to the EFI removable media path"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid "Force GRUB installation to the EFI removable media path?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"It seems that this computer is configured to boot via EFI, but maybe that "
+"configuration will not work for booting from the hard drive. Some EFI "
+"firmware implementations do not meet the EFI specification (i.e. they are "
+"buggy!) and do not support proper configuration of boot options from system "
+"hard drives."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"A workaround for this problem is to install an extra copy of the EFI version "
+"of the GRUB boot loader to a fallback location, the \"removable media path"
+"\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+#, fuzzy
+msgid ""
+"Warning: If the installer failed to detect another operating system that is "
+"present on your computer that also depends on this fallback, installing GRUB "
+"there will make that operating system temporarily unbootable. GRUB can be "
+"manually configured later to boot it if necessary."
+msgstr ""
+"Ostrzeżenie: Jeśli instalatorowi nie uda się wykryć innego systemu "
+"operacyjnego dostępnego w tym komputerze, modyfikacja głównego rekordu "
+"rozruchowego sprawi, że nie będzie można tego systemu uruchomić. Można "
+"jednakże w późniejszym czasie ręcznie skonfigurować GRUB-a odpowiednio."

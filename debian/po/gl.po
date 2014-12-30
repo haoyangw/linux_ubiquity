@@ -16,14 +16,14 @@
 # Marce Villarino <mvillarino@users.sourceforge.net>, 2009.
 # marce villarino <mvillarino@users.sourceforge.net>, 2009.
 # Marce Villarino <mvillarino@gmail.com>, 2009.
-# Jorge Barreiro <yortx.barry@gmail.com>, 2010, 2011, 2012.
+# Jorge Barreiro <xurxo@findomundo.es>, 2010, 2011, 2012, 2013, 2014.
 msgid ""
 msgstr ""
 "Project-Id-Version: gl\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
-"POT-Creation-Date: 2013-04-29 22:04+0000\n"
-"PO-Revision-Date: 2012-10-19 02:03+0200\n"
-"Last-Translator: Jorge Barreiro <yortx.barry@gmail.com>\n"
+"POT-Creation-Date: 2014-12-30 22:01+0000\n"
+"PO-Revision-Date: 2014-11-13 23:34+0100\n"
+"Last-Translator: Jorge Barreiro <xurxo@findomundo.es>\n"
 "Language-Team: Galician <proxecto@trasno.net>\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
@@ -458,9 +458,31 @@ msgstr "Estase a actualizar /etc/kernel-img.conf..."
 
 #. Type: text
 #. Description
-#. Main menu item
 #. :sl1:
 #: ../grub-installer.templates:25001
+msgid "Checking whether to force usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:26001
+#, fuzzy
+msgid "Mounting filesystems"
+msgstr "Estanse a desmontar os sistemas de ficheiros..."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:27001
+msgid "Configuring grub-efi for future usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. Main menu item
+#. :sl1:
+#: ../grub-installer.templates:28001
 msgid "Install the GRUB boot loader on a hard disk"
 msgstr "Instalar o cargador de arranque GRUB nun disco duro"
 
@@ -468,34 +490,87 @@ msgstr "Instalar o cargador de arranque GRUB nun disco duro"
 #. Description
 #. Rescue menu item
 #. :sl2:
-#: ../grub-installer.templates:26001
+#: ../grub-installer.templates:29001
 msgid "Reinstall GRUB boot loader"
 msgstr "Reinstalar o cargador de arranque GRUB"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Failed to mount /target/proc"
 msgstr "Non foi posíbel montar /target/proc"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Mounting the proc file system on /target/proc failed."
 msgstr "Non foi posíbel montar o sistema de ficheiros proc en /target/proc ."
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr "Consulte os detalles en /var/log/syslog ou na consola virtual 4."
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Warning: Your system may be unbootable!"
 msgstr "Aviso: o sistema pode non ser arrincábel!"
+
+#. Type: text
+#. Description
+#. Rescue menu item
+#. :sl2:
+#: ../grub-installer.templates:33001
+msgid "Force GRUB installation to the EFI removable media path"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid "Force GRUB installation to the EFI removable media path?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"It seems that this computer is configured to boot via EFI, but maybe that "
+"configuration will not work for booting from the hard drive. Some EFI "
+"firmware implementations do not meet the EFI specification (i.e. they are "
+"buggy!) and do not support proper configuration of boot options from system "
+"hard drives."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"A workaround for this problem is to install an extra copy of the EFI version "
+"of the GRUB boot loader to a fallback location, the \"removable media path"
+"\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+#, fuzzy
+msgid ""
+"Warning: If the installer failed to detect another operating system that is "
+"present on your computer that also depends on this fallback, installing GRUB "
+"there will make that operating system temporarily unbootable. GRUB can be "
+"manually configured later to boot it if necessary."
+msgstr ""
+"Aviso: Se o instalador non detectou outro sistema operativo presente no "
+"computador, modificar o sector mestre de arranque ha facer que, de xeito "
+"temporal, non se poida iniciar ese outro sistema operativo, aínda que "
+"despois se pode configurar GRUB para arrancalo."

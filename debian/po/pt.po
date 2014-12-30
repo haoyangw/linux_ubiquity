@@ -7,24 +7,24 @@
 # Copyright (C) 2003 Software in the Public Interest, Inc.
 # Console-setup strings translations:
 # (identified by "./console-setup.templates")
-# Copyright (C) 2003-2012 Miguel Figueiredo <elmig@debianpt.org>
+# Copyright (C) 2003-2014 Miguel Figueiredo <elmig@debianpt.org>
 # This file is distributed under the same license as debian-installer.
 #
 #
 # Translations from iso-codes:
 #   Tobias Quathamer <toddy@debian.org>, 2007.
 #     Translations taken from ICU SVN on 2007-09-09
-#   Miguel Figueiredo <elmig@debianpt.org>, 2005, 2006, 2008, 2009, 2010
 #   Free Software Foundation, Inc., 2001,2004
 #   Filipe Maia <fmaia@gmx.net>, 2001.
 #   Alastair McKinstry <mckinstry@computer.org>, 2001.
+#   Miguel Figueiredo <elmig@debianpt.org>, 2005-2014
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
-"POT-Creation-Date: 2013-04-29 22:04+0000\n"
-"PO-Revision-Date: 2012-10-18 20:42+0100\n"
+"POT-Creation-Date: 2014-12-30 22:01+0000\n"
+"PO-Revision-Date: 2014-11-14 22:36+0000\n"
 "Last-Translator:  Miguel Figueiredo <elmig@debianpt.org>\n"
 "Language-Team:  Portuguese <traduz@debianpt.org>\n"
 "Language: pt\n"
@@ -460,9 +460,31 @@ msgstr "A actualizar /etc/kernel-img.conf..."
 
 #. Type: text
 #. Description
-#. Main menu item
 #. :sl1:
 #: ../grub-installer.templates:25001
+msgid "Checking whether to force usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:26001
+#, fuzzy
+msgid "Mounting filesystems"
+msgstr "A desmontar os sistemas de ficheiros..."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:27001
+msgid "Configuring grub-efi for future usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. Main menu item
+#. :sl1:
+#: ../grub-installer.templates:28001
 msgid "Install the GRUB boot loader on a hard disk"
 msgstr "Instalar o GRUB no disco rígido"
 
@@ -470,34 +492,87 @@ msgstr "Instalar o GRUB no disco rígido"
 #. Description
 #. Rescue menu item
 #. :sl2:
-#: ../grub-installer.templates:26001
+#: ../grub-installer.templates:29001
 msgid "Reinstall GRUB boot loader"
 msgstr "Reinstalar o carregador do sistema GRUB"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Failed to mount /target/proc"
 msgstr "Falha ao tentar montar /target/proc"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Mounting the proc file system on /target/proc failed."
 msgstr "Falha ao montar o sistema de ficheiros proc em /target/proc."
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr "Para detalhes veja /var/log/syslog ou a consola virtual 4."
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Warning: Your system may be unbootable!"
 msgstr "Aviso : O seu sistema pode não ser capaz de ser iniciado!"
+
+#. Type: text
+#. Description
+#. Rescue menu item
+#. :sl2:
+#: ../grub-installer.templates:33001
+msgid "Force GRUB installation to the EFI removable media path"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid "Force GRUB installation to the EFI removable media path?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"It seems that this computer is configured to boot via EFI, but maybe that "
+"configuration will not work for booting from the hard drive. Some EFI "
+"firmware implementations do not meet the EFI specification (i.e. they are "
+"buggy!) and do not support proper configuration of boot options from system "
+"hard drives."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"A workaround for this problem is to install an extra copy of the EFI version "
+"of the GRUB boot loader to a fallback location, the \"removable media path"
+"\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+#, fuzzy
+msgid ""
+"Warning: If the installer failed to detect another operating system that is "
+"present on your computer that also depends on this fallback, installing GRUB "
+"there will make that operating system temporarily unbootable. GRUB can be "
+"manually configured later to boot it if necessary."
+msgstr ""
+"Aviso: Se o instalador falhou a detecção de outro sistema operativo que "
+"esteja presente no seu computador, modificar o master boot record vai deixar "
+"esse sistema operativo temporariamente não iniciável, embora o GRUB possa "
+"ser posteriormente configurado manualmente para o iniciar."

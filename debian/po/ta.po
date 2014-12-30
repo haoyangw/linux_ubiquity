@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ta\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
-"POT-Creation-Date: 2013-04-29 22:04+0000\n"
+"POT-Creation-Date: 2014-12-30 22:01+0000\n"
 "PO-Revision-Date: 2013-03-30 20:36+0530\n"
 "Last-Translator: Dr.T.Vasudevan <drtvasudevan@gmail.com>\n"
 "Language-Team: Tamil <kde-i18n-doc@kde.org>\n"
@@ -451,9 +451,31 @@ msgstr "/etc/kernel-img.conf. ஐ இற்றைப் படுத்துக
 
 #. Type: text
 #. Description
-#. Main menu item
 #. :sl1:
 #: ../grub-installer.templates:25001
+msgid "Checking whether to force usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:26001
+#, fuzzy
+msgid "Mounting filesystems"
+msgstr "கோப்பு அமைப்புகள் இறக்கப்படுகின்றன..."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:27001
+msgid "Configuring grub-efi for future usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. Main menu item
+#. :sl1:
+#: ../grub-installer.templates:28001
 msgid "Install the GRUB boot loader on a hard disk"
 msgstr "க்ரப் துவக்கியை ஒரு வன் தட்டில் நிறுவு"
 
@@ -461,28 +483,28 @@ msgstr "க்ரப் துவக்கியை ஒரு வன் தட�
 #. Description
 #. Rescue menu item
 #. :sl2:
-#: ../grub-installer.templates:26001
+#: ../grub-installer.templates:29001
 msgid "Reinstall GRUB boot loader"
 msgstr "க்ரப் துவக்கியை மீண்டும் நிறுவு"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Failed to mount /target/proc"
 msgstr "/target/proc ஐ ஏற்றுதல் தோல்வியுற்றது"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Mounting the proc file system on /target/proc failed."
 msgstr "/target/proc இல் ப்ராக் கோப்பு அமைப்பை ஏற்றுதல் தோல்வியுற்றது"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
 "/var/log/syslog அல்லது மெய்நிகர் முனையம் 4 (virtual console 4) ஐ விளக்கங்களுக்கு "
@@ -491,6 +513,59 @@ msgstr ""
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Warning: Your system may be unbootable!"
 msgstr "எச்சரிக்கை: உங்கள் கணினி துவக்க முடியாததாக இருக்கலாம்!"
+
+#. Type: text
+#. Description
+#. Rescue menu item
+#. :sl2:
+#: ../grub-installer.templates:33001
+msgid "Force GRUB installation to the EFI removable media path"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid "Force GRUB installation to the EFI removable media path?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"It seems that this computer is configured to boot via EFI, but maybe that "
+"configuration will not work for booting from the hard drive. Some EFI "
+"firmware implementations do not meet the EFI specification (i.e. they are "
+"buggy!) and do not support proper configuration of boot options from system "
+"hard drives."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"A workaround for this problem is to install an extra copy of the EFI version "
+"of the GRUB boot loader to a fallback location, the \"removable media path"
+"\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+#, fuzzy
+msgid ""
+"Warning: If the installer failed to detect another operating system that is "
+"present on your computer that also depends on this fallback, installing GRUB "
+"there will make that operating system temporarily unbootable. GRUB can be "
+"manually configured later to boot it if necessary."
+msgstr ""
+"எச்சரிக்கை: கணினியில் உள்ள மற்ற அனைத்து இயங்கு தளங்களும் கண்டு பிடிக்கப் படவில்லையானால் "
+"முதன்மை துவக்கி பதிவேட்டை மாற்றுதல், கணினியில் அந்த இயங்கு தளத்தை தற்காலிகமாக துவக்க "
+"முடியாமல் செய்யக் கூடும். ஆனால் க்ரப்பை பின்னால் கைமுறையாக வடிவமைத்து அதை துவங்கும் படி "
+"செய்ய இயலும்."

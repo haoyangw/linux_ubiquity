@@ -15,8 +15,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
-"POT-Creation-Date: 2013-04-29 22:04+0000\n"
-"PO-Revision-Date: 2013-12-03 12:47+0500\n"
+"POT-Creation-Date: 2014-12-30 22:01+0000\n"
+"PO-Revision-Date: 2014-01-05 13:26+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
 "Language: Tajik\n"
@@ -457,9 +457,31 @@ msgstr "Навсозии /etc/kernel-img.conf..."
 
 #. Type: text
 #. Description
-#. Main menu item
 #. :sl1:
 #: ../grub-installer.templates:25001
+msgid "Checking whether to force usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:26001
+#, fuzzy
+msgid "Mounting filesystems"
+msgstr "Ҷудокунии системаи файлӣ..."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:27001
+msgid "Configuring grub-efi for future usage of the removable media path"
+msgstr ""
+
+#. Type: text
+#. Description
+#. Main menu item
+#. :sl1:
+#: ../grub-installer.templates:28001
 msgid "Install the GRUB boot loader on a hard disk"
 msgstr "Насб кардани худроҳандозии GRUB ба диски сахт"
 
@@ -467,28 +489,28 @@ msgstr "Насб кардани худроҳандозии GRUB ба диски 
 #. Description
 #. Rescue menu item
 #. :sl2:
-#: ../grub-installer.templates:26001
+#: ../grub-installer.templates:29001
 msgid "Reinstall GRUB boot loader"
 msgstr "Аз нав насб кардани боркунандаи роҳандозии GRUB"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Failed to mount /target/proc"
 msgstr "/target/proc васл карда нашуд"
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Mounting the proc file system on /target/proc failed."
 msgstr "Системаи файлии proc дар /target/proc бо нокомӣ дучор шуд."
 
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
 "Файли /var/log/syslog -ро санҷед ё барои тафсилот консоли виртуалии 4-ро "
@@ -497,6 +519,59 @@ msgstr ""
 #. Type: error
 #. Description
 #. :sl4:
-#: ../grub-installer.templates:29001
+#: ../grub-installer.templates:32001
 msgid "Warning: Your system may be unbootable!"
 msgstr "Огоҳӣ: Эҳтимол аст, ки системаи шумо худроҳандозӣ немешавад!"
+
+#. Type: text
+#. Description
+#. Rescue menu item
+#. :sl2:
+#: ../grub-installer.templates:33001
+msgid "Force GRUB installation to the EFI removable media path"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid "Force GRUB installation to the EFI removable media path?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"It seems that this computer is configured to boot via EFI, but maybe that "
+"configuration will not work for booting from the hard drive. Some EFI "
+"firmware implementations do not meet the EFI specification (i.e. they are "
+"buggy!) and do not support proper configuration of boot options from system "
+"hard drives."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+msgid ""
+"A workaround for this problem is to install an extra copy of the EFI version "
+"of the GRUB boot loader to a fallback location, the \"removable media path"
+"\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl1:
+#: ../grub-installer.templates:34001
+#, fuzzy
+msgid ""
+"Warning: If the installer failed to detect another operating system that is "
+"present on your computer that also depends on this fallback, installing GRUB "
+"there will make that operating system temporarily unbootable. GRUB can be "
+"manually configured later to boot it if necessary."
+msgstr ""
+"Огоҳӣ: Агар насбкунанда системаи омили дигарро, ки дар компютери шумо мавҷуд "
+"аст, ташхис карда натавонад, тағйир додани сабти асосии роҳандозӣ системаи "
+"омилро муваққатан роҳандозинашаванда мегардонад, гарчанде ки GRUB метавонад "
+"баъдтар барои роҳандозӣ кардани он конфигуратсия карда шавад."
