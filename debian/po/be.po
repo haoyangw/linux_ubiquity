@@ -17,15 +17,15 @@
 # Alexander Nyakhaychyk <nyakhaychyk@gmail.com>, 2009.
 # Ihar Hrachyshka <ihar.hrachyshka@gmail.com>, 2007, 2010.
 # Viktar Siarheichyk <viсs@eq.by>, 2014.
-# Viktar Siarheichyk <vics@fsfe.org>, 2014.
+# Viktar Siarheichyk <vics@fsfe.org>, 2014, 2015.
 msgid ""
 msgstr ""
 "Project-Id-Version: be\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2014-12-23 15:23+0300\n"
+"PO-Revision-Date: 2015-01-03 20:00+0300\n"
 "Last-Translator: Viktar Siarheichyk <vics@fsfe.org>\n"
-"Language-Team: Debian l10n team for Belarusian <debian-l10n-belarusian@lists."
+"Language-Team: Belarusian (Official spelling) <debian-l10n-belarusian@lists."
 "debian.org>\n"
 "Language: be\n"
 "MIME-Version: 1.0\n"
@@ -461,22 +461,21 @@ msgstr "Абнаўленне /etc/kernel-img.conf..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "Праверка, ці трэба абавязкова выкарыстоўваць шлях на здымным носьбіце"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "Адмацаванне файлавых сістэмаў..."
+msgstr "Мацаванне файлавых сістэмаў"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
-msgstr ""
+msgstr "Наладка grub-efi для далейшага выкарыстання шляху да здымнага носьбіту"
 
 #. Type: text
 #. Description
@@ -529,14 +528,14 @@ msgstr "Увага: Вашая сістэма можа быць няздольн
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "Прымусова ўсталяваць GRUB па шляху да здымнага носьбіту EFI"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
-msgstr ""
+msgstr "Прымусова ўсталяваць GRUB па шляху да здымнага носьбіту EFI?"
 
 #. Type: boolean
 #. Description
@@ -549,6 +548,11 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Выглядае так, што гэты кампутар наладжаны запускацца па EFI, але магчыма, "
+"што наладка не будзе працаваць для запуску з цвёрдага дыску. Некаторыя "
+"ўбудаваныя праграмы EFI выкананыя так, што не адпавядаюць спецыфікацыі EFI "
+"(г. зн. яны з памылкамі!) і не падтрымліваюць належнай наладкі параметраў "
+"запуску з сістэмнага цвёрдага дыску."
 
 #. Type: boolean
 #. Description
@@ -559,20 +563,22 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"Абысці гэтую праблему можна так: ўсталяваць дадатковую копію EFI-версіі "
+"загрузчыка GRUB на запасное месца, \"шлях да здымнага носьбіту\". Амаль усе "
+"EFI-сістэмы, з памылкамі ці без, запусцяць GRUB такім чынам."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
 "there will make that operating system temporarily unbootable. GRUB can be "
 "manually configured later to boot it if necessary."
 msgstr ""
-"Увага: калі праграма ўсталявання не здолела вызначыць якуюсьці аперацыйную "
-"сістэму, што дакладна прысутнічае на гэтай машыне, тады змена асноўнага "
-"загрузачнага запісу (MBR) можа часова пазбавіць гэтую сістэму здольнасці "
-"загружацца. Пазней можна будзе самастойна наладзіць яе загрузку з дапамогай "
-"GRUB."
+"Увага: калі праграма ўсталявання не здолела вызначыць іншую аперацыйную "
+"сістэму, якая прысутнічае на вашым кампутары, якая таксама залежыць ад "
+"гэтага запаснога месца, тады ўсталяванне там GRUB можа часова пазбавіць "
+"гэтую сістэму здольнасці запусціцца. Пазней можна будзе самастойна наладзіць "
+"яе загрузку з дапамогай GRUB."
