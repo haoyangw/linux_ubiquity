@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2014-11-15 16:53+0100\n"
+"PO-Revision-Date: 2015-01-11 14:20+0100\n"
 "Last-Translator:  Miroslav Kure <kurem@debian.cz>\n"
 "Language-Team:  Czech <provoz@debian.cz>\n"
 "Language: cs\n"
@@ -452,22 +452,21 @@ msgstr "Aktualizuje se /etc/kernel-img.conf..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "Ověřuje se, zda vynutit použití cesty pro výměnná média"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "Odpojují se souborové systémy..."
+msgstr "Připojují se souborové systémy"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
-msgstr ""
+msgstr "Nastavuje se grub-efi pro budoucí použití cesty pro výměnná média"
 
 #. Type: text
 #. Description
@@ -519,14 +518,14 @@ msgstr "Varování: Váš systém nemusí nabootovat!"
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "Vynutit instalaci GRUBu do EFI cesty pro výměnná média?"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
-msgstr ""
+msgstr "Vynutit instalaci GRUBu do EFI cesty pro výměnná média?"
 
 #. Type: boolean
 #. Description
@@ -539,6 +538,11 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Vypadá to, že je tento počítač nastaven pro zavádění přes EFI, ale je možné, "
+"že toto nastavení nebude fungovat pro zavádění z pevného disku. Některé "
+"implementace EFI firmwaru nedodržují EFI specifikaci (tj. jsou chybné!) a "
+"nepodporují korektní konfiguraci zaváděcích parametrů ze systémových pevných "
+"disků."
 
 #. Type: boolean
 #. Description
@@ -549,19 +553,21 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"Problém se dá obejít tak, že se nainstaluje dodatečná kopie EFI varianty "
+"GRUBu do záchytného umístění, tzv. „cesty pro výměnná média“. Téměř všechny "
+"EFI systémy (bez ohledu na jejich chybovost) pak budou schopny GRUB zavést."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
 "there will make that operating system temporarily unbootable. GRUB can be "
 "manually configured later to boot it if necessary."
 msgstr ""
-"Varování: Jestliže instalační program nerozpoznal typ stávajícího operačního "
-"systému na tomto počítači, je možné, že zásahem do hlavního zaváděcího "
-"záznamu dočasně ztratíte možnost zavádět tento neznámý operační systém. "
-"Zavádění neznámého systému pak budete muset nastavit v GRUBu ručně."
+"Varování: Jestliže instalační program nerozpoznal stávající operační systém "
+"na tomto počítači, který na této cestě také závisí, ztratíte instalací GRUBu "
+"dočasně možnost zavádět tento neznámý operační systém. Zavádění neznámého "
+"systému pak budete muset nastavit v GRUBu ručně."
