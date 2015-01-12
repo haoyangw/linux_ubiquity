@@ -333,6 +333,16 @@ case $ARCH in
 		grub_package="grub-pc"
 	else
 		grub_package="grub-efi"
+		# Override the package choice if we can figure out the
+		# right package to use directly
+		if [ -f /sys/firmware/efi/fw_platform_size ] ; then
+			SIZE=$(cat /sys/firmware/efi/fw_platform_size)
+			if [ $SIZE -eq 64 ] ; then
+				grub_package="grub-efi-amd64"
+			elif [ $SIZE -eq 32 ] ; then
+				grub_package="grub-efi-ia32"
+			fi
+		fi
 	fi
 	;;
     i386/*|amd64/*)
@@ -446,7 +456,7 @@ case "$grub_package" in
     grub-pc)
 	log-output -t grub-installer $chroot $ROOT dpkg -P grub grub-legacy grub-efi grub-efi-amd64-bin grub-efi-amd64 grub-efi-ia32-bin grub-efi-ia32
     ;;
-    grub-efi)
+    grub-efi*)
 	log-output -t grub-installer $chroot $ROOT dpkg -P grub grub-legacy grub-pc-bin grub-pc
     ;;
 esac
@@ -817,7 +827,7 @@ EOF
 
 		CODE=0
 		case $ARCH:$grub_package in
-		    *:grub|*:grub-pc|*:grub-efi|sparc:grub-ieee1275|ppc64el/*:grub-ieee1275)
+		    *:grub|*:grub-pc|*:grub-efi*|sparc:grub-ieee1275|ppc64el/*:grub-ieee1275)
 			info "Running $chroot $ROOT grub-install $grub_install_params \"$bootdev\""
 			log-output -t grub-installer $chroot $ROOT grub-install $grub_install_params "$bootdev" || CODE=$?
 			;;
@@ -830,7 +840,7 @@ EOF
 			info "grub-install ran successfully"
 		else
 			case $ARCH:$grub_package in
-			    *:grub|*:grub-pc|*:grub-efi|sparc:grub-ieee1275|ppc64el/*:grub-ieee1275)
+			    *:grub|*:grub-pc|*:grub-efi*|sparc:grub-ieee1275|ppc64el/*:grub-ieee1275)
 				error "Running 'grub-install $grub_install_params \"$bootdev\"' failed."
 				;;
 			    *)
@@ -1117,7 +1127,7 @@ if [ "$serial" ] ; then
 		) >$ROOT/boot/grub/$menu_file.new
 		mv $ROOT/boot/grub/$menu_file.new $ROOT/boot/grub/$menu_file
 		;;
-	    grub-pc|grub-efi)
+	    grub-pc|grub-efi*)
 		if grep -q "^GRUB_TERMINAL=" $ROOT/etc/default/grub; then
 			sed -i $ROOT/etc/default/grub -e "s/^\(GRUB_TERMINAL\)=.*/\1=serial/g"
 		else
