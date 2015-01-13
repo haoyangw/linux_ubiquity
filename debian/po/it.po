@@ -39,7 +39,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2014-11-23 11:31+0100\n"
+"PO-Revision-Date: 2015-01-13 09:47+0100\n"
 "Last-Translator: Milo Casagrande <milo@milo.name>\n"
 "Language-Team: Italian <tp@lists.linux.it>\n"
 "Language: it\n"
@@ -478,15 +478,14 @@ msgstr "Aggiornamento di /etc/kernel-img.conf..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "Verifica se forzare l'uso del percorso del dispositivo rimovibile"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "Smontaggio dei file system..."
+msgstr "Montaggio dei file system"
 
 #. Type: text
 #. Description
@@ -494,6 +493,8 @@ msgstr "Smontaggio dei file system..."
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
 msgstr ""
+"Configurazione grub-efi per il futuro utilizzo del percorso del supporto "
+"rimovibile"
 
 #. Type: text
 #. Description
@@ -546,6 +547,7 @@ msgstr "Attenzione: il sistema potrebbe non essere avviabile."
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
 msgstr ""
+"Forzare l'installazione di GRUB sul percorso del dispositivo rimovibile EFI"
 
 #. Type: boolean
 #. Description
@@ -553,6 +555,7 @@ msgstr ""
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
 msgstr ""
+"Forzare l'installazione di GRUB sul percorso del dispositivo rimovibile EFI?"
 
 #. Type: boolean
 #. Description
@@ -565,6 +568,11 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Sembra che questo computer sia configurato per avviarsi tramite EFI, ma "
+"quella configurazione potrebbe non funzionare per l'avvio da disco rigido. "
+"Alcune implementazioni del firmware EFI non sono conformi alle specifiche "
+"EFI (contengono bug) e non supportano la corretta configurazione delle "
+"opzioni di avvio dai dischi di sistema."
 
 #. Type: boolean
 #. Description
@@ -575,12 +583,15 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"Una soluzione per questo problema consiste nell'installare una copia "
+"aggiuntiva della versione EFI del boot loader GRUB in una posizione di "
+"ripiego, il \"percorso del supporto rimovibile\". Quasi tutti i sistemi EFI, "
+"per quanti bug possano avere, sono in grado di avviare GRUB in quel modo."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
@@ -588,6 +599,7 @@ msgid ""
 "manually configured later to boot it if necessary."
 msgstr ""
 "Attenzione: se il programma d'installazione non riesce a riconoscere un "
-"altro sistema operativo presente su questo computer, la modifica del master "
-"boot record renderà il sistema operativo temporaneamente non avviabile, "
-"sebbene GRUB possa essere configurato successivamente per avviarlo."
+"altro sistema operativo presente su questo computer che dipende da questo "
+"ripiego, installarvi GRUB renderà il sistema operativo temporaneamente non "
+"avviabile. Se necessario, GRUB può essere configurato successivamente per "
+"avviarlo."
