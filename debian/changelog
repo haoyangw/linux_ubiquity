@@ -1,9 +1,14 @@
-grub-installer (1.105) UNRELEASED; urgency=medium
+grub-installer (1.105) unstable; urgency=medium
 
+  [ Steve McIntyre ]
   * Add support for mixed EFI systems: 64-bit Linux running on top of
     32-bit UEFI.
 
- -- Steve McIntyre <93sam@debian.org>  Sat, 10 Jan 2014 04:35:13 +0000
+  [ Updated translations ]
+  * Czech (cs.po) by Miroslav Kure
+  * Italian (it.po) by Milo Casagrande
+
+ -- Christian Perrier <bubulle@debian.org>  Wed, 14 Jan 2015 06:55:38 +0100
 
 grub-installer (1.104) unstable; urgency=low
 
