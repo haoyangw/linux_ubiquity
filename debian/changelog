@@ -1,3 +1,11 @@
+partman-target (93) UNRELEASED; urgency=medium
+
+  [ Steve McIntyre ]
+  * Don't add entries for random USB media to /etc/fstab, they're not
+    useful. Closes: #761815
+
+ -- Steve McIntyre <93sam@debian.org>  Sat, 17 Jan 2015 11:05:21 +0000
+
 partman-target (92) unstable; urgency=medium
 
   [ Updated translations ]

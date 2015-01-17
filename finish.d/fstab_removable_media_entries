@@ -148,11 +148,15 @@ for dev in $founddevs; do
 	if [ -z "$USBDEVICES" ]; then
 		USBDEVICES="$dev"
 	else
-		if [ "$dev" != "$HD_MEDIA" ]; then
-			USBDEVICES="$USBDEVICES $dev"
-		else
+		if [ "$dev" = "$HD_MEDIA" ]; then
 			# If installing from usb, list that device first
 			USBDEVICES="$dev $USBDEVICES"
+
+			# But explicitly don't add entries for other
+			# random USB devices that are neither
+			# installation sources nor partitions we've
+			# added into fstab already. They're not
+			# useful
 		fi
 	fi
 done
