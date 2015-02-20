@@ -27,7 +27,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2014-11-14 19:08+0900\n"
+"PO-Revision-Date: 2015-02-20 18:25+0900\n"
 "Last-Translator:  Kenshi Muto <kmuto@debian.org>\n"
 "Language-Team: Debian L10n Japanese <debian-japanese@lists.debian.org>\n"
 "Language: ja\n"
@@ -461,22 +461,21 @@ msgstr "/etc/kernel-img.conf を更新しています..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "リムーバブルメディアパスの利用を強制するかどうかを確認しています"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "ファイルシステムをアンマウントしています..."
+msgstr "ファイルシステムをマウントしています"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
-msgstr ""
+msgstr "リムーバブルメディアパスの将来の利用のために grub-efi を設定しています"
 
 #. Type: text
 #. Description
@@ -530,14 +529,14 @@ msgstr "警告: あなたのシステムは起動できない恐れがありま�
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "EFI リムーバブルメディアパスへの強制 GRUB インストール"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
-msgstr ""
+msgstr "EFI リムーバブルメディアパスに GRUB インストールを強行しますか?"
 
 #. Type: boolean
 #. Description
@@ -550,6 +549,10 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"このコンピュータは EFI 経由でブートするよう設定されているようですが、おそらく"
+"この設定ではハードドライブからのブートはうまく動きません。いくつかの EFI "
+"ファームウェア実装は EFI 仕様に適合しておらず (これはバグです!)、システムの"
+"ハードドライブからの適切なブートオプション設定をサポートしていません。"
 
 #. Type: boolean
 #. Description
@@ -560,19 +563,22 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"この問題の回避策は、GRUB ブートローダの EFI バージョンの別のコピーを、フォー"
+"ルバックされる場所、つまり \"リムーバブルメディアパス\" にインストールするこ"
+"とです。ほぼすべての EFI システムは (いかにバグがあっても) このやり方で GRUB "
+"はブートします。"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
 "there will make that operating system temporarily unbootable. GRUB can be "
 "manually configured later to boot it if necessary."
 msgstr ""
-"警告: インストーラがあなたのコンピュータに存在するほかのオペレーティングシス"
-"テムを検出するのに失敗すると、マスターブートレコードの変更は、(ブートしたあと"
-"で GRUB を手動で変更できるものの) そのオペレーティングシステムを一時的に起動"
-"不可能にすることになります。"
+"警告: インストーラが、このフォールバックを採用しているあなたのコンピュータに"
+"存在するほかのオペレーティングシステムの検出に失敗すると、GRUB のインストール"
+"は、そのオペレーティングシステムを一時的に軌道不可能にすることになります。必"
+"要であれば、それをブートできるよう GRUB をあとで手動で設定できます。"
