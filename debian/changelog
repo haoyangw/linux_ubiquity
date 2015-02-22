@@ -1,3 +1,24 @@
+console-setup (1.117) unstable; urgency=medium
+
+  [ Samuel Thibault ]
+  * Fix default South Korea keymap in d-i, closes: #777740.
+  * Add Burmese and Philipines choices.
+  * Set default layout for Myanmar (Burmese), Philipines, and Marathi
+    (Devanagari).
+  * Fix default Devanagari layout: it is already the default, there is
+    actually no "deva" variant advertised in XML.
+  * Fix Uygur variant: it is called ug, not uig.
+  * Remove us,deva transformation, it never happens.
+  * Add us,cn transformation.
+
+  [ Updated translations ]
+  * French (fr.po) by Christian Perrier
+  * Japanese (ja.po) by Kenshi Muto
+  * Portuguese (pt.po) by Miguel Figueiredo
+  * Slovak (sk.po) by Ivan Masár
+
+ -- Christian Perrier <bubulle@debian.org>  Sun, 22 Feb 2015 07:26:03 +0100
+
 console-setup (1.116) unstable; urgency=medium
 
   * Re-upload a clean(er) source package.
