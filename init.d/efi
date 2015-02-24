@@ -8,7 +8,11 @@ ARCH="$(archdetect)"
 # Give the kernel a chance to create /proc/efi if appropriate.
 modprobe efivars >/dev/null 2>&1 || true
 
-if [ -d /proc/efi ] || [ -d /sys/firmware/efi ]; then
+in_efi_mode() {
+    [ -d /proc/efi ] || [ -d /sys/firmware/efi ]
+}
+
+if in_efi_mode; then
 	> /var/lib/partman/efi
 else
 	case $ARCH in
@@ -86,7 +90,7 @@ done
 
 log "Found $NUM_ESP ESPs, $NUM_NO non-ESPs"
 
-if [ $NUM_ESP = 0 ] && [ $NUM_NO -gt 0 ]; then
+if in_efi_mode && [ $NUM_ESP = 0 ] && [ $NUM_NO -gt 0 ]; then
 	case $ARCH in
 		i386/*|amd64/*)
 			db_input critical partman-efi/non_efi_system || true

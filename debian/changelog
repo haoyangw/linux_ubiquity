@@ -1,3 +1,10 @@
+partman-efi (64) UNRELEASED; urgency=medium
+
+  * Avoid false warning about being in EFI mode on x86/macs booted in
+    legacy mode. Closes: #776782
+
+ -- dann frazier <dannf@debian.org>  Tue, 24 Feb 2015 14:25:06 -0700
+
 partman-efi (63) unstable; urgency=low
 
   [ Updated translations ]
