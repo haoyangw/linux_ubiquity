@@ -1,3 +1,12 @@
+partman-base (181) UNRELEASED; urgency=medium
+
+  * Fix command_get_file_system() to correctly look at fstype and not at
+    part->fs_type, fixing possible NULL pointer dereferences. Thanks to
+    the many reporters, to Steve McIntyre for the initial backtrace, and
+    to Lennart Sorensen for the patch! (Closes: #778773)
+
+ -- Cyril Brulebois <kibi@debian.org>  Wed, 04 Mar 2015 17:25:21 +0100
+
 partman-base (180) unstable; urgency=low
 
   * Avoid overwriting the bootloader area on more platforms: detect
