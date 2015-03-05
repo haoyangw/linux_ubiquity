@@ -6,7 +6,7 @@
 # translation of debian-installer_packages_po_sublevel1_da.po to
 # Danish messages for debian-installer.
 # This file is distributed under the same license as debian-installer.
-# Joe Hansen <joedalton2@yahoo.dk>, 2011, 2012, 2013, 2014.
+# Joe Hansen <joedalton2@yahoo.dk>, 2011, 2012, 2013, 2014, 2015.
 # Ask Hjorth Larsen <asklarsen@gmail.com>, 2010.
 # Mads Bille Lundby <lundbymads@gmail.com, 2009.
 # Henrik Christian Grove <debian@3001.dk>, 2008.
@@ -39,7 +39,7 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_da\n"
 "Report-Msgid-Bugs-To: base-installer@packages.debian.org\n"
 "POT-Creation-Date: 2010-09-28 22:48+0000\n"
-"PO-Revision-Date: 2014-08-10 20:20+0200\n"
+"PO-Revision-Date: 2015-03-05 20:12+0200\n"
 "Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: <dansk@dansk-gruppen.dk>\n"
 "Language: da\n"
@@ -110,7 +110,7 @@ msgstr ""
 #. :sl1:
 #: ../base-installer.templates:4001
 msgid "Preparing to install the base system..."
-msgstr "Forbereder installationen af basissystemet..."
+msgstr "Forbereder installationen af basissystemet ..."
 
 #. Type: text
 #. Description
@@ -124,35 +124,35 @@ msgstr "Installerer basissystemet"
 #. :sl1:
 #: ../base-installer.templates:6001
 msgid "Running ${SCRIPT}..."
-msgstr "Udfører ${SCRIPT}..."
+msgstr "Udfører ${SCRIPT} ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../base-installer.templates:7001
 msgid "Setting up the base system..."
-msgstr "Sætter basissystemet op..."
+msgstr "Sætter basissystemet op ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../base-installer.templates:8001 ../bootstrap-base.templates:59001
 msgid "Configuring APT sources..."
-msgstr "Sætter APT-kilder op..."
+msgstr "Sætter APT-kilder op ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../base-installer.templates:9001
 msgid "Updating the list of available packages..."
-msgstr "Opdaterer listen over tilgængelige pakker..."
+msgstr "Opdaterer listen over tilgængelige pakker ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../base-installer.templates:10001
 msgid "Installing extra packages..."
-msgstr "Installerer ekstrapakker..."
+msgstr "Installerer ekstrapakker ..."
 
 #. Type: text
 #. Description
@@ -160,7 +160,7 @@ msgstr "Installerer ekstrapakker..."
 #. :sl1:
 #: ../base-installer.templates:11001
 msgid "Installing extra packages - retrieving and installing ${SUBST0}..."
-msgstr "Installerer ekstra-pakker - henter og installerer ${SUBST0}..."
+msgstr "Installerer ekstra-pakker - henter og installerer ${SUBST0} ..."
 
 #. Type: text
 #. Description
@@ -682,7 +682,7 @@ msgstr "Sætter basissystemet op"
 #. :sl1:
 #: ../bootstrap-base.templates:36001
 msgid "${SECTION}: ${INFO}..."
-msgstr "${SECTION}: ${INFO}..."
+msgstr "${SECTION}: ${INFO} ..."
 
 #. Type: text
 #. Description
@@ -690,7 +690,7 @@ msgstr "${SECTION}: ${INFO}..."
 #. SUBST0 is a package name
 #: ../bootstrap-base.templates:37001
 msgid "Validating ${SUBST0}..."
-msgstr "Validerer ${SUBST0}..."
+msgstr "Validerer ${SUBST0} ..."
 
 #. Type: text
 #. Description
@@ -698,7 +698,7 @@ msgstr "Validerer ${SUBST0}..."
 #. SUBST0 is a package name
 #: ../bootstrap-base.templates:38001
 msgid "Retrieving ${SUBST0}..."
-msgstr "Henter ${SUBST0}..."
+msgstr "Henter ${SUBST0} ..."
 
 #. Type: text
 #. Description
@@ -706,7 +706,7 @@ msgstr "Henter ${SUBST0}..."
 #. SUBST0 is a package name
 #: ../bootstrap-base.templates:39001
 msgid "Extracting ${SUBST0}..."
-msgstr "Pakker ${SUBST0} ud..."
+msgstr "Pakker ${SUBST0} ud ..."
 
 # Strengen før hedder extracting. Så derfor oversætter jeg til åbner, for at bruge et andet ord end udpakker...
 #. Type: text
@@ -715,7 +715,7 @@ msgstr "Pakker ${SUBST0} ud..."
 #. SUBST0 is a package name
 #: ../bootstrap-base.templates:40001
 msgid "Unpacking ${SUBST0}..."
-msgstr "Åbner ${SUBST0}..."
+msgstr "Åbner ${SUBST0} ..."
 
 #. Type: text
 #. Description
@@ -723,7 +723,7 @@ msgstr "Åbner ${SUBST0}..."
 #. SUBST0 is a package name
 #: ../bootstrap-base.templates:41001
 msgid "Configuring ${SUBST0}..."
-msgstr "Sætter ${SUBST0} op..."
+msgstr "Sætter ${SUBST0} op ..."
 
 #. Type: text
 #. Description
@@ -746,7 +746,7 @@ msgstr "Gyldig Release-signatur (nøgle-id ${SUBST0})"
 #. :sl1:
 #: ../bootstrap-base.templates:44001
 msgid "Resolving dependencies of base packages..."
-msgstr "Udreder afhængigheder for basispakkerne..."
+msgstr "Udreder afhængigheder for basispakkerne ..."
 
 #. Type: text
 #. Description
@@ -777,7 +777,7 @@ msgstr "Fandt pakker i basis, der i forvejen var påkrævede: ${SUBST0}"
 #. :sl1:
 #: ../bootstrap-base.templates:48001
 msgid "Resolving dependencies of required packages..."
-msgstr "Udreder afhængigheder for påkrævede pakker..."
+msgstr "Udreder afhængigheder for påkrævede pakker ..."
 
 #. Type: text
 #. Description
@@ -786,7 +786,7 @@ msgstr "Udreder afhængigheder for påkrævede pakker..."
 #. SUBST1 is a mirror
 #: ../bootstrap-base.templates:49001
 msgid "Checking component ${SUBST0} on ${SUBST1}..."
-msgstr "Tjekker komponenten ${SUBST0} på ${SUBST1}..."
+msgstr "Tjekker komponenten ${SUBST0} på ${SUBST1} ..."
 
 #. Type: text
 #. Description
@@ -797,7 +797,7 @@ msgstr "Tjekker komponenten ${SUBST0} på ${SUBST1}..."
 #. be installed on the base system because of dependency resolution
 #: ../bootstrap-base.templates:50001
 msgid "Installing core packages..."
-msgstr "Installerer grundpakker..."
+msgstr "Installerer grundpakker ..."
 
 #. Type: text
 #. Description
@@ -808,7 +808,7 @@ msgstr "Installerer grundpakker..."
 #. packages from the core packages depends on them
 #: ../bootstrap-base.templates:51001
 msgid "Unpacking required packages..."
-msgstr "Åbner påkrævede pakker..."
+msgstr "Åbner påkrævede pakker ..."
 
 #. Type: text
 #. Description
@@ -819,28 +819,28 @@ msgstr "Åbner påkrævede pakker..."
 #. packages from the core packages depends on them
 #: ../bootstrap-base.templates:52001
 msgid "Configuring required packages..."
-msgstr "Sætter påkrævede pakker op..."
+msgstr "Sætter påkrævede pakker op ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../bootstrap-base.templates:53001
 msgid "Installing base packages..."
-msgstr "Installerer basispakker..."
+msgstr "Installerer basispakker ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../bootstrap-base.templates:54001
 msgid "Unpacking the base system..."
-msgstr "Pakker basissystemet ud..."
+msgstr "Pakker basissystemet ud ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../bootstrap-base.templates:55001
 msgid "Configuring the base system..."
-msgstr "Sætter basissystemet op..."
+msgstr "Sætter basissystemet op ..."
 
 #. Type: text
 #. Description
@@ -878,14 +878,14 @@ msgstr "Forsøger igen at hente ${SUBST0}"
 #. :sl1:
 #: ../bootstrap-base.templates:60001
 msgid "Selecting the kernel to install..."
-msgstr "Vælger den kerne, der skal installeres..."
+msgstr "Vælger den kerne, der skal installeres ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../bootstrap-base.templates:61001
 msgid "Installing the kernel..."
-msgstr "Installerer kernen..."
+msgstr "Installerer kernen ..."
 
 #. Type: text
 #. Description
@@ -893,4 +893,4 @@ msgstr "Installerer kernen..."
 #. SUBST0 is a package name
 #: ../bootstrap-base.templates:62001
 msgid "Installing the kernel - retrieving and installing ${SUBST0}..."
-msgstr "Installerer kernen - henter og installerer ${SUBST0}..."
+msgstr "Installerer kernen - henter og installerer ${SUBST0} ..."
