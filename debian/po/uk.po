@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: uk\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2014-12-02 20:28+0100\n"
+"PO-Revision-Date: 2015-03-07 16:03+0100\n"
 "Last-Translator: Anton Gladky <gladk@debian.org>\n"
 "Language-Team: Ukrainian <translation-team-uk@lists.sourceforge.net>\n"
 "Language: uk\n"
@@ -457,15 +457,14 @@ msgstr "Оновлення /etc/kernel-img.conf..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "Перевірка, чи потрібно примусово використовувати шлях змінних носіїв "
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "Розмотування файлових систем..."
+msgstr "Монтування файлових систем..."
 
 #. Type: text
 #. Description
@@ -473,6 +472,7 @@ msgstr "Розмотування файлових систем..."
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
 msgstr ""
+"Налаштування grb-efi для майбутнього використовування шляху змінних носіїв"
 
 #. Type: text
 #. Description
@@ -524,14 +524,14 @@ msgstr "Попередження: ваша система, можливо, не 
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "Провести примусову установку GRUB на шлях змінних носіїв EFI"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
-msgstr ""
+msgstr "Провести примусову установку GRUB на шлях змінних носіїв EFI? "
 
 #. Type: boolean
 #. Description
@@ -544,6 +544,11 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Здається, що цей комп’ютер сконфігуровано так, щоб він завантажувався через "
+"EFI, але може статися так, що ця конфігурація не зможе завантажитись з "
+"жорсткого диску. Деякі прошивки EFI не відповідають специфікації EFI (мають "
+"помилки!) та не підтримують правильні конфігураційні параметри для "
+"завантаження з жорстких дисків."
 
 #. Type: boolean
 #. Description
@@ -554,20 +559,23 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"Обхідним шляхом для вирішення цієї проблеми є установка додаткової копії "
+"версії EFI завантажувача GRUB у резервне місце, \"шлях змінних носіїв\". "
+"Майже усі системи EFI в незалежності від їхньої якості імплементації можуть "
+"завантажити GRUB таким чином."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
 "there will make that operating system temporarily unbootable. GRUB can be "
 "manually configured later to boot it if necessary."
 msgstr ""
-"Попередження: якщо встановлювач не знайти іншу операційну систему, яка "
-"встановлена на вашому комп'ютері, то після модифікації головного "
-"завантажувального запису ви тимчасово не будете спроможні завантажити цю "
-"операційну систему; однак ви зможете вручну налаштувати GRUB, щоб мати "
-"можливість завантажувати її."
+"Попередження: якщо встановлювач не може знайти іншу операційну систему, яка "
+"встановлена на вашому комп'ютері та яка також залежить від цього резервного "
+"розташування, то встановлення GRUB тимчасово зробить неможливим завантаження "
+"цієї операційної системи. Однак потім ви зможете вручну налаштувати GRUB, "
+"щоб мати можливість завантажувати її, якщо це є необхідним."
