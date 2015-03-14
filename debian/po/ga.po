@@ -459,22 +459,21 @@ msgstr "/etc/kernel-img.conf á nuashonrú..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "Ag seiceáil ar chóir úsáid chonair na meán inbhainte a éileamh"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "Córais chomhad á ndífheistiú..."
+msgstr "Córais chomhad á bhfheistiú"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
-msgstr ""
+msgstr "grub-efi á chumrú d'úsáid chonair na meán inbhainte amach anseo"
 
 #. Type: text
 #. Description
@@ -528,14 +527,14 @@ msgstr "Rabhadh: Seans nach mbeidh tú in ann do chóras a thosú!"
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "Déan GRUB a shuiteáil i gconair na meán inbhainte EFI"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
-msgstr ""
+msgstr "Suiteáil GRUB i gconair na meán inbhainte EFI mar sin féin?"
 
 #. Type: boolean
 #. Description
@@ -548,6 +547,11 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Dealraíonn gur cumraíodh an ríomhaire le tosú trí EFI, ach seans nach mbeidh "
+"tú in ann é a thosú ón diosca crua. Uaireanta ní chloíonn leaganacha áirithe "
+"dochtearraí EFI leis an tsonraíocht EFI (.i. tá fabhtanna ann!) agus ní "
+"thacaíonn siad le cumraíocht oiriúnach na roghanna tosaithe ó dhiosca crua "
+"an chórais."
 
 #. Type: boolean
 #. Description
@@ -558,12 +562,14 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"Mar sheift, is féidir leat cóip bhreise den leagan EFI den luchtóir tosaithe "
+"GRUB in áit tacachumais, .i. \"conair na meán inbhainte\". Beidh beagnach "
+"gach córas EFI, is cuma cé chomh fabhtach, ábalta GRUB a thosú sa chaoi sin."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
@@ -571,6 +577,6 @@ msgid ""
 "manually configured later to boot it if necessary."
 msgstr ""
 "Rabhadh: Má theip ar an suiteálaí córas oibriúcháin eile a bhrath ar do "
-"ríomhaire, ní bheidh tú in ann an córas sin a thosú go sealadach tar éis "
-"duit teascóg na deighilte a athrú.  Mar sin féin, tig leat GRUB a chumrú sa "
-"chaoi gur féidir é a thosú amach anseo."
+"ríomhaire a bhraitheann ar an tacachumas seo, ní bheidh tú in ann an córas "
+"sin a thosú go sealadach tar éis duit GRUB a shuiteáil ansin. Más gá, "
+"d'fhéadfá GRUB a chumrú de láimh sa chaoi gur féidir é a thosú amach anseo."
