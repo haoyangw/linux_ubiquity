@@ -17,7 +17,7 @@
 # Enrique Matias Sanchez (aka Quique) <cronopios@gmail.com>, 2005
 # Rubén Porras Campo <nahoo@inicia.es>, 2005
 # Omar Campagne <ocampagne@gmail.com>, 2010
-# Javier Fernández-Sanguino <jfs@debian.org>, 2003-2012, 2014
+# Javier Fernández-Sanguino <jfs@debian.org>, 2003-2012, 2014-2015
 #
 # Equipo de traducción al español, por favor lean antes de traducir
 # los siguientes documentos:
@@ -59,8 +59,8 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2014-12-03 00:47+0100\n"
-"Last-Translator: Javier Fernández-Sanguino Peña <jfs@debian.org>\n"
+"PO-Revision-Date: 2015-03-15 22:11+0100\n"
+"Last-Translator: Javier Fernández-Sanguino <jfs@debian.org>\n"
 "Language-Team:  Debian Spanish <debian-l10n-spanish@lists.debian.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -508,14 +508,14 @@ msgstr "Actualizando /etc/kernel-img.conf..."
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
 msgstr ""
+"Comprobando si es necesario forzar el uso de la ruta de medios removibles"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "Desmontando los sistemas de ficheros..."
+msgstr "Montando los sistemas de ficheros"
 
 #. Type: text
 #. Description
@@ -523,6 +523,7 @@ msgstr "Desmontando los sistemas de ficheros..."
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
 msgstr ""
+"Configurando grub-efi para su uso futuro en la ruta de medios removibles"
 
 #. Type: text
 #. Description
@@ -538,7 +539,7 @@ msgstr "Instalar el cargador de arranque GRUB en un disco duro"
 #. :sl2:
 #: ../grub-installer.templates:29001
 msgid "Reinstall GRUB boot loader"
-msgstr "Reinstalando el cargador de arranque GRUB"
+msgstr "Reinstalar el cargador de arranque GRUB"
 
 #. Type: error
 #. Description
@@ -576,7 +577,7 @@ msgstr "Aviso: ¡El sistema puede no ser capaz de arrancar!"
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "Forzar la instalación de GRUB en la ruta de medios removibles de EFI"
 
 #. Type: boolean
 #. Description
@@ -584,6 +585,7 @@ msgstr ""
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
 msgstr ""
+"¿Desea forzar la instalación de GRUB en la ruta de medios removibles de EFI?"
 
 #. Type: boolean
 #. Description
@@ -596,6 +598,12 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Parece que este sistema está confgurado para arrancar vía EFI, pero puede "
+"que esta configuración no funcionará si desea arrancar desde el disco duro. "
+"Algunas implementaciones del firmware de EFI no siguen correctamente la "
+"especificación EFI (esto es ¡tiene erratas!) y no dan soporte a la "
+"configuración correcta de opciones de arranque desde los discos duros del "
+"sistema."
 
 #. Type: boolean
 #. Description
@@ -606,12 +614,15 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"Una forma de resolver este problema es instalar una copia extra de la "
+"versión EFI del cargador de arranque GRUB a una ubicación alternativa, la "
+"«ruta de medios removibles». Casi todos los sistemas EFI, sin importar las "
+"erratas que tengan, pueden cargar GRUB de esta forma."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
@@ -619,6 +630,7 @@ msgid ""
 "manually configured later to boot it if necessary."
 msgstr ""
 "Aviso: Si el instalador no pudo detectar otro sistema operativo instalado en "
-"el sistema, la modificación del registro principal de arranque hará que ese "
-"sistema operativo no puede arrancarse. Sin embargo, podrá configurar GRUB "
-"manualmente más adelante para arrancarlo."
+"el sistema que también depende de este mecanismo alternativo, la instalación "
+"de GRUB allí hará que ese sistema operativo no puede arrancarse "
+"temporalmente. Sin embargo, podrá configurar GRUB manualmente más adelante "
+"para arrancarlo."
