@@ -36,8 +36,8 @@ msgstr ""
 "Project-Id-Version: ro\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2013-01-19 12:07+0200\n"
-"Last-Translator: Ioan Eugen Stan <stan.ieugen@gmail.com>\n"
+"PO-Revision-Date: 2015-03-21 18:59+0200\n"
+"Last-Translator: Bradut Boghita <bradut@bradut.com>\n"
 "Language-Team: Romanian <debian-l10n-romanian@lists.debian.org>\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
@@ -488,22 +488,21 @@ msgstr "Se actualizează /etc/kernel-img.conf..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "Se verifică dacă să se forțeze utilizarea căii pentru medii mobile"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "Se demontează sistemele de fișiere..."
+msgstr "Se montează sistemele de fișiere"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
-msgstr ""
+msgstr "Se configurează grub-efi pentru utilizarea căii pentru medii mobile"
 
 #. Type: text
 #. Description
@@ -556,14 +555,14 @@ msgstr "Atenție: Sistemul dumneavoastră s-ar putea să nu mai pornească!"
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "Forțează instalarea GRUB în calea EFI pentru medii mobile"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
-msgstr ""
+msgstr "Se forțează instalarea GRUB în calea EFI pentru medii mobile?"
 
 #. Type: boolean
 #. Description
@@ -576,6 +575,11 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Aparent acest sistem este configurat să inițializeze cu EFI, dar este "
+"posibil ca această configurație să nu funcționeze la inițializarea de pe "
+"discul fix. Anumite implementări EFI nu sunt conforme cu specificația EFI "
+"(adică sunt defecte!) și nu suportă configurarea opțiunilor de inițializare "
+"de pe discuri fixe din sistem."
 
 #. Type: boolean
 #. Description
@@ -586,12 +590,15 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"O posibilitate de a ocoli această problemă ar fi să se instaleze o copie "
+"suplimentară a încărcătorului GRUB într-o locație de rezervă, și anume "
+"„removable media path” (calea pentru medii mobile). În acest fel aproape "
+"orice sistem EFI, indiferent cât este de defect, va încărca GRUB."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
@@ -599,7 +606,7 @@ msgid ""
 "manually configured later to boot it if necessary."
 msgstr ""
 "Atenție: Dacă programul de instalare nu a reușit detectarea unui alt sistem "
-"de operare deja prezent pe calculatorul dumneavoastră, modificarea "
-"înregistrării master boot poate duce temporar la imposibilitatea de a mai "
-"porni acel sistem. Ulterior GRUB poate fi configurat manual pentru a putea "
-"porni acel sistem."
+"de operare deja prezent pe calculatorul dumneavoastră, instalarea GRUB în "
+"acel loc va duce temporar la imposibilitatea de a mai porni acel sistem. "
+"Ulterior GRUB poate fi configurat manual pentru a putea porni acel sistem "
+"dacă este cazul."
