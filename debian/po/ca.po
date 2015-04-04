@@ -4,9 +4,9 @@
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
 # Catalan messages for debian-installer.
-# Copyright 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2012 Software in the Public Interest, Inc.
+# Copyright 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2012, 2015 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
-# Jordi Mallach <jordi@debian.org>, 2002, 2003, 2004, 2006, 2007, 2008, 2010, 2012.
+# Jordi Mallach <jordi@debian.org>, 2002, 2003, 2004, 2006, 2007, 2008, 2010, 2012, 2015.
 # Guillem Jover <guillem@debian.org>, 2005, 2007.
 #
 # Translations from iso-codes:
@@ -18,10 +18,10 @@
 # Traductor: Jordi Ferré <jordiferre@catalonia.altranet.fr>
 msgid ""
 msgstr ""
-"Project-Id-Version: debian-installer wheezy\n"
+"Project-Id-Version: debian-installer jessie\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2012-10-18 18:34+0200\n"
+"PO-Revision-Date: 2015-04-04 01:39+0200\n"
 "Last-Translator: Jordi Mallach <jordi@debian.org>\n"
 "Language-Team: Catalan <debian-l10n-catalan@lists.debian.org>\n"
 "Language: ca\n"
@@ -467,15 +467,14 @@ msgstr "S'està actualitzant /etc/kernel-img.conf..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "S'està comprovant si s'ha de forçar l'ús del camí de medis extraïbles"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "S'estan desmuntant els sistemes de fitxers..."
+msgstr "S'estan muntant els sistemes de fitxers"
 
 #. Type: text
 #. Description
@@ -483,6 +482,7 @@ msgstr "S'estan desmuntant els sistemes de fitxers..."
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
 msgstr ""
+"S'està configurant el grub-efi per l'ús futur del camí de medis estraïbles"
 
 #. Type: text
 #. Description
@@ -535,7 +535,7 @@ msgstr "Avís: el vostre sistema pot no ser arrencable!"
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "Força la instal·lació del GRUB al camí de medis extraïbles d'EFI"
 
 #. Type: boolean
 #. Description
@@ -543,6 +543,7 @@ msgstr ""
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
 msgstr ""
+"Voleu forçar la instal·lació del GRUB al camí de medis extraïbles d'EFI?"
 
 #. Type: boolean
 #. Description
@@ -555,6 +556,11 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Sembla que aquest ordinador està configurat per arrencar via EFI, però és "
+"possible que aquesta configuració no funcione per arrencar des del disc dur. "
+"Algunes implementacions del microprogramari EFI no s'adhereixen a "
+"l'especificació EFI (p. ex. contenen errors) i no implementen configuracions "
+"correctes d'opcions d'arrencada des dels discs del sistema."
 
 #. Type: boolean
 #. Description
@@ -565,19 +571,23 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"Un mètode alternatiu per a evitar aquest problema és instal·lar una còpia "
+"extra de la versió EFI del carregador GRUB a una ubicació secundària, el "
+"«camí de medis extraïbles». Gairebé tots els sistemes EFI, malgrat una "
+"implementació dolenta, podran arrencar el GRUB d'aquesta manera."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
 "there will make that operating system temporarily unbootable. GRUB can be "
 "manually configured later to boot it if necessary."
 msgstr ""
-"Avís: Si l'instal·lador no ha detectat un altre sistema operatiu que està "
-"present a l'ordinador, modificar el registre mestre d'arrencada farà que "
-"aquest sistema operatiu no es puga arrencar temporalment, encara que es pot "
-"configurar el GRUB manualment més tard per a arrencar-lo."
+"Avís: Si l'instal·lador no ha pogut detectar un altre sistema operatiu que "
+"està present a l'ordinador que també depèn d'aquest mètode alternatiu, "
+"instal·lar el GRUB allà farà que aquest sistema operatiu no es puga arrencar "
+"temporalment. Encara que es pot configurar el GRUB manualment més tard per a "
+"arrencar-lo."
