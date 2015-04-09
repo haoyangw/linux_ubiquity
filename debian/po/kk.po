@@ -23,7 +23,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2013-10-04 12:19+0600\n"
+"PO-Revision-Date: 2015-04-02 12:00+0500\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh\n"
 "Language: kk\n"
@@ -452,15 +452,14 @@ msgstr "/etc/kernel-img.conf жаңарту..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "Ауыстырмалы тасушы жолын қолдануды мәжбүрлету керек пе, соны тексеру"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "Файлдық жүйелерді тіркеуден босату..."
+msgstr "Файлдық жүйелерді тіркеу"
 
 #. Type: text
 #. Description
@@ -468,6 +467,7 @@ msgstr "Файлдық жүйелерді тіркеуден босату..."
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
 msgstr ""
+"grub-efi дестесін болашақта ауыстырмалы тасушы жолын қолдану үшін баптау"
 
 #. Type: text
 #. Description
@@ -520,7 +520,7 @@ msgstr "Ескерту: сіздің жүйеңіз жүктеле алмайт�
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "GRUB орнатуын EFI ауыстырмалы тасушы жолында болуын мәжбүрлету"
 
 #. Type: boolean
 #. Description
@@ -528,6 +528,7 @@ msgstr ""
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
 msgstr ""
+"GRUB орнатуын EFI ауыстырмалы тасушы жолында болуын мәжбүрлету керек пе?"
 
 #. Type: boolean
 #. Description
@@ -540,6 +541,10 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Бұл компьютер EFI арқылы жүктелуге бапталған сияқты, бірақ, бұл баптау қатты "
+"дискіден жүктелген кезде істемеуі мүмкін. Кейбір EFI firmware нұсқалары EFI "
+"талаптарына сай келмейді (яғни, оларда қателер бар) және жүйелік қатты "
+"дискілерден жүктелу опцияларын дұрыс баптауды қолдамайды."
 
 #. Type: boolean
 #. Description
@@ -550,18 +555,21 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"Бұл мәселенің қосымша шешуі ретінде GRUB жүктеушінің EFI нұсқасын қосымша "
+"орынға, яғни, \"ауыстырмалы тасушы жолына\", орнату бола алады. Қанша қатесі "
+"болса да, EFI жүйелердің көбі GRUB-ты осы тәсілмен жүктей алады."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
 "there will make that operating system temporarily unbootable. GRUB can be "
 "manually configured later to boot it if necessary."
 msgstr ""
-"Ескерту: Егер орнатқыш компьютеріңізден басқа операциялық жүйені таппаса, "
-"бас жүктелетін жазбаның өзгеруі бұл операциялық жүйені жүктелмейтін етеді, "
-"бірақ GRUB-ты оның жүктелуі үшін кейінірек баптауға болады."
+"Ескерту: егер орнатқыш компьютеріңізде орнатылған және бұл қосымша жүктелу "
+"тәсіліне тәуелді болып тұрған басқа операциялық жүйелерді таба алмаса, ол "
+"жерге GRUB-ты орнату ол операциялық жүйелерді уақытша жүктелмейтін қылады. "
+"Керек болса, GRUB-ты оларды жүктеуге кейінірек де баптауға болады."
