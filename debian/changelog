@@ -1,4 +1,4 @@
-hw-detect (1.108) UNRELEASED; urgency=medium
+hw-detect (1.108) unstable; urgency=high
 
   * Make sure not to look at past lines in dmesg (Closes: #779546):
     - If user supplies firmware on a USB stick, missing firmware detection
@@ -12,7 +12,7 @@ hw-detect (1.108) UNRELEASED; urgency=medium
       that timestamp has vanished.
     - Tested successfully on bare metal with iwlwifi.
 
- -- Cyril Brulebois <kibi@debian.org>  Fri, 17 Apr 2015 18:46:26 +0200
+ -- Cyril Brulebois <kibi@debian.org>  Fri, 17 Apr 2015 19:24:22 +0200
 
 hw-detect (1.107) unstable; urgency=low
 
