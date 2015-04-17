@@ -62,6 +62,42 @@ nic_is_configured() {
 	return 1
 }
 
+get_fresh_dmesg() {
+	dmesg_file=/tmp/dmesg.txt
+	dmesg_ts=/tmp/dmesg-ts.txt
+
+	# Get current dmesg:
+	dmesg > $dmesg_file
+
+	# Truncate if needed:
+	if [ -f $dmesg_ts ]; then
+		# Transform [foo] into \[foo\] to make it possible to search for
+		# "^$tspattern" (-F for fixed string doesn't play well with ^ to
+		# anchor the pattern on the left):
+		tspattern=$(cat $dmesg_ts | sed 's,\[,\\[,;s,\],\\],')
+		log "looking at dmesg again, restarting from $tspattern"
+
+		# Find the line number for the first match, empty if not found:
+		ln=$(grep -n "^$tspattern" $dmesg_file |sed 's/:.*//'|head -n 1)
+		if [ ! -z "$ln" ]; then
+			log "timestamp found, truncating dmesg accordingly"
+			sed -i "1,$ln d" $dmesg_file
+		else
+			log "timestamp not found, using whole dmesg"
+		fi
+	else
+		log "looking at dmesg for the first time"
+	fi
+
+	# Save the last timestamp:
+	grep -o '^\[ *[0-9.]\+\]' $dmesg_file | tail -n 1 > $dmesg_ts
+	log "saving timestamp for a later use: $(cat $dmesg_ts)"
+
+	# Write and clean-up:
+	cat $dmesg_file
+	rm $dmesg_file
+}
+
 check_missing () {
 	upnics
 
@@ -76,7 +112,7 @@ check_missing () {
 	# which firmware files the kernel drivers look for.  Check
 	# dmesg instead.  See also bug #725714.
 	fwlist=/tmp/check-missing-firmware-dmesg.list
-	dmesg | sed -rn 's/^(\[[^]]*\] )?([^ ]+) [^ ]+: firmware: failed to load ([^ ]+) .*/\2 \3/p' > $fwlist
+	get_fresh_dmesg | sed -rn 's/^(\[[^]]*\] )?([^ ]+) [^ ]+: firmware: failed to load ([^ ]+) .*/\2 \3/p' > $fwlist
 	while read module fwfile ; do
 	    log "looking for firmware file $fwfile requested by $module"
 	    if [ ! -e /lib/firmware/$fwfile ] ; then
