@@ -34,7 +34,7 @@ msgstr ""
 "Project-Id-Version: sl\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2014-11-28 12:08+0100\n"
+"PO-Revision-Date: 2015-04-20 13:24+0100\n"
 "Last-Translator: Vanja Cvelbar <cvelbar@gmail.com>\n"
 "Language-Team: Slovenian <gnome-si@googlegroups.com>\n"
 "Language: sl\n"
@@ -473,22 +473,21 @@ msgstr "Posodabljanje /etc/kernel-img.conf ..."
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "Preverjanje ali naj se prisilno uporabi izmenljivi medij"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "Odklapljanje datotečnih sistemov ..."
+msgstr "Priklapljanje datotečnih sistemov"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
-msgstr ""
+msgstr "Nastavitev efi-grub za uporabo izmenljivega medija"
 
 #. Type: text
 #. Description
@@ -541,14 +540,14 @@ msgstr "Opozorilo: vašega sistema morda ni mogoče zagnati!"
 #. :sl2:
 #: ../grub-installer.templates:33001
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr ""
+msgstr "Prisilna namestitev GRUB na EFI izmenljivi medij"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
-msgstr ""
+msgstr "Prisilna namestitev GRUBa na EFI izmenljivi medij?"
 
 #. Type: boolean
 #. Description
@@ -561,6 +560,10 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"Zdi se, da je računalnik nastavljen za zagon s sistemom EFI, a mogoče ta "
+"nastavitev ne bo delovala za zagon iz trdega diska. Nekatera strojna oprema "
+"EFI ne zadošča specifikaciji EFI (npr. vsebujej napake!) in ne dovoljuje "
+"pravilne konfiguracije zagonskih možnosti iz sistemskih trdih diskov "
 
 #. Type: boolean
 #. Description
@@ -571,12 +574,15 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"Težavo lahko obidemo z namestitvijo dodatne rezervne verzije EFI zagonskega "
+"nalagalnika GRUB na nadomestno lokacijo na \"izmenljivem mediju\". Skoraj "
+"vsi sistemi EFI ne glede na prisotnost napak lahko zaženejo GRUB na tak "
+"način."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
@@ -584,6 +590,6 @@ msgid ""
 "manually configured later to boot it if necessary."
 msgstr ""
 "Opozorilo: V primeru, da namestitev ni zaznala drugega operacijskega "
-"sistema, ki je na vašem računalniku, bo sprememba glavnega zagonskega zapisa "
-"naredila ta operacijski sistem začasno nedosegljiv. GRUB je mogoče kasneje "
-"ročno nastaviti za njegov zagon."
+"sistema, ki je na vašem računalniku in je ta tudi odvisen od nadomestne "
+"lokacije, bo namestitev GRUBa naredila ta operacijski sistem začasno "
+"nedosegljiv. GRUB je mogoče kasneje ročno nastaviti za njegov zagon."
