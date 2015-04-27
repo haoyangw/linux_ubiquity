@@ -248,6 +248,7 @@ static int cross_validate_release(struct release_t *release) {
 
 	free(t_release.name);
 	free(t_release.suite);
+	free(t_release.archs);
 
 	return ret;
 }
@@ -361,6 +362,8 @@ static int get_release(struct release_t *release, const char *name) {
 			/* No:  disregard this release */
 			log_invalid_release(name, "Architectures");
 			release->status &= ~IS_VALID;
+			free(release->archs);
+			free(release->name);
 			release->name = NULL;
 		}
 
@@ -468,6 +471,7 @@ static int find_releases(void) {
 		free(default_suite);
 		free(release.name);
 		free(release.suite);
+		free(release.archs);
 
 		debconf_input(debconf, "critical", DEBCONF_BASE "bad");
 		if (debconf_go(debconf) == 30)
@@ -980,6 +984,7 @@ int main (int argc, char **argv) {
 	for (i=0; releases[i].name != NULL; i++) {
 		free(releases[i].name);
 		free(releases[i].suite);
+		free(releases[i].archs);
 	}
 
 	return (state >= 0) ? 0 : 10; /* backed all the way out */
