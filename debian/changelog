@@ -1,11 +1,11 @@
-hw-detect (1.109) UNRELEASED; urgency=medium
+hw-detect (1.109) unstable; urgency=medium
 
   * No longer install acpi acpid acpi-support-base as it duplicates
     functionality which is nowadays provided by systemd/logind.
     Thanks to Michael Biebl for the notice and patch.
     Closes: #783247
 
- -- Christian Perrier <bubulle@debian.org>  Mon, 27 Apr 2015 07:17:14 +0200
+ -- Christian Perrier <bubulle@debian.org>  Tue, 28 Apr 2015 07:00:05 +0200
 
 hw-detect (1.108) unstable; urgency=high
 
