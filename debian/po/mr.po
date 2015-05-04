@@ -3,33 +3,29 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-#
-#
 # Debian Installer master translation file template
 # Don't forget to properly fill-in the header of PO files
-#
 # Debian Installer translators, please read the D-I i18n documentation
 # in doc/i18n/i18n.txt
-#
-#
 # Translations from iso-codes:
-#   Alastair McKinstry <mckinstry@debian.org>, 2004.
-#   Priti Patil <prithisd@gmail.com>, 2007.
-#   Sampada Nakhare, 2007.
-#   Sandeep Shedmake <sshedmak@redhat.com>, 2009, 2010.
+# Alastair McKinstry <mckinstry@debian.org>, 2004.
+# Priti Patil <prithisd@gmail.com>, 2007.
+# Sampada Nakhare, 2007.
+# Sandeep Shedmake <sshedmak@redhat.com>, 2009, 2010.
+# localuser <sampadanakhare@gmail.com>, 2015.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2015-05-03 15:13+0530\n"
-"Last-Translator: sampada <sampadanakhare@gmail.com>\n"
-"Language-Team: Marathi, janabhaaratii, C-DAC, Mumbai, India "
-"<janabhaaratii@cdacmumbai.in>\n"
+"PO-Revision-Date: 2015-05-04 09:32+0530\n"
+"Last-Translator: Sampada <sampadanakhare@gmail.com>\n"
+"Language-Team: CDAC_DI\n"
 "Language: mr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Type: boolean
 #. Description
@@ -450,15 +446,14 @@ msgstr "/etc/kernel-img.conf सुधारित केले जात आह
 #. :sl1:
 #: ../grub-installer.templates:25001
 msgid "Checking whether to force usage of the removable media path"
-msgstr ""
+msgstr "काढता येण्याजोग्या माध्यमाच्या पाथच्या  वापराची जबरदस्ती करायची का हे तपासत आहे"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:26001
-#, fuzzy
 msgid "Mounting filesystems"
-msgstr "फाइल प्रणाल्या अनारोहित होत आहेत..."
+msgstr "फाइल प्रणाल्या आरोहित होत आहेत"
 
 #. Type: text
 #. Description
@@ -466,6 +461,7 @@ msgstr "फाइल प्रणाल्या अनारोहित हो
 #: ../grub-installer.templates:27001
 msgid "Configuring grub-efi for future usage of the removable media path"
 msgstr ""
+"काढता येण्याजोग्या माध्यमाच्या पाथच्या भविष्यातील वापरासाठी ग्रब-ईएफआय संरचित करत आहे"
 
 #. Type: text
 #. Description
@@ -524,7 +520,7 @@ msgstr "ईएफआय काढता येण्याजोग्या म
 #. :sl1:
 #: ../grub-installer.templates:34001
 msgid "Force GRUB installation to the EFI removable media path?"
-msgstr ""
+msgstr "ईएफआय काढता येण्याजोग्या माध्यमाच्या पाथवर ग्रब जबरदस्तीने अधिष्ठापित करायचे?"
 
 #. Type: boolean
 #. Description
@@ -537,6 +533,10 @@ msgid ""
 "buggy!) and do not support proper configuration of boot options from system "
 "hard drives."
 msgstr ""
+"असे दिसतेय की हा संगणक ईएफआयद्वारा आरंभ करण्यासाठी संरचित केला गेला आहे, पण कदाचित ती "
+"संरचना हार्ड ड्राईव्हवरून आरंभ करण्यासाठी कार्य करणार नाही. काही ईएफआय कार्यान्वीकरणे "
+"ईएफआय निर्धारणांशी जुळत नाहीत (म्हणजे ती दोषपूर्ण असतात!) व प्रणाली  हार्ड ड्राईव्हवरून "
+"आरंभ पर्यायांना योग्यरित्या संरचित करत नाहीत."
 
 #. Type: boolean
 #. Description
@@ -547,18 +547,20 @@ msgid ""
 "of the GRUB boot loader to a fallback location, the \"removable media path"
 "\". Almost all EFI systems, no matter how buggy, will boot GRUB that way."
 msgstr ""
+"यावर उतारा म्हणजे ग्रब आरंभ सूचकाची अतिरिक्त ईएफआय आवृत्ती अन्य स्थानी म्हणजे  "
+"\"removable media path\" अधिष्ठापित करणे. जवळजवळ सर्व ईएफआय प्रणाल्या, कितीही "
+"दोषपूर्ण असल्या तरी, या प्रकारे ग्रब आरंभ करू शकतात."
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../grub-installer.templates:34001
-#, fuzzy
 msgid ""
 "Warning: If the installer failed to detect another operating system that is "
 "present on your computer that also depends on this fallback, installing GRUB "
 "there will make that operating system temporarily unbootable. GRUB can be "
 "manually configured later to boot it if necessary."
 msgstr ""
-"ताकीद: जर आपल्या संगणकावर असलेली एखादी प्रचालन प्रणाली अधिष्ठापक नोंदू शकला नसेल, तर "
-"मुख्य आरंभ अभिलेखात बदल केल्यास ती प्रचालन प्रणाली सुरू होणे तात्पुरते बंद होईल. अर्थात, नंतर "
-"ग्रबमधे स्वतः संरचना करून ती परत सुरू करता येईल."
+"ताकीद: जर आपल्या संगणकावर असलेली एखादी प्रचालन प्रणाली, जीसुद्धा या अन्य स्थानावर "
+"अवलंबून आहे, अधिष्ठापक नोंदू शकला नसेल, तर ग्रब तेथे अधिष्ठापित केल्यास ती प्रचालन प्रणाली "
+"सुरू होणे तात्पुरते बंद होईल. अर्थात, नंतर ग्रबमधे स्वतः संरचना करून ती परत सुरू करता येईल."
