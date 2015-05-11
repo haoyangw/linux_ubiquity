@@ -1,10 +1,11 @@
-choose-mirror (2.63) UNRELEASED; urgency=medium
+choose-mirror (2.63) unstable; urgency=medium
 
+  [ Steven Chamberlain ]
   * Only list releases the current arch is included in.  For example,
     don't display a "jessie" release for kfreebsd-* or hurd.
     (Closes: #783548)
 
- -- Steven Chamberlain <steven@pyro.eu.org>  Mon, 27 Apr 2015 11:28:22 +0000
+ -- Christian Perrier <bubulle@debian.org>  Mon, 11 May 2015 07:26:02 +0200
 
 choose-mirror (2.62) unstable; urgency=medium
 
