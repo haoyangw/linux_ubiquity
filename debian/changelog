@@ -1,10 +1,11 @@
-grub-installer (1.122) UNRELEASED; urgency=medium
+grub-installer (1.122) unstable; urgency=medium
 
+  [ Cyril Brulebois ]
   * Add support for /dev/nvme* devices (NVMe SSD Add-in-Card devices),
     by mimicking what is already done in the /dev/mmcblk* case. Thanks to
     Steve Rowe for the report and the initial patch! (Closes: #785149)
 
- -- Cyril Brulebois <kibi@debian.org>  Tue, 12 May 2015 22:34:43 +0200
+ -- Christian Perrier <bubulle@debian.org>  Wed, 13 May 2015 06:57:05 +0200
 
 grub-installer (1.121) unstable; urgency=medium
 
