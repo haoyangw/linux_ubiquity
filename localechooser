@@ -152,7 +152,7 @@ do_preseed() {
 	# otherwise set default language and/or country based on locale
 	if [ "$ps_language" ] || [ "$ps_country" ]; then
 		if [ "$ps_language" ] &&
-		   ! has_choice $tpl_languagelist $lang; then
+		   ! has_choice $tpl_languagelist $ps_language; then
 			log "Preseeded language ignored: unknown language code"
 		fi
 		if [ "$ps_country" ]; then
