@@ -22,7 +22,7 @@ arch_check_usable_kernel () {
 
 arch_get_kernel () {
 	case "$KERNEL_MAJOR" in
-	    2.6|3.*)
+	    2.6|3.*|4.*)
 		case $1 in
 		    5kc-malta)
 			echo "linux-image-$1"
