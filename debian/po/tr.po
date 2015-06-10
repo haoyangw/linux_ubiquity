@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: grub-installer@packages.debian.org\n"
 "POT-Creation-Date: 2014-12-30 22:01+0000\n"
-"PO-Revision-Date: 2015-02-04 14:20+0200\n"
+"PO-Revision-Date: 2015-06-09 16:17+0200\n"
 "Last-Translator: Mert Dirik <mertdirik@gmail.com>\n"
 "Language-Team: Debian L10N Turkish\n"
 "Language: tr\n"
@@ -106,15 +106,16 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../grub-installer.templates:3001
+#, fuzzy
 msgid "Install the GRUB boot loader to the Serial ATA RAID disk?"
-msgstr "GRUB önyükleyici Seri ATA RAID diskine kurulsun mu?"
+msgstr "GRUB önyükleyiciyi bir sabit diske kur"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../grub-installer.templates:3001
 msgid "Installation of GRUB on Serial ATA RAID is experimental."
-msgstr "Seri ATA RAID üzerine GRUB kurulumu desteği deneyseldir."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -125,9 +126,6 @@ msgid ""
 "RAID disk. It is also assumed that disk is listed as the first hard disk in "
 "the boot order defined in the system's BIOS setup."
 msgstr ""
-"GRUB daima Seri ATA RAID diskin ana önyükleme kaydına (MBR) kurulur. Ayrıca "
-"bu diskin, sistem BIOS ayarlarında tanımlı önyükleme sıralamasındaki ilk "
-"sabit disk olduğu varsayılır."
 
 #. Type: boolean
 #. Description
@@ -137,7 +135,7 @@ msgstr ""
 #. :sl3:
 #: ../grub-installer.templates:3001 ../grub-installer.templates:5001
 msgid "The GRUB root device is: ${GRUBROOT}."
-msgstr "GRUB kök aygıtı: ${GRUBROOT}."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -151,14 +149,14 @@ msgstr "GRUB kök aygıtı: ${GRUBROOT}."
 #: ../grub-installer.templates:4001 ../grub-installer.templates:6001
 #: ../grub-installer.templates:15001
 msgid "Unable to configure GRUB"
-msgstr "GRUB yapılandırması başarısız"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../grub-installer.templates:4001
 msgid "An error occurred while setting up GRUB for your Serial ATA RAID disk."
-msgstr "Seri ATA RAID diskiniz için GRUB ayarlanırken bir hata oluştu."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -167,22 +165,24 @@ msgstr "Seri ATA RAID diskiniz için GRUB ayarlanırken bir hata oluştu."
 #. Description
 #. :sl3:
 #: ../grub-installer.templates:4001 ../grub-installer.templates:6001
+#, fuzzy
 msgid "The GRUB installation has been aborted."
-msgstr "GRUB kurulumu sonlandırıldı."
+msgstr "Kopyalama işlemi sonlandırıldı."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../grub-installer.templates:5001
+#, fuzzy
 msgid "Install the GRUB boot loader to the multipath device?"
-msgstr "GRUB önyükleyici çokyollu aygıta kurulsun mu?"
+msgstr "GRUB önyükleyici ana önyükleme kaydına (MBR) kurulsun mu?"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../grub-installer.templates:5001
 msgid "Installation of GRUB on multipath is experimental."
-msgstr "Çokyollu aygıtlar üzerine GRUB kurulumu desteği deneyseldir."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -193,16 +193,14 @@ msgid ""
 "device. It is also assumed that the WWID of this device is selected as boot "
 "device in the system's FibreChannel adapter BIOS."
 msgstr ""
-"GRUB daima çokyollu aygıtın ana önyükleme kaydına (MBR) kurulur. Ayrıca bu "
-"aygıtın WWID'sinin sistemin FibreChannel BIOS arayüzünde önyükleme aygıtı "
-"olarak seçildiği varsayılır."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../grub-installer.templates:6001
+#, fuzzy
 msgid "An error occurred while setting up GRUB for the multipath device."
-msgstr "GRUB çokyollu aygıt için ayarlanırken bir hata oluştu."
+msgstr "Değişiklikler disklere kaydedilirken beklenmedik bir hata oluştu."
 
 #. Type: string
 #. Description
@@ -211,8 +209,9 @@ msgstr "GRUB çokyollu aygıt için ayarlanırken bir hata oluştu."
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:7001 ../grub-installer.templates:8002
+#, fuzzy
 msgid "Device for boot loader installation:"
-msgstr "Önyükleyicinin kurulacağı aygıt:"
+msgstr "Önyükleyicinin kurulacağı bölüm:"
 
 #. Type: string
 #. Description
@@ -228,11 +227,6 @@ msgid ""
 "can install GRUB elsewhere on the drive, or to another drive, or even to a "
 "floppy."
 msgstr ""
-"Şimdi, önyükleme yapılabilecek bir aygıta GRUB önyükleyici kurularak yeni "
-"kurulan sistem açılabilir hale getirilecek. Bunu yapmanın alışılmış yolu, "
-"GRUB'ı birincil sabit diskinizin ana önyükleme kaydına (MBR) kurmaktır. "
-"İsterseniz, GRUB'ı diskte başka bir yere, başka bir diske, hatta bir diskete "
-"de kurabilirsiniz."
 
 #. Type: string
 #. Description
@@ -248,27 +242,21 @@ msgid ""
 "   drive;\n"
 " - \"/dev/fd0\" will install GRUB to a floppy."
 msgstr ""
-"Aygıt /dev dizinindeki bir aygıt şeklinde belirtilmelidir. Aşağıda bazı "
-"örnekler verilmiştir:\n"
-" - \"/dev/sda\", GRUB'ı ilk sabit diskin ana önyükleme\n"
-"   kaydına (MBR) kuracaktır;\n"
-" - \"/dev/sda2\", birinci sabit diskin ikinci bölümünü kullanacaktır;\n"
-" - \"/dev/sdc5\", üçüncü sabit diskin ilk uzatılmış bölümünü\n"
-"    kullanacaktır;\n"
-" - \"/dev/fd0\", GRUB'ı bir diskete kuracaktır."
 
 #. Type: select
 #. Choices
 #: ../grub-installer.templates:8001
+#, fuzzy
 msgid "Enter device manually"
-msgstr "Aygıtı elle gir"
+msgstr "bilgileri elle girin"
 
 #. Type: password
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:9001
+#, fuzzy
 msgid "GRUB password:"
-msgstr "GRUB parolası:"
+msgstr "Root parolası:"
 
 #. Type: password
 #. Description
@@ -282,19 +270,13 @@ msgid ""
 "GRUB command-line interface. By default, any user will still be able to "
 "start any menu entry without entering the password."
 msgstr ""
-"GRUB önyükleyici, yetkilendirilmemiş kullanıcıların açılış sırasında "
-"makinenize erişmesini sağlayabilecek çok sayıda etkileşimli özellik "
-"sunmaktadır. Bu tip teşebbüsleri engellemek için, menü seçeneklerini "
-"düzenlemeden veya GRUB komut satırına geçmeden önce girilmesi gereken bir "
-"parola seçebilirsiniz. Ön tanımlı olarak, herhangi bir kullanıcı herhangi "
-"bir menü girişini parola girmeksizin etkinleştirebilir."
 
 #. Type: password
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:9001
 msgid "If you do not wish to set a GRUB password, leave this field blank."
-msgstr "Bir GRUB parolası girmek istemiyorsanız bu alanı boş bırakın."
+msgstr ""
 
 #. Type: password
 #. Description
@@ -307,33 +289,34 @@ msgstr "Doğrulamak için parolayı tekrar girin:"
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:10001
+#, fuzzy
 msgid ""
 "Please enter the same GRUB password again to verify that you have typed it "
 "correctly."
 msgstr ""
-"Lütfen hatasız yazdığınızı doğrulamak için aynı GRUB parolasını tekrar "
-"giriniz."
+"Lütfen hatasız yazdığınızı doğrulamak için aynı root parolasını tekrar girin."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:11001
 msgid "Password input error"
-msgstr "Parola giriş hatası"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:11001
 msgid "The two passwords you entered were not the same. Please try again."
-msgstr "Girdiğiniz iki parola aynı değil. Lütfen tekrar deneyiniz."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:13001
+#, fuzzy
 msgid "GRUB installation failed"
-msgstr "GRUB kurulumu başarısız"
+msgstr "ELILO kurulumu başarısız"
 
 #. Type: error
 #. Description
@@ -343,22 +326,21 @@ msgid ""
 "The '${GRUB}' package failed to install into /target/. Without the GRUB boot "
 "loader, the installed system will not boot."
 msgstr ""
-"'${GRUB}' paketinin /target/ üzerine kurulumu başarısız oldu. Kurulu "
-"sisteminiz GRUB önyükleyici olmadan açılmayacaktır."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:14001
 msgid "Unable to install GRUB in ${BOOTDEV}"
-msgstr "GRUB ${BOOTDEV} aygıtına kurulamadı"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:14001
+#, fuzzy
 msgid "Executing 'grub-install ${BOOTDEV}' failed."
-msgstr "'grub-install ${BOOTDEV}' komutu başarısız."
+msgstr "\"grub-install ${BOOTDEV}\" çalıştırılıyor..."
 
 #. Type: error
 #. Description
@@ -368,21 +350,23 @@ msgstr "'grub-install ${BOOTDEV}' komutu başarısız."
 #. :sl2:
 #: ../grub-installer.templates:14001 ../grub-installer.templates:15001
 msgid "This is a fatal error."
-msgstr "Bu ölümcül bir hata."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../grub-installer.templates:15001
+#, fuzzy
 msgid "Executing 'update-grub' failed."
-msgstr "'update-grub' komutu başarısız."
+msgstr "\"update-grub\" çalıştırılıyor..."
 
 #. Type: boolean
 #. Description
 #. :sl4:
 #: ../grub-installer.templates:17001
+#, fuzzy
 msgid "Install GRUB?"
-msgstr "GRUB kurulsun mu?"
+msgstr "GRUB önyükleyici kuruluyor"
 
 #. Type: boolean
 #. Description
@@ -392,9 +376,6 @@ msgid ""
 "GRUB 2 is the next generation of GNU GRUB, the boot loader that is commonly "
 "used on i386/amd64 PCs. It is now also available for ${ARCH}."
 msgstr ""
-"GRUB 2, i386/amd64 bilgisayarlarda yaygın olarak kullanılan açılış "
-"önyükleyicisi GNU GRUB'un yeni neslidir. GRUB 2 artık ${ARCH} mimârisinde de "
-"kullanıma hazırdır."
 
 #. Type: boolean
 #. Description
@@ -406,9 +387,6 @@ msgid ""
 "breakage, and have an idea on how to recover your system if it becomes "
 "unbootable. You're advised not to try this in production environments."
 msgstr ""
-"GRUB 2 ilgi çekici yeni özelliklere sahiptir fakat kullandığınız mimâride "
-"hâlâ deneysel bir yazılımdır. GRUB 2'yi kurmanız halinde sorun yaşamaya "
-"hazır olmalısınız. Üretim ortamlarında kullanmamanız tavsiye edilir."
 
 #. Type: text
 #. Description
@@ -497,22 +475,24 @@ msgstr "GRUB önyükleyiciyi bir sabit diske kur"
 #. Rescue menu item
 #. :sl2:
 #: ../grub-installer.templates:29001
+#, fuzzy
 msgid "Reinstall GRUB boot loader"
-msgstr "GRUB önyükleyiciyi tekrar kur"
+msgstr "GRUB önyükleyici kuruluyor"
 
 #. Type: error
 #. Description
 #. :sl4:
 #: ../grub-installer.templates:32001
+#, fuzzy
 msgid "Failed to mount /target/proc"
-msgstr "/target/proc bağlanması başarısız"
+msgstr "Disket sürücünün bağlanması başarısız"
 
 #. Type: error
 #. Description
 #. :sl4:
 #: ../grub-installer.templates:32001
 msgid "Mounting the proc file system on /target/proc failed."
-msgstr "/target/proc üzerine proc dosya sistemi bağlanması başarısız."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -520,22 +500,22 @@ msgstr "/target/proc üzerine proc dosya sistemi bağlanması başarısız."
 #: ../grub-installer.templates:32001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
-"Ayrıntılı bilgi için /var/log/syslog dosyasına veya 4 numaralı konsola bakın."
 
 #. Type: error
 #. Description
 #. :sl4:
 #: ../grub-installer.templates:32001
 msgid "Warning: Your system may be unbootable!"
-msgstr "Uyarı: Sisteminiz açılamaz duruma gelebilir!"
+msgstr ""
 
 #. Type: text
 #. Description
 #. Rescue menu item
 #. :sl2:
 #: ../grub-installer.templates:33001
+#, fuzzy
 msgid "Force GRUB installation to the EFI removable media path"
-msgstr "EFI taşınabilir ortam yoluna GRUB kurulumunu zorla"
+msgstr "EFI taşınabilir ortam yoluna zorunlu bir GRUB kurulumu yapılsın mı?"
 
 #. Type: boolean
 #. Description
