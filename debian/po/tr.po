@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2014-09-26 16:51+0200\n"
+"PO-Revision-Date: 2015-06-09 16:17+0200\n"
 "Last-Translator: Mert Dirik <mertdirik@gmail.com>\n"
 "Language-Team: Debian L10N Turkish\n"
 "Language: tr\n"
@@ -43,28 +43,28 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr "Yer ayrılmayan fiziksel ciltler:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr "Cilt grupları:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr "Kullanılan fiziksel cilt:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr "Tanımlanan mantıksal cilt:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -75,7 +75,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr "hiçbiri"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -86,7 +86,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr "hiçbiri"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -105,7 +105,7 @@ msgstr "Mantıksal Disk Yöneticisini (LVM) yapılandır"
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr "FC"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -113,7 +113,7 @@ msgstr "FC"
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr "Bölüm ${VG} LVM cilt grubu tarafından kullanılıyor"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -122,7 +122,7 @@ msgstr "Bölüm ${VG} LVM cilt grubu tarafından kullanılıyor"
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr "Yapılandırma ayrıntılarını göster"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -131,7 +131,7 @@ msgstr "Yapılandırma ayrıntılarını göster"
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr "Cilt grubunu oluştur"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -140,7 +140,7 @@ msgstr "Cilt grubunu oluştur"
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr "Cilt grubunu sil"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -149,7 +149,7 @@ msgstr "Cilt grubunu sil"
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr "Cilt grubunu genişlet"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -158,7 +158,7 @@ msgstr "Cilt grubunu genişlet"
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr "Cilt grubunu daralt"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -166,8 +166,9 @@ msgstr "Cilt grubunu daralt"
 #. Menu entry
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
+#, fuzzy
 msgid "Create logical volume"
-msgstr "Mantıksal cilt oluştur"
+msgstr "Mantıksal Disk Yöneticisini (LVM) yapılandır"
 
 #. Type: text
 #. Description
@@ -176,23 +177,26 @@ msgstr "Mantıksal cilt oluştur"
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr "Mantıksal cilt sil"
+msgstr ""
 
+# console-keymaps-acorn, Finnish
 #. Type: text
 #. Description
 #. :sl3:
 #. Menu entry
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
+#, fuzzy
 msgid "Finish"
-msgstr "Bitir"
+msgstr "Fince"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
+#, fuzzy
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Değişiklikler disklere kaydedilerek LVM yapılandırılsın mı?"
+msgstr "Değişiklikler diske kaydedilsin mi?"
 
 #. Type: boolean
 #. Description
@@ -203,8 +207,6 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Mantıksal Cilt Yöneticisi (LVM) yapılandırılmadan önce mevcut bölümleme "
-"şeması diske kaydedilmelidir. Bu değişiklikler geri alınamaz."
 
 #. Type: boolean
 #. Description
@@ -216,17 +218,13 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"Mantıksal Cilt Yöneticisi (LVM) yapılandırıldıktan sonra, fiziksel cilt "
-"içeren disklerdeki bölümler üzerinde ek bir değişikliğe izin verilmez. "
-"Lütfen bu disklerdeki mevcut bölümlemenin isteğinize uygun şekilde "
-"olduğundan emin olun."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr "Mevcut bölümleme düzeni korunarak LVM yapılandırılsın mı?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -238,38 +236,37 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"Mantıksal Cilt Yöneticisi (LVM) yapılandırıldıktan sonra, fiziksel cilt "
-"içeren disklerdeki bölümler üzerinde ek bir değişikliğe izin verilmez. "
-"Lütfen bu disklerdeki mevcut bölümlemenin isteğinize uygun şekilde "
-"olduğundan emin olun."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
+#, fuzzy
 msgid "LVM configuration failure"
-msgstr "LVM yapılandırma hatası"
+msgstr "Otomatik ağ yapılandırması başarısızlıkla sonuçlandı"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
+#, fuzzy
 msgid "An error occurred while writing the changes to the disks."
-msgstr "Değişiklikler disklere kaydedilirken bir hata oluştu."
+msgstr "Değişiklikler disklere kaydedilirken beklenmedik bir hata oluştu."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
+#, fuzzy
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Mantıksal Cilt Yöneticisi yapılandırması sonlandırıldı."
+msgstr "Kopyalama işlemi sonlandırıldı."
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr "LVM için fiziksel cilt"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -277,21 +274,23 @@ msgstr "LVM için fiziksel cilt"
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr "lvm"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
+#, fuzzy
 msgid "LVM configuration action:"
-msgstr "LVM yapılandırma eylemi:"
+msgstr "Ağ yapılandırma yöntemi:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
+#, fuzzy
 msgid "Summary of current LVM configuration:"
-msgstr "Geçerli LVM yapılandırması özeti:"
+msgstr "Vmelilo yapılandırması oluşturulamadı"
 
 #. Type: select
 #. Description
@@ -303,31 +302,30 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
-" Serbest Fiziksel Ciltler:     ${FREE_PVS}\n"
-" Kullanılan Fiziksel Ciltler:  ${USED_PVS}\n"
-" Cilt Grupları:                ${VGS}\n"
-" Mantıksal Ciltler:            ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
+#, fuzzy
 msgid "Current LVM configuration:"
-msgstr "Geçerli LVM yapılandırması"
+msgstr "CoLo yapılandırılması oluşturuluyor"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
+#, fuzzy
 msgid "Devices for the new volume group:"
-msgstr "Yeni cilt grubu için aygıtlar:"
+msgstr "Yeni kullanıcının tam adı:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
+#, fuzzy
 msgid "Please select the devices for the new volume group."
-msgstr "Lütfen oluşturulacak yeni cilt grubuna ilişkin aygıtları seçin."
+msgstr "Lütfen silinecek mantıksal cildi seçin."
 
 #. Type: multiselect
 #. Description
@@ -341,21 +339,22 @@ msgstr "Lütfen oluşturulacak yeni cilt grubuna ilişkin aygıtları seçin."
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr "Bir veya daha fazla aygıt seçebilirsiniz."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr "Cilt grubu adı:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
+#, fuzzy
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr "Yeni cilt grubu için kullanmak istediğiniz adı girin."
+msgstr "Lütfen Linux uçbiriminde kullanmak istediğiniz yazıtipini seçin."
 
 #. Type: error
 #. Description
@@ -369,7 +368,7 @@ msgstr "Yeni cilt grubu için kullanmak istediğiniz adı girin."
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr "Herhangi bir fiziksel cilt seçilmedi"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -379,29 +378,27 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
-"Herhangi bir fiziksel cilt seçilmedi. Yeni cilt grubu oluşturulması işlemi "
-"sonlandırıldı."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr "Cilt grubu adı girilmedi"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr "Herhangi bir cilt grubu adı girilmedi. Lütfen bir ad girin."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr "Bu cilt grubu adı zaten kullanılıyor"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -411,14 +408,13 @@ msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
 msgstr ""
-"Seçtiğiniz cilt grubu adı zaten kullanılıyor. Lütfen başka bir ad seçin."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr "Cilt grubu adı aygıt adıyla çakışıyor"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -428,22 +424,20 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
-"Seçtiğiniz cilt grubu adı mevcut aygıt adlarından biriyle çakışıyor. Lütfen "
-"başka bir ad seçin."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "Error while creating volume group"
-msgstr "Cilt grubu oluşturulurken hata oluştu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr "${VG} cilt grubu oluşturulamadı."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -465,21 +459,20 @@ msgstr "${VG} cilt grubu oluşturulamadı."
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
-"Ayrıntılı bilgi için /var/log/syslog dosyasına veya 4 numaralı konsola bakın."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr "Silinecek cilt grubu:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr "Lütfen silmek istediğiniz cilt grubunu seçin."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -496,7 +489,7 @@ msgstr "Lütfen silmek istediğiniz cilt grubunu seçin."
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr "Herhangi bir cilt grubu bulunamadı"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -510,35 +503,35 @@ msgstr "Herhangi bir cilt grubu bulunamadı"
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr "Herhangi bir cilt grubu bulunamadı."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr "Bu cilt grubu daha önceden silinmiş olabilir."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr "Cilt grubu silinsin mi?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr "Lütfen ${VG} cilt grubunun silinmesini onaylayın."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr "Cilt grubu silinirken hata oluştu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -548,43 +541,43 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
-"Seçilen cilt grupları silinemedi. Bir veya daha fazla mantıksal cilt şu an "
-"kullanılıyor olabilir."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr "Silinecek bir cilt grubu yok."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr "Genişletilecek cilt grubu:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
+#, fuzzy
 msgid "Please select the volume group you wish to extend."
-msgstr "Genişletmek istediğiniz cilt grubunu seçin."
+msgstr "Lütfen silinecek mantıksal cildi seçin."
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr "Cilt grubuna eklenecek aygıtlar:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
+#, fuzzy
 msgid "Please select the devices you wish to add to the volume group."
-msgstr "Lütfen cilt grubuna eklemek istediğiniz aygıtları seçin."
+msgstr "Başka bir CD veya DVD taratmak istiyorsanız lütfen şimdi değiştirin."
 
 #. Type: error
 #. Description
@@ -594,15 +587,13 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
-"Herhangi bir fiziksel cilt seçilmedi. Cilt grubunun genişletilmesi işlemi "
-"sonlandırıldı."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr "Cilt grubu genişletilirken hata oluştu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -611,42 +602,43 @@ msgstr "Cilt grubu genişletilirken hata oluştu"
 msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
-msgstr "${PARTITION} fiziksel cildi seçilen cilt grubuna eklenemez."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr "Daraltılacak bir cilt grubu yok."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr "Daraltılacak cilt grubu:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
+#, fuzzy
 msgid "Please select the volume group you wish to reduce."
-msgstr "Daraltmak istediğiniz cilt grubunu seçin."
+msgstr "Lütfen silinecek mantıksal cildi seçin."
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr "Cilt grubundan çıkarılacak aygıtlar:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr "Lütfen cilt grubundan çıkarılacak aygıtları seçin."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -655,15 +647,13 @@ msgstr "Lütfen cilt grubundan çıkarılacak aygıtları seçin."
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
-"Herhangi bir fiziksel cilt seçilmedi. Cilt grubunun genişletilmesi işlemi "
-"iptal edildi."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr "Cilt grubu daraltılırken hata oluştu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -672,7 +662,7 @@ msgstr "Cilt grubu daraltılırken hata oluştu"
 msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
-msgstr "${PARTITION} fiziksel cildi seçilen cilt grubundan çıkarılamaz."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -683,32 +673,29 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
-"Yeni bir mantıksal cilt oluşturmak için boş bir cilt grubu bulunamadı. "
-"Lütfen daha fazla fiziksel cilt ve cilt grubu oluşturun veya mevcut cilt "
-"gruplarından birini daraltın."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
+#, fuzzy
 msgid "Logical volume name:"
-msgstr "Mantıksal cilt adı:"
+msgstr "Mantıksal Disk Yöneticisini (LVM) yapılandır"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
+#, fuzzy
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr ""
-"Lütfen yeni oluşturulacak mantıksal cilt için kullanmak istediğiniz adı "
-"girin."
+msgstr "Lütfen Linux uçbiriminde kullanmak istediğiniz yazıtipini seçin."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr "Cilt grubu:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -717,21 +704,21 @@ msgstr "Cilt grubu:"
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "Lütfen yeni mantıksal cildin oluşturulacağı cilt grubunu seçin."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr "Herhangi bir mantıksal cilt adı girilmedi"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Mantıksal cilt için bir ad girilmedi. Lütfen bir ad girin."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -741,7 +728,7 @@ msgstr "Mantıksal cilt için bir ad girilmedi. Lütfen bir ad girin."
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr "Yeni mantıksal cilt oluşturulurken bir sorun yaşandı"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -751,15 +738,13 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
-"Girdiğiniz ${LV} adı aynı cilt grubunda (${VG}) bulunan başka bir mantıksal "
-"cilt tarafından zaten kullanılıyor."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr "Mantıksal cilt boyutu:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -770,9 +755,6 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
-"Lütfen yeni oluşturulacak mantıksal cildin boyutunu girin. Boyut şu "
-"biçimlerde girilebilir: 10K (Kilobyte), 10M (Megabyte), 10G (Gigabyte), 10T "
-"(Terabyte). Öntanımlı birim Megabyte'dır."
 
 #. Type: error
 #. Description
@@ -782,15 +764,13 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
-"${VG} cilt grubu üzerinde ${SIZE} boyutunda yeni ${LV} mantıksal cildi "
-"oluşturulamadı."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr "Herhangi bir mantıksal cilt bulunamadı"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -798,20 +778,20 @@ msgstr "Herhangi bir mantıksal cilt bulunamadı"
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
-"Herhangi bir mantıksal cilt bulunamadı. Lütfen önce bir mantıksal cilt "
-"oluşturun."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
+#, fuzzy
 msgid "Logical volume:"
-msgstr "Mantıksal cilt:"
+msgstr "Mantıksal"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
+#, fuzzy
 msgid "Please select the logical volume to delete."
 msgstr "Lütfen silinecek mantıksal cildi seçin."
 
@@ -820,28 +800,28 @@ msgstr "Lütfen silinecek mantıksal cildi seçin."
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr "CG ${VG} üzerinde"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr "Mantıksal cilt silinirken hata oluştu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "${VG} üzerindeki mantıksal cilt ${LV} silinemedi."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr "Kullanılabilir özellikte bir fiziksel cilt bulunamıyor"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -852,17 +832,14 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"Sisteminizde herhangi bir fiziksel cilt (ör. disk bölümleri) bulunamadı. "
-"Bütün fiziksel ciltler zaten kullanımda olabilir. Gerekli bazı çekirdek "
-"modüllerini yüklemek veya sabit diskleri tekrar bölümlemek zorunda da "
-"olabilirsiniz."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
+#, fuzzy
 msgid "Logical Volume Manager not available"
-msgstr "Mantıksal Disk Yöneticisi kullanılamaz"
+msgstr "Mantıksal Disk Yöneticisini (LVM) yapılandır"
 
 #. Type: error
 #. Description
@@ -872,29 +849,27 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
-"Kullanımdaki çekirdek, Mantıksal Disk Yöneticisini (LVM) desteklemiyor. lvm-"
-"mod modülünü yüklemeniz gerekebilir."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr "Mantıksal cilt silinirken hata oluştu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr "${PV} fiziksel cildi ilklendirilemedi."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr "Geçersiz mantıksal cilt veya cilt grubu adı"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -907,25 +882,20 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Mantıksal cilt veya cilt grubu adları sadece alfasayısal karakterler, tire, "
-"artı, nokta ve alt tire karakterleri içerebilir. Bu adlar 128 karakter "
-"uzunluğunda veya daha kısa olmalı ve tire karakteriyle başlamamalıdır. \".\" "
-"ve \"..\" adları geçersizdir. Ayrıca, mantıksal cilt adları \"snapshot\" "
-"sözcüğüyle başlayamaz."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr "Lütfen başka bir ad seçin."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr "Mantıksal cilt üzerindeki mevcut veriler silinsin mi?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -935,29 +905,27 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
-"Seçilen aygıt aşağıda listelenen ve silinmek üzere olan LVM mantıksal "
-"ciltlerini, cilt gruplarını ve fiziksel ciltleri zaten içeriyor:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr "Silinecek mantıksal cilt(ler): ${LVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr "Silinecek cilt grubu ya da grupları: ${VGTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr "Silinecek fiziksel cilt(ler): ${PVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -967,15 +935,13 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
-"Bu işlem sonucunda mantıksal ciltlerdeki mevcut bütün verilerin kalıcı "
-"şekilde silineceğini unutmayın."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr "LVM verisi otomatik olarak silinemiyor"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -987,17 +953,14 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
-"Seçilen aygıt üzerindeki cilt grup veya grupları diğer aygıtlar üzerindeki "
-"fiziksel ciltlerden oluştuğundan LVM verilerinin otomatik olarak silinmesi "
-"güvenli olmaz. Eğer bu aygıtı bölümleme amacıyla kullanmayı istiyorsanız "
-"lütfen önce LVM verilerini silin."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
+#, fuzzy
 msgid "Logical Volume Management"
-msgstr "Mantıksal Cilt Yönetimi"
+msgstr "Mantıksal Disk Yöneticisini (LVM) yapılandır"
 
 #. Type: note
 #. Description
@@ -1009,10 +972,6 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
-"Sistem yöneticilerinin karşılaştığı yaygın bir sorun da bir disk bölümünde "
-"(genelde en önemli olanda) boş yer kalmamışken diğer bölümlerde gereğinden "
-"fazla boş yer olmasıdır. Mantıksal Cilt Yönetimi (LVM) böyle durumlarda size "
-"yardımcı olabilir."
 
 #. Type: note
 #. Description
@@ -1026,13 +985,6 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"LVM diskleri ya da bölüm aygıtlarını (\"fiziksel ciltleri\") sanal bir disk "
-"(\"cilt grubu\") oluşturacak şekilde bir araya getirebilir. Cilt grupları "
-"sanal bölümlere (\"mantıksal ciltler\") ayrılabilir. Cilt grupları ve "
-"mantıksal ciltler birden fazla fiziksel disk üzerinde bulunabilir. Cilt "
-"grubuna herhangi bir zamanda yeni fiziksel ciltler eklenebilir ve mantıksal "
-"ciltlerin boyutu, cilt grubundaki tahsis edilmemiş alanlar boyutuna kadar "
-"değiştirilebilir."
 
 #. Type: note
 #. Description
@@ -1044,7 +996,3 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"LVM yapılandırma menüsündeki ögeler cilt gruplarını ve mantıksal ciltleri "
-"düzenlemek için kullanılabilir. Ana bölüm yönetimi ekranına döndükten sonra "
-"mantıksal ciltler normal birer bölüm gibi listelenir ve normal bir bölüm "
-"gibi işlem görebilir."
