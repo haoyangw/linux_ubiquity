@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: base-installer@packages.debian.org\n"
 "POT-Creation-Date: 2010-09-28 22:48+0000\n"
-"PO-Revision-Date: 2014-09-09 18:44+0200\n"
+"PO-Revision-Date: 2015-06-09 16:17+0200\n"
 "Last-Translator: Mert Dirik <mertdirik@gmail.com>\n"
 "Language-Team: Debian L10N Turkish\n"
 "Language: tr\n"
@@ -42,8 +42,9 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../base-installer.templates:1001
+#, fuzzy
 msgid "Proceed with installation to unclean target?"
-msgstr "Kurulum boş olmayan hedef dizine yapılsın mı?"
+msgstr "Kuruluma seçilen dilde devam edilsin mi?"
 
 #. Type: boolean
 #. Description
@@ -54,16 +55,14 @@ msgid ""
 "could cause problems with the installation process, and if you proceed, some "
 "of the existing files may be overwritten."
 msgstr ""
-"Hedef dosya sistemi önceki bir kurulumdan kalan dosyalar içeriyor. Bu "
-"dosyalar kurulum işlemini veya kurulacak olan sistemi olumsuz etkileyebilir, "
-"ve mevcut bazı dosyaların üzerine yazılabilir."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../base-installer.templates:2001
+#, fuzzy
 msgid "No file system mounted on /target"
-msgstr "'/target'a herhangi bir dosya sistemi bağlanmamış"
+msgstr "btrfs dosya sistemi /boot için kullanılamaz"
 
 #. Type: error
 #. Description
@@ -73,16 +72,13 @@ msgid ""
 "Before the installation can proceed, a root file system must be mounted on /"
 "target. The partitioner and formatter should have done this for you."
 msgstr ""
-"Kuruluma devam etmeden önce /target üzerine bir kök dosya sistemi "
-"bağlanmalı. Bölümleyici ve biçimleyici programların bu işlemi sizin için "
-"yapmış olması gerekiyordu."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../base-installer.templates:3001
 msgid "Not installing to unclean target"
-msgstr "Temiz durumda olmayan hedef dizine kurulum yapılmayacak"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -93,8 +89,6 @@ msgid ""
 "back and erase or format the target file system before proceeding with the "
 "install."
 msgstr ""
-"Hedef dosya sistemine kurulum iptal edildi. Kuruluma devam etmeden önce geri "
-"dönmeli ve hedef dosya sistemini silmeli veya biçimlemelisiniz."
 
 #. Type: text
 #. Description
@@ -168,8 +162,9 @@ msgstr "Temel sistemi kur"
 #. See http://www.debian.org/doc/debian-policy/ch-binary.html#s3.7
 #. :sl2:
 #: ../bootstrap-base.templates:2001
+#, fuzzy
 msgid "Cannot install base system"
-msgstr "Temel sistem kurulamadı"
+msgstr "Temel sistemi kur"
 
 #. Type: error
 #. Description
@@ -181,8 +176,6 @@ msgid ""
 "The installer cannot figure out how to install the base system. No "
 "installable CD-ROM was found and no valid mirror was configured."
 msgstr ""
-"Kurulum programı temel sistemin nasıl kurulacağını bilemiyor. Kurulabilir "
-"durumda bir CD-ROM yok ve geçerli bir yansı da yapılandırılmadı."
 
 #. Type: error
 #. Description
@@ -219,28 +212,31 @@ msgstr ""
 #: ../bootstrap-base.templates:19001 ../bootstrap-base.templates:20001
 #: ../bootstrap-base.templates:21001 ../bootstrap-base.templates:22001
 msgid "Debootstrap Error"
-msgstr "Debootstrap Hatası"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:3001
+#, fuzzy
 msgid "Failed to determine the codename for the release."
-msgstr "Sürümün kod adı belirlenemedi."
+msgstr "Lütfen bu sistemin makine adını girin."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:4001
+#, fuzzy
 msgid "Failed to install the base system"
-msgstr "Temel sistem kurulamadı"
+msgstr "Temel sistem kurulumuna hazırlanılıyor..."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:4001
+#, fuzzy
 msgid "The base system installation into /target/ failed."
-msgstr "Temel sistemin /target/'a kurulumu başarısız."
+msgstr "Lütfen silinecek mantıksal cildi seçin."
 
 #. Type: error
 #. Description
@@ -265,7 +261,6 @@ msgstr "Temel sistemin /target/'a kurulumu başarısız."
 #: ../bootstrap-base.templates:11001 ../bootstrap-base.templates:16001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
-"Ayrıntılı bilgi için /var/log/syslog dosyasına veya 4 numaralı konsola bakın."
 
 #. Type: error
 #. Description
@@ -274,8 +269,9 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:5001 ../bootstrap-base.templates:6001
+#, fuzzy
 msgid "Base system installation error"
-msgstr "Temel sistem kurulum hatası"
+msgstr "Kuruluma devam et"
 
 #. Type: error
 #. Description
@@ -284,21 +280,20 @@ msgstr "Temel sistem kurulum hatası"
 msgid ""
 "The debootstrap program exited with an error (return value ${EXITCODE})."
 msgstr ""
-"\"debootstrap\" programı bir hata ile sonlandı (hata kodu ${EXITCODE})."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:6001
 msgid "The debootstrap program exited abnormally."
-msgstr "\"debootstrap\" programı beklenmedik şekilde sonlandı."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:7001
 msgid "The following error occurred:"
-msgstr "Aşağıdaki hata oluştu:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -323,7 +318,7 @@ msgstr ""
 #. :sl3:
 #: ../bootstrap-base.templates:9001
 msgid "Unsupported initrd generator"
-msgstr "Desteklenmeyen \"initrd\" üreteci"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -332,28 +327,28 @@ msgstr "Desteklenmeyen \"initrd\" üreteci"
 msgid ""
 "The package ${GENERATOR} that was selected to generate the initrd is not "
 "supported."
-msgstr "\"initrd\"yi üretmek için seçilen ${GENERATOR} paketi desteklenmiyor."
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl3:
 #: ../bootstrap-base.templates:10001
 msgid "generic: include all available drivers"
-msgstr "genel: tüm mevcut sürücüleri dahil et"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl3:
 #: ../bootstrap-base.templates:10001
 msgid "targeted: only include drivers needed for this system"
-msgstr "özel: yalnızca bu sistem için gerekli sürücüleri dahil et"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../bootstrap-base.templates:10002
 msgid "Drivers to include in the initrd:"
-msgstr "'initrd'ye dahil edilecek sürücüler:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -364,9 +359,6 @@ msgid ""
 "file system. It therefore needs to contain all drivers and supporting "
 "programs required to do that."
 msgstr ""
-"'initrd'nin asıl işlevi; çekirdeğin, kök dosya sistemini bağlamasını "
-"sağlamaktır. Bu nedenle initrd'nin, bu işi yapabilmek için gerekli tüm "
-"sürücüleri ve yardımcı programları içermesi gereklidir."
 
 #. Type: select
 #. Description
@@ -379,17 +371,14 @@ msgid ""
 "smaller targeted initrd there is a very small chance that not all needed "
 "drivers are included."
 msgstr ""
-"Genel initrd özel initrd'den çok daha büyüktür, hatta bazı önyükleyiciler "
-"onu yükleyemeyebilir. Fakat genel bir initrd neredeyse her donanımı "
-"önyüklemek için kullanılabilir. Daha küçük olan özel initrd'de ise az da "
-"olsa, tüm gerekli sürücülerin dahil edilmeme olasılığı vardır."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:11001
+#, fuzzy
 msgid "Unable to install the selected kernel"
-msgstr "Seçilen çekirdek kurulamıyor"
+msgstr "Kuruluma seçilen dilde devam edilsin mi?"
 
 #. Type: error
 #. Description
@@ -398,14 +387,14 @@ msgstr "Seçilen çekirdek kurulamıyor"
 msgid ""
 "An error was returned while trying to install the kernel into the target "
 "system."
-msgstr "Hedef sisteme çekirdek kurulumu denenirken hata oluştu."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:11001
 msgid "Kernel package: '${KERNEL}'."
-msgstr "Çekirdek paketi: '${KERNEL}'."
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -415,14 +404,15 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" means \"no kernel\" ]"
-msgstr "hiçbiri"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:12002
+#, fuzzy
 msgid "Kernel to install:"
-msgstr "Kurulacak çekirdek:"
+msgstr "Kurulacak çekirdek seçiliyor..."
 
 #. Type: select
 #. Description
@@ -432,15 +422,14 @@ msgid ""
 "The list shows the available kernels. Please choose one of them in order to "
 "make the system bootable from the hard drive."
 msgstr ""
-"Kullanılabileceğiniz çekirdekler listede görünüyor. Sistemi sabit diskten "
-"açılabilir yapmak için bunlardan bir tanesini seçmelisiniz."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:14001
+#, fuzzy
 msgid "Continue without installing a kernel?"
-msgstr "Bir çekirdek kurmadan kuruluma devam edilsin mi?"
+msgstr "Önyükleyicisiz devam et"
 
 #. Type: boolean
 #. Description
@@ -448,7 +437,6 @@ msgstr "Bir çekirdek kurmadan kuruluma devam edilsin mi?"
 #: ../bootstrap-base.templates:14001
 msgid "No installable kernel was found in the defined APT sources."
 msgstr ""
-"Belirtilen APT kaynaklarında kurulabilir nitelikte bir çekirdek bulunamadı."
 
 #. Type: boolean
 #. Description
@@ -459,31 +447,28 @@ msgid ""
 "kernel later. This is only recommended for experts, otherwise you will "
 "likely end up with a machine that doesn't boot."
 msgstr ""
-"Bir çekirdek olmadan kuruluma devam etmeyi deneyebilir ve kendi "
-"çekirdeğinizi daha sonra elle kurabilirsiniz. Bu özellik sadece uzman "
-"kullanıcılara tavsiye edilir, aksi takdirde büyük olasılıkla makineniz "
-"açılmayacaktır."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:15001
 msgid "Cannot install kernel"
-msgstr "Çekirdek kurulamıyor"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:15001
 msgid "The installer cannot find a suitable kernel package to install."
-msgstr "Kurulum programı uygun bir çekirdek paketi bulamadı."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:16001
+#, fuzzy
 msgid "Unable to install ${PACKAGE}"
-msgstr "${PACKAGE} paketi kurulamıyor"
+msgstr "${PACKAGE} alınıyor"
 
 #. Type: error
 #. Description
@@ -492,48 +477,50 @@ msgstr "${PACKAGE} paketi kurulamıyor"
 msgid ""
 "An error was returned while trying to install the ${PACKAGE} package onto "
 "the target system."
-msgstr "Hedef sisteme ${PACKAGE} paketinin kurulumu denenirken hata oluştu."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #. SUBST0 is a Release file name.
 #: ../bootstrap-base.templates:17001
+#, fuzzy
 msgid "Failed getting Release file ${SUBST0}."
-msgstr "\"Release\" dosyası ${SUBST0} alınamadı."
+msgstr "'Release' imzası geçerli (anahtar kimliği: ${SUBST0})"
 
 #. Type: error
 #. Description
 #. :sl2:
 #. SUBST0 is a Release.gpg file name
 #: ../bootstrap-base.templates:18001
+#, fuzzy
 msgid "Failed getting Release signature file ${SUBST0}."
-msgstr "\"Release\" dosyasına ait imza dosyası ${SUBST0} alınamadı."
+msgstr "'Release' imzası geçerli (anahtar kimliği: ${SUBST0})"
 
 #. Type: error
 #. Description
 #. :sl2:
 #. SUBST0 is a gpg key ID
 #: ../bootstrap-base.templates:19001
+#, fuzzy
 msgid "Release file signed by unknown key (key id ${SUBST0})"
-msgstr ""
-"\"Release\" dosyası bilinmeyen bir anahtarla imzalanmış (anahtar kimliği "
-"${SUBST0})"
+msgstr "'Release' imzası geçerli (anahtar kimliği: ${SUBST0})"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../bootstrap-base.templates:20001
 msgid "Invalid Release file: no valid components."
-msgstr "Geçersiz \"Release\" dosyası: geçerli bileşenler yok."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #. SUBST0 is a filename
 #: ../bootstrap-base.templates:21001
+#, fuzzy
 msgid "Invalid Release file: no entry for ${SUBST0}."
-msgstr "Geçersiz \"Release\" dosyası: ${SUBST0} için gerekli girdiler yok."
+msgstr "'Release' imzası geçerli (anahtar kimliği: ${SUBST0})"
 
 #. Type: error
 #. Description
@@ -545,8 +532,6 @@ msgid ""
 "Couldn't retrieve ${SUBST0}. This may be due to a network problem or a bad "
 "CD, depending on your installation method."
 msgstr ""
-"${SUBST0} alınamadı. Bu durum, seçtiğiniz kurulum yöntemine göre, bir ağ "
-"sorunundan veya bozuk bir CD'den kaynaklanıyor olabilir."
 
 #. Type: error
 #. Description
@@ -558,8 +543,6 @@ msgid ""
 "If you are installing from CD-R or CD-RW, burning the CD at a lower speed "
 "may help."
 msgstr ""
-"CD-R veya CD-W'den kurulum yapıyorsanız, CD'yi daha düşük bir hızda yazmanız "
-"işe yarayabilir."
 
 #. Type: text
 #. Description
@@ -841,7 +824,7 @@ msgstr "Temel sistem başarıyla kuruldu."
 #. :sl2:
 #: ../bootstrap-base.templates:57001
 msgid "Debootstrap warning"
-msgstr "Debootstrap uyarısı"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -849,7 +832,7 @@ msgstr "Debootstrap uyarısı"
 #. :sl2:
 #: ../bootstrap-base.templates:57001
 msgid "Warning: ${INFO}"
-msgstr "Uyarı: ${INFO}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -857,7 +840,7 @@ msgstr "Uyarı: ${INFO}"
 #. :sl2:
 #: ../bootstrap-base.templates:58001
 msgid "Retrying failed download of ${SUBST0}"
-msgstr "Başarısız ${SUBST0} indirme girişimi tekrar ediliyor"
+msgstr ""
 
 #. Type: text
 #. Description
