@@ -6,27 +6,37 @@
 # Turkish messages for debian-installer.
 # Copyright (C) 2003, 2004 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
-#
 # Recai Oktaş <roktas@omu.edu.tr>, 2004, 2005, 2008.
 # Osman Yüksel <yuxel@sonsuzdongu.com>, 2004.
 # Özgür Murat Homurlu <ozgurmurat@gmx.net>, 2004.
 # Halil Demirezen <halild@bilmuh.ege.edu.tr>, 2004.
 # Murat Demirten <murat@debian.org>, 2004.
-#
-# Mert Dirik <mertdirik@gmail.com>, 2008, 2009.
+# Mert Dirik <mertdirik@gmail.com>, 2008-2012, 2014.
+# Translations from iso-codes:
+# Alastair McKinstry <mckinstry@computer.org>, 2001.
+# (translations from drakfw)
+# Fatih Demir <kabalak@gmx.net>, 2000.
+# Free Software Foundation, Inc., 2000,2004
+# Kemal Yilmaz <kyilmaz@uekae.tubitak.gov.tr>, 2001.
+# Mert Dirik <mertdirik@gmail.com>, 2008, 2014.
+# Nilgün Belma Bugüner <nilgun@fide.org>, 2001.
+# Recai Oktaş <roktas@omu.edu.tr>, 2004.
+# Tobias Quathamer <toddy@debian.org>, 2007.
+# Translations taken from ICU SVN on 2007-09-09
+# Ömer Fadıl USTA <omer_fad@hotmail.com>, 1999.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: localechooser@packages.debian.org\n"
 "POT-Creation-Date: 2010-01-08 22:47+0000\n"
-"PO-Revision-Date: 2010-10-29 17:13+0200\n"
+"PO-Revision-Date: 2015-06-09 16:17+0200\n"
 "Last-Translator: Mert Dirik <mertdirik@gmail.com>\n"
-"Language-Team: Debian L10n Turkish <debian-l10n-turkish@lists.debian.org>\n"
-"Language: \n"
+"Language-Team: Debian L10N Turkish\n"
+"Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Type: text
 #. Description
@@ -44,14 +54,15 @@ msgstr "Dil seç/Choose language"
 #. :sl2:
 #: ../localechooser.templates-in:4001
 msgid "System locale:"
-msgstr "Sistemin yereli:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../localechooser.templates-in:4001
+#, fuzzy
 msgid "Select the default locale for the installed system."
-msgstr "Kurulu sistemin öntanımlı yerelini seçin."
+msgstr "Lütfen bu sistemin makine adını girin."
 
 #. Type: text
 #. Description
@@ -333,7 +344,7 @@ msgstr ""
 #. :sl2:
 #: ../localechooser.templates-in:32001
 msgid "Additional locales:"
-msgstr "Ek yereller:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -343,8 +354,6 @@ msgid ""
 "Based on your previous choices, the default locale currently selected for "
 "the installed system is '${LOCALE}'."
 msgstr ""
-"Önceki seçimlerinize dayanılarak, kurulacak sistemin öntanımlı yerel değeri "
-"'${LOCALE}' olarak belirlendi."
 
 #. Type: multiselect
 #. Description
@@ -355,16 +364,14 @@ msgid ""
 "available, you may choose additional locales to be installed. If you are "
 "unsure it is best to just use the selected default."
 msgstr ""
-"Farklı bir öntanımlı yerel kullanmak ya da aynı zamanda diğer yerellere "
-"sahip olmak istiyorsanız ek yerelleri kurmak isteyebilirsiniz. Emin "
-"değilseniz en iyisi yalnızca seçili öntanımlı yereli kullanmaktır."
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../localechooser.templates-in:34001
+#, fuzzy
 msgid "locale"
-msgstr "yerel"
+msgstr "Somali"
 
 #. Type: note
 #. Description
@@ -374,8 +381,6 @@ msgid ""
 "A locale determines character encoding and contains information on for "
 "example currency, date format and alphabetical sort order."
 msgstr ""
-"Bir yerel karakter kodlamasını belirler ve para birimi, tarih biçimi ve "
-"alfabetik sıra ile ilgili bilgileri içerir."
 
 #: ../../mktemplates.continents:15
 msgid "Africa"
