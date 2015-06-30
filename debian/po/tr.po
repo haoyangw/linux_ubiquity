@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
 "POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2015-06-09 16:17+0200\n"
+"PO-Revision-Date: 2015-06-30 01:49+0200\n"
 "Last-Translator: Mert Dirik <mertdirik@gmail.com>\n"
 "Language-Team: Debian L10N Turkish\n"
 "Language: tr\n"
@@ -94,19 +94,18 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr ""
+msgstr "Menüye geri dönerek hataları düzeltmek ister misiniz?"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:6001
-#, fuzzy
 msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"${DEVICE} aygıtındaki #${PARTITION} bölümünde, jfs dosya sistemi "
-"denetlenirken düzeltilmemiş hatalar bulundu."
+"${DEVICE} aygıtının ${PARTITION} numaralı bölümünde ${TYPE} yapılan dosya "
+"sistemi denetiminde düzeltilmemiş hatalar bulundu."
 
 #. Type: boolean
 #. Description
@@ -116,25 +115,23 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
-#, fuzzy
 msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Bölümleme menüsüne geri dönerek hataları düzeltmezseniz bölüm "
-"kullanılmayacaktır."
+"Bölümleme menüsüne geri dönerek hataları düzeltmezseniz bölüm bu şekliyle "
+"kullanılacaktır."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:7001
-#, fuzzy
 msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"${DEVICE} aygıtındaki #${PARTITION} bölümünde, jfs dosya sistemi "
-"denetlenirken düzeltilmemiş hatalar bulundu."
+"${DEVICE} aygıtının ${PARTITION} numaralı bölümündeki takas alanında yapılan "
+"denetimde düzeltilmemiş hatalar bulundu."
 
 #. Type: boolean
 #. Description
@@ -145,7 +142,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr ""
+msgstr "Bölümleme menüsüne dönmek ister misiniz?"
 
 #. Type: boolean
 #. Description
@@ -158,87 +155,86 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
+"Takas alanı olarak kullanmak için bir bölüm seçmediniz. Sistemin mevcut "
+"fiziksel belleği daha etkin kullanması ve fiziksel bellek azaldığında daha "
+"uygun davranış göstermesi için takas alanının etkinleştirilmesi tavsiye "
+"edilir. Yeterli fiziksel belleğe sahip değilseniz kurulum sorunlarıyla "
+"karşılaşabilirsiniz."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:8001
-#, fuzzy
 msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Bölümleme menüsüne geri dönerek hataları düzeltmezseniz bölüm "
-"kullanılmayacaktır."
+"Bölümleme menüsüne geri dönerek bir takas bölümü atamazsanız kurulum takas "
+"alanı olmadan devam etmeyecektir."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
-#, fuzzy
 msgid "Failed to create a file system"
-msgstr "Eski Ext2 (sürüm 0) dosya sistemi"
+msgstr "Dosya sistemi oluşturulamadı"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
-#, fuzzy
 msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"${DEVICE} aygıtındaki #${PARTITION} bölümünde jfs dosya sistemi "
-"oluşturulamıyor."
+"${DEVICE} aygıtının ${PARTITION} numaralı bölümünde ${TYPE} dosya sistemi "
+"oluşturulamadı."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr ""
+msgstr "Takas alanı oluşturulamadı"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
-#, fuzzy
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"${DEVICE} aygıtının #${PARTITION} bölümündeki takas alanı denetleniyor..."
+"${DEVICE} aygıtının ${PARTITION} numaralı bölümünde takas alanı "
+"oluşturulamadı."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:11001
-#, fuzzy
 msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"${DEVICE} aygıtındaki ${FILESYSTEM} dosya sistemine sahip #${PARTITION} "
-"bölümüne bir bağlama noktası atanmamış."
+"${DEVICE} aygıtının ${FILESYSTEM} dosya sistemine sahip ${PARTITION} "
+"numaralı bölümüne bir bağlama noktası atanmamış."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:11001
-#, fuzzy
 msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Bölümleme menüsüne geri dönerek hataları düzeltmezseniz bölüm "
+"Bölümleme menüsüne geri dönerek bir bağlama noktası belirlemezseniz bu bölüm "
 "kullanılmayacaktır."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
-#, fuzzy
 msgid "Invalid file system for this mount point"
-msgstr "Yeni bölüm için dosya sistemi:"
+msgstr "Bu bağlama noktası için geçersiz dosya sistemi"
 
 #. Type: error
 #. Description
@@ -249,6 +245,9 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
+"${FILESYSTEM} türündeki dosya sistemi ${MOUNTPOINT} noktasına bağlanamıyor, "
+"çünkü bu tam işlevsel bir Unix dosya sistemi değil. Lütfen ${EXT2} gibi "
+"başka bir dosya sistemi seçin."
 
 #. Type: select
 #. Choices
@@ -257,9 +256,8 @@ msgstr ""
 #. in single-byte languages) including the initial path
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
-#, fuzzy
 msgid "/ - the root file system"
-msgstr "Kök dosya sistemi kullanma"
+msgstr "/ - kök dosya sistemi"
 
 #. Type: select
 #. Choices
@@ -269,7 +267,7 @@ msgstr "Kök dosya sistemi kullanma"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr ""
+msgstr "/boot - önyükleyiciye ait statik dosyalar"
 
 #. Type: select
 #. Choices
@@ -279,7 +277,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr ""
+msgstr "/home - kullanıcı ev dizinleri"
 
 #. Type: select
 #. Choices
@@ -289,7 +287,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr ""
+msgstr "/tmp - geçici dosyalar"
 
 #. Type: select
 #. Choices
@@ -299,7 +297,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr ""
+msgstr "/usr - statik veriler"
 
 #. Type: select
 #. Choices
@@ -309,7 +307,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr ""
+msgstr "/var - değişken veriler"
 
 #. Type: select
 #. Choices
@@ -319,7 +317,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr ""
+msgstr "/srv - bu sistem tarafından sunulan hizmetlere ait veriler"
 
 #. Type: select
 #. Choices
@@ -329,7 +327,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr ""
+msgstr "/opt - sonradan eklenen yazılım paketleri"
 
 #. Type: select
 #. Choices
@@ -339,7 +337,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr ""
+msgstr "/usr/local - yerel dizin hiyerarşisi"
 
 #. Type: select
 #. Choices
@@ -352,9 +350,8 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
-#, fuzzy
 msgid "Enter manually"
-msgstr "bilgileri elle girin"
+msgstr "Elle gir"
 
 #. Type: select
 #. Choices
@@ -368,7 +365,7 @@ msgstr "bilgileri elle girin"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr ""
+msgstr "Bunu bağlama"
 
 #. Type: select
 #. Description
@@ -380,38 +377,36 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:13002
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
-#, fuzzy
 msgid "Mount point for this partition:"
-msgstr "Yeni bölüm için yer:"
+msgstr "Bu bölüm için bağlama noktası:"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr ""
+msgstr "/dos"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
-#, fuzzy
 msgid "/windows"
-msgstr "Swaziland"
+msgstr "/windows"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr ""
+msgstr "Geçersiz bağlama noktası"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr ""
+msgstr "Girdiğiniz bağlama noktası geçersiz."
 
 #. Type: error
 #. Description
@@ -419,48 +414,45 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
+"Bağlama noktaları \"/\" ile başlamalı ve boşluk karakteri içermemelidir."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
-#, fuzzy
 msgid "Label for the file system in this partition:"
-msgstr "Yeni bölüm için dosya sistemi:"
+msgstr "Bu bölümdeki dosya sistemi için etiket:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr ""
+msgstr "Takas alanını biçimlendir:"
 
 #. Type: text
 #. Description
 #. In the following context: "Format the partition: yes"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
-#, fuzzy
 msgid "yes"
-msgstr "Evet"
+msgstr "evet"
 
 #. Type: text
 #. Description
 #. In the following context: "Format the partition: no"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
-#, fuzzy
 msgid "no"
-msgstr "Monako"
+msgstr "hayır"
 
 #. Type: text
 #. Description
 #. label of file system
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
-#, fuzzy
 msgid "Label:"
-msgstr "İsrail"
+msgstr "Etiket:"
 
 #. Type: text
 #. Description
@@ -471,7 +463,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr ""
+msgstr "hiçbiri"
 
 #. Type: text
 #. Description
@@ -479,32 +471,30 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr ""
+msgstr "Rezerve edilmiş bloklar:"
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr ""
+msgstr "Süper-kullanıcı için rezerve edilmiş sistem bloklarının yüzdesi:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
-#, fuzzy
 msgid "Typical usage:"
-msgstr "Bu bölümün tipik kullanımını:"
+msgstr "Tipik kullanım şekli:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
-#, fuzzy
 msgid "standard"
-msgstr "Avusturya"
+msgstr "standart"
 
 #. Type: select
 #. Description
@@ -538,9 +528,8 @@ msgstr ""
 #. This is an item in the menu "Partition settings"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
-#, fuzzy
 msgid "Mount point:"
-msgstr "Mountain"
+msgstr "Bağlama noktası:"
 
 #. Type: text
 #. Description
@@ -551,15 +540,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr ""
+msgstr "hiçbiri"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
-#, fuzzy
 msgid "Ext2 file system"
-msgstr "UFS dosya sistemi"
+msgstr "Ext2 dosya sistemi"
 
 #. Type: text
 #. Description
@@ -573,9 +561,8 @@ msgstr "ext2"
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
-#, fuzzy
 msgid "FAT16 file system"
-msgstr "UFS dosya sistemi"
+msgstr "FAT16 dosya sistemi"
 
 #. Type: text
 #. Description
@@ -589,9 +576,8 @@ msgstr "fat16"
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
-#, fuzzy
 msgid "FAT32 file system"
-msgstr "UFS dosya sistemi"
+msgstr "FAT32 dosya sistemi"
 
 #. Type: text
 #. Description
@@ -605,9 +591,8 @@ msgstr "fat32"
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "ReiserFS günlüklü dosya sistemi"
+msgstr "NTFS günlüklü dosya sistemi"
 
 #. Type: text
 #. Description
@@ -624,9 +609,8 @@ msgstr "ntfs"
 #. Description
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
-#, fuzzy
 msgid "swap area"
-msgstr "takas"
+msgstr "takas alanı"
 
 #. Type: text
 #. Description
@@ -648,16 +632,15 @@ msgstr "takas"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
-#, fuzzy
 msgid "Mount options:"
-msgstr "Mountain"
+msgstr "Bağlama seçenekleri:"
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr ""
+msgstr "Bağlama seçenekleri dosya sisteminin davranışını ayarlayabilir."
 
 #. Type: text
 #. Description
@@ -666,7 +649,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr ""
+msgstr "noatime - inode erişim zamanlarını her erişimde güncelleme"
 
 #. Type: text
 #. Description
@@ -675,7 +658,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr ""
+msgstr "nodiratime - dizin inode erişim zamanlarını güncelleme"
 
 #. Type: text
 #. Description
@@ -684,7 +667,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr ""
+msgstr "relatime - değişiklik anına göreli düğüm erişim anını güncelleme"
 
 #. Type: text
 #. Description
@@ -693,7 +676,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr ""
+msgstr "nodev - karakter veya özel blok aygıtlarını göz ardı et"
 
 #. Type: text
 #. Description
@@ -702,7 +685,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr ""
+msgstr "nosuid - set-user-id veya set-group-id bitlerini göz ardı et"
 
 #. Type: text
 #. Description
@@ -711,7 +694,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr ""
+msgstr "noexec - ikili (binary) dosyaların çalıştırılmasına izin verme"
 
 #. Type: text
 #. Description
@@ -720,7 +703,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr ""
+msgstr "ro - dosya sistemini salt-okunur olarak bağla"
 
 #. Type: text
 #. Description
@@ -729,7 +712,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr ""
+msgstr "sync - tüm girdi/çıktı işlemleri eş zamanlı olarak oluşsun"
 
 #. Type: text
 #. Description
@@ -738,7 +721,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr ""
+msgstr "usrquota - kullanıcı disk kota hesabını etkinleştir"
 
 #. Type: text
 #. Description
@@ -747,7 +730,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr ""
+msgstr "grpquota - grup disk kota hesabını etkinleştir"
 
 #. Type: text
 #. Description
@@ -756,7 +739,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr ""
+msgstr "user_xattr - genişletilmiş kullanıcı özelliklerini destekle"
 
 #. Type: text
 #. Description
@@ -765,7 +748,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr ""
+msgstr "quiet - dosya sahibi ve izinleri değiştiğinde hata verme"
 
 #. Type: text
 #. Description
@@ -774,7 +757,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr ""
+msgstr "notail - dosya sistemi ağacında dosya paketlemesi yapma"
 
 #. Type: text
 #. Description
@@ -783,7 +766,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr ""
+msgstr "discard - boşaltılan blokları alttaki blok aygıtından kırp"
 
 #. Type: text
 #. Description
@@ -792,7 +775,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr ""
+msgstr "acls - POSIX.1e Erişim Denetimi Listesi desteği"
 
 #. Type: text
 #. Description
@@ -801,7 +784,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr ""
+msgstr "shortnames - Yalnızca eski 8.3 MS-DOS tarzı dosya adları kullan"
 
 #. Type: boolean
 #. Description
@@ -812,21 +795,20 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr ""
+msgstr "Menüye geri dönerek hataları düzeltmek ister misiniz?"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Açılış (boot) bölümü eski ext2 (sürüm 0) dosya sistemiyle yapılandırılmamış. "
-"Makinenin açılması için bu şartın sağlanması gerekiyor. Lütfen geri dönün ve "
-"eski ext2 (sürüm 0) dosya sistemini kullanın."
+"Açılış (boot) bölümünüz ext2 dosya sistemiyle yapılandırılmamış. Makinenizin "
+"açılması için bu şartın sağlanması gerekir. Lütfen geri dönün ve dosya "
+"sistemini kullanın."
 
 #. Type: boolean
 #. Description
@@ -836,7 +818,6 @@ msgstr ""
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "If you do not go back to the partitioning menu and correct this error, the "
 "partition will be used as is. This means that you may not be able to boot "
@@ -850,12 +831,11 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Açılış (boot) bölümü sabit diskinizin ilk birincil bölümü olarak "
-"ayarlanmamış. Makinenin açılması için bu şartın sağlanması gerekiyor. Lütfen "
-"geri dönün ve açılış bölümü olarak için birincil bölümlerden ilkini kullanın."
+"Açılış (boot) bölümü sabit diskinizin ilk bölümü olarak ayarlanmamış. "
+"Makinenin açılması için bu şartın sağlanması gerekiyor. Lütfen geri dönün ve "
+"diskin ilk bölümünü açılış bölümü olarak kullanın."
