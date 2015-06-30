@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
 "POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: 2015-06-09 16:17+0200\n"
+"PO-Revision-Date: 2015-06-30 01:49+0200\n"
 "Last-Translator: Mert Dirik <mertdirik@gmail.com>\n"
 "Language-Team: Debian L10N Turkish\n"
 "Language: tr\n"
@@ -43,68 +43,63 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
 msgid "Go back to the menu?"
-msgstr ""
+msgstr "Menüye geri dönülsün mü?"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
-#, fuzzy
 msgid "No file system is specified for partition #${PARTITION} of ${DEVICE}."
 msgstr ""
-"${DEVICE} aygıtındaki #${PARTITION} bölümünde jfs dosya sistemi "
-"oluşturulamıyor."
+"${DEVICE} aygıtının ${PARTITION} numaralı bölümü için herhangi bir dosya "
+"sistemi belirtilmedi."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
-#, fuzzy
 msgid ""
 "If you do not go back to the partitioning menu and assign a file system to "
 "this partition, it won't be used at all."
 msgstr ""
-"Bölümleme menüsüne geri dönerek hataları düzeltmezseniz bölüm "
+"Bölümleme menüsüne geri dönerek bir dosya sistemi belirlemezseniz bölüm "
 "kullanılmayacaktır."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:2001
-#, fuzzy
 msgid "do not use the partition"
-msgstr "Bu bölümün nasıl kullanılacağını belirtin:"
+msgstr "Bu bölümü kullanma"
 
 #. Type: text
 #. Description
 #. up to 25 character positions
 #. :sl2:
 #: ../partman-basicmethods.templates:3001
-#, fuzzy
 msgid "Format the partition:"
-msgstr "Kaynak bölüm:"
+msgstr "Bölümü biçimlendir:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:4001
-#, fuzzy
 msgid "yes, format it"
-msgstr "biçimle"
+msgstr "evet, biçimlendir"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:5001
 msgid "no, keep existing data"
-msgstr ""
+msgstr "hayır, mevcut verileri koru"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:6001
 msgid "do not use"
-msgstr ""
+msgstr "kullanma"
 
 #. Type: text
 #. Description
@@ -118,9 +113,8 @@ msgstr "kullanılmayan"
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:8001
-#, fuzzy
 msgid "format the partition"
-msgstr "Ayrı /home bölümü"
+msgstr "bölümü biçimlendir"
 
 #. Type: text
 #. Description
@@ -135,7 +129,7 @@ msgstr "biçimle"
 #. :sl2:
 #: ../partman-basicmethods.templates:10001
 msgid "keep and use the existing data"
-msgstr ""
+msgstr "bölüme dokunma ve mevcut verileri kullan"
 
 #. Type: text
 #. Description
