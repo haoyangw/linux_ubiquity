@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
 "POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: 2015-06-09 16:17+0200\n"
+"PO-Revision-Date: 2015-06-30 01:49+0200\n"
 "Last-Translator: Mert Dirik <mertdirik@gmail.com>\n"
 "Language-Team: Debian L10N Turkish\n"
 "Language: tr\n"
@@ -88,7 +88,7 @@ msgstr "Saat ayarlanıyor"
 #. :sl2:
 #: ../clock-setup.templates:5001
 msgid "Set the clock using NTP?"
-msgstr ""
+msgstr "Saat NTP kullanılarak ayarlansın mı?"
 
 #. Type: boolean
 #. Description
@@ -98,14 +98,15 @@ msgid ""
 "The Network Time Protocol (NTP) can be used to set the system's clock. The "
 "installation process works best with a correctly set clock."
 msgstr ""
+"Sistem saatinin ayarlanması için Ağ Zamanı Protokolü (NTP) kullanılabilir. "
+"Kurulum işlemi doğru ayarlanmış bir saatle çok daha sağlıklı yürütülecektir."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../clock-setup.templates:6001
-#, fuzzy
 msgid "NTP server to use:"
-msgstr "Kullanılacak hizmetler:"
+msgstr "Kullanılacak NTP sunucusu:"
 
 #. Type: string
 #. Description
@@ -115,6 +116,8 @@ msgid ""
 "The default NTP server is almost always a good choice, but if you prefer to "
 "use another NTP server, you can enter it here."
 msgstr ""
+"Varsayılan NTP sunucusu hemen her zaman iyi bir seçimdir; fakat farklı bir "
+"NTP sunucusunu tercih ediyorsanız bunu bu aşamada girebilirsiniz."
 
 #. Type: text
 #. Description
@@ -137,7 +140,7 @@ msgstr "Donanım saati ayarlanıyor..."
 #. :sl2:
 #: ../clock-setup.templates:9001
 msgid "Wait another 30 seconds for hwclock to set the clock?"
-msgstr ""
+msgstr "'hwclock'un saati ayarlaması için bir 30 saniye daha beklensin mi?"
 
 #. Type: boolean
 #. Description
@@ -148,6 +151,9 @@ msgid ""
 "program used to set the clock may have problems talking to the hardware "
 "clock."
 msgstr ""
+"Donanım saatinin ayarlanması beklenenden daha uzun sürdü. Saatin "
+"ayarlanmasında kullanılan 'hwclock' programı donanım saatiyle haberleşirken "
+"sorun yaşamış olabilir."
 
 #. Type: boolean
 #. Description
@@ -155,6 +161,7 @@ msgstr ""
 #: ../clock-setup.templates:9001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
+"Ayrıntılı bilgi için /var/log/syslog dosyasına veya 4 numaralı konsola bakın."
 
 #. Type: boolean
 #. Description
@@ -164,3 +171,5 @@ msgid ""
 "If you choose to not wait for hwclock to finish setting the clock, this "
 "system's clock may not be set correctly."
 msgstr ""
+"'hwclock'un görevini tamamlamasını beklememeyi seçmişseniz sistem saati "
+"hatalı ayarlanmış durumda kalabilir."
