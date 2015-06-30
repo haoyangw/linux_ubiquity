@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
 "POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: 2015-06-09 16:17+0200\n"
+"PO-Revision-Date: 2015-06-30 01:49+0200\n"
 "Last-Translator: Mert Dirik <mertdirik@gmail.com>\n"
 "Language-Team: Debian L10N Turkish\n"
 "Language: tr\n"
@@ -73,9 +73,8 @@ msgstr "Dosya sistemleri inceleniyor..."
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
-#, fuzzy
 msgid "Device in use"
-msgstr "Kullanılacak hizmetler:"
+msgstr "Kullanımda olan aygıt"
 
 #. Type: error
 #. Description
@@ -85,14 +84,15 @@ msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
 msgstr ""
+"${DEVICE} aygıtında aşağıda belirtilen nedenle herhangi bir değişiklik "
+"yapılamıyor:"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
-#, fuzzy
 msgid "Partition in use"
-msgstr "Bölümleme yöntemi:"
+msgstr "Kullanımda olan bölüm"
 
 #. Type: error
 #. Description
@@ -105,6 +105,8 @@ msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
 msgstr ""
+"${DEVICE} aygıtının ${PARTITION} numaralı bölümünde aşağıda belirtilen "
+"sebepten ötürü herhangi bir değişiklik yapılamıyor:"
 
 #. Type: select
 #. Description
@@ -125,9 +127,8 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
-#, fuzzy
 msgid "Continue with the installation?"
-msgstr "Kurulumu bitir"
+msgstr "Kuruluma devam edilsin mi?"
 
 #. Type: boolean
 #. Description
@@ -136,6 +137,8 @@ msgstr "Kurulumu bitir"
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
 msgstr ""
+"Bölümleme tablosu değişmediğinden herhangi bir dosya sistemi de "
+"oluşturulmayacak."
 
 #. Type: boolean
 #. Description
@@ -145,6 +148,9 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
+"Eğer önceden oluşturulmuş dosya sistemlerini kullanmayı düşünüyorsanız bu "
+"bölümlerde mevcut olan dosyaların temel sistem kurulumunun başarıyla "
+"sonuçlanmasını engelleyebileceğini unutmayın."
 
 #. Type: boolean
 #. Description
@@ -186,18 +192,15 @@ msgstr ""
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr ""
+msgstr "Aşağıdaki bölümler biçimlenecek:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
-#, fuzzy
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr ""
-"${DEVICE} aygıtının #${PARTITION} bölümündeki takas alanı "
-"biçimlendiriliyor..."
+msgstr "${DEVICE} aygıtının ${PARTITION} numaralı bölümü ${TYPE} türünde"
 
 #. Type: text
 #. Description
@@ -206,84 +209,81 @@ msgstr ""
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr ""
+msgstr "${DEVICE} ${TYPE} türünde"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr ""
+msgstr "Şu aygıtların bölümleme tabloları değiştirilecek:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr ""
+msgstr "Bu aygıt üzerinde yürütülecek işlem:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
-#, fuzzy
 msgid "How to use this free space:"
-msgstr "Bu bölümün nasıl kullanılacağını belirtin:"
+msgstr "Bu boş alan üzerinde yürütülecek işlem:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
-#, fuzzy
 msgid "Partition settings:"
-msgstr "Bölüm biçimleme"
+msgstr "Bölüm ayarları:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
-#, fuzzy
 msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"${DEVICE} aygıtının #${PARTITION} bölümündeki takas alanı "
-"biçimlendiriliyor..."
+"${DEVICE} aygıtının ${PARTITION} numaralı bölümünü düzenliyorsunuz. "
+"${OTHERINFO} ${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr ""
+msgstr "Bu bölüm ${FILESYSTEM} olarak biçimlenmiş."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr ""
+msgstr "Bu bölümde herhangi bir dosya sistemi tespit edilmedi."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr ""
+msgstr "Bu bölümdeki tüm veri SİLİNECEKTİR!"
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr ""
+msgstr "Bölüm başlangıcı: ${FROMCHS}, bölüm bitişi: ${TOCHS}."
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr ""
+msgstr "Boş alan başlangıcı: ${FROMCHS}, boş alan bitişi: ${TOCHS}."
 
 #. Type: text
 #. Description
@@ -307,15 +307,14 @@ msgstr "İşlem yapılıyor..."
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr ""
+msgstr "Silindir/Kafa/Sektör bilgisini göster"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
-#, fuzzy
 msgid "Done setting up the partition"
-msgstr "Bölümleme uygulaması başlatılıyor"
+msgstr "Bölüm ayarlandı"
 
 #. Type: text
 #. Description
@@ -337,7 +336,7 @@ msgstr "Bölümlerdeki değişiklikleri geri al"
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr ""
+msgstr "Bölüm bilgisini %s'e yaz"
 
 #. Type: text
 #. Description
@@ -483,18 +482,18 @@ msgstr "SCSI%s, bölüm #%s (%s)"
 #. For example MMC/SD card #1 (mmcblk0)
 #. :sl3:
 #: ../partman-base.templates:51001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "SCSI%s, bölüm #%s (%s)"
+msgstr "MMC/SD kart #%s (%s)"
 
 #. Type: text
 #. Description
 #. For example MMC/SD card #1, partition #2 (mmcblk0p2)
 #. :sl3:
 #: ../partman-base.templates:52001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "SCSI%s, bölüm #%s (%s)"
+msgstr "MMC/SD kart #%s, bölüm #%s (%s)"
 
 #. Type: text
 #. Description
@@ -502,7 +501,7 @@ msgstr "SCSI%s, bölüm #%s (%s)"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr ""
+msgstr "RAID%s aygıtı #%s"
 
 #. Type: text
 #. Description
@@ -510,25 +509,25 @@ msgstr ""
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr ""
+msgstr "Şifrelenmiş cilt (%s)"
 
 #. Type: text
 #. Description
 #. For example: Serial ATA RAID isw_dhiiedgihc_Volume0 (mirror)
 #. :sl3:
 #: ../partman-base.templates:55001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr "ATA%s (%s)"
+msgstr "Seri ATA RAID %s (%s)"
 
 #. Type: text
 #. Description
 #. For example: Serial ATA RAID isw_dhiiedgihc_Volume01 (partition #1)
 #. :sl3:
 #: ../partman-base.templates:56001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "ATA%s, bölüm #%s (%s)"
+msgstr "Seri ATA RAID %s (bölüm #%s)"
 
 #. Type: text
 #. Description
@@ -547,15 +546,15 @@ msgstr "ATA%s, bölüm #%s (%s)"
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr ""
+msgstr "Çokyollu (Multipath) %s (WWID %s)"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-base.templates:58001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "ATA%s, bölüm #%s (%s)"
+msgstr "Çokyollu %s (bölüm #%s)"
 
 #. Type: text
 #. Description
@@ -563,7 +562,7 @@ msgstr "ATA%s, bölüm #%s (%s)"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr ""
+msgstr "LVM VG %s, LV %s"
 
 #. Type: text
 #. Description
@@ -571,31 +570,31 @@ msgstr ""
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr ""
+msgstr "ZFS havuzu %s, cilt %s"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-base.templates:61001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Loopback (loop%s)"
-msgstr "Loopback (loop-AES)"
+msgstr "Loopback (loop%s)"
 
 #. Type: text
 #. Description
 #. :sl5:
 #: ../partman-base.templates:62001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "DASD %s (%s)"
-msgstr "ATA%s (%s)"
+msgstr "DASD %s (%s)"
 
 #. Type: text
 #. Description
 #. :sl5:
 #: ../partman-base.templates:63001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "SCSI%s (%s,%s,%s), bölüm #%s (%s)"
+msgstr "DASD %s (%s) bölüm #%s"
 
 #. Type: text
 #. Description
@@ -604,16 +603,16 @@ msgstr "SCSI%s (%s,%s,%s), bölüm #%s (%s)"
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr ""
+msgstr "Sanal disk %s (%s)"
 
 #. Type: text
 #. Description
 #. eg. Virtual disk 1, partition #1 (xvda1)
 #. :sl4:
 #: ../partman-base.templates:65001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "ATA%s, bölüm #%s (%s)"
+msgstr "Sanal disk %s, bölüm #%s (%s)"
 
 #. Type: text
 #. Description
