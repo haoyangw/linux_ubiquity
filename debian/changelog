@@ -1,3 +1,11 @@
+partman-base (187) UNRELEASED; urgency=medium
+
+  * Do not list /dev/mmcblk.(rpmb|boot.) devices, as they cannot be
+    usefully partitioned (Closes: #773229)
+    Prompted by a patch from Tsung-Han Lin <tsung-han.lin@canonical.com>
+
+ -- Philip Hands <phil@hands.com>  Fri, 10 Jul 2015 08:45:29 +0100
+
 partman-base (186) unstable; urgency=medium
 
   [ Updated translations ]
