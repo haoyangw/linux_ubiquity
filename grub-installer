@@ -809,7 +809,7 @@ if [ -z "$frdisk" ]; then
 			grub_install_params="$grub_install_params --force-extra-removable"
 			# Make sure this happens on upgrades too
 			$chroot $ROOT 'debconf-set-selections' <<EOF
-grub2/force_efi_extra_removable boolean true
+$grub_package grub2/force_efi_extra_removable boolean true
 EOF
 		fi
 
