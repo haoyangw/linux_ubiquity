@@ -1163,17 +1163,41 @@ Location: Graz
 Sponsor: mur.at http://mur.at/
 IPv6: yes
 
-Site: ftp.uni-erlangen.de
-Type: Push-Secondary
+Site: ftp.fau.de
+Aliases: ftp.uni-erlangen.de
+Type: leaf
 Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
-Archive-upstream: ftp.nl.debian.org
+Archive-rsync: debian/
+Backports-ftp: /debian-backports/
+Backports-http: /debian-backports/
+Backports-rsync: debian-backports/
+CDImage-ftp: /debian-cd/
+CDImage-http: /debian-cd/
+CDImage-rsync: debian-cd/
+IPv6: yes
+Archive-upstream: ftp1.de.debian.org
+Backports-upstream: ftp.de.debian.org
+CDImage-upstream: ftp.de.debian.org
+Updates: four
+Maintainer: rrze-ftp-admins <rrze-ftp-admins@fau.de>
+Country: DE Germany
+Location: Erlangen
+Sponsor: Friedrich-Alexander-Universität http://www.fau.de
+
+Site: ftp.uni-erlangen.de
+Type: Push-Secondary
+X-Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
+X-Archive-ftp: /debian/
+X-Archive-http: /debian/
+X-Archive-upstream: ftp.nl.debian.org
 Maintainer: Roman Hodek <roman@hodek.net>, ftplinux@rrze.uni-erlangen.de
 Country: DE Germany
 Location: Erlangen
 Sponsor: University of Erlangen http://www.uni-erlangen.de/
 IPv6: yes
+Comment: moved to ftp.fau.de, closes bug report #783494
 
 Site: debian.otenet.gr
 Type: leaf
@@ -1557,9 +1581,9 @@ IPv6: no
 
 Site: debian.yorku.ca
 Type: leaf
-Archive-architecture: amd64 armel armhf i386 kfreebsd-amd64 kfreebsd-i386 s390x
-Archive-http: /debian/
-Archive-upstream: ftp.egr.msu.edu
+X-Archive-architecture: amd64 armel armhf i386 kfreebsd-amd64 kfreebsd-i386 s390x
+X-Archive-http: /debian/
+X-Archive-upstream: ftp.egr.msu.edu
 CDImage-http: /debian-cd/
 Security-http: /debian-security/
 Maintainer: debian-mirrors@yorku.ca
@@ -1567,6 +1591,7 @@ Country: CA Canada
 Location: Toronto, Ontario
 Sponsor: York University http://www.yorku.ca/
 IPv6: no
+Comments: 
 
 Site: ftp.stw-bonn.de
 Type: leaf
@@ -1684,8 +1709,8 @@ IPv6: no
 Site: ftp.rediris.es
 Type: leaf
 Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc
-Archive-ftp: /debian/
-Archive-http: /debian/
+X-Archive-ftp: /debian/
+X-Archive-http: /debian/
 Archive-upstream: ftp.de.debian.org
 X-CDImage-ftp: /mirror/debian-cd/
 X-CDImage-http: /debian-cd/
@@ -2288,12 +2313,12 @@ IPv6: no
 
 Site: ftp-nyc.osuosl.org
 Type: Push-Primary
-Archive-ftp: /debian/
+X-Archive-ftp: /debian/
 Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
-Archive-http: /debian/
-CDImage-ftp: /debian-cdimage/
-CDImage-http: /debian-cdimage/
-Archive-upstream: syncproxy.wna.debian.org
+Archive-unlisted-http: /debian/
+X-CDImage-ftp: /debian-cdimage/
+X-CDImage-http: /debian-cdimage/
+X-Archive-upstream: syncproxy.wna.debian.org
 Maintainer: support@osuosl.org
 Country: US United States
 Location: New York
@@ -2302,11 +2327,11 @@ IPv6: no
 
 Site: ftp-chi.osuosl.org
 Type: Push-Primary
-Archive-ftp: /debian/
+X-Archive-ftp: /debian/
 Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
-Archive-http: /debian/
-CDImage-ftp: /debian-cdimage/
-CDImage-http: /debian-cdimage/
+Archive-unlisted-http: /debian/
+X-CDImage-ftp: /debian-cdimage/
+X-CDImage-http: /debian-cdimage/
 Archive-upstream: syncproxy.wna.debian.org
 Maintainer: support@osuosl.org
 Country: US United States
@@ -2721,14 +2746,13 @@ Location: Wien
 Sponsor: ZID der Universit&auml;t Wien http://www.univie.ac.at/ZID/
 IPv6: yes
 
-Site: ftp.mx.debian.org
-Alias: debian.unam.mx
+Site: debian.unam.mx
 Alias: nisamox.fciencias.unam.mx
 Type: Push-Primary
 Archive-ftp: /debian/
 Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
-Archive-http: /debian/
-Archive-rsync: debian/
+X-Archive-http: /debian/
+X-Archive-rsync: debian/
 Archive-upstream: syncproxy.wna.debian.org
 Maintainer: Sergio Mendoza <sergio@astroscu.unam.mx>, sergio@cyberspace.org, Gunnar Wolf <gwolf@gwolf.org>
 Country: MX Mexico
@@ -3273,7 +3297,7 @@ Sponsor: Ihug Ltd http://www.ihug.co.nz/
 IPv6: no
 
 Site: lug.mtu.edu
-Type: leaf
+Type: Push-Primary
 Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
@@ -3288,7 +3312,7 @@ Old-ftp: /debian-archive/
 Old-http: /debian-archive/
 Old-rsync: debian-archive/
 IPv6: yes
-Archive-upstream: ftp-chi.osuosl.org
+Archive-upstream: syncproxy.wna.debian.org
 Backports-upstream: debian.gtisc.gatech.edu
 CDImage-upstream: mirror.us.leaseweb.net
 Updates: four
@@ -3297,7 +3321,7 @@ Country: US United States
 Location: Michigan Technological University Houghton, MI
 Sponsor: Michigan Technological University http://mtu.edu
 Comment: On MERIT Network and Internet2
-Bandwidth: 100Mbps
+Bandwidth:  1 Gbps
 
 Site: ftp.ua.debian.org
 Includes: debian.org.ua
@@ -4075,8 +4099,8 @@ IPv6: no
 Site: ftp.gva.es
 Type: Push-Secondary
 Archive-architecture: amd64 armhf i386 kfreebsd-amd64 kfreebsd-i386
-Archive-ftp: /mirror/debian/
-Archive-http: /mirror/debian/
+X-Archive-ftp: /mirror/debian/
+X-Archive-http: /mirror/debian/
 X-CDImage-ftp: /mirror/debian-cd/
 X-CDImage-http: /mirror/debian-cd/
 X-NonUS-http: /mirror/debian-non-US/
@@ -4371,13 +4395,25 @@ Updates: once
 Bandwidth: 10Mbps
 IPv6: no
 
-Site: mmc.geofisica.unam.mx
-Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc
+Site: ftp.mx.debian.org
+Includes: mmc.geofisica.unam.mx
+Type: Push-Primary
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
-Archive-upstream: ftp.mx.debian.org
+Archive-upstream: syncproxy.wna.debian.org
+Country: MX Mexico
+Bandwidth: 100Mbps
+IPv6: no
+
+Site: mmc.geofisica.unam.mx
+Type: Push-Primary
+Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
+Archive-ftp: /debian/
+Archive-http: /debian/
+Archive-rsync: debian/
+Archive-upstream: ftp.us.debian.org
 Maintainer: Antonio Carrillo Ledesma <antonio@mmc.geofisica.unam.mx>
 Country: MX Mexico
 Location: Mexico D.F.
@@ -4845,7 +4881,7 @@ IPv6: no
 
 Site: mirrors.fe.up.pt
 Type: leaf
-Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
+Archive-architecture: amd64 arm64 armel armhf i386 kfreebsd-amd64 kfreebsd-i386 ppc64el
 Archive-ftp: /debian/
 Archive-http: /debian/
 Archive-rsync: debian/
@@ -5205,7 +5241,7 @@ X-Backports-http: /backports.org/
 X-Backports-rsync: backports.org/
 Backports-upstream: syncproxy.backports.org
 IPv6: yes
-Maintainer: Linux Australia Mirror Admins <admin@mirror.linux.org.au>, Andrew Pollock <me@andrew.net.au>
+Maintainer: Linux Australia Mirror Admins <admin@mirror.linux.org.au>
 Country: AU Australia
 Location: Canberra
 Sponsor: Linux Australia http://www.linux.org.au/
@@ -8171,8 +8207,8 @@ Bandwidth: 50Mbps
 Site: debian.mirror.uber.com.au
 Type: leaf
 Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
-Archive-http: /debian/
-Archive-rsync: debian/
+X-Archive-http: /debian/
+X-Archive-rsync: debian/
 IPv6: yes
 Archive-upstream: ftp.au.debian.org
 Updates: four
@@ -8182,6 +8218,7 @@ Location: Sydney, Australia
 Sponsor: UberGlobal http://www.uber.com.au
 Comment: Site is connected to several upstream providers with several gigabit of potential capacity.
 Bandwidth: 1Gbps
+Comment: Url changed to debian.uberglobalmirror.com, bug # 785599
 
 Site: mirror.cogentco.com
 Type: leaf
@@ -8410,7 +8447,7 @@ Bandwidth: 1Gbps
 Site: debian.opensourcemirror.com
 Type: leaf
 Archive-architecture: amd64 armel i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel s390 s390x sparc
-Archive-http: /debian/
+X-Archive-http: /debian/
 IPv6: no
 Archive-upstream: syncproxy.eu.debian.org
 Updates: twice
@@ -8540,7 +8577,7 @@ Bandwidth: 100Mbps
 
 Site: debian.grena.ge
 Type: leaf
-Archive-architecture: amd64 i386
+Archive-architecture: amd64
 Archive-ftp: /debian/
 Archive-http: /debian/
 CDImage-ftp: /debian-cd/
@@ -8667,18 +8704,19 @@ Bandwidth: 100Mbps
 
 Site: debian.mirror.lrz.de
 Type: leaf
-Archive-architecture: amd64 i386
-Archive-ftp: /debian/
+Archive-architecture: ALL amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc 
 Archive-http: /debian/
+Archive-rsync: debian/
 IPv6: yes
-Archive-upstream: ftp.uni-kl.de
-Archive-method: push
+Archive-upstream: syncproxy.eu.debian.org
 Updates: push
 Maintainer: LRZ Debian Admins <debian-admin@lists.lrz.de>
 Country: DE Germany
-Location: Garching b. Muenchen
-Sponsor: LRZ http://www.lrz.de
-Bandwidth: 10Gbps
+Location: Garching near Munich, Germany
+Sponsor: Leibniz Supercomputing Centre http://www.lrz.de
+Comment: (2015) 20 Gbps bandwidth. Compared to the last submission we have: dropped FTP and added RSYNC
+ Switched from restricted archs to all archs and switched from ftp.uni-kl.de to syncproxy.eu.debian.org
+ Push from syncproxy is pending (Bug #788566), at the moment we're checking freshness once per hour
 
 Site: ftp.rezopole.net
 Type: leaf
@@ -8924,7 +8962,6 @@ IPv6: yes
 Site: debian.asis.io
 Aliases: ftp.asis.io
 Aliases: repo.asis.io
-Aliases: mirror.asis.io
 Type: leaf
 Archive-architecture: amd64 arm64 armel armhf hurd-i386 i386 ia64 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc ppc64el s390 s390x sparc
 Archive-ftp: /debian/
@@ -9214,7 +9251,7 @@ Sponsor: Liquid Telecom http://www.liquidtelecom.com
 
 Site: ftp.rnl.tecnico.ulisboa.pt
 Type: leaf
-Archive-architecture: amd64 armel armhf i386 
+Archive-architecture: amd64 armhf i386
 Archive-ftp: /pub/debian/
 Archive-http: /pub/debian/
 Archive-rsync: pub/debian/
@@ -9435,10 +9472,10 @@ Sponsor: Iranserver http://iranserver.com
 Site: mirror.ibcp.fr
 Aliases: ibcp1014.ibcp.fr
 Type: leaf
-Archive-architecture: amd64 armel armhf hurd-i386 i386 powerpc 
+Archive-architecture: amd64 armel i386 powerpc 
 Archive-http: /pub/debian/
 Backports-http: /pub/debian-backports/
-Backports-architecture:  amd64 armel armhf hurd-i386 i386 powerpc
+Backports-architecture: amd64 armel i386 powerpc
 IPv6: no
 Archive-upstream: debian.proxad.net
 Backports-upstream: debian.proxad.net
@@ -9462,3 +9499,171 @@ CDImage-upstream: cdimage.debian.org
 Updates: four
 Maintainer: EMILIANO MUZZURRU RENZI <mirrors@muzzy.it>
 Country: IT Italy
+
+Site: debian.uberglobalmirror.com
+Aliases: debian.mirror.uber.com.au
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc 
+Archive-http: /debian/
+Archive-rsync: debian/
+Backports-http: /debian-backports/
+Backports-rsync: debian-backports/
+CDImage-http: /debian-cd/
+CDImage-rsync: debian-cd/
+IPv6: yes
+Archive-upstream: mirrors.kernel.org
+Backports-upstream: mirrors.kernel.org
+CDImage-upstream: mirrors.kernel.org
+Updates: four
+Maintainer: Seamus Ryan <mirrors@uber.com.au>
+Country: AU Australia
+Location: Sydney, Australia
+Sponsor: UberGlobal http://www.uber.com.au/
+Comment: moving debian.mirror.uber.com.au to new URL, closes bug #785599
+
+Site: mirror.sinavps.ch
+Type: Push-Secondary
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc 
+Archive-ftp: /debian/
+Archive-http: /debian/
+Archive-rsync: debian/
+IPv6: no
+Archive-upstream: ftp.ch.debian.org
+Updates: push
+Maintainer: Marco Naef <info@sinavps.ch>
+Country: CH Switzerland
+Location: Zug, Switzerland
+Sponsor: SinaVPS http://sinavps.ch
+Comment: 1 Gbit
+
+Site: www.miroir.vbrunet.eu
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc
+Archive-http: /debian/
+IPv6: yes
+Archive-upstream: ftp.fr.debian.org
+Updates: twice
+Maintainer: victorien brunet <victorien@vbrunet.eu>
+Country: FR France
+Sponsor: vbrunet http://www.vbrunet.eu
+
+Site: debmirror.tuxis.nl
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc 
+Archive-http: /debian/
+IPv6: yes
+Archive-upstream: ftp.nl.debian.org
+Updates: four
+Maintainer: Tuxis Internet Engineering V.O.F. <packages@tuxis.nl>
+Country: NL Netherlands
+Location: Ede
+Sponsor: Tuxis Internet Engineering V.O.F. http://www.tuxis.nl/
+
+Site: mirror.dhakacom.com
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc
+Archive-ftp: /debian/
+Archive-http: /debian/
+Archive-rsync: debian/
+CDImage-ftp: /debian-cd/
+CDImage-http: /debian-cd/
+CDImage-rsync: debian-cd/
+IPv6: yes
+Archive-upstream: mirror.as35701.net
+CDImage-upstream: mirror.as35701.net
+Updates: Every 6 hours
+Maintainer: Fakrul Alam <mirror@dhakacom.com>
+Country: BD Bangladesh
+Location: Dhaka, Bangladesh
+Sponsor: dhakaCom Limited http://www.dhakacom.com
+Comment: 1GB bandwidth
+
+Site: packages.hs-regensburg.de
+Type: leaf
+Archive-architecture: amd64 
+Archive-http: /debian/
+Backports-http: /debian-backports/
+IPv6: yes
+Archive-upstream: ftp.de.debian.org
+Backports-upstream: ftp.de.debian.org
+Updates: four
+Maintainer: Tom Foerster <tom.foerster@hs-regensburg.de>
+Country: DE Germany
+Location: Regensburg
+Sponsor: Hochschule Regensburg http://www.hs-regensburg.de
+Comment: Bandwidth is limited to 100 MBit/s. 
+
+Site: mirrors.muzzy.org.uk
+Type: leaf
+Archive-architecture: amd64 i386 
+Archive-ftp: /debian/
+Archive-http: /debian/
+Archive-rsync: debian/
+Backports-ftp: /debian/
+Backports-http: /debian/
+Backports-rsync: debian/
+CDImage-ftp: /debian-cd/
+CDImage-http: /debian-cd/
+CDImage-rsync: debian-cd/
+IPv6: no
+Archive-upstream: mirrors.kernel.org
+Backports-upstream: mirrors.kernel.org
+CDImage-upstream: mirrors.kernel.org
+Updates: four
+Maintainer: RENZI EMILIANO <mirrors@muzzy.it>
+Country: GB United Kingdom
+
+Site: mirrors.asnet.am
+Type: leaf
+Archive-architecture: amd64 i386 
+Archive-http: /debian/
+CDImage-http: /debian-cd/
+IPv6: no
+Archive-upstream: ftp.ch.debian.org
+CDImage-upstream: ftp5.gwdg.de
+Updates: once
+Maintainer: ASNET-AM <mirrors@asnet.am>
+Country: AM Armenia
+Location: Yerevan, Armenia
+Sponsor: Academic Scientific Research Computer http://www.asnet.am
+
+Site: mirror.rise.ph
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc 
+Archive-ftp: /debian/
+Archive-http: /debian/
+CDImage-ftp: /debian-cd/
+CDImage-http: /debian-cd/
+IPv6: no
+Archive-upstream: debian.linux.org.tw
+CDImage-upstream: cdimage.debian.org
+Updates: four
+Maintainer: Francis Roda <francis.roda@rise.com.ph>
+Country: PH Philippines
+Location: Level 6, Crown 7 Building, Juan Luna Ave., Mabolo, Cebu City
+Sponsor: Rise http://rise.ph
+
+Site: mirrors.e2wsolutions.com
+Type: leaf
+Archive-architecture: amd64 armel armhf hurd-i386 i386 kfreebsd-amd64 kfreebsd-i386 mips mipsel powerpc s390x sparc 
+Archive-http: /debian/
+IPv6: no
+Archive-upstream: mirror.cogentco.com
+Updates: four
+Maintainer: Rafael Possamai <contact@e2wsolutions.com>
+Country: US United States
+Location: Milwaukee, WI
+Sponsor: E2W Solutions http://www.e2wsolutions.com/
+
+Site: softlibre.unizar.es
+Type: leaf
+Archive-architecture: amd64 i386 
+Archive-http: /debian/
+Archive-rsync: debian/
+IPv6: no
+Archive-upstream: ftp.es.debian.org
+Updates: push
+Maintainer: Oficina de Software Libre de la Universidad de Zaragoza <osluz@unizar.es>
+Country: ES Spain
+Location: Zaragoza
+Sponsor: Universidad de Zaragoza http://unizar.es
