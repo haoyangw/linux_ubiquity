@@ -1,11 +1,12 @@
-hw-detect (1.113) UNRELEASED; urgency=medium
+hw-detect (1.113) unstable; urgency=medium
 
+  [ Ben Hutchings ]
   * ethdetect: Don't look for Linux USB net drivers under drivers/usb
   * ethdetect: Use embedded module description for modules not listed in
     devnames-static.txt
   * ethdetect: Exclude PHY drivers from list of net drivers
 
- -- Ben Hutchings <ben@decadent.org.uk>  Wed, 09 Sep 2015 12:25:30 +0100
+ -- Christian Perrier <bubulle@debian.org>  Thu, 10 Sep 2015 07:06:55 +0200
 
 hw-detect (1.112) unstable; urgency=medium
 
