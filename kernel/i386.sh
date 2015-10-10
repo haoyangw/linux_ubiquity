@@ -1,36 +1,13 @@
 arch_get_kernel_flavour () {
 	# Should we offer an amd64 kernel?
-	local HAVE_LM
 	if grep -q '^flags.*\blm\b' "$CPUINFO"; then
-		HAVE_LM=y
-	else
-		HAVE_LM=n
-	fi
-
-	# Should we offer a PAE kernel?
-	local HAVE_PAE
-	if grep -q '^flags.*\bpae\b' "$CPUINFO"; then
-		HAVE_PAE=y
-	else
-		HAVE_PAE=n
-	fi
-
-	case "$HAVE_LM$HAVE_PAE" in
-	    yy)
 		echo 686-pae amd64 586
-		return 0
-		;;
-	    yn)
-		warning "Processor with LM but no PAE???"
-		;;
-	    ny)
+	# Should we offer a PAE kernel?
+	elif grep -q '^flags.*\bpae\b' "$CPUINFO"; then
 		echo 686-pae 586
-		return 0
-		;;
-	    nn)
+	else
 		echo 586
-		;;
-	esac
+	fi
 }
 
 arch_check_usable_kernel () {
