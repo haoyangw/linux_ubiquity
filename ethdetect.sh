@@ -38,7 +38,7 @@ load_module() {
 }
 
 list_nic_modules() {
-	find $1 -name phy -prune -o -type f -print | sed 's/\.ko$//; s/.*\///'
+	find /lib/modules/*/kernel/drivers/net -name phy -prune -o -type f -print | sed 's/\.ko$//; s/.*\///'
 }
 
 snapshot_devs() {
