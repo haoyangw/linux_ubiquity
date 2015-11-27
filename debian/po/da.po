@@ -357,3 +357,78 @@ msgstr "Sæt brugere og adgangskoder op"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Sætter brugere og adgangskoder op ..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Brug svag adgangskode?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Du har indtastet en adgangskode som består af mindre end otte tegn, hvilket "
+"anses for en svag adgangskode. Du bør vælge en stærkere adgangskode."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Kryptér dit hjemmekatalog?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Du kan konfigurere dit hjemmekatalog til kryptering, sådan at alle filer, "
+"der gemmes dér, forbliver private, selv hvis din computer bliver stjålet."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"Systemet vil umærkeligt montere dit krypterede hjemmekatalog hver gang du "
+"logger ind og automatisk afmontere, når du logger ud af alle aktive "
+"sessioner."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Kunne ikke kryptere hjemmemappe"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"Installationsprogrammet kunne ikke opsætte kryptering af hjemmemappen. Din "
+"hjemmemappe vil være ukrypteret efter installationen. Dette er sandsynligvis "
+"en fejl, og du kan overveje at undersøge det nærmere og geninstallere."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "Tjek /var/log/syslog eller kig på den virtuelle konsol 4 for detaljer."

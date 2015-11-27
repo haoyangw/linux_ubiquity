@@ -1,5 +1,11 @@
 # Returns a true value if there seems to be a system user account.
+# OVERRIDE_SYSTEM_USER overrides this to assume that no system user account
+# exists.
 is_system_user () {
+	if [ "$OVERRIDE_SYSTEM_USER" ]; then
+		return 1
+	fi
+
 	if ! [ -e $ROOT/etc/passwd ]; then
 		return 1
 	fi
@@ -30,7 +36,8 @@ root_password () {
 
 	if [ -e $ROOT/etc/shadow ] && \
 	   [ -n "`grep ^root: $ROOT/etc/shadow | cut -d : -f 2`" ] && \
-	   [ "x`grep ^root: $ROOT/etc/shadow | cut -d : -f 2`" != 'x*' ]; then
+	   [ "x`grep ^root: $ROOT/etc/shadow | cut -d : -f 2`" != 'x*' ] && \
+	   [ "x`grep ^root: $ROOT/etc/shadow | cut -d : -f 2`" != 'x!' ]; then
 		return 0
 	fi
 	
@@ -41,4 +48,20 @@ root_password () {
 	fi
 
 	return 1
+}
+
+password_is_empty () {
+	db_get user-setup/allow-password-empty
+	if [ "$RET" = true ]; then
+		return 1 # don't consider this as empty if explicitly allowed
+	fi
+	[ -z "$1" ]
+}
+
+password_is_weak () {
+	db_get user-setup/allow-password-weak
+	if [ "$RET" = true ]; then
+		return 1 # don't consider this as weak if explicitly allowed
+	fi
+	[ "$(printf %s "$1" | wc -c)" -lt 8 ]
 }

@@ -353,3 +353,80 @@ msgstr "Добавяне на потребители и задаване на п
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Задаване на потребители и пароли..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Използване на слаба парола?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Въведохте парола, която съдържа по-малко от осем, което се смята за слаба "
+"парола. Трябва да въведете силна парола."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Шифроване на вашата домашна папка?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Можете да конфигурирате вашата домашна папка да бъде шифроване, като всички "
+"файлове съхранени в нея ще станат лични дори и вашия компютър да бъде "
+"откраднат."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"Системата едновременно ще монтира вашата шифрована домашна папка по време на "
+"влизане в системата и автоматично ще я демонтира, когато излизате от "
+"системата."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Шифроването на домашната папка е неуспешно"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"Инсталаторът не успя да шифрова вашата домашна папка. Това вероятно е грешка "
+"и, ако желаете можете да я разследвате и да преинсталирате."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr ""
+"Проверете /var/log/bootstrap.log или вижте виртуална конзола 4 за "
+"подробности."

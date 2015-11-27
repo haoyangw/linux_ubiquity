@@ -338,3 +338,80 @@ msgstr "ئىشلەتكۈچى ۋە ئىم سەپلەش"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "ئىشلەتكۈچى ۋە ئىم سەپلەۋاتىدۇ…"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "ئاجىز ئىم ئىشلىتەمسىز؟"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"سىز كىرگۈزگەن ئىم جۈملىسىدىكى ھەرپ سانى سەككىزدىن ئاز، بۇنداق بولسا بەك "
+"ئاجىز. سىز تېخىمۇ كۈچلۈك ئىم تاللاڭ."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "ماكان مۇندەرىجىڭىزنى شىفىرلامسىز؟"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"ماكان مۇندەرىجىنى شىفىرلاپ سەپلىسىڭىز بولىدۇ، ئەگەر كومپيۇتېرىڭىز "
+"ئوغرىلانغان تەقدىردىمۇ ساقلىغان ھۆججەتلىرىڭىزنى ئوغرىلىۋالالمايدۇ."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"سىز سىستېمىغا كىرگەندە شىفىرلىق ماكان مۇندەرىجە ئۆزلۈكىدىن ئېگەرلىنىدۇ، "
+"ھەرىكەتتىكى ھەممە پروگراممىدىن چېكىنىپ تىزىمدىن چىققاندا ئۆزلۈكىدىن "
+"ئېگەرسىزلىنىدۇ."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "ماكان مۇندەرىجىنى شىفىرلىيالمىدى."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"ئورناتقۇچ ماكان مۇندەرىجىنى شىفىرلىيالمىدى. ئورنىتىش تاماملانغاندا ماكان "
+"مۇندەرىجىنىڭ شىفىرى يېشىۋېتىلىدۇ. بۇ كەمتۈك بولۇشى مۇمكىن، تەكشۈرۈپ قايتا "
+"ئورنىتىپ بېقىڭ."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr ""
+"/var/log/syslog نى تەكشۈرۈڭ ياكى 4-مەۋھۇم كونترول سۇپىسىنى(console) كۆرۈپ "
+"تېخىمۇ كۆپ تەپسىلىي ئۇچۇرغا ئېرىشىڭ."

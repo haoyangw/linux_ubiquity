@@ -348,3 +348,80 @@ msgstr "Definir utilizadores e palavras-passe"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "A definir utilizadores e palavras-passe..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Usar senha fraca?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Você introduziu uma senha que tem menos de 8 caracteres, que é considerada "
+"fraca. Você deve escolher uma senha mais forte."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Encriptar a sua pasta pessoal?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Pode configurar a sua pasta pessoal para encriptação, de forma a que todos "
+"os ficheiros aí guardados permaneçam privados mesmo que o seu computador "
+"seja roubado."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"O sistema irá montar a sua pasta home assim que faça login e desmontá-la "
+"assim que faça logout de todas as sessões activas."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Falhou a encriptação do directório Home"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"O programa de instalação não conseguiu configurar a encriptação do "
+"directório \"home\" Após a instalação, o seu directório \"home\" não ficará "
+"encriptado. Provavelmente, isto é um \"bug\" que poderá querer investigar. "
+"Poderá tentar repetir a instalacão."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr ""
+"Verifique o ficheiro /var/log/syslog ou a consola virtual 4 para detalhes."

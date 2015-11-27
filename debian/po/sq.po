@@ -342,3 +342,77 @@ msgstr "Përgatit përdoruesit dhe fjalëkalimet"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Duke rregulluar përdoruesit dhe fjalëkalimet..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Të përdorim një fjalëkalim të dobët?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Ju vendosët një fjalëkalim që ka më pak se tetë gërma, i cili konsiderohet "
+"të jetë i dobët. Ju duhet të zgjidhni një fjalëkalim më të fortë."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Ta kriptojmë direktorinë tuaj bazë?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Ju mund ta konfiguroni direktorinë tuaj bazë për kodifikim, në mënyrë që çdo "
+"skedar i regjistruar atje të ngelet privat edhe nëse kompjuteri juaj vidhet."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"Kompjuteri do ta montojë direktorinë tuaj bazë sa herë që ju hyni dhe do ta "
+"çmontojë atë kur ju dilni nga të gjitha seksionet aktive."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Kriptimi i direktorisë shtëpi dështoi"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"Instaluesi nuk mundi të vendosë kriptimin e direktorisë shtëpi. Direktoria "
+"juaj shtëpi do të dekriptohet pas instalimit. Ky ndoshta është një defekt, "
+"të cilin ju mund të dëshironi ta hetoni dhe riinstaloni."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "Kontrollo /var/log/syslog ose shiko konsolën virtuale 4 për hollësitë."

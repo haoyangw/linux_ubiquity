@@ -356,3 +356,81 @@ msgstr "Créer les utilisateurs et choisir les mots de passe"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Création des utilisateurs et mise en place des mots de passe..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Utiliser ce mot de passe faible ?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Vous avez saisi un mot de passe de moins de huit caractères qui est "
+"considéré comme trop faible. Vous devriez choisir un mot de passe plus "
+"complexe."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Chiffrer votre dossier personnel ?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Vous pouvez chiffrer votre dossier personnel, ainsi tous les fichiers qu'il "
+"contient restent inaccessibles même en cas de vol de votre ordinateur."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"Le système montera de manière transparente votre dossier personnel chiffré à "
+"chaque connexion et le démontera automatiquement lorsque vous fermerez votre "
+"session."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Le chiffrement du dossier personnel a échoué"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"L'installateur n'a pas pu activer le chiffrement du dossier personnel. Votre "
+"dossier personnel ne sera pas chiffré après l'installation. C'est "
+"probablement un bogue, il vous faudra peut-être vérifier et réinstaller."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr ""
+"Veuillez consulter le fichier /var/log/syslog ou la quatrième console "
+"virtuelle pour obtenir des précisions."

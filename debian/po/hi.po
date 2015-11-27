@@ -343,3 +343,77 @@ msgstr "उपयोक्ता व पासशब्द सेटअप क�
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "उपयोक्ता व पासशब्द सेटअप कर रहे हैं..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "कमजोर कूटशब्द का उपयोग करें?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"आपने आठ अक्षरों से कम वाले कूटशब्द डाले हैं जो कमजोर प्रतिक होते हैं। आपको एक मजबुत कूटशब्द "
+"चुनना चाहिए।"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "आपके होम निर्देशिका को इन्क्रीप्ट करें?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"अपने होम निर्देशिका को इन्क्रीप्ट हेतु विन्यास कर सकते हैं, जैसे कि आपके कम्प्यूटर के चोरी हो "
+"जाने पर भी उसमें संचित कोई फाइल गुप्त ही रहेगा।"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"जितनी बार आप लाँगइन करेंगे यह तंत्र आपके इन्क्रीप्ट होम निर्देशिका को बाधारहित माउन्ट "
+"करेगा तथा जब आप अपने सभी सक्रिय सत्र से लाँगआउट करेंगे तो स्वतः ही अनमाउन्ट कर देगा।"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "होम निर्देशिका का इन्क्रीप्ट विफल हो गया"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"संस्थापक होम निर्देशिका का इन्क्रीप्ट करने में विफल रहा। आपका होम निर्देशिका संस्थापना "
+"पश्चात अनइन्क्रीप्ट हो जाएगा। यह सम्भवतः बग है तथा आप इसका छानबीन तथा पुनः संस्थापना "
+"कर सकते हैं।"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "विस्तृत सूचना के लिए /var/log/messages या वर्चुअल कंसोल 4 देखें।"

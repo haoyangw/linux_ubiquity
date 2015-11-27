@@ -1,3 +1,42 @@
+user-setup (1.63ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add the initial user to the adm, libvirtd and sambashare groups too.
+      Do not add them to the audio, video, floppy, netdev, scanner, or
+      bluetooth groups.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm, kdm, lxdm, sddm, and lightdm for automatic login.  Add
+      passwd/auto-login-backup question which backs up the previous contents
+      of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - Allow forcing the encrypted home option.
+    - If a user requests an encrypted-home, we must have their login
+      passphrase, in order to wrap their mount passphrase; it's
+      fundamentally incompatible to preseed encrypted-home AND a crypted
+      password; if this happens, send the user back to password selection.
+    - Zero out swap devices at the end of install when encryption is
+      enabled.
+    - Provide a progress message for wiping swap space.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+    - Don't restrict guest login from login screen if autologin was
+      configured, just restrict autologin for guest specifically.
+    - If OVERRIDE_ALREADY_ENCRYPTED_SWAP is set in the environment, assume
+      that encrypted swap has already been set up rather than re-creating
+      and re-zeroing swap.
+    - Add maas to reserved-usernames.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Fri, 27 Nov 2015 16:39:02 -0500
+
 user-setup (1.63) unstable; urgency=medium
 
   [ Updated translations ]
@@ -116,12 +155,136 @@ user-setup (1.49) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 19 May 2013 18:31:54 +0200
 
+user-setup (1.48ubuntu7) wily; urgency=medium
+
+  * user-setup-apply: use correct syntax escaping, fix the lightdm
+    configuration to enable autologin on new installations (lp: #1498544)
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Wed, 23 Sep 2015 10:09:41 +0200
+
+user-setup (1.48ubuntu6) wily; urgency=medium
+
+  * Update autologin LightDM confgiguration to used [Seat:*] sections instead of
+    deprecated [SeatDefaults]
+  * Fix autologin LightDM confgiguration to not set innapropriate setting
+    autologin-session to an invalid value (LP: #1484083)
+
+ -- Robert Ancell <robert.ancell@canonical.com>  Tue, 18 Aug 2015 17:00:03 +1200
+
+user-setup (1.48ubuntu5) vivid; urgency=medium
+
+  * Fix typo in previous upload: AutomaticLogin line for gdm was containing
+    an extra slash.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Thu, 16 Apr 2015 13:37:08 -0500
+
+user-setup (1.48ubuntu4) vivid; urgency=medium
+
+  [ Jörn Schönyan ]
+  * Handle SDDM autologin with other DMs than Plasma (LP: #1423103)
+
+  [ Tim Lunn ]
+  * Don't set TimedLogin, this gets set when Auto login is selected
+    in ubiquity but there is no UI to unset it (LP: #1412791)
+
+ -- Tim Lunn <tim@feathertop.org>  Wed, 15 Apr 2015 14:39:37 -0500
+
+user-setup (1.48ubuntu3) utopic; urgency=medium
+
+  [ KDEUSER56 / Rohan Garg ]
+  * Add SDDM autologin support (LP: #1362752).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 16 Sep 2014 13:55:09 +0100
+
+user-setup (1.48ubuntu2) trusty; urgency=medium
+
+  * Add the initial user to the libvirtd group (LP: #1304008).
+  * Add maas to reserved-usernames (LP: #1069684).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 08 Apr 2014 15:13:12 +0100
+
+user-setup (1.48ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add the initial user to the adm, lpadmin, and sambashare groups too.
+      Do not add them to the audio, video, floppy, netdev, powerdev,
+      scanner, or bluetooth groups.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm, kdm, lxdm, and lightdm for automatic login.  Add
+      passwd/auto-login-backup question which backs up the previous contents
+      of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - Allow forcing the encrypted home option.
+    - If a user requests an encrypted-home, we must have their login
+      passphrase, in order to wrap their mount passphrase; it's
+      fundamentally incompatible to preseed encrypted-home AND a crypted
+      password; if this happens, send the user back to password selection.
+    - Zero out swap devices at the end of install when encryption is
+      enabled.
+    - Provide a progress message for wiping swap space.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+    - Don't restrict guest login from login screen if autologin was
+      configured, just restrict autologin for guest specifically.
+    - If OVERRIDE_ALREADY_ENCRYPTED_SWAP is set in the environment, assume
+      that encrypted swap has already been set up rather than re-creating
+      and re-zeroing swap.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 May 2013 15:18:56 +0100
+
 user-setup (1.48) unstable; urgency=low
 
   [ Updated translations ]
   * Japanese (ja.po) by Kenshi Muto
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 13 Dec 2012 05:56:11 +0100
+
+user-setup (1.47ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add the initial user to the adm, lpadmin, and sambashare groups too.
+      Do not add them to the audio, video, floppy, netdev, powerdev,
+      scanner, or bluetooth groups.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm, kdm, lxdm, and lightdm for automatic login.  Add
+      passwd/auto-login-backup question which backs up the previous contents
+      of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - Allow forcing the encrypted home option.
+    - If a user requests an encrypted-home, we must have their login
+      passphrase, in order to wrap their mount passphrase; it's
+      fundamentally incompatible to preseed encrypted-home AND a crypted
+      password; if this happens, send the user back to password selection.
+    - Zero out swap devices at the end of install when encryption is
+      enabled.
+    - Provide a progress message for wiping swap space.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+    - Don't restrict guest login from login screen if autologin was
+      configured, just restrict autologin for guest specifically.
+    - If OVERRIDE_ALREADY_ENCRYPTED_SWAP is set in the environment, assume
+      that encrypted swap has already been set up rather than re-creating
+      and re-zeroing swap.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 03 Dec 2012 23:48:11 +0000
 
 user-setup (1.47) unstable; urgency=low
 
@@ -131,6 +294,50 @@ user-setup (1.47) unstable; urgency=low
   * Ukrainian (uk.po) by Yuri Chornoivan
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 17 Oct 2012 08:00:18 +0200
+
+user-setup (1.46ubuntu2) quantal; urgency=low
+
+  * Fix syntax error in user-setup-apply if $ROOT is unset (LP: #1066256).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Oct 2012 10:37:57 +0100
+
+user-setup (1.46ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add the initial user to the adm, lpadmin, and sambashare groups too.
+      Do not add them to the audio, video, floppy, netdev, powerdev,
+      scanner, or bluetooth groups.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm, kdm, lxdm, and lightdm for automatic login.  Add
+      passwd/auto-login-backup question which backs up the previous contents
+      of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - Allow forcing the encrypted home option.
+    - If a user requests an encrypted-home, we must have their login
+      passphrase, in order to wrap their mount passphrase; it's
+      fundamentally incompatible to preseed encrypted-home AND a crypted
+      password; if this happens, send the user back to password selection.
+    - Zero out swap devices at the end of install when encryption is
+      enabled.
+    - Provide a progress message for wiping swap space.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+    - Don't restrict guest login from login screen if autologin was
+      configured, just restrict autologin for guest specifically.
+    - If OVERRIDE_ALREADY_ENCRYPTED_SWAP is set in the environment, assume
+      that encrypted swap has already been set up rather than re-creating
+      and re-zeroing swap.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 19 Sep 2012 10:45:56 +0100
 
 user-setup (1.46) unstable; urgency=low
 
@@ -189,6 +396,63 @@ user-setup (1.43) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 15 Jun 2012 18:19:02 +0200
 
+user-setup (1.42ubuntu3) precise; urgency=low
+
+  * user-setup-apply:
+    - Revert the change from 1.42ubuntu2.  We'll handle this in ubiquity
+      instead; in d-i, it seems to be too difficult to get right without the
+      aid of script libraries from cryptsetup.
+    - If OVERRIDE_ALREADY_ENCRYPTED_SWAP is set in the environment, assume
+      that encrypted swap has already been set up rather than re-creating
+      and re-zeroing swap (LP: #979350).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 19 Apr 2012 02:46:54 +0100
+
+user-setup (1.42ubuntu2) precise; urgency=low
+
+  * user-setup-apply: After zeroing to-be-encrypted swap devices, attempt to
+    format and enable the encrypted device (may help slightly with LP
+    #979350, and in any event should make things faster on systems that
+    don't run out of memory).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 18 Apr 2012 17:37:32 +0100
+
+user-setup (1.42ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add the initial user to the adm, lpadmin, and sambashare groups too.
+      Do not add them to the audio, video, floppy, netdev, powerdev,
+      scanner, or bluetooth groups.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm, kdm, lxdm, and lightdm for automatic login.  Add
+      passwd/auto-login-backup question which backs up the previous contents
+      of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - Allow forcing the encrypted home option.
+    - If a user requests an encrypted-home, we must have their login
+      passphrase, in order to wrap their mount passphrase; it's
+      fundamentally incompatible to preseed encrypted-home AND a crypted
+      password; if this happens, send the user back to password selection.
+    - Zero out swap devices at the end of install when encryption is
+      enabled.
+    - Provide a progress message for wiping swap space.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+    - Don't restrict guest login from login screen if autologin was
+      configured, just restrict autologin for guest specifically.
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Apr 2012 16:46:59 +0100
+
 user-setup (1.42) unstable; urgency=low
 
   [ Updated translations ]
@@ -197,6 +461,42 @@ user-setup (1.42) unstable; urgency=low
   * Telugu (te.po) by Arjuna Rao Chavala
 
  -- Otavio Salvador <otavio@debian.org>  Thu, 15 Mar 2012 15:29:21 -0300
+
+user-setup (1.41ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add the initial user to the adm, lpadmin, and sambashare groups too.
+      Do not add them to the audio, video, floppy, netdev, powerdev,
+      scanner, or bluetooth groups.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm, kdm, lxdm, and lightdm for automatic login.  Add
+      passwd/auto-login-backup question which backs up the previous contents
+      of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - Allow forcing the encrypted home option.
+    - If a user requests an encrypted-home, we must have their login
+      passphrase, in order to wrap their mount passphrase; it's
+      fundamentally incompatible to preseed encrypted-home AND a crypted
+      password; if this happens, send the user back to password selection.
+    - Zero out swap devices at the end of install when encryption is
+      enabled.
+    - Provide a progress message for wiping swap space.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+    - Don't restrict guest login from login screen if autologin was
+      configured, just restrict autologin for guest specifically.
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 13 Mar 2012 12:36:20 +0000
 
 user-setup (1.41) unstable; urgency=low
 
@@ -268,6 +568,59 @@ user-setup (1.40) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by YunQiang Su
 
  -- Otavio Salvador <otavio@debian.org>  Sat, 19 Nov 2011 16:21:23 -0200
+
+user-setup (1.39ubuntu2) precise; urgency=low
+
+  * apt-install ecryptfs-utils and cryptsetup in user-setup-apply, not
+    user-setup-ask (LP: #893014).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 21 Nov 2011 15:54:19 +0000
+
+user-setup (1.39ubuntu1) precise; urgency=low
+
+  * Merge from Debian testing, remaining changes:
+    - Add the initial user to the adm, lpadmin, and sambashare groups
+      too. Do not add them to the audio, video, floppy, netdev, powerdev,
+      scanner, or bluetooth groups.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm, kdm, lxdm, and lightdm for automatic login. Add
+      passwd/auto-login-backup question which backs up the previous contents
+      of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - Allow forcing the encrypted home option.
+    - user-setup-ask: if a user requests an encrypted-home, we must have
+      their login passphrase, in order to wrap their mount passphrase; its
+      fundamentally incompatible to preseed encrypted-home AND a crypted
+      password; if this happens, send the user back to the password
+      selection in the user-setup state machine
+    - Zero out swap devices at the end of install when encryption is
+      enabled.
+    - Provide a progress message for wiping swap space.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+    - Update Ubuntu-specific translations from Launchpad.
+    - Don't restrict guest login from login screen if autologin was configured, 
+      just restrict autologin for guest specifically.
+  * Dropped changes:
+    - Add the initial user to the dip group after all, not dialout; per
+      Debian bug #568895, dip is for pppd and dialout is for raw tty access
+      which users don't need.
+    - Don't set up the admin group or add the user to it; the sudo package
+      now always sets up the sudo group on install, so we can as well use
+      this group as the admin group.  This will be inconsistent with
+      previous Ubuntu releases, but consistent with Debian and compatible
+      with sudo.
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Tue, 08 Nov 2011 05:45:11 +0000
 
 user-setup (1.39) unstable; urgency=low
 
@@ -440,6 +793,173 @@ user-setup (1.29) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Sun, 21 Feb 2010 23:56:30 -0300
 
+user-setup (1.28ubuntu21) UNRELEASED; urgency=low
+
+  [ Dustin Kirkland ]
+  * user-setup-ask: LP: #882314
+    - if a user requests an encrypted-home, we must have their login
+      passphrase, in order to wrap their mount passphrase; its fundamentally
+      incompatible to preseed encrypted-home AND a crypted password; if this
+      happens, send the user back to the password selection in the user-setup
+      state machine
+
+ -- Dustin Kirkland <kirkland@ubuntu.com>  Fri, 28 Oct 2011 16:22:26 -0500
+
+user-setup (1.28ubuntu20) oneiric; urgency=low
+
+  * In the oem-config scenario, just sed out the oem user for the correct user
+    as the rest of the lightdm config is put in place already from install.
+  * Don't restrict guest login from login screen if autologin was configured, 
+    just restrict autologin for guest specifically.
+
+ -- Mario Limonciello <Mario_Limonciello@Dell.com>  Tue, 06 Sep 2011 13:23:34 -0500
+
+user-setup (1.28ubuntu19) oneiric; urgency=low
+
+  * Write out a lightdm configuration if one does not exist when
+    selecting automatic login (LP: #837165).
+
+ -- Evan Dandrea <ev@ubuntu.com>  Tue, 30 Aug 2011 16:35:41 +0100
+
+user-setup (1.28ubuntu18) oneiric; urgency=low
+
+  * Make sure /dev/shm exists before mounting it for ecryptfs (LP: #820460).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 12 Aug 2011 15:45:53 +0100
+
+user-setup (1.28ubuntu17) oneiric; urgency=low
+
+  [ Michael Terry ]
+  * Handle new lightdm configuration keys.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 06 Aug 2011 10:39:12 +0100
+
+user-setup (1.28ubuntu16) oneiric; urgency=low
+
+  * Add LightDM autologin support (LP: #797669).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 Jun 2011 13:00:37 +0100
+
+user-setup (1.28ubuntu15) natty; urgency=low
+
+  * Provide an infinitely better check for /dev being mounted
+    (LP: #673028). Fixes encrypted swap.
+
+ -- Evan Dandrea <ev@ubuntu.com>  Mon, 18 Apr 2011 17:34:15 +0100
+
+user-setup (1.28ubuntu14) natty; urgency=low
+
+  * user-setup-apply:
+    - do not add %admin line if its already there (part of #690873)
+
+ -- Michael Vogt <michael.vogt@ubuntu.com>  Thu, 24 Mar 2011 16:44:56 +0100
+
+user-setup (1.28ubuntu13) natty; urgency=low
+
+  * Trigger udev rather than remounting /dev (LP: #693027).
+
+ -- Evan Dandrea <ev@ubuntu.com>  Thu, 13 Jan 2011 16:20:20 -0600
+
+user-setup (1.28ubuntu12) natty; urgency=low
+
+  * Mount /sys in the chroot for swap encryption, so that devtmpfs can
+    create block devices (LP: #673028).
+
+ -- Evan Dandrea <evand@ubuntu.com>  Fri, 17 Dec 2010 14:52:01 +0000
+
+user-setup (1.28ubuntu11) natty; urgency=low
+
+  * Add support for autologin when lxdm is installed (LP: #546445)
+
+ -- Julien Lavergne <gilir@ubuntu.com>  Mon, 29 Nov 2010 13:18:31 +0000
+
+user-setup (1.28ubuntu10) maverick; urgency=low
+
+  * Fix syntax error introduced in 1.28ubuntu9.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 04 Oct 2010 12:40:58 +0100
+
+user-setup (1.28ubuntu9) maverick; urgency=low
+
+  * make zeroing swap work also with swapfiles if encrypted home
+    is selected (LP: #646421)
+
+ -- Oliver Grawert <ogra@ubuntu.com>  Sat, 02 Oct 2010 01:23:03 +0200
+
+user-setup (1.28ubuntu8) maverick; urgency=low
+
+  * user-setup-apply.py: when wiping the swap space, use a large (16M)
+    block size rather than the default (512-byte), to speed up the slow-but-
+    necessary operation, LP: #432422
+
+ -- Dustin Kirkland <kirkland@ubuntu.com>  Tue, 24 Aug 2010 14:25:33 -0400
+
+user-setup (1.28ubuntu7) lucid; urgency=low
+
+  * Allow forcing the encrypted home option (LP: #566552).
+
+ -- Evan Dandrea <evand@ubuntu.com>  Wed, 21 Apr 2010 17:18:02 +0100
+
+user-setup (1.28ubuntu6) lucid; urgency=low
+
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 15 Apr 2010 01:10:31 +0100
+
+user-setup (1.28ubuntu5) lucid; urgency=low
+
+  * Provide a progress message for wiping swap space (LP: #432422).
+
+ -- Evan Dandrea <evand@ubuntu.com>  Fri, 05 Mar 2010 11:51:32 +0000
+
+user-setup (1.28ubuntu4) lucid; urgency=low
+
+  * Fix check for already-mounted /dev in ecryptfs setup.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Thu, 04 Mar 2010 16:31:18 +0000
+
+user-setup (1.28ubuntu3) lucid; urgency=low
+
+  * Fix automatic login on situations where custom.conf didn't exist
+    already on the target.
+
+ -- Mario Limonciello <mario_limonciello@dell.com>  Tue, 19 Jan 2010 17:30:12 -0600
+
+user-setup (1.28ubuntu2) lucid; urgency=low
+
+  * user-setup-apply: preserve old values in custom.conf. Only replace
+    what's needed (LP: #507121)
+
+ -- Didier Roche <didrocks@ubuntu.com>  Fri, 15 Jan 2010 12:38:22 +0000
+
+user-setup (1.28ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add the initial user to the adm, dip, lpadmin, and sambashare groups
+      too, and to the admin group if no root password is set. Do not add
+      them to the audio, video, floppy, dip, netdev, powerdev, scanner, or
+      bluetooth groups.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm and kdm for automatic login. Add passwd/auto-login-backup question
+      which backs up the previous contents of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - Zero out swap devices at the end of install when encryption is
+      enabled.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Wed, 11 Nov 2009 13:51:01 +0000
+
 user-setup (1.28) unstable; urgency=low
 
   [ Joey Hess ]
@@ -447,6 +967,111 @@ user-setup (1.28) unstable; urgency=low
     in bluez-utils 4.40-3)
 
  -- Otavio Salvador <otavio@ossystems.com.br>  Tue, 21 Jul 2009 12:28:09 -0300
+
+user-setup (1.27ubuntu11) karmic; urgency=low
+
+  * Check if filesystems are already mounted before attempting to mount
+    them (LP: #461546).
+
+ -- Evan Dandrea <evand@ubuntu.com>  Tue, 27 Oct 2009 12:52:33 +0000
+
+user-setup (1.27ubuntu10) karmic; urgency=low
+
+  * Update translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 01 Sep 2009 13:29:11 +0100
+
+user-setup (1.27ubuntu9) karmic; urgency=low
+
+  * Zero out swap devices at the end of install when encryption is
+    enabled.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Mon, 24 Aug 2009 18:31:18 +0100
+
+user-setup (1.27ubuntu8) karmic; urgency=low
+
+  * Mount /proc, bind-mount /dev, and pass the necessary options for
+    ecryptfs-setup-swap.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Wed, 19 Aug 2009 15:05:13 +0100
+
+user-setup (1.27ubuntu7) karmic; urgency=low
+
+  * Encrypt all swap partitions when the encrypt-home option is set.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Tue, 18 Aug 2009 11:33:50 +0100
+
+user-setup (1.27ubuntu6) karmic; urgency=low
+
+  * user-setup-apply: karmic's merge brought in new functionality that
+    uses usermod to set the user's initial password, which walks the PAM
+    stack;  when this happens, pam_ecryptfs handles the initial passphrase
+    wrapping and the forceful hack in user-setup-apply is not needed;
+    in fact, it's broken because /dev/.ecryptfs-$USER will be cleaned up
+    by pam_ecryptfs; adjust conditional accordingly
+
+ -- Dustin Kirkland <kirkland@ubuntu.com>  Tue, 28 Jul 2009 15:36:21 -0500
+
+user-setup (1.27ubuntu5) karmic; urgency=low
+
+  [ Colin Watson ]
+  * If a root user is being created so we aren't in sudo mode, configure
+    libgksu to use su rather than sudo.
+
+  [ Martin Pitt ]
+  * user-setup-apply: Don't set AutomaticLogin=ubuntu, use the actual user
+    name. (LP: #402707)
+
+ -- Martin Pitt <martin.pitt@ubuntu.com>  Tue, 21 Jul 2009 22:24:51 +0200
+
+user-setup (1.27ubuntu4) karmic; urgency=low
+
+  * Use /etc/gdm/custom.conf rather than /etc/gdm/gdm.conf-custom (LP:
+    #395861).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 06 Jul 2009 14:25:38 +0100
+
+user-setup (1.27ubuntu3) karmic; urgency=low
+
+  * Update autologin code to work with new gdm (thanks, Martin Pitt).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 03 Jul 2009 17:55:40 +0100
+
+user-setup (1.27ubuntu2) karmic; urgency=low
+
+  * Error out more gracefully, although with a clear red-screen error, if
+    /dev/shm/.ecryptfs-$USER doesn't exist when trying to set up home
+    directory encryption (LP: #395082).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 03 Jul 2009 13:47:52 +0100
+
+user-setup (1.27ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add the initial user to the adm, dip, lpadmin, and sambashare groups
+      too, and to the admin group if no root password is set. Do not add
+      them to the audio, video, floppy, dip, netdev, powerdev, or scanner
+      groups.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm and kdm for automatic login. Add passwd/auto-login-backup question
+      which backs up the previous contents of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+    - Allow underscores in usernames, matching change in adduser
+      3.110ubuntu3.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 24 Jun 2009 13:59:33 +0100
 
 user-setup (1.27) unstable; urgency=low
 
@@ -457,6 +1082,43 @@ user-setup (1.27) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by Deng Xiyue
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 14 Jun 2009 19:26:17 +0200
+
+user-setup (1.26ubuntu2) karmic; urgency=low
+
+  * Allow underscores in usernames, matching change in adduser 3.110ubuntu3
+    (LP: #388822).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 18 Jun 2009 12:13:54 +0100
+
+user-setup (1.26ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add the initial user to the adm, dip, lpadmin, and sambashare groups
+      too, and to the admin group if no root password is set. Do not add
+      them to the audio, video, floppy, dip, netdev, powerdev, or scanner
+      groups.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm and kdm for automatic login. Add passwd/auto-login-backup question
+      which backs up the previous contents of the files as well.
+    - Ask whether the user wants to encrypt their home directory.
+    - If user-setup/allow-password-empty is preseeded to true, allow empty
+      passwords.
+    - Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+      Ubuntu, and causes a confusing message that worries some people.
+    - Add weak password detection (purely length-based for now, matching
+      partman-crypto).
+    - Consider a password of '!' in shadow for root to be unset.
+  * Rearrange our templates file to put all Ubuntu-specific entries at the
+    end, to simplify future merges.
+  * Drop compatibility for passwd/allow-password-empty, as promised in the
+    changelog for 1.23ubuntu14.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 03 Jun 2009 15:19:28 +0100
 
 user-setup (1.26) unstable; urgency=low
 
@@ -532,6 +1194,179 @@ user-setup (1.24) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 20 May 2009 09:40:54 +0200
 
+user-setup (1.23ubuntu20) jaunty; urgency=low
+
+  * Add preseedable passwd/auto-login-backup question; if set (e.g. to
+    "oem") and passwd/auto-login=true, this backs up the previous contents
+    of the configuration files (e.g. to /etc/kde4/kdm/kdmrc.oem). This can
+    be used by oem-config to recover the old contents of the configuration
+    files later (LP: #361272).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 16 Apr 2009 14:28:56 +0100
+
+user-setup (1.23ubuntu19) jaunty; urgency=low
+
+  * Install ecryptfs-utils if it's already in use by users on an existing
+    /home (LP: #361627).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 15 Apr 2009 12:29:32 +0100
+
+user-setup (1.23ubuntu18) jaunty; urgency=low
+
+  * Update Ubuntu-specific strings from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 09 Apr 2009 02:26:42 +0100
+
+user-setup (1.23ubuntu17) jaunty; urgency=low
+
+  * Update Ubuntu-specific strings from Launchpad, including some strings
+    previously stuck with old fuzzy translations due to a scripting error
+    (LP: #356876).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 07 Apr 2009 13:36:42 +0100
+
+user-setup (1.23ubuntu16) jaunty; urgency=low
+
+  * Don't offer encrypting the home directory if the selected user's home
+    directory already exists (LP: #321345).
+  * Update Ubuntu-specific strings from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 01 Apr 2009 12:38:09 +0100
+
+user-setup (1.23ubuntu15) jaunty; urgency=low
+
+  [ Bryan McLellan ]
+  * Consider a password of '!' in shadow for root to be unset (LP: #340841).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 17 Mar 2009 14:16:04 +0000
+
+user-setup (1.23ubuntu14) jaunty; urgency=low
+
+  * user-setup/password-weak can't be preseeded since that would interfere
+    with correct interactive behaviour, but create
+    user-setup/allow-password-weak which can.
+  * Rename passwd/allow-password-empty to user-setup/allow-password-empty,
+    for consistency with user-setup/password-empty. Provide compatibility
+    with the old name for one release.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Feb 2009 05:37:10 +0000
+
+user-setup (1.23ubuntu13) jaunty; urgency=low
+
+  * updated to edit the kde4 kdmrc as kde4 is the default now
+
+ -- Roman Shtylman <shtylman@gmail.com>  Thu, 19 Feb 2009 15:55:40 +0000
+
+user-setup (1.23ubuntu12) jaunty; urgency=low
+
+  * Add weak password detection (purely length-based for now, matching
+    partman-crypto).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 18 Feb 2009 21:42:45 +0000
+
+user-setup (1.23ubuntu11) jaunty; urgency=low
+
+  * Disable installation of pre-pkgsel.d/10kdesudo; it does nothing for
+    Ubuntu, and causes a confusing message that worries some people.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 17 Feb 2009 12:27:02 +0000
+
+user-setup (1.23ubuntu10) jaunty; urgency=low
+
+  * Update translation templates.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 09 Feb 2009 13:55:42 +0100
+
+user-setup (1.23ubuntu9) jaunty; urgency=low
+
+  * chroot to get the mount passphrase and mount /sys and /dev/shm to
+    support the encrypted home code.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Tue, 03 Feb 2009 09:44:19 +0100
+
+user-setup (1.23ubuntu8) jaunty; urgency=low
+
+  * apt-install ecryptfs-utils in user-setup-ask rather than -apply to
+    better accommodate ubiquity.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Tue, 27 Jan 2009 18:02:52 +0000
+
+user-setup (1.23ubuntu7) jaunty; urgency=low
+
+  * Backport from trunk:
+    - Be more careful about test arguments in the root_password function, in
+      case (for example) the encrypted password string is "!" (thanks, Uli
+      Heller; LP: #307443).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 21 Jan 2009 17:59:52 +0000
+
+user-setup (1.23ubuntu6) jaunty; urgency=low
+
+  [ Dustin Kirkland ]
+  * user-setup-apply: add support for initial passphrase wrapping,
+    in the encrypted home directory case, LP: #314482
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 06 Jan 2009 23:02:06 +0000
+
+user-setup (1.23ubuntu5) jaunty; urgency=low
+
+  * Load aes, cbc, and ecb modules after installing crypto-modules but
+    before running ecryptfs-setup-private.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 06 Jan 2009 15:35:10 +0000
+
+user-setup (1.23ubuntu4) jaunty; urgency=low
+
+  * Install crypto-modules if home directory encryption is requested
+    (LP: #309541).
+  * Re-enable home directory encryption option.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 06 Jan 2009 00:21:36 +0000
+
+user-setup (1.23ubuntu3) jaunty; urgency=low
+
+  * Disable home directory encryption option for now, since the kernel
+    doesn't yet provide the right pieces (e.g. ecryptfs.ko) in udebs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 17 Dec 2008 16:34:24 +0000
+
+user-setup (1.23ubuntu2) jaunty; urgency=low
+
+  [ Dustin Kirkland ]
+  Changes for LP: #302870
+  * user-setup-apply: Add support for adduser --encrypt-home;  remove
+    deprecated encrypted-private (replaced in the installer by
+    encrypted home support)
+  * debian/user-setup-udeb.templates: Add encrypt-home debconf question;
+    remove deprecated encrypted-private
+  * user-setup-ask: prompt for encrypt-home; remove the more complicated
+    encrypted-private dialogs
+
+ -- Evan Dandrea <evand@ubuntu.com>  Wed, 10 Dec 2008 13:50:38 -0800
+
+user-setup (1.23ubuntu1) jaunty; urgency=low
+
+  [ Evan Dandrea ]
+  * Do not force chpasswd to md5 crypted passwords (LP: #51551).
+
+  [ Colin Watson ]
+  * Resynchronise with Debian. Remaining changes:
+    - Add the initial user to the adm, dip, lpadmin, and sambashare
+      groups too, and to the admin group if no root password is set. Do not
+      add them to the audio, video, floppy, dip, netdev, or powerdev groups.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+    - Add preseedable passwd/auto-login question; if set to true, configure
+      gdm and kdm for automatic login.
+    - Ask whether the user wants to set up an encrypted private directory.
+    - If passwd/allow-password-empty is preseeded to true, allow empty
+      passwords.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 Nov 2008 18:32:51 +0000
+
 user-setup (1.23) unstable; urgency=low
 
   [ Updated translations ]
@@ -581,6 +1416,96 @@ user-setup (1.21) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by Kov Chai
 
  -- Frans Pop <fjp@debian.org>  Wed, 16 Jul 2008 13:52:07 +0200
+
+user-setup (1.20ubuntu10) intrepid; urgency=low
+
+  * Update Ubuntu-specific strings from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 16 Oct 2008 19:42:05 +0100
+
+user-setup (1.20ubuntu9) intrepid; urgency=low
+
+  * Update translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 11 Oct 2008 23:28:45 +0100
+
+user-setup (1.20ubuntu8) intrepid; urgency=low
+
+  * Add support and template for passwd/allow-password-empty as a
+    boolean preseed value that overrides the test for an empty
+    password. (LP: #280014)
+
+ -- Emmet Hikory <persia@ubuntu.com>  Tue, 07 Oct 2008 18:23:28 +0900
+
+user-setup (1.20ubuntu7) intrepid; urgency=low
+
+  * debian/user-setup-udeb.templates: Do not put the initial user into the fuse
+    group, too. We now assign a dynamic ACL to /dev/fuse, in an effort to
+    reduce the misuse of groups for assigning privileges. See
+    intrepid-device-permissions spec.
+
+ -- Martin Pitt <martin.pitt@ubuntu.com>  Thu, 25 Sep 2008 17:55:53 +0200
+
+user-setup (1.20ubuntu6) intrepid; urgency=low
+
+  [ Dustin Kirkland ]
+  * Adjust encrypted private directory templates for readability and so that
+    the initial question fits on the screen.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 03 Sep 2008 21:44:39 +0100
+
+user-setup (1.20ubuntu5) intrepid; urgency=low
+
+  * Ask whether the user wants to set up an encrypted private directory.
+    Requires busybox 1:1.10.2-1ubuntu4.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 22 Aug 2008 12:14:02 +0100
+
+user-setup (1.20ubuntu4) intrepid; urgency=low
+
+  [ Michael Terry ]
+  * Add preseedable passwd/auto-login question; if set to true, configure
+    gdm and kdm for automatic login (LP: #241372).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 25 Jul 2008 09:35:57 +0100
+
+user-setup (1.20ubuntu3) intrepid; urgency=low
+
+  * debian/user-setup-udeb.templates: Drop the initial user from some groups
+    which have better dynamic replacements, in an effort to reduce the misuse
+    of groups for assigning privileges:
+    - audio, video, floppy: Hal assigns ACLs for local foreground console
+      users; remote users should not have these. 'cdrom' has to stay for
+      apt-cdrom (Debian #464899), 'plugdev' has to stay for static mountpoints
+      created by the installer.
+    - dip: Not used anywhere in Ubuntu.
+    See intrepid-device-permissions spec.
+
+ -- Martin Pitt <martin.pitt@ubuntu.com>  Mon, 21 Jul 2008 16:10:17 +0200
+
+user-setup (1.20ubuntu2) intrepid; urgency=low
+
+  * Create sambashare group and add the initial user to it (thanks, Mantas
+    Kriaučiūnas; LP: #238224).
+  * Stop creating /etc/aliases, since apparently postfix would rather have a
+    blank slate (LP: #228391).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 03 Jul 2008 01:27:31 +0100
+
+user-setup (1.20ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust /etc/aliases to send root mail to the initial user.
+    - Add the initial user to the adm, dip, lpadmin, and fuse groups too,
+      and to the admin group if no root password is set. Do not add them to
+      the netdev or powerdev groups.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+    - Make is_system_user always return false if OVERRIDE_SYSTEM_USER is
+      set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 16 Jun 2008 13:37:07 +0100
 
 user-setup (1.20) unstable; urgency=low
 
@@ -643,6 +1568,51 @@ user-setup (1.17) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 11 Jan 2008 18:56:46 +0100
 
+user-setup (1.16ubuntu5) hardy; urgency=low
+
+  * Make is_system_user always return false if OVERRIDE_SYSTEM_USER is set
+    (LP: #153310).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 04 Mar 2008 10:16:14 +0000
+
+user-setup (1.16ubuntu4) hardy; urgency=low
+
+  * Add the initial user to the fuse group.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 26 Feb 2008 14:19:15 +0000
+
+user-setup (1.16ubuntu3) hardy; urgency=low
+
+  * Remove scanner group from the system.
+  * Add back plugdev.  It's needed to make mounting easier for shell users.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Thu, 24 Jan 2008 15:32:14 +0000
+
+user-setup (1.16ubuntu2) hardy; urgency=low
+
+  [ Colin Watson ]
+  * Set Vcs-Bzr for Ubuntu.
+
+  [ Evan Dandrea ]
+  * We no longer use the plugdev, netdev, powerdev, and scanner groups.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Thu, 24 Jan 2008 09:06:32 +0000
+
+user-setup (1.16ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust /etc/aliases to send root mail to the initial user.
+    - Add the initial user to the adm, dip, lpadmin, and scanner groups too,
+      and to the admin group if no root password is set.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+    - Don't reserve the 'hal' username in Ubuntu; we call it haldaemon.
+    - Create the spu group on powerpc/ps3 and powerpc/cell.
+  * Ignore failures from newaliases, which might be due to the user having
+    declined to configure postfix (LP: #158952).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 21 Nov 2007 00:05:52 +0000
+
 user-setup (1.16) unstable; urgency=low
 
   * Move menu item to come after base-installer, and just before apt-setup.
@@ -662,6 +1632,37 @@ user-setup (1.15) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 29 Jun 2007 06:33:38 +0200
 
+user-setup (1.14ubuntu4) gutsy; urgency=low
+
+  * Only call archdetect if we have it, in order not to break use of the
+    .deb outside ubiquity.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 05 Oct 2007 23:01:34 +0100
+
+user-setup (1.14ubuntu3) gutsy; urgency=low
+
+  * Create the spu group on powerpc/ps3 and powerpc/cell (LP: #145460).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 28 Sep 2007 11:14:56 +0100
+
+user-setup (1.14ubuntu2) gutsy; urgency=low
+
+  * Don't reserve the 'hal' username in Ubuntu; we call it haldaemon
+    (LP: #110000).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 17 Sep 2007 11:28:36 +0100
+
+user-setup (1.14ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust /etc/aliases to send root mail to the initial user.
+    - Add the initial user to the adm, dip, lpadmin, and scanner groups too,
+      and to the admin group if no root password is set.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 15 May 2007 19:35:48 +0100
+
 user-setup (1.14) unstable; urgency=low
 
   * Additionally, fix chroot call bug in sudo installation code.
@@ -678,6 +1679,18 @@ user-setup (1.13) unstable; urgency=low
     The chroot calls were broken. Closes: #421323
 
  -- Joey Hess <joeyh@debian.org>  Tue, 01 May 2007 17:10:31 -0400
+
+user-setup (1.12ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust /etc/aliases to send root mail to the initial user.
+    - Add the initial user to the adm, dip, lpadmin, and scanner groups too,
+      and to the admin group if no root password is set.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+    - Add mythtv to reserved-usernames.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Apr 2007 13:33:52 +0100
 
 user-setup (1.12) unstable; urgency=low
 
@@ -733,6 +1746,30 @@ user-setup (1.9) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Mon, 29 Jan 2007 21:34:39 +0100
 
+user-setup (1.8ubuntu3) feisty; urgency=low
+
+  * Add mythtv to reserved-usernames (LP: #86358).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 30 Mar 2007 16:26:07 +0100
+
+user-setup (1.8ubuntu2) feisty; urgency=low
+
+  * Set Maintainer to ubuntu-installer@lists.ubuntu.com.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 14 Mar 2007 23:20:55 +0000
+
+user-setup (1.8ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust /etc/aliases to send root mail to the initial user.
+    - Add the initial user to the adm, dip, lpadmin, and scanner groups too,
+      and to the admin group if no root password is set.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+    - Refuse to apply an empty root password.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 19 Dec 2006 17:26:07 +0000
+
 user-setup (1.8) unstable; urgency=low
 
   [ Joey Hess ]
@@ -759,6 +1796,18 @@ user-setup (1.8) unstable; urgency=low
   * Swedish (sv.po) by Daniel Nylander
 
  -- Frans Pop <fjp@debian.org>  Thu, 30 Nov 2006 15:38:33 +0100
+
+user-setup (1.7ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust /etc/aliases to send root mail to the initial user.
+    - Add the initial user to the adm, dip, lpadmin, and scanner groups too,
+      and to the admin group if no root password is set.
+    - Allow the admin group to gain root privileges using sudo.
+    - Default passwd/root-login to false.
+    - Refuse to apply an empty root password.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 27 Nov 2006 19:24:48 +0000
 
 user-setup (1.7) unstable; urgency=low
 
@@ -893,6 +1942,43 @@ user-setup (1.3) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Mon, 10 Jul 2006 18:23:44 -0400
 
+user-setup (1.2ubuntu4) edgy; urgency=low
+
+  * Backport from trunk (closes: Malone #50036):
+    - Detect and error out on reserved usernames, i.e. those that are
+      already used by some parts of the system. Unfortunately there's no
+      particularly straightforward way to identify a reserved username, and
+      the only way I can think of is to maintain a blacklist; so I've
+      collated this from the base-passwd master files and those user and
+      group names I found on some of my systems. Feel free to extend this as
+      the need arises.
+  * Backport from trunk (Christian Perrier):
+    - Spell "username" consistently.
+  * Update translations from trunk.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  4 Oct 2006 14:37:38 +0100
+
+user-setup (1.2ubuntu3) edgy; urgency=low
+
+  * Remove oem-config module, moved back into oem-config proper.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 22 Aug 2006 17:12:04 +0100
+
+user-setup (1.2ubuntu2) edgy; urgency=low
+
+  * Backport from trunk:
+    - Fix non-POSIX shell use that confuses busybox if the root password is
+      currently set to "!".
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 16 Jul 2006 10:56:39 +0100
+
+user-setup (1.2ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+  * Use "!" rather than "*" to lock the root password, in line with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 11 Jul 2006 14:01:27 +0100
+
 user-setup (1.2) unstable; urgency=low
 
   [ Christian Perrier ]
@@ -939,6 +2025,39 @@ user-setup (1.2) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by Carlos Z.F. Liu
 
  -- Joey Hess <joeyh@debian.org>  Wed,  7 Jun 2006 22:13:44 -0400
+
+user-setup (1.1ubuntu4) dapper-security; urgency=low
+
+  * Refuse to apply an empty root password, which can happen if
+    user-setup-apply is run twice due to backing up from prebaseconfig's
+    final message (closes: Malone #48350).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Jul 2006 17:43:34 +0100
+
+user-setup (1.1ubuntu3) dapper; urgency=low
+
+  * Fix breakage in Traditional Chinese translation (thanks, Tetralet).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 16 May 2006 14:40:02 +0100
+
+user-setup (1.1ubuntu2) dapper; urgency=low
+
+  * Backport from trunk (closes: Malone #16640):
+    - Fix up permissions of user's home directory in case a mount point was
+      created underneath it by partman.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 May 2006 17:03:06 +0100
+
+user-setup (1.1ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian for new root-login question (closes: Malone
+    #16139).
+  * Default passwd/root-login to false to match previous Ubuntu behaviour.
+  * As in previous Ubuntu versions, lock root password with "*", not "!".
+    I'm not sure what would happen if I changed this right before the
+    release of Dapper, but I don't want to find out.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 May 2006 15:49:57 +0100
 
 user-setup (1.1) unstable; urgency=low
 
@@ -1023,6 +2142,59 @@ user-setup (1.0) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Tue, 24 Jan 2006 22:14:22 +0100
 
+user-setup (0.05ubuntu7) dapper; urgency=low
+
+  * Change button order in oem-config's glade file. Malone #40226.
+
+ -- Tollef Fog Heen <tfheen@ubuntu.com>  Mon, 15 May 2006 12:28:44 +0200
+
+user-setup (0.05ubuntu6) dapper; urgency=low
+
+  * Remove Espresso integration, moved into espresso proper.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  5 Apr 2006 15:37:46 +0100
+
+user-setup (0.05ubuntu5) dapper; urgency=low
+
+  * espresso/usersetup.py:
+    - Tell the frontend to set full name and username from the debconf
+      database as default values for the corresponding fields.
+    - Use new username_error and password_error functions in frontends to
+      provide better error messages. Breaks espresso (<< 0.99.27).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  9 Mar 2006 17:45:48 +0000
+
+user-setup (0.05ubuntu4) dapper; urgency=low
+
+  [ Jonathan Riddell ]
+  * Remove GTK assumptions from espresso/usersetup.py. Breaks espresso (<<
+    0.99.19).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 28 Feb 2006 14:57:08 +0000
+
+user-setup (0.05ubuntu3) dapper; urgency=low
+
+  * Don't use perl to pass parameters to chpasswd.  Speeds up the live cd
+    a little bit.  (Backported from d-i svn.)
+
+ -- Tollef Fog Heen <tfheen@ubuntu.com>  Tue, 14 Feb 2006 14:44:35 +0100
+
+user-setup (0.05ubuntu2) dapper; urgency=low
+
+  * espresso/usersetup.py: Define prepare() instead of overriding
+    run_command(). Breaks espresso (<< 0.99.7).
+  * Split configuration-applying code out to espresso/usersetup_apply.py.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  2 Feb 2006 22:38:52 +0000
+
+user-setup (0.05ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * espresso/usersetup.py (__init__): Remove, unnecessary now.
+  * espresso/usersetup.py (run_command): Return exit status of command.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 23 Jan 2006 16:04:36 +0000
+
 user-setup (0.05) unstable; urgency=low
 
   [ Colin Watson ]
@@ -1038,6 +2210,30 @@ user-setup (0.05) unstable; urgency=low
     the deb
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 11 Jan 2006 07:58:27 +0100
+
+user-setup (0.04ubuntu3) dapper; urgency=low
+
+  * espresso/usersetup.py (error): Simplify slightly.
+  * Clear passwd/user-uid in oem-config and espresso modules.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 16 Jan 2006 23:58:27 +0000
+
+user-setup (0.04ubuntu2) dapper; urgency=low
+
+  * Add preliminary Espresso integration to user-setup. The interface may
+    well not be stable yet.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  4 Jan 2006 17:22:27 +0000
+
+user-setup (0.04ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Add an oem-config module to user-setup. Most of the code was previously
+    in oem-config.
+  * Fix check for whether a root password is going to be set while deciding
+    whether to make a non-root user (closes: Ubuntu #21269).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  2 Jan 2006 15:46:10 +0000
 
 user-setup (0.04) unstable; urgency=low
 
@@ -1077,6 +2273,18 @@ user-setup (0.04) unstable; urgency=low
   * Vietnamese (vi.po) by Clytie Siddall
 
  -- Colin Watson <cjwatson@debian.org>  Mon,  2 Jan 2006 14:05:32 +0000
+
+user-setup (0.03ubuntu1) dapper; urgency=low
+
+  * Port Ubuntu changes from passwd.config:
+    - Allow an empty root password, indicating the use of sudo.
+    - Default to the above and only offer the root password question in
+      expert mode.
+    - Add the initial user to the adm, dip, lpadmin, and scanner groups too,
+      and to the admin group if no root password is set.
+    - Adjust /etc/aliases to send root mail to the initial user.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun,  4 Dec 2005 10:25:05 +0000
 
 user-setup (0.03) unstable; urgency=low
 

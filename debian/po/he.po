@@ -345,3 +345,77 @@ msgstr "קביעת משתמשים וסיסמאות"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "קובע משתמשים וסיסמאות..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "האם להשתמש בסיסמה חלשה?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"הכנסת סיסמא אשר מכילה פחות משמונה תווים, אשר נחשבת חלשה מידי. יש לבחור סיסמא "
+"חזקה יותר."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "האם להצפין את תיקיית הבית שלך?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"הינך יכול להקנפג את תקיית הבית שלך עבור הצפנה, כך שכל הקבצים שיאוחסנו שם "
+"ישארו פרטיים גם אם מחשבך יגנב."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"המערכת תעגן בצורה חלקה את תקיית הבית המוצפנת שלך בכל פעם שתזדהה ותסיר אותה "
+"בצורה אוטומטית כשאר תצא מכל התהליכים הפעילים."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "הצפנת תיקיית הבית נכשלה"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"תוכנית ההתקנה כשלה הצפנת תיקיית הבית. תיקיית הבית שלך תהיה חשופה לאחר "
+"ההתקנה. דבר זה נובע לרב עקב תקלה, ויתכן שיש צורך לחקור ולהתקין מחדש."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr ""
+"בדוק את /var/log/syslog או את הקונסול הווירטואלי מספר 4 בשביל פרטים נוספים."

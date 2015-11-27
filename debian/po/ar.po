@@ -332,3 +332,76 @@ msgstr "إعداد المستخدمين وكلمات السر"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "تعيين المستخدمين وكلمات المرور..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "أأستخدم كلمة سر ضعيفة؟"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"لقد أدخلت كلمة سر مكونة من أقل من ثمانية أحرف، ويعد ذلك ضعيفاً جداً. يجب أن "
+"تختار كلمة سر أقوى."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "أأعمّ دليل المنزل؟"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"ربما تضبط مجلدك المنزلي غلى التعمية، في مثل هذه الحالة أي ملفات تخزن هناك "
+"تبقى محمية حتى لو سُرق الحاسوب لا قدر الله."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"سيوصل النظام دليل المنزل بسلاسة كلما تلج وسيفصله تلقائياً عند الخروج من جميع "
+"الجلسات الفاعلة."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "فشل تشفير دليل المنزل"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"فشل المثبت في إعداد تعمية دليل المنزل. سيكون دليل المنزل غير مشفَّر بعد "
+"التثبيت. يمكن أن تكون هذه علّة، و قد ترغب بالتحقق وإعادة التثبيت."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "تفقّد /var/log/syslog أو انظر الطرفية الافتراضية الرابعة للتفاصيل."

@@ -354,3 +354,76 @@ msgstr "Menata pengguna dan kata sandi"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Menata pengguna dan kata sandi..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Anda ingin menggunakan kata sandi yang lemah?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Anda memasukkan kata kunci yang terdiri atas kurang dari delapan karakter, "
+"yang mana dianggap kurang aman. Sebaiknya anda memilih kata kunci yang lebih "
+"aman."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Enkripsi direktori home anda?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Anda boleh mengkonfigurasi direktori rumah dengan enksipsi, sehingga semua "
+"berkas yang disimpan disana menjadi privasi bahkan jika komputer anda dicuri."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr "Sistem akan"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Penyandian direktori rumah gagal"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"Pemasang gagal menata penyandian direktori rumah. Direktori rumah Anda akan "
+"tak tersandi setelah pemasangan. Ini mungkin kutu, dan Anda mungkin ingin "
+"menyelidiki dan memasang ulang."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "Periksa /var/log/syslog atau lihat konsol maya no. 4."

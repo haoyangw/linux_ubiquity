@@ -347,3 +347,78 @@ msgstr "Nastavitev uporabnikov in gesel"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Nastavljanje uporabnikov in gesel ..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Uporabi šibko geslo?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Vnesli ste geslo, ki je sestavljeno iz manj kot osem znakov, zato je "
+"ocenjeno kot prešibko. Dobro bi bilo, da izberete močnejše geslo."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Zakodiram vašo domačo mapo?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Nastavite lahko, da se vaša domača mapa zakodira, tako da bodo datoteke, ki "
+"so tam shranjene, ostale zasebne, tudi če vaš računalnik ukradejo."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"Sistem bo vašo zakodirano domačo mapo neopazno priklopil vedno, ko se boste "
+"prijavili in samodejno odklopil, ko se boste odjavili iz vseh aktivnih sej."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Šifriranje domače mape ni uspelo"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"Namestitveni program ni uspel nastaviti šifriranja za domači direktorij. Vaš "
+"domači direktorij bo nešifriran po namestitvi. Verjetno gre za hrošča. Če "
+"hočete, bi lahko raziskali težavo in ponovno namestili sistem."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr ""
+"Preverite /var/log/syslog ali poglejte navidezno konzolo 4 za podrobnosti."

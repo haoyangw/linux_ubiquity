@@ -395,3 +395,79 @@ msgstr "Felhasználók és jelszavaik felvétele"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Felhasználók és jelszavaik beállítása..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "A megadott gyenge jelszót szeretné használni?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Kevesebb mint nyolc karaktert tartalmazó jelszót adott meg, ez a jelszó túl "
+"gyenge. Adjon meg erősebb jelszót."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Szeretné titkosítani a saját mappáját?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Beállíthatja a saját mappájának titkosítását, így az ott tárolt adatai akkor "
+"is biztonságban maradnak, ha ellopják a számítógépét."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"Bejelentkezéskor a rendszer automatikusan csatolja a titkosított saját "
+"könyvtárát, az összes aktív munkamenetből való kijelentkezéskor pedig "
+"leválasztja azt."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "A saját könyvtár titkosítása meghiúsult"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"A telepítő nem tudta beállítani a saját mappa titkosítását. A saját mappája "
+"telepítés után titkosítatlan marad. Ezt valószínűleg programhiba okozza, "
+"próbálja újratelepíteni a rendszert vagy megkeresni a hibát."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr ""
+"Részletekért nézze meg a /var/log/syslog fájlt vagy a 4. virtuális konzolt."

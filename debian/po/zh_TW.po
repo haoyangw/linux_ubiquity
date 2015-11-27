@@ -331,3 +331,71 @@ msgstr "設定使用者及密碼"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "正在設定使用者及密碼……"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "使用弱密碼？"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr "您輸入一個少於八個字元組成的密碼，太弱了。您應該選用一個強點的密碼。"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "加密您的個人目錄？"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"你可以設定要加密電腦上的家目錄，這樣就算電腦被偷走了，還是可以保持你的隱私。"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr "系統將您登入時無縫掛載加密後的家目錄，並在登出所有連線時自動卸載"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "家目錄加密錯誤"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"安裝程式設定家目錄加密失敗。您的家目錄在安裝完成後將不會被加密。這也許是一個"
+"程式錯誤，您也許想要調查並重新安裝。"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "請查看 /var/log/syslog 或是第四個虛擬主控台來獲得詳細訊息。"

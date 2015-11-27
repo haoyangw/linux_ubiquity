@@ -358,3 +358,83 @@ msgstr "Ρύθμιση χρηστών και κωδικών πρόσβασης"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Ρύθμιση χρηστών και κωδικών πρόσβασης..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Χρήση αδύναμου κωδικού;"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Έχετε εισάγει έναν κωδικό πρόσβασης που αποτελείται από λιγότερους από οκτώ "
+"χαρακτήρες, το οποίο θεωρείται πολύ ασθενές. Θα πρέπει να επιλέξετε έναν "
+"ισχυρότερο κωδικό."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Κρυπτογράφηση του προσωπικού σας φακέλου;"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Μπορείτε να ρυθμίσετε το προσωπικό σας φάκελο για την κρυπτογράφηση, έτσι "
+"ώστε τα αρχεία που αποθηκεύετε εκεί να παραμείνουν ιδιωτικά, ακόμη και αν ο "
+"υπολογιστής σας κλαπεί."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"Το σύστημα θα προσαρτά αυτόματα τον κρυπτογραφημένο αρχικό σας φάκελο κάθε "
+"φορά που θα συνδέεστε και αυτομάτως θα τον αποπροσαρτά όταν θα αποσυνδέεστε "
+"απ' όλες τις ενεργές συνεδρίες."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Απέτυχε η κρυπτογράφηση του προσωπικού σας φακέλου"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"Το πρόγραμμα εγκατάστασης απέτυχε να κρυπτογραφήσει τον προσωπικό σας "
+"φάκελο. Όταν ολοκληρωθεί η εγκατάσταση, ο προσωπικός σας φάκελος δε θα "
+"διαθέτει κρυπτογράφηση. Κατά πάσα πιθανότητα προέκυψε σφάλμα. Μπορείτε να "
+"προσπαθήσετε να το διερευνήσετε και να κάνετε νέα εγκατάσταση."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr ""
+"Ελέγξτε το αρχείο /var/log/syslog ή δείτε την εικονική κονσόλα 4 για "
+"λεπτομέρειες."

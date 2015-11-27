@@ -352,3 +352,77 @@ msgstr "Настройка учётных записей пользовател�
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Настройка учётных записей пользователей и паролей..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Использовать слабый пароль?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"Введённый вами пароль состоит менее чем из восьми символов, поэтому он "
+"является слабым. Вы должны выбрать более сильный пароль."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Зашифровать домашний каталог?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"Шифрование домашнего каталога позволит сохранить в тайне вашу личную "
+"информацию, даже если ваш компьютер украдут."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"Система будет незаметно монтировать зашифрованный домашний каталог каждый "
+"раз при входе и размонтировать его при выходе."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Шифрование домашнего каталога не удалось."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"Установщику не удалось зашифровать домашний каталог. Ваш домашний каталог "
+"будет незашифрованным после установки. Возможно это ошибка, которую вам "
+"следует изучить и осуществить переустановку системы."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "Подробности смотрите в файле /var/log/syslog или на консоли 4."

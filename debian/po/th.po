@@ -322,3 +322,74 @@ msgstr "ตั้งบัญชีผู้ใช้และรหัสผ่
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "กำลังตั้งบัญชีผู้ใช้และรหัสผ่าน..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "ใช้รหัสผ่านแบบสั้น?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"คุณเลือกรหัสผ่านที่มีตัวอักษรน้อยกว่า8ตัว ซึ่งถือว่าง่ายมากไม่ปลอดภัย คุณควรเลือกรหัสผ่านที่ยาวกว่านี้"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "เข้ารหัสแฟ้มบ้านของคุณ?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"คุณอาจเลือกที่จะเข้ารหัสแฟ้มบ้านของคุณ "
+"เพื่อที่บุคคลอื่นจะไม่สามารถอ่านข้อมูลได้เมื่อเครื่องคอมพิวเตอร์ถูกขโมยไป"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr "ระบบจะเมานท์แฟ้มบ้านของคุณที่เข้ารหัสไว้ทุกครั้งที่คุณล็อกอินและเลิกเมานท์โดยอัตโนมัตืทุกครั้งที่คุณปิดวาระทั้งหมดที่ทำงานอยู่"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "การเข้ารหัสไดเรกทอรีบ้านล้มเหลว"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"ตัวติดตั้งทำการตั้งค่าการเข้ารหัสไดเรกทอรีบ้านล้มเหลว "
+"ไดเรกทอรีบ้านของคุณจะไม่ถูกเข้ารหัสหลังการติดตั้งเสร็จ นี่เป็นจุดบกพร่อง, "
+"คุณสามารถหาสาเหตุแล้วติดตั้งใหม่"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "กรุณาตรวจสอบ /var/log/syslog หรือดูที่คอนโซลเสมือนที่ 4 เพื่อดูรายละเอียด"

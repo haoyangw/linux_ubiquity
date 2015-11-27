@@ -351,3 +351,77 @@ msgstr "ব্যবহারকারী ও পাসওয়ার্ড নি
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "ব্যবহারকারী ও পাসওয়ার্ড নির্ধারণ করা হচ্ছে..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "দুর্বল পাসওয়ার্ড ব্যবহার করা হবে?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"আপনি যে পাসওয়ার্ড দিয়েছেন তাতে আটটির কম অক্ষর রয়েছে, যা অত্যন্ত দুর্বল হিসেবে "
+"বিবেচনা করা হয়। আপনার একটি শক্তিশালী পাসওয়ার্ড নির্বাচন করা উচিত।"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "প্রধান ডিরেক্টরি এনক্রিপ্ট করা হবে কি?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"আপনি আপনার প্রধান ডিরেক্টরি এনক্রিপশনের জন্য কনফিগার করতে পারেন, যাতে আপনার "
+"কম্পিউটার চুরি হয়ে গেলেও ব্যক্তিগত যেকোন ফাইল সেখানে সংরক্ষিত অবস্থায় থাকে।"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"সব সক্রিয় সেশনে প্রতিবার লগইন করার সময় সিস্টেম আপনার এনক্রিপ্টকৃত প্রধান ডিরেক্টরি "
+"মাউন্ট করবে এবং লগআউট করার সময় স্বয়ংক্রিয়ভাবে আনমাউন্ট করবে।"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "প্রধান ডিরেক্টরি এনক্রিপশন ব্যর্থ"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"ইনস্টলার প্রধান ডিরেক্টরির এনক্রিপশন সেট আপ করতে ব্যর্থ। ইনস্টলেশনের পর আপনার প্রধান "
+"ডিরেক্টরি আনএনক্রিপ্ট করা হবে। এটা সম্ভবত একটি বাগ, আপনি হয়ত অনুসন্ধান এবং পুনরায় "
+"ইনস্টল করতে পারেন।"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "বিস্তারিত জানার জন্য /var/log/syslog পড়ুন অথবা চতুর্থ ভার্চুয়াল কনসোল দেখুন।"

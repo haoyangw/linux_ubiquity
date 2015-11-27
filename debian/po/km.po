@@ -321,3 +321,76 @@ msgstr "រៀប​ចំ​អ្នក​ប្រើ និង ពាក្�
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "កំពុង​កំណត់​អ្នក​ប្រើ និង ពាក្យ​សម្ងាត់​..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "ប្រើពាក្យសម្ងាត់ខ្សោយឬ ?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"អ្នក​បាន​បញ្ចូល​​ពាក្យសម្ងាត់​ដែល​​មាន​អក្សរ​​តិច​ជាង​​ប្រាំបី​តួ​​ ដែល​ត្រូវ​បាន​ចាត់​ទុក​ថា​ខ្សោយ​ពេក​ ។ ​អ្នក​គួរ​តែ​ជ្រើស​"
+"ពាក្យសម្ងាត់​ខ្លាំង​ជាង​នេះ​ ។"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "អ៊ិនគ្រីប​ថត​ផ្ទះ​របស់​អ្នក​ឬ​ ?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"អ្នក​អាច​កំណត់​រចនាសម្ព័ន្ធ​ថត​ផ្ទះ​របស់​អ្នក​​ សម្រាប់​ការ​អ៊ិនគ្រីប​​ ដូច​ដែល​ឯកសារ​មួយ​ចំនួន​​បាន​រក្សាទុក​ជា​ឯកជន​ "
+"ប្រសិន​បើ​កុំព្យូទ័រ​របស់​អ្នក​ត្រូវ​បាន​ចោរលួច ។"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"ប្រព័ន្ធ​នឹង​ម៉ោន​​ថត​ផ្ទះ​ដែល​បាន​អ៊ិនគ្រីប​របស់​អ្នក​ ​គ្រប់​ពេល​ដែល​អ្នក​ចូល​ ​ហើយ​នឹង​​អាន់ម៉ោន​ដោយ​ស្វ័យ​ប្រវត្តិ​​ នៅ​​ពេល​"
+"ដែល​អ្នក​ចេញ​ពី​សម័យ​ទាំង​អស់​ដែល​សកម្ម​​ ។"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "បាន​បរាជ័យ​ការ​អ៊ិនគ្រីប​ថត​ផ្ទះ"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"បាន​បរាជ័យ​ ដើម្បី​រៀបចំ​ការ​អ៊ិនគ្រីប​ថត​ផ្ទះ​ ។​ ថត​ផ្ទះ​របស់​អ្នក​​នឹង​អាន់ម៉ោន​ ក្រោយ​ពេល​ការ​ដំឡើង​ ។ វា​ប្រហែល​"
+"ជា​មាន​កំហុស​​ អ្នក​អាច​ស្វែងរក​ ហើយ​ដំឡើង​ឡើង​វិញ​ ។"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "សម្រាប់​ព័ត៌មាន​លម្អិត សូម​ពិនិត្យ​មើល /var/log/syslog ឬ មើលកុងសូល​និម្មិត​ទី ៤ ។"

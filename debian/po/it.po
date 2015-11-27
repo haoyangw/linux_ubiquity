@@ -362,3 +362,79 @@ msgstr "Impostazione utenti e password"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "Impostazione utenti e password..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "Usare una password non sicura?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"È stata inserita una password di meno di otto caratteri che viene "
+"considerata non sicura. È consigliato scegliere una password migliore."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "Cifrare la propria directory personale?"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"È possibile configurare la propria directory personale affinché venga "
+"cifrata, in modo che i file archiviati al suo interno mantengano la loro "
+"riservatezza anche se il computer viene rubato."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"Il sistema attiverà automaticamente la directory personale cifrata a ogni "
+"accesso e la disattiverà al termine della sessione."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "Cifratura della directory home non riuscita"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"Il programma di installazione non è riuscito a impostare la directory home "
+"cifrata. La propria directory home non sarà cifrata una volta completata "
+"l'installazione. Questo è probabilmente un bug e potrebbe essere necessario "
+"eseguire nuovamente l'installazione."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr "Controllare /var/log/syslog o la console virtuale 4 per i dettagli."

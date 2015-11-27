@@ -342,3 +342,80 @@ msgstr "ユーザとパスワードのセットアップ"
 #: ../user-setup-udeb.templates:19001
 msgid "Setting users and passwords..."
 msgstr "ユーザとパスワードをセットアップ中..."
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid "Use weak password?"
+msgstr "脆弱なパスワードを使いますか？"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:20001
+msgid ""
+"You entered a password that consists of less than eight characters, which is "
+"considered too weak. You should choose a stronger password."
+msgstr ""
+"入力したパスワードは8文字未満であり、短すぎると思われます。より強力なパスワー"
+"ドを選ぶべきでしょう。"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid "Encrypt your home directory?"
+msgstr "ホームディレクトリを暗号化しますか？"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"You may configure your home directory for encryption, such that any files "
+"stored there remain private even if your computer is stolen."
+msgstr ""
+"たとえコンピュータの盗難に遭ったとしても、ホームディレクトリに保存されている"
+"全てのファイルが保護されるように、ホームディレクトリの暗号化を設定することが"
+"できます。"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:21001
+msgid ""
+"The system will seamlessly mount your encrypted home directory each time you "
+"login and automatically unmount when you log out of all active sessions."
+msgstr ""
+"そうすることで、システムはログイン毎に暗号化されたホームディレクトリをマウン"
+"トし、ログアウト時には自動的にアンマウントを行います。"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Home directory encryption failed"
+msgstr "ホームディレクトリの暗号化に失敗しました"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid ""
+"The installer failed to set up home directory encryption. Your home "
+"directory will be unencrypted after installation. This is probably a bug, "
+"and you may wish to investigate and reinstall."
+msgstr ""
+"インストーラはホームディレクトリを暗号化することができませんでした。ホーム"
+"ディレクトリはインストール後に復号化されます。これはおそらくバグなので、調査"
+"して再インストールすべきです。"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../user-setup-udeb.templates:22001
+msgid "Check /var/log/syslog or see virtual console 4 for the details."
+msgstr ""
+"詳細については、/var/log/syslog を確認するか、仮想コンソール 4 を見てくださ"
+"い。"
