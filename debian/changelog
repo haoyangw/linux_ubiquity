@@ -1,9 +1,10 @@
-base-installer (1.158) UNRELEASED; urgency=medium
+base-installer (1.158) unstable; urgency=medium
 
+  [ Cyril Brulebois ]
   * Use -arch variant for both dh_install and dh_installdebconf overrides,
     fixing FTBFS with -A (Closes: #806218).
 
- -- Cyril Brulebois <kibi@debian.org>  Wed, 25 Nov 2015 17:52:32 +0100
+ -- Christian Perrier <bubulle@debian.org>  Fri, 27 Nov 2015 07:13:36 +0100
 
 base-installer (1.157) unstable; urgency=medium
 
