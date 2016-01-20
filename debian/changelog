@@ -1,3 +1,10 @@
+clock-setup (0.127) UNRELEASED; urgency=medium
+
+  * Revert "Disable e2fsck superblock time check if RTC is set to local time".
+    This is no longer needed since e2fsprogs version 1.42.13.
+
+ -- Ben Hutchings <ben@decadent.org.uk>  Wed, 20 Jan 2016 23:26:18 +0000
+
 clock-setup (0.126) unstable; urgency=medium
 
   [ Updated translations ]
