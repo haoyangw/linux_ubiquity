@@ -1,3 +1,9 @@
+partman-xfs (58) UNRELEASED; urgency=medium
+
+  * Use HTTPS for Vcs-* URLs, and link to cgit rather than gitweb.
+
+ -- Colin Watson <cjwatson@debian.org>  Fri, 29 Jan 2016 13:35:22 +0000
+
 partman-xfs (57) unstable; urgency=medium
 
   * Set xfs fstab passno to zero, as there is no xfs fsck script.
