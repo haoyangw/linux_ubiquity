@@ -13,7 +13,7 @@ Package: keyboard-configuration
 Section: utils
 Architecture: all
 Multi-Arch: foreign
-Depends: ${misc:Depends}, liblocale-gettext-perl, initscripts
+Depends: ${misc:Depends}, liblocale-gettext-perl
 Pre-Depends: debconf (>= 1.5.34)
 Breaks: console-setup (<< 1.71), console-setup-mini (<< 1.47)
 Replaces: console-setup (<< 1.47), console-setup-mini (<< 1.47)
@@ -71,8 +71,9 @@ Section: utils
 Priority: optional
 Architecture: all
 Multi-Arch: foreign
-Depends: kbd (>= 0.99-12) | console-tools (>= 1:0.2.3-16), keyboard-configuration (= ${source:Version}), ${misc:Depends}
+Depends: kbd (>= 0.99-12) | console-tools (>= 1:0.2.3-16), keyboard-configuration (= ${source:Version}), ${misc:Depends}, initscripts
 Suggests: console-setup
+Conflicts: console-setup-freebsd
 Breaks: console-terminus, console-cyrillic (<= 0.9-11), console-setup (<< 1.71)
 Replaces: console-terminus, console-setup (<< 1.71)
 Provides: console-terminus
@@ -85,8 +86,9 @@ Section: utils
 Priority: optional
 Architecture: all
 Multi-Arch: foreign
-Depends: vidcontrol, kbdcontrol, keyboard-configuration (= ${source:Version}), ${misc:Depends}
+Depends: vidcontrol, kbdcontrol, keyboard-configuration (= ${source:Version}), ${misc:Depends}, initscripts
 Suggests: console-setup
+Conflicts: console-setup-linux
 Breaks: console-setup (<< 1.71)
 Replaces: console-setup (<< 1.71)
 Description: FreeBSD specific part of console-setup

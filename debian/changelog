@@ -1,3 +1,53 @@
+console-setup (1.138) unstable; urgency=medium
+
+  [ Anton Zinoviev ]
+  * Changes in setupcon:
+    - new option -t|--terminal-only.  The functionality of the
+      old command 'setupcon -f' is now covered by 'setupcon -f -t';
+    - new options --current-tty and --print-commands-only;
+    - on Linux 'setupcon --save' creates in /etc/console-setup/
+      configuration scripts for faster boot configuration;
+    - on Linux load the font and the console map using only one
+      setfont command;
+    - when the keyboard model is unknown, use a default value and
+      issue a warning.  Closes: #751955, #788441.  Apply a patch about
+      KMAP by Michal Maruska;
+    - more robust test whether /etc is writable, closes: #810246;
+    - setup-dir: configure only the keyboard and only the current
+      console.  Create a flag file /run/console-setup/keymap_loaded so
+      that we can avoid loading the keyboard second time.
+  * Changes in ckbcomp:
+    - remove the 'use locale' pragma as suggested by Klaus Ethgen.
+      Closes: #810538.
+  * kbdcompiler: create a log file ckbcomp.log.
+  * On Linux: use precomputed scripts and Udev to configure the console.
+    Closes: #759657, #763695.
+  * On Linux: move init.d/console-setup.sh out of singe user mode.
+    Closes: #796603, #816090.
+  * Move the init scripts from keyboard-configuration to
+    console-setup-linux and console-setup-freebsd.  Closes: #805928.
+    Give them a .sh extension to make them sourcable.  Move the
+    dependency on initscripts to these two packages.  Closes: #804988.
+  * postinst: run update-rc.d with parameter 'defaults'. Closes: #722064.
+  * Put db_stop near the end of console-setup.postinst.  Redirect all
+    output of setupcon to /dev/null.  Hopefully, this
+    closes: #782753, #776101.
+  * debian/keyboard_present.sh: add a pattern for Bluetooth keyboards,
+    closes: #807945.
+  * keyboard-configuration.config: the Serbian keyboard layout is 'rs',
+    not 'cs'.  For Bulgarian consider bg,bg as unsupported by Debconf.  Do
+    not set default variant 'bds' for Bulgarian or 'latin' for Serbian but
+    use default values instead.  Closes: #778721, #778722.
+  * Remove Keyboard/locale/lib/ from the source package.  Closes: #787528
+  * bug-control: add systemd to the packages in the package-status list.
+  * Make the builds reproducible.  Thanks to Reiner Herrmann for the
+    patch.  Closes: #775531.
+  * Minor clarifications in man/keyboard.5
+  * Make console-setup-linux and console-setup-freebsd conflict with each
+    other so that lintian is pleased.
+
+ -- Anton Zinoviev <zinoviev@debian.org>  Wed, 02 Mar 2016 20:33:33 +0300
+
 console-setup (1.137) unstable; urgency=medium
 
   [ Anton Zinoviev ]
@@ -252,7 +302,7 @@ console-setup (1.111) unstable; urgency=low
     - Fix bugs related to setupcon VARIANT.  Thanks to Trent W. Buck,
       closes: #743476.
   * Mark all packages as "Multi-Arch: foreign".  Thanks to Guillem Jover
-    and Noel David Torres Taño, closes: #693922.
+    and Noel David Torres Taño, closes: #694679.
   * keyboard.5: add https://wiki.archlinux.org/index.php/X_KeyBoard_extension
     as another source for further information.
   * setupcon.1: document the options --save-keyboard and --setup-dir to be

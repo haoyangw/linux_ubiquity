@@ -7,7 +7,7 @@ build-any:
 
 
 %.gz : %
-	gzip -9 <$< >$@
+	gzip -9n <$< >$@
 
 # All available non-legacy font faces
 FACES = Fixed13 Fixed14 Fixed15 Fixed16 \
@@ -335,6 +335,8 @@ good_psf_fonts : $(GOOD_PSF_FONTS)
 gzipped_good_psf_fonts : $(GZIPPED_GOOD_PSF_FONTS)
 
 uuencoded_good_raw_fonts : $(UUENCODED_GOOD_RAW_FONTS)
+
+gzipped_psf_fonts : $(GZIPPED_PSF_FONTS)
 
 
 SCRNMAPS = $(addsuffix .scm, $(ENCODING_FONTSET))
