@@ -1,10 +1,10 @@
-partman-basicfilesystems (123) UNRELEASED; urgency=medium
+partman-basicfilesystems (123) unstable; urgency=medium
 
   * Force ext2 filesystem creation with "-F" so that D-I doesn't
     "hang" when re-using an existing partition in some situations.
     Closes: #817174
 
- -- Christian Perrier <bubulle@debian.org>  Mon, 21 Mar 2016 22:38:59 +0100
+ -- Christian Perrier <bubulle@debian.org>  Mon, 21 Mar 2016 22:40:27 +0100
 
 partman-basicfilesystems (122) unstable; urgency=medium
 
