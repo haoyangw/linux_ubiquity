@@ -1,3 +1,25 @@
+console-setup (1.143) unstable; urgency=medium
+
+  [ Anton Zinoviev ]
+  * Use non-recursive make-files.  Closes: #767260.  Some ideas borrowed
+    from http://mischasan.wordpress.com.
+  * New configuration variable BEEP controlling the style of the system
+    beep.  Documented in console-setup(5).
+  * console-setup-{linux,freebsd}: Add an alternative dependency
+    init-system-helpers (>= 1.29~) to initscripts.  Closes: #804988.
+  * keyboard-setup.sh.init: remove the unnecessary "Should-Start: keymap
+    udev".  Thanks to Felipe Sateler for the helpful discussion.
+  * Move the main logic out of the init.d scripts into scripts installed in
+    /lib/console-setup.
+  * console-setup.service: move this service out of single user mode.  Do
+    not require to run it before getty.
+  * Keyboard/kbdcompiler: generate properly the precomiled keymaps for
+    console-setup-mini; they have been totaly broken for a while...
+  * Keyboard/{xmlreader,compose_translator}: use utf8 instead of the
+    deprecated encoding pragma.
+
+ -- Christian Perrier <bubulle@debian.org>  Sun, 22 May 2016 08:47:29 +0200
+
 console-setup (1.142) unstable; urgency=medium
 
   [ Updated translations ]
@@ -54,7 +76,7 @@ console-setup (1.138) unstable; urgency=medium
   * kbdcompiler: create a log file ckbcomp.log.
   * On Linux: use precomputed scripts and Udev to configure the console.
     Closes: #759657, #763695.
-  * On Linux: move init.d/console-setup.sh out of singe user mode.
+  * On Linux: move init.d/console-setup.sh out of single user mode.
     Closes: #796603, #816090.
   * Move the init scripts from keyboard-configuration to
     console-setup-linux and console-setup-freebsd.  Closes: #805928.
