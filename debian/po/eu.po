@@ -3,65 +3,33 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of eu.po to Euskara
-# Basque messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# Translations from iso-codes:
-# Copyright (C)
-# Translations from KDE:
-# Piarres Beobide <pi@beobide.net>, 2004-2009, 2011.
-# Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2008, 2010.
-# Mikel Olasagasti <hey_neken@mundurat.net>, 2004.
-# Piarres Beobide Egaña <pi@beobide.net>, 2004,2006,2007, 2008, 2009.
-# Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2010.
-# Free Software Foundation, Inc., 2002.
-# Alastair McKinstry <mckinstry@computer.org>, 2002.
-# Marcos Goienetxe <marcos_g@infonegocio.com>, 2002.
-# Piarres Beobide <pi@beobide.net>, 2008.
-# Xabier Bilbao <xabidu@gmail.com>, 2008.
-msgid ""
-msgstr ""
-"Project-Id-Version: eu\n"
-"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2012-10-19 19:41+0200\n"
-"Last-Translator: Iñaki Larrañaga Murgoitio <dooteo@zundan.com>\n"
-"Language-Team: debian-l10n-eu@lists.debian.org\n"
-"Language: eu\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"Content-Transfer-Encoding=UTF-8Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr "Kokatu gabeko bolumen fisikoak:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr "Bolumen taldeak:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr "Erabilitako bolumen fisikoak:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr "Bolumen logikoa hornitzen du:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -72,7 +40,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr "bat ere ez"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -83,7 +51,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr "bat ere ez"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -94,7 +62,7 @@ msgstr "bat ere ez"
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr "Konfiguratu bolumen logikoen kudeatzailea"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -102,7 +70,7 @@ msgstr "Konfiguratu bolumen logikoen kudeatzailea"
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr "BF"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -110,7 +78,7 @@ msgstr "BF"
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr "LVM ${VG} bolumen taldeak erabilia"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -119,7 +87,7 @@ msgstr "LVM ${VG} bolumen taldeak erabilia"
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr "Bistaratu konfigurazioaren xehetasunak"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -128,7 +96,7 @@ msgstr "Bistaratu konfigurazioaren xehetasunak"
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr "Sortu bolumen taldea"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -137,7 +105,7 @@ msgstr "Sortu bolumen taldea"
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr "Ezabatu bolumen taldea"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -146,7 +114,7 @@ msgstr "Ezabatu bolumen taldea"
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr "Hedatu bolumen taldea"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -155,7 +123,7 @@ msgstr "Hedatu bolumen taldea"
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr "Murriztu bolumen taldea"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -164,7 +132,7 @@ msgstr "Murriztu bolumen taldea"
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr "Sortu bolumen logikoa"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -173,7 +141,7 @@ msgstr "Sortu bolumen logikoa"
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr "Ezabatu bolumen logikoa"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -182,14 +150,14 @@ msgstr "Ezabatu bolumen logikoa"
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr "Amaitu"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Aldaketak diskoan idaztea eta LVM konfiguratzea nahi duzu?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -200,8 +168,6 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Bolumen Logikoen Kudeatzailea konfiguratu baino lehen, uneko partizio-eskema "
-"idatzi behar da diskoan.  Aldaketa horiek ezin dira desegin."
 
 #. Type: boolean
 #. Description
@@ -213,10 +179,6 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"Bolumen Logiko Kudeatzailea konfiguratu eta gero, bolumen fisikoak dituen "
-"diskoetako partizioetan beste aldaketarik ezin da egin instalazio prozesuan. "
-"Jarraitu aurretik erabaki gustura zauden disko hauetako uneko partizio "
-"eskemarekin."
 
 #. Type: boolean
 #. Description
@@ -224,7 +186,6 @@ msgstr ""
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
 msgstr ""
-"Uneko partizio-eskema bere horretan uztea eta LVM konfiguratzea nahi duzu?"
 
 #. Type: boolean
 #. Description
@@ -236,37 +197,34 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"Bolumen Logikoen Kudeatzailea konfiguratu eta gero, bolumen fisikoak dituen "
-"diskoetako partizioetan beste aldaketarik ezin da egin. Jarraitu aurretik "
-"erabaki gustura zauden disko hauetako uneko partizio-eskemarekin."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr "Ezin izan da LVM konfiguratu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
-msgstr "Errorea gertatu da aldaketak diskoetan idaztean."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Bolumen Logikoen Kudeatzailearen konfigurazioa abortatu egin da."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr "LVM bolumen fisikoa"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -274,21 +232,21 @@ msgstr "LVM bolumen fisikoa"
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr "lvm"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr "LVM konfiguratzeko ekintza:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr "Uneko LVM konfigurazioaren laburpena:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -300,31 +258,27 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
-" Bolumen Fisiko Libreak:         ${FREE_PVS}\n"
-" Erabilitako Bolumen fisikoak:  ${USED_PVS}\n"
-" Bolumen Taldeak:          ${VGS}\n"
-" Bolumen Logikoak:        ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr "Uneko LVM konfigurazioa:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr "Bolumen talde berriaren gailuak:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr "Hautatu bolumen talde berriaren gailuak."
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -338,21 +292,21 @@ msgstr "Hautatu bolumen talde berriaren gailuak."
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr "Gailu bat edo gehiago hauta ditzakezu."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr "Bolumen taldearen izena:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr "Sartu bolumen talde berriarentzat erabili nahi duzun izena."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -366,7 +320,7 @@ msgstr "Sartu bolumen talde berriarentzat erabili nahi duzun izena."
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr "Ez da bolumen fisikorik hautatu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -376,29 +330,27 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
-"Bolumen fisikorik ez da hautatu. Bolumen talde berria sortzeko ahalegina "
-"abortatu egin da."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr "Ez da bolumen taldearen izenik eman"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr "Ez da bolumen taldearentzako izenik adierazi. Sartu izen bat."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr "Bolumen taldearen izena lehendik erabilita dago"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -408,15 +360,13 @@ msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
 msgstr ""
-"Hautatutako bolumen taldearen izena lehendik erabilita dago. Aukeratu beste "
-"izen bat."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr "Bolumen taldearen izena gailuaren izenarekin teilakatuta dago"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -426,24 +376,20 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
-"Hautatutako bolumen taldearen izena lehendik dagoen gailu baten izenarekin "
-"teilakatuta dago. Aukeratu beste izen bat."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
-#, fuzzy
-#| msgid "Error while deleting volume group"
 msgid "Error while creating volume group"
-msgstr "Errorea bolumen taldea ezabatzean"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr "Ezin izan da ${VG} bolumen taldea sortu."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -464,21 +410,21 @@ msgstr "Ezin izan da ${VG} bolumen taldea sortu."
 #: ../partman-lvm.templates:53001 ../partman-lvm.templates:57001
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
-msgstr "Egiaztatu /var/log/messages edo ikusi 4. kontsola xehetasunetarako."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr "Ezabatu beharreko bolumen taldea:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr "Hautatu ezabatu nahi duzun bolumen taldea."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -495,7 +441,7 @@ msgstr "Hautatu ezabatu nahi duzun bolumen taldea."
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr "Ez da bolumen talderik aurkitu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -509,35 +455,35 @@ msgstr "Ez da bolumen talderik aurkitu"
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr "Ez da bolumen talderik aurkitu."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr "Bolumen taldea agian lehendik ezabatuta dago."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr "Bolumen taldea benetan ezabatu nahi duzu?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr "Berretsi ${VG} bolumen taldea kendu nahi duzula."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr "Errorea bolumen taldea ezabatzean"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -547,43 +493,41 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
-"Hautatutako bolumen taldea ezin izan da ezabatu. Agian bolumen logikoetako "
-"bat edo gehiago unean erabiltzen ari dira."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr "Ezin da bolumen talderik ezabatu."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr "Hedatu beharreko bolumen taldea:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr "Hautatu hedatu nahi duzun bolumen taldea."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr "Bolumen taldeari gehitu beharreko gailuak:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
-msgstr "Hautatu bolumen taldeari gehitzea nahi duzun gailuak."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -593,15 +537,13 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
-"Ez da bolumen fisikorik hautatu. Bolumen taldea hedatzea bertan behera utzi "
-"da."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr "Errorea bolumen taldea hedatzean"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -611,43 +553,41 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
-"Ezin izan zaio ${PARTITION} bolumen fisikoa gehitu hautatutako bolumen "
-"taldeari."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr "Ezin da bolumen talderik murriztu."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr "Murriztu beharreko bolumen taldea:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr "Hautatu murriztu nahi duzun bolumen taldea."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr "Bolumen taldetik ezabatzeko gailuak:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr "Hautatu gailuak bolumen taldetik ezabatzeko."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -656,14 +596,13 @@ msgstr "Hautatu gailuak bolumen taldetik ezabatzeko."
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
-"Ez da bolumen fisikorik hautatu. Bolumen taldea hedatzea abortatu egin da."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr "Errorea bolumen taldea murriztean"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -673,7 +612,6 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
-"Ezin izan da ${PARTITION} bolumen fisikoa kendu hautatutako bolumen taldetik."
 
 #. Type: error
 #. Description
@@ -684,30 +622,27 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
-"Ez da bolumen talde librerik aurkitu bolumen logiko berri bat sortzeko. "
-"Sortu bolumen fisiko eta bolumen talde gehiago, edo murriztu lehendik dagoen "
-"bolumen taldea."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr "Bolumen logikoaren izena:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr "Sartu bolumen logiko berrian erabili nahi duzun izena."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr "Bolumen taldea:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -716,21 +651,21 @@ msgstr "Bolumen taldea:"
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "Hautatu bolumen taldea (bolumen logiko berria bertan sortzeko)."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr "Ez da bolumen logikoaren izenik sartu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Ez da bolumen logikoaren izenik sartu. Idatzi izen bat."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -740,7 +675,7 @@ msgstr "Ez da bolumen logikoaren izenik sartu. Idatzi izen bat."
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr "Errorea bolumen logiko berria sortzean"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -750,15 +685,13 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
-"${LV} izena lehendik erabili du bolumen talde bereko (${VG}) beste bolumen "
-"logiko batek."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr "Bolumen logikoaren tamaina:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -769,9 +702,6 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
-"Sartu bolumen logiko berriaren tamaina. Formatua tamaina hauetan sar "
-"daiteke: 10K (kilobyte), 10M (megabyte), 10G (gigabyte), 10T (terabyte). "
-"Unitate lehenetsia megabyte da."
 
 #. Type: error
 #. Description
@@ -781,64 +711,62 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
-"Ezin izan da bolumen logiko berri bat (${LV}) sortu ${VG} bolumen taldean "
-"tamaina berriarekin ${SIZE}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr "Ez da bolumen logikorik aurkitu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr "Ez da bolumen logikorik aurkitu.  Lehenbizi, sortu bolumen logiko bat."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr "Bolumen logikoa:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr "Hautatu ezabatu beharreko bolumen logikoa."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr "BT-an ${VG}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr "Errorea bolumen logikoa ezabatzean"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "Ezin izan da ${VG} bolumen taldeko ${LV} bolumen logikoa ezabatu."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr "Ez da bolumen fisiko erabilgarririk aurkitu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -849,17 +777,13 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"Bolumen fisikorik (hau da, partiziorik) ez da aurkitu sisteman. Baliteke "
-"bolumen fisiko guztiak lehendik erabilita egotea. Agian behar diren nukleo-"
-"modulu batzuk kargatu edo disko gogorretan partizioak berriro egin beharko "
-"dituzu."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr "Bolumen Logikoen Kudeatzailea ez dago erabilgarri"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -869,29 +793,27 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
-"Uneko nukleoak ez du Bolumen Logikoen Kudeatzailea onartzen. Agian lvm-mod "
-"kargatu behar da."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr "Errorea bolumen fisikoa hasieratzean"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr "Ezin izan da ${PV} bolumen fisikoa hasieratu."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr "Bolumen logiko edo bolumen talde izen baliogabea"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -904,25 +826,20 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Bolumen logiko edo bolumen taldeen izenek karaktere alfanumerikoak, "
-"marratxoa, plus, puntu eta azpimarrak soilik izan dezakete. 128 karaktere "
-"edo gutxiago izan behar ditu eta ezin da marratxoaz hasi. \".\" eta \"..\" "
-"izenak ez daude baimenduta. Honez gain, bolumen logikoen izenak ezin dira "
-"\"snapshot\" hitzarekin hasi."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr "Aukeratu beste izen bat."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr "Bolumen logikoko datu guztiak ezabatu?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -932,29 +849,27 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
-"Hautatutako gailuak dagoeneko baditu ezabatu egingo diren hurrengo LVM "
-"bolumen logiko, bolumen taldeak eta bolumen fisikoak:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr "Ezabatu beharreko bolumen logikoa(k): ${LVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr "Ezabatu beharreko bolumen taldea(k): ${VGTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr "Ezabatu beharreko bolumen fisikoa(k): ${PVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -964,15 +879,13 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
-"Kontutan izan honek betirako ezabatuko duela bolumen logikoetan dauden "
-"edozein datu."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr "Ezin dira LVM datuak automatikoki ezabatu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -984,16 +897,13 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
-"Hautatutako gailuko bolumen taldeak beste gailuetako bolumen fisikoak ere "
-"badirenez, ez da segurua beraien LVM datuak automatikoki ezabatzea. Gailu "
-"hau partizioak egiteko erabili nahi baduzu, lehenik bere LVM datuak ezabatu."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
 msgid "Logical Volume Management"
-msgstr "Bolumen logiko kudeaketa"
+msgstr ""
 
 #. Type: note
 #. Description
@@ -1005,10 +915,6 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
-"Sistema kudeatzaileen egoera arrunt bat da disko partizio batenbat "
-"(normalean garrantzitsuena) leku gabe geratzea beste partizio batenbat "
-"erabili gabe dagoelarik. Bolumen logiko kudeatzaileak (LVM) honetan lagun "
-"zaitzake."
 
 #. Type: note
 #. Description
@@ -1022,12 +928,6 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"LVM-ek disko edo partizio gailuak (\"bolumen fisikoak\") disko birtual bat "
-"sortzeko (\"Bolumen taldea\") konbinatzeko aukera ematen du, berau partizio "
-"birtualetan banatu daiteke (\"Bolumen logikoak\"). Bolumen talde eta bolumen "
-"logikoek zenbait disko fisiko batera ditzakete. Bolumen fisiko berriak "
-"edozein momentutan batu daitezke bolumen taldera eta bolumen logikoak "
-"bolumen taldean libre dagoen tokia hartzeko tamainaz aldatu daitezke."
 
 #. Type: note
 #. Description
@@ -1039,7 +939,3 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"LVM konfigurazio menuko elementuak erabili daitezke bolumen talde eta "
-"bolumen logikoak editatzeko. Behin partizio kudeaketa pantaila nagusira "
-"itzultzean, bolumen logikoak partizio arruntak bezala bistaraziko dira, eta "
-"hauek bezala erabili behar dira."

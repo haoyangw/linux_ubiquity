@@ -3,72 +3,33 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of el.po to
-# Greek messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-#
-# Translations from iso-codes:
-#     Translations taken from ICU SVN on 2007-09-09
-#   Panayotis Pakos <aeikineton@yahoo.com>
-# George Papamichelakis <george@step.gr>, 2004.
-# Emmanuel Galatoulas <galas@tee.gr>, 2004.
-# Konstantinos Margaritis <markos@debian.org>, 2004, 2006.
-# Greek Translation Team <debian-l10n-greek@lists.debian.org>, 2004, 2005.
-# quad-nrg.net <galaxico@quad-nrg.net>, 2005, 2006, 2007.
-# quad-nrg.net <yodesy@quad-nrg.net>, 2006, 2008.
-# QUAD-nrg.net <yodesy@quad-nrg.net>, 2006.
-# galaxico@quad-nrg.net <galaxico@quad-nrg.net>, 2009, 2011.
-# Emmanuel Galatoulas <galaxico@quad-nrg.net>, 2009, 2010.
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#   Free Software Foundation, Inc., 2004.
-#   Alastair McKinstry <mckinstry@computer.org>, 2001.
-#   QUAD-nrg.net <yodesy@quad-nrg.net>, 2006, 2010.
-#   Simos Xenitellis <simos@hellug.gr>, 2001.
-#   Konstantinos Margaritis <markos@debian.org>, 2004.
-#   Athanasios Lefteris <alefteris@gmail.com>, 2008.
-msgid ""
-msgstr ""
-"Project-Id-Version: el\n"
-"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2012-01-23 15:57+0200\n"
-"Last-Translator: galaxico <galaxico@quad-nrg.net>\n"
-"Language-Team: Greek <debian-l10n-greek@lists.debian.org>\n"
-"Language: el\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms:  nplurals=2; plural=(n != 1);\n"
-
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr "Μη αποδοθέντες φυσικοί τόμοι:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr "Ομάδες τόμων:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr "Χρησιμοποιεί τον φυσικό τόμο:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr "Παρέχει τον λογικό τόμο:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -79,7 +40,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr "καμία"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -90,7 +51,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr "καμία"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -101,7 +62,7 @@ msgstr "καμία"
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr "Ρύθμιση του Διαχειριστή Λογικών Τόμων"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -109,7 +70,7 @@ msgstr "Ρύθμιση του Διαχειριστή Λογικών Τόμων"
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr "PV"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -117,7 +78,7 @@ msgstr "PV"
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr "Είναι σε χρήση από την ομάδα τόμων ${VG} του LVM"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -126,7 +87,7 @@ msgstr "Είναι σε χρήση από την ομάδα τόμων ${VG} τ�
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr "Εμφάνιση των λεπτομερειών ρύθμισης"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -135,7 +96,7 @@ msgstr "Εμφάνιση των λεπτομερειών ρύθμισης"
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr "Δημιουργία ομάδας τόμων"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -144,7 +105,7 @@ msgstr "Δημιουργία ομάδας τόμων"
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr "Διαγραφή ομάδας τόμων"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -153,7 +114,7 @@ msgstr "Διαγραφή ομάδας τόμων"
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr "Επέκταση ομάδας τόμων"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -162,7 +123,7 @@ msgstr "Επέκταση ομάδας τόμων"
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr "Συρίκνωση ομάδας τόμων"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -171,7 +132,7 @@ msgstr "Συρίκνωση ομάδας τόμων"
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr "Δημιουργία λογικού τόμου"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -180,7 +141,7 @@ msgstr "Δημιουργία λογικού τόμου"
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr "Διαγραφή λογικού τόμου"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -189,14 +150,14 @@ msgstr "Διαγραφή λογικού τόμου"
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr "Ολοκλήρωση"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Να αποθηκευθούν οι αλλαγές και να γίνει η ρύθμιση του LVM;"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -207,9 +168,6 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Πριν γίνει η ρύθμιση του Διαχειριστή Λογικών Τόμων (Logical Volume Manager), "
-"θα πρέπει πρώτα να αποθηκευτεί στον δίσκο το τρέχον σχήμα διαμέρισης. Αυτές "
-"οι αλλαγές δε μπορούν να αναιρεθούν."
 
 #. Type: boolean
 #. Description
@@ -221,17 +179,13 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"Μετά τη ρύθμιση του Διαχειριστή Λογικών Τόμων δεν επιτρέπονται επιπρόσθετες "
-"αλλαγές στο σχήμα διαμέρισης των δίσκων που περιέχουν φυσικούς τόμους κατά "
-"την διάρκεια της εγκατάστασης. Παρακαλώ, σιγουρευτείτε ότι είσαστε "
-"ικανοποιημένοι με το παρόν σχήμα διαμέρισης πριν συνεχίσετε."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr "Να κρατηθούν οι τρέχουσες αλλαγές και να γίνει η ρύθμιση του LVM;"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -243,17 +197,13 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"Μετά τη ρύθμιση του Διαχειριστή Λογικών Τόμων δεν επιτρέπονται αλλαγές στις "
-"κατατμήσεις των δίσκων που περιέχουν φυσικούς τόμους.  Πριν συνεχίσετε, "
-"βεβαιωθείτε ότι το παρόν σχήμα διαμέρισης αυτών των δίσκων είναι "
-"ικανοποιητικό."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr "Αποτυχία ρύθμισης του LVM"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -261,21 +211,20 @@ msgstr "Αποτυχία ρύθμισης του LVM"
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
 msgstr ""
-"Κάποιο σφάλμα συνέβη κατά την αποθήκευση των αλλαγών στις μονάδες δίσκων."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Η ρύθμιση του Διαχειριστή Λογικών Τόμων εγκαταλείφθηκε."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr "φυσικός τόμος για το LVM"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -283,21 +232,21 @@ msgstr "φυσικός τόμος για το LVM"
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr "lvm"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr "Εργασία ρύθμισης του LVM:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr "Σύνοψη της τρέχουσας ρύθμισης του LVM:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -309,31 +258,27 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
-"Ελεύθεροι φυσικοί τόμοι:  ${FREE_PVS}\n"
-"Φυσικοί τόμοι σε χρήση:  ${USED_PVS}\n"
-" Ομάδες τόμων:          ${VGS}\n"
-" Λογικοί τόμοι:        ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr "Τρέχουσα ρύθμιση του LVM:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr "Μονάδες που θα αποτελέσουν τη νέα Ομάδα Τόμων:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr "Παρακαλώ, επιλέξτε τις μονάδες που θα αποτελέσουν τη νέα Ομάδα Τόμων."
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -347,14 +292,14 @@ msgstr "Παρακαλώ, επιλέξτε τις μονάδες που θα α�
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr "Μπορείτε να επιλέξετε μία ή περισσότερες μονάδες."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr "Όνομα της Ομάδας Τόμων:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -362,7 +307,6 @@ msgstr "Όνομα της Ομάδας Τόμων:"
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
 msgstr ""
-"Δώστε το όνομα που θα θέλατε να χρησιμοποιήσετε για τη νέα Ομάδα Τόμων."
 
 #. Type: error
 #. Description
@@ -376,7 +320,7 @@ msgstr ""
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr "Δεν επιλέχθηκαν φυσικές μονάδες"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -386,29 +330,27 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
-"Δεν επιλέχθηκαν φυσικοί τόμοι. Η διαδικασία δημιουργίας ενός νέου τόμου "
-"εγκαταλείφθηκε."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr "Δε δόθηκε όνομα Ομάδας Τόμων."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr "Δε δόθηκε κάποιο όνομα για την Ομάδα Τόμων. Παρακαλώ, δώστε ένα όνομα."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr "Το όνομα αυτό της Ομάδας Τόμων χρησιμοποιείται ήδη"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -418,15 +360,13 @@ msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
 msgstr ""
-"Το επιλεγμένο όνομα Ομάδας Τόμων χρησιμοποιείται ήδη. Παρακαλώ, διαλέξτε ένα "
-"διαφορετικό όνομα."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr "Το όνομα της Ομάδας Τόμων επικαλύπτεται με το όνομα της μονάδας"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -436,24 +376,20 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
-"Το επιλεγμένο όνομα Ομάδας Τόμων επικαλύπτεται με το όνομα μιας υπάρχουσας "
-"συσκευής. Παρακαλώ, διαλέξτε ένα διαφορετικό όνομα."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
-#, fuzzy
-#| msgid "Error while deleting volume group"
 msgid "Error while creating volume group"
-msgstr "Σφάλμα κατά τη διαγραφή της Ομάδας Τόμων"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr "Δεν ήταν δυνατή η δημιουργία της ομάδας τόμων ${VG}."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -475,22 +411,20 @@ msgstr "Δεν ήταν δυνατή η δημιουργία της ομάδας
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
-"Ελέγξτε το αρχείο /var/log/syslog ή δείτε την εικονική κονσόλα 4 για "
-"λεπτομέρειες."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr "Ομάδα Τόμων προς διαγραφή:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr "Επιλέξτε το όνομα της Ομάδας Τόμων που επιθυμείτε να διαγράψετε."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -507,7 +441,7 @@ msgstr "Επιλέξτε το όνομα της Ομάδας Τόμων που �
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr "Δε βρέθηκε Ομάδα Τόμων"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -521,35 +455,35 @@ msgstr "Δε βρέθηκε Ομάδα Τόμων"
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr "Δε βρέθηκε Ομάδα Τόμων."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr "Η Ομάδα Τόμων πιθανόν έχει ήδη διαγραφεί."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr "Είστε σίγουροι ότι θέλετε να διαγράψετε την Ομάδα Τόμων;"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr "Παρακαλώ, επιβεβαιώστε την διαγραφή της Ομάδας Τόμων ${VG}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr "Σφάλμα κατά τη διαγραφή της Ομάδας Τόμων"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -559,36 +493,34 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
-"Δεν ήταν δυνατή η διαγραφή της επιλεγμένης Ομάδα Τόμων. Ίσως κάποιος Λογικός "
-"Τόμος είναι ακόμη σε χρήση."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr "Δεν είναι δυνατή η διαγραφή κάποιας Ομάδας Τόμων."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr "Ομάδα Τόμων προς επέκταση:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr "Επιλέξτε την Ομάδα Τόμων που θέλετε να επεκτείνετε."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr "Μονάδες για πρόσθεση στην Ομάδα Τόμων:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -596,7 +528,6 @@ msgstr "Μονάδες για πρόσθεση στην Ομάδα Τόμων:"
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
 msgstr ""
-"Παρακαλώ, επιλέξτε τις μονάδες που θέλετε να προσθέσετε στην Ομάδα Τόμων."
 
 #. Type: error
 #. Description
@@ -606,15 +537,13 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
-"Δεν επιλέχθηκαν φυσικοί τόμοι. Η διαδικασία επέκτασης της Ομάδας Τόμων "
-"εγκαταλείφθηκε."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr "Σφάλμα κατά την επέκταση της Ομάδας Τόμων"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -624,36 +553,34 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
-"Δεν ήταν δυνατή η προσθήκη της φυσικής μονάδας ${PARTITION} στην επιλεγμένη "
-"Ομάδα Τόμων."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr "Δεν είναι δυνατή η σμίκρυνση των Ομάδων Τόμων."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr "Ομάδα Τόμων προς σμίκρυνση:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr "Επιλέξτε την Ομάδα Τόμων που θέλετε να σμικρύνετε."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr "Συσκευές προς αφαίρεση από την ομάδα τόμων:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -661,7 +588,6 @@ msgstr "Συσκευές προς αφαίρεση από την ομάδα τό
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
 msgstr ""
-"Παρακαλώ, επιλέξτε τις συσκευές που θέλετε να αφαιρέσετε από την ομάδα τόμων."
 
 #. Type: error
 #. Description
@@ -670,15 +596,13 @@ msgstr ""
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
-"Δεν επιλέχθηκαν φυσικοί τόμοι. Η διαδικασία συρίκνωσης της ομάδας τόμων "
-"ακυρώθηκε."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr "Σφάλμα κατά της σμίκρυνσης της Ομάδας Τόμων"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -688,8 +612,6 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
-"Δεν ήταν δυνατή η προσθήκη της φυσικής μονάδας ${PARTITION} στην επιλεγμένη "
-"Ομάδα Τόμων."
 
 #. Type: error
 #. Description
@@ -700,16 +622,13 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
-"Δε βρέθηκαν διαθέσιμες ομάδες τόμων για δημιουργία ενός λογικού τόμου. "
-"Πρέπει πρώτα να δημιουργήσετε περισσότερους φυσικούς τόμους και ομάδες "
-"τόμων, ή να σμικρύνετε μια ήδη υπάρχουσα ομάδα τόμων."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr "Όνομα του Λογικού Τόμου:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -717,14 +636,13 @@ msgstr "Όνομα του Λογικού Τόμου:"
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
 msgstr ""
-"Δώστε το όνομα που θα θέλατε να χρησιμοποιήσετε για το νέο Λογικό Τόμο."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr "Ομάδα Τόμων:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -733,14 +651,14 @@ msgstr "Ομάδα Τόμων:"
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "Επιλέξτε την Ομάδα Τόμων στην οποία θα ανήκει ο νέος Λογικός Τόμος."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr "Δε δόθηκε όνομα του Λογικού Τόμου"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -748,7 +666,6 @@ msgstr "Δε δόθηκε όνομα του Λογικού Τόμου"
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr ""
-"Δεν δώθηκε κάποιο όνομα για το λογικό τόμο. Παρακαλώ εισάγετε ένα όνομα."
 
 #. Type: error
 #. Description
@@ -758,7 +675,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr "Σφάλμα κατά τη δημιουργία του νέου Λογικού Τόμου"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -768,15 +685,13 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
-"Το όνομα ${LV} χρησιμοποιείται ήδη από άλλο Λογικό Τόμο στην ίδια Ομάδα "
-"Τόμων (${VG})."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr "Μέγεθος Λογικού Τόμου:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -787,9 +702,6 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
-"Δώστε το μέγεθος του νέου Λογικού Τόμου. Το μέγεθος μπορεί να δοθεί σε μία "
-"από τις ακόλουθες μορφές: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
-"10T (Terabytes). Η προεπιλεγμένη μονάδα μεγέθους είναι Megabytes."
 
 #. Type: error
 #. Description
@@ -799,15 +711,13 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
-"Δεν ήταν δυνατή η δημιουργία του νέου Λογικού Τόμου (${LV}) στην Ομάδα ${VG} "
-"με μέγεθος ${SIZE}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr "Δε βρέθηκαν Λογικοί Τόμοι"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -815,50 +725,48 @@ msgstr "Δε βρέθηκαν Λογικοί Τόμοι"
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
-"Δεν βρέθηκε κάποιος λογικός τόμος. Παρακαλώ δημιουργήστε πρώτα ένανλογικό "
-"τόμο."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr "Λογικός Τόμος:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr "Παρακαλώ, επιλέξτε τον λογικό τόμο για διαγραφή."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr "στην ομάδα τόμων ${VG}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr "Σφάλμα κατά τη διαγραφή του Λογικού Τόμου"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "Δεν ήταν δυνατή η διαγραφή του λογικού τόμου (${LV}) στην ομάδα ${VG}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr "Δε βρέθηκαν χρησιμοποιήσιμοι φυσικοί τόμοι"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -869,10 +777,6 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"Δε βρέθηκαν χρησιμοποιήσιμοι φυσικοί τόμοι (δηλ. κατατμήσεις) στο σύστημά "
-"σας. Πιθανόν όλοι οι φυσικοί τόμοι είναι ήδη σε χρήση. Πιθανόν να πρέπει "
-"επίσης να φορτώσετε τα απαραίτητα αρθρώματα του πυρήνα, ή να "
-"επαναδιαμερίσετε τους σκληρούς σας δίσκους."
 
 #. Type: error
 #. Description
@@ -880,7 +784,6 @@ msgstr ""
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
 msgstr ""
-"Δεν είναι διαθέσιμος ο Διαχειριστής Λογικών Τόμων (Logical Volume Manager)"
 
 #. Type: error
 #. Description
@@ -890,30 +793,27 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
-"Ο τρέχων πυρήνας δεν υποστηρίζει Διαχείριση Λογικών Τόμων (LVM). Πιθανόν να "
-"χρειάζεται να φορτώσετε το άρθρωμα lvm-mod για την ενεργοποίηση αυτής της "
-"λειτουργίας."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr "Σφάλμα κατά την αρχικοποίηση του φυσικού τόμου"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr "Δεν ήταν δυνατή η αρχικοποίηση του φυσικού τόμου ${PV}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr "Μη έγκυρο όνομα λογικού τόμου ή ομάδας τόμων"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -926,25 +826,20 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Τα ονόματα των λογικών τόμων ή της ομάδας τόμων μπορούν να περιέχουν μόνο "
-"αλφαριθμητικούς χαρακτήρες, παύλες, συν, τελείες και υποδείκτες. Πρέπει να "
-"έχουν 128 χαρακτήρες ή λιγότερους και να μην ξεκινούν με παύλα. Δεν "
-"επιτρέπονται τα ονόματα \".\" και \"..\". Επιπλέον, τα ονόματα των λογικών "
-"τόμων δεν θα πρέπει να ξεκινούν με το \"snapshot\"."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr "Παρακαλώ επιλέξτε ένα διαφορετικό όνομα."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr "Να απομακρυνθούν όλα τα δεδομένα του λογικού τόμου;"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -954,29 +849,27 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
-"Η συσκευή που επιλέξατε περιέχει ήδη τους ακόλουθους φυσικούς τόμους LVM, "
-"ομάδες τόμων και φυσικούς τόμους που πρόκειται να αφαιρεθούν:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr "Λογικοί τόμοι που πρόκειται να αφαιρεθούν: ${LVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr "Ομάδα Τόμων που πρόκειται να διαγραφούν: ${VGTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr "Φυσικοί τόμοι που πρόκειται να αφαιρεθούν: ${PVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -986,15 +879,13 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
-"Σημειώστε ότι αυτό θα διαγράψει μόνιμα και οποιαδήποτε δεδομένα βρίσκονται "
-"αυτή την στιγμή στους λογικούς τόμους."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr "Αδυναμία αυτόματης αφαίρεσης των δεδομένων LVM"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -1006,17 +897,13 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
-"Επειδή οι ομάδες τόμων στην επιλεγμένη συσκευή συνίστανται από φυσικούς "
-"τόμους σε άλλες συσκευές, δεν θεωρείται ασφαλές να αφαιρεθούν αυτόματα τα "
-"δεδομένα LVM από αυτές. Αν θέλετε να χρησιμοποιήσετε αυτή τη συσκευή για "
-"διαμέριση, παρακαλώ αφαιρέστε πρώτα τα δεδομένα LVM."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
 msgid "Logical Volume Management"
-msgstr "Διαχείριση Λογικών Τόμων"
+msgstr ""
 
 #. Type: note
 #. Description
@@ -1028,10 +915,6 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
-"Μια συνηθισμένη κατάσταση για διαχειριστές συστημάτων είναι να ανακαλύπτουν "
-"ότι κάποια κατάτμηση ενός δίσκου (συνήθως η σημαντικότερη!) έχει λίγο "
-"ελεύθερο χώρο, ενώ κάποια άλλη χρησιμοποιείται ελάχιστα. Η διαχείριση "
-"λογικών τόμων (LVM) μπορεί να βοηθήσει σ' αυτό."
 
 #. Type: note
 #. Description
@@ -1045,14 +928,6 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"Η διαχείριση λογικών τόμων επιτρέπει τον συνδυασμό συσκευών δίσκων ή "
-"κατατμήσεων (\"φυσικών τόμων\") για την δημιουργία ενός εικονικού δίσκου "
-"(\"ομάδας τόμων\"), που μπορεί στη συνέχεια να διαιρεθεί σε εικονικές "
-"κατατμήσεις (\"λογικούς τόμους\"). Οι ομάδες δίσκων και οι λογικοί τόμοι "
-"μπορούν να εκτείνονται σε πολλαπλούς φυσικούς δίσκους. Καινούριοι φυσικοί "
-"τόμοι μπορούν να προστεθούν σε μια ομάδα τόμων σε οποιαδήποτε χρονική στιγμή "
-"και το μέγεθος των λογικών τόμων μπορεί να προσαρμοστεί και να καταλάβει τον "
-"διαθέσιμο χώρο της ομάδας τόμων."
 
 #. Type: note
 #. Description
@@ -1064,8 +939,3 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"Τα στοιχεία στο μενού διαμόρφωσης της Διαχείρισης λογικών τόμων μπορούν να "
-"χρησιμοποιηθούν για τη ρύθμιση ομάδων τόμων και λογικών τόμων. Μετά την "
-"επιστροφή σας στην κύρια οθόνη του διαχειριστή διαμέρισης, οι λογικοί τόμοι "
-"θα εμφανιστούν με τον ίδιο τρόπο που εμφανίζονται οι συνηθισμένες "
-"κατατμήσεις, και θα πρέπει να αντιμετωπιστούν σαν τέτοιες."

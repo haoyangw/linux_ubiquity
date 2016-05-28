@@ -3,64 +3,33 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of debian-installer_packages_po_sublevel1_is.po to Icelandic
-# Icelandic messages for debian-installer.
-# This file is distributed under the same license as debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-#
-# Copyright (C) 2010 Free Software Foundation
-#
-# zorglubb <debian-user-icelandic@lists.debian.org>, 2008.
-# Sveinn í Felli <sveinki@nett.is>, 2010.
-# Alastair McKinstry, <mckinstry@computer.org>, 2002.
-# Sveinn í Felli <sveinki@nett.is>, 2010, 2011, 2012.
-# Alastair McKinstry <mckinstry@computer.org>, 2002.
-# Translations from iso-codes:
-# Copyright (C) 2002,2003, 2010, 2011, 2012 Free Software Foundation, Inc.
-# Translations from KDE:
-# Þórarinn Rúnar Einarsson <thori@mindspring.com>
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer_packages_po_sublevel1_is\n"
-"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2012-04-06 10:43+0000\n"
-"Last-Translator: Sveinn í Felli <sveinki@nett.is>\n"
-"Language-Team: Icelandic <translation-team-is@lists.sourceforge.net>\n"
-"Language: is\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-">\n"
-"Plural-Forms: Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr "Óúthlutuð rauneintök:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr "Sýndardiskar (volume groups):"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr "Notar rauneintak:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr "Hýsir rökeintak:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -71,7 +40,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr "Engin"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -82,7 +51,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr "Engir"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -93,7 +62,7 @@ msgstr "Engir"
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr "Stilla Rökeintakastjórann"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -101,7 +70,7 @@ msgstr "Stilla Rökeintakastjórann"
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr "RaE"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -109,7 +78,7 @@ msgstr "RaE"
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr "Notað af LVM sýndardisknum ${VG}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -118,7 +87,7 @@ msgstr "Notað af LVM sýndardisknum ${VG}"
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr "Birta stillingu í smáatriðum"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -127,7 +96,7 @@ msgstr "Birta stillingu í smáatriðum"
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr "Búa til sýndardisk (volume group)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -136,7 +105,7 @@ msgstr "Búa til sýndardisk (volume group)"
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr "Eyða sýndardiski"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -145,7 +114,7 @@ msgstr "Eyða sýndardiski"
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr "Stækka sýndardisk"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -154,7 +123,7 @@ msgstr "Stækka sýndardisk"
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr "Minnka sýndardisk"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -163,7 +132,7 @@ msgstr "Minnka sýndardisk"
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr "Búa til sýndardisk"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -172,7 +141,7 @@ msgstr "Búa til sýndardisk"
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr "Eyða sýndardiski"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -181,14 +150,14 @@ msgstr "Eyða sýndardiski"
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr "Enda"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Rita breytingar á diska og setja upp LVM sýndardiskstjóra?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -199,8 +168,6 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Áður en hægt er að stilla LVM sýndardiskstjórann verður að skrifa núgildandi "
-"disksneiðaskipulag á disk. Ekki er hægt að afturkalla þessar breytingar."
 
 #. Type: boolean
 #. Description
@@ -212,17 +179,13 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"Eftir að búið er að stilla LVM sýndardiskstjórann er ekki leyft að gera "
-"neinar breytingar á disksneiðaskipulagi diska sem innihalda rauneintök á "
-"meðan á uppsetningunni stendur. Farðu yfir disksneiðaskipulagið og staðfestu "
-"að það sé eins og til er ætlast áður en lengra er haldið."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr "Nota núgildandi disksneiðaskipulag og stilla LVM sýndardiskstjórann?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -234,38 +197,34 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"Eftir að búið er að stilla LVM sýndardiskstjórann er ekki leyft að gera "
-"neinar breytingar á disksneiðum diska sem innihalda rauneintök á meðan á "
-"uppsetningunni stendur. Farðu yfir disksneiðaskipulagið og staðfestu að það "
-"sé eins og til er ætlast áður en lengra er haldið."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr "Stilling LVM sýndardiskstjóra mistókst"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
-msgstr "Villa kom upp við ritun breytinganna á diskana."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Hætt hefur verið við stillingar á LVM sýndardiskstjóra."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr "rauneintak fyrir LVM sýndardiskastjórann"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -273,21 +232,21 @@ msgstr "rauneintak fyrir LVM sýndardiskastjórann"
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr "lvm"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr "Stilliaðgerð fyrir sýndardiskastjóra (LVM):"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr "Ágrip af núgildandi uppsetningu sýndardiskastjóra (LVM):"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -299,31 +258,27 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
-" Laus rauneintök: ${FREE_PVS}\n"
-" Notuð rauneintök: ${USED_PVS}\n"
-" Sýndardiskarar: ${VGS}\n"
-" Rökeintök: ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr "Núgildandi stillingar LVM sýndardiskastjóra:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr "Tæki í nýja sýndardiskinn:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr "Veldu tæki í nýja sýndardiskinn."
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -337,21 +292,21 @@ msgstr "Veldu tæki í nýja sýndardiskinn."
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr "Þú getur valið eitt eða fleiri tæki."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr "Heiti sýndardisks:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr "Sláðu inn heitið sem þú vilt nota á nýja sýndardiskinn."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -365,7 +320,7 @@ msgstr "Sláðu inn heitið sem þú vilt nota á nýja sýndardiskinn."
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr "Engin rauneintök voru valin"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -375,29 +330,27 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
-"Engin rauneintök (diskar/disksneiðar) voru valin. Hætt hefur verið við gerð "
-"nýs sýndardisks."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr "Ekkert heiti slegið inn fyrir sýndardisk"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr "Sýndardisknum hefur ekki verið gefið neitt nafn. Sláðu inn heiti."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr "Heiti sýndardisks þegar í notkun"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -407,14 +360,13 @@ msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
 msgstr ""
-"Heiti sýndardisksins sem þú valdir er þegar í notkun. Veldu annað nafn."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr "Heiti sýndardisks rekst á við heiti tækis"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -424,24 +376,20 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
-"Heiti sýndardisksins sem þú valdir er það sama og nafn annars drifs. Veldu "
-"annað nafn."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
-#, fuzzy
-#| msgid "Error while deleting volume group"
 msgid "Error while creating volume group"
-msgstr "Villa við eyðingu sýndardisks"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr "Ekki var hægt að búa til sýndardiskinn ${VG}."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -463,22 +411,20 @@ msgstr "Ekki var hægt að búa til sýndardiskinn ${VG}."
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
-"Skoðaðu skránna /var/log/syslog, eða skipanalínu (virtual console) 4 fyrir "
-"nánari upplýsingar."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr "Sýndardiskur sem á að eyða:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr "Veldu sýndardiskinn sem þú vilt eyða."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -495,7 +441,7 @@ msgstr "Veldu sýndardiskinn sem þú vilt eyða."
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr "Enginn sýndardiskur fannst"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -509,35 +455,35 @@ msgstr "Enginn sýndardiskur fannst"
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr "Enginn sýndardiskur hefur fundist."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr "Hugsanlega hefur sýndardisknum þegar verið eytt."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr "Á virkilega að eyða sýndardisknum?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr "Staðfestu brottnám ${VG} sýndardisksins."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr "Villa við eyðingu sýndardisks"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -547,43 +493,41 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
-"Ekki var hægt að eyða völdum sýndardiski. Eitt eða fleiri rökeintök gætu "
-"verið í notkun."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr "Það er ekki hægt að eyða neinum sýndardiski."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr "Sýndardiskur sem á að stækka:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr "Veldu sýndardiskinn sem þú vilt stækka."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr "Tæki til að bæta við sýndardiskinn:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
-msgstr "Veldu tækin sem bæta á við sýndardiskinn."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -593,15 +537,13 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
-"Engin rauneintök (diskar/disksneiðar) voru gerð. Hætt hefur verið við "
-"stækkun sýndardisksins."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr "Villa kom upp við stækkun sýndardisksins"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -611,42 +553,41 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
-"Ekki reyndist unnt að bæta rauneintakinu ${PARTITION} við valinn sýndardisk."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr "Ekki er hægt að minnka neinn sýndardisk."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr "Sýndardiskur sem á að minnka:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr "Veldu sýndardiskinn sem þú vilt minnka."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr "Tæki til að fjarlægja úr sýndardiski:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr "Veldu tækin sem þú vilt fjarlægja úr sýndardisknum."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -654,14 +595,14 @@ msgstr "Veldu tækin sem þú vilt fjarlægja úr sýndardisknum."
 #: ../partman-lvm.templates:45001
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
-msgstr "Engin rauneintök voru valin. Hætt var við minnkun sýndardisksins."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr "Villa við minnkun sýndardisks"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -671,8 +612,6 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
-"Ekki reyndist unnt að fjarlægja rauneintakið ${PARTITION} úr völdum "
-"sýndardiski."
 
 #. Type: error
 #. Description
@@ -683,29 +622,27 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
-"Engir lausir sýndardiskar fundust til að búa til nýtt rökeintak. Búðu til "
-"fleiri rauneintök, eða minnkaðu sýndardisk sem þegar er til."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr "Heiti rökeintaks:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr "Sláðu inn það heiti sem þú kýst fyrir nýja rökeintakið."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr "Sýndardiskur:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -714,14 +651,14 @@ msgstr "Sýndardiskur:"
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "Veldu sýndardiskinn þar sem búa á til nýja rökeintakið."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr "Ekkert heiti á rökeintaki var slegið inn"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -729,7 +666,6 @@ msgstr "Ekkert heiti á rökeintaki var slegið inn"
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr ""
-"Ekkert heiti hefur verið slegið inn fyrir rökeintakið. Sláðu inn heiti."
 
 #. Type: error
 #. Description
@@ -739,7 +675,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr "Villa kom upp við að búa til nýtt rökeintak"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -749,14 +685,13 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
-"Heitið ${LV} er þegar í notkun á öðru rökeintaki í sama sýndardiski (${VG})."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr "Stærð rökeintaks:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -767,9 +702,6 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
-"Settu inn stærð nýja rökeintaksins. Hægt er að slá inn stærðina á "
-"eftirfarandi formum: 10K (Kílóbæti), 10M (Megabæti), 10G (Gígabæti) eða 10T "
-"(Terabæti). Sjálfgefin eining er Megabæti."
 
 #. Type: error
 #. Description
@@ -778,63 +710,63 @@ msgstr ""
 msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
-msgstr "Gat ekki búið til nýtt rökeintak (${LV}) á ${VG} af stærðinni ${SIZE}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr "Engin rökeintök fundust"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr "Ekkert rökeintak fannst. Búðu fyrst til rökeintak."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr "Rökeintak:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr "Veldu rökeintakið sem á að eyða."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr "á sýndardiski ${VG}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr "Villa við eyðingu rökeintaksins"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "Ekki var hægt að eyða rökeintakinu (${LV}) á ${VG}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr "Engin nothæf rauneintök (diskar/disksneiðar) fundust"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -845,16 +777,13 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"Engin rauneintök (þ.e. disksneiðar) fundust á kerfinu. Öll rauneintök gætu "
-"þegar verið í notkun. Einnig gæti verið að þú þurfir að hlaða nauðsynlegum "
-"kjarnaeiningum eða endursneiða hörðu diskana."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr "Sýndardiskastjóri (LVM) ekki tiltækur"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -864,29 +793,27 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
-"Núverandi kjarni styður ekki sýndardiskastjórann (LVM). Vera kann að þú "
-"þurfir að hlaða lvm-mod einingunni."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr "Villa við frumstillingu rauneintaks"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr "Ekki reyndist unnt að frumstilla rauneintakið ${PV}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr "Ógilt nafn rökeintaks eða sýndardisks"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -899,25 +826,20 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Nöfn rökeintaka eða sýndardiska mega aðeins innihalda bókstafi og tölustafi, "
-"bandstrik, plús, punkt og undirstrik. Íslenskir stafir eru ekki leyfðir. Þau "
-"verða að að vera 128 stafir eða minna og mega ekki byrja á bandstriki. "
-"Nöfnin \".\" og \"..\"  eru ekki leyfð. Að auki mega nöfn rökeintaka ekki "
-"byrja á \"snapshot\"."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr "Notaðu annað nafn."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr "Eyða núverandi gögnum um rökeintök?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -927,29 +849,27 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
-"Valið tæki inniheldur þegar eftirfarandi LVM rökeintök, sýndardiska og "
-"rauneintök sem munu verða fjarlægð:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr "Rökeintak eða rökeintök sem á að fjarlægja: ${LVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr "Sýndardiskur eða sýndardiskar sem á að eyða: ${VGTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr "Rauneintak eða rauneintök sem á að eyða: ${PVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -959,14 +879,13 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
-"Athugið að þetta mun einni eyða öllum gögnum sem nú eru á rökeintökunum."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr "Get ekki eytt LVM gögnum sjálfvirkt"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -978,17 +897,13 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
-"Vegna þess að sýndardiskurinn eða sýndardiskarnir á öðru tækinu samanstanda "
-"einnig af rauneintökum á öðrum tækjum þá telst það ekki öruggt að fjarlægja "
-"LVM gögn þess sjálfkrafa. Ef þú vilt nota þetta tæki til að sneiða þá "
-"ættirðu fyrst að fjarlægja LVM gögnin af tækinu."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
 msgid "Logical Volume Management"
-msgstr "Umsýsla sýndardiska (LVM)"
+msgstr ""
 
 #. Type: note
 #. Description
@@ -1000,9 +915,6 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
-"Algengt er að kerfisstjórar lendi í að einhver disksneið (oft sú "
-"langmikilvægasta) sé við það að yfirfyllast, á meðan aðrar eru lítið "
-"notaðar. Umsýsla sýndardiska (LVM) getur hjálpað til við þetta."
 
 #. Type: note
 #. Description
@@ -1016,13 +928,6 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"LVM gerir kleift að sameina diska eða disksneiðar (\"rauneintök - physical "
-"volumes\") í sýndardiska (\"volume group\"), sem síðan er hægt að skipta upp "
-"í sýndardisksneiðar (\"rökeintök - logical volumes\"). Sýndardiskar og "
-"rökeintök geta náð yfir marga raunverulega harða diska. Nýjum rauneintökum "
-"(physical volumes) má bæta við sýndardiska (volume group) hvenær sem er, "
-"hægt er að stækka rökeintök (logical volumes) til að fylla upp í ónotað "
-"pláss á sýndardiskum (volume group)."
 
 #. Type: note
 #. Description
@@ -1034,6 +939,3 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"Atriðin á LVM stillingavalmyndinni má nota til að sýsla með sýndardiska og "
-"rökeintök. Þegar farið er til baka í disksneiðastjórann, verða rökeintök "
-"birt eins og venjulegar disksneiðar og ætti að umgangast sem slíkar."

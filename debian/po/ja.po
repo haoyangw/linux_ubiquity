@@ -3,65 +3,33 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Japanese messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-#
-# Translations from iso-codes:
-#   Alastair McKinstry <mckinstry@computer.org>, 2001, 2002.
-#   Free Software Foundation, Inc., 2000, 2001, 2004, 2005, 2006
-#   IIDA Yosiaki <iida@gnu.org>, 2004, 2005, 2006.
-#   Kenshi Muto <kmuto@debian.org>, 2006-2007
-#   Takayuki KUSANO <AE5T-KSN@asahi-net.or.jp>, 2001.
-#   Takuro Ashie <ashie@homa.ne.jp>, 2001.
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#   Translations from KDE: 
-#   - Taiki Komoda <kom@kde.gr.jp>
-#   Yasuaki Taniguchi <yasuakit@gmail.com>, 2010, 2011.
-#   Yukihiro Nakai <nakai@gnome.gr.jp>, 2000.
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2014-09-20 22:20+0900\n"
-"Last-Translator:  Kenshi Muto <kmuto@debian.org>\n"
-"Language-Team: Debian L10n Japanese <debian-japanese@lists.debian.org>\n"
-"Language: ja\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr "割り当てられていない物理ボリューム:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr "ボリュームグループ:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr "使用する物理ボリューム:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr "提供する論理ボリューム:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -72,7 +40,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr "なし"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -83,7 +51,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr "なし"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -94,7 +62,7 @@ msgstr "なし"
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr "論理ボリュームマネージャの設定"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -102,7 +70,7 @@ msgstr "論理ボリュームマネージャの設定"
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr "物理ボリューム"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -110,7 +78,7 @@ msgstr "物理ボリューム"
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr "LVM ボリュームグループ ${VG} で利用"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -119,7 +87,7 @@ msgstr "LVM ボリュームグループ ${VG} で利用"
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr "設定の詳細表示"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -128,7 +96,7 @@ msgstr "設定の詳細表示"
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr "ボリュームグループの作成"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -137,7 +105,7 @@ msgstr "ボリュームグループの作成"
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr "ボリュームグループの削除"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -146,7 +114,7 @@ msgstr "ボリュームグループの削除"
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr "ボリュームグループの拡張"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -155,7 +123,7 @@ msgstr "ボリュームグループの拡張"
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr "ボリュームグループの縮小"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -164,7 +132,7 @@ msgstr "ボリュームグループの縮小"
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr "論理ボリュームの作成"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -173,7 +141,7 @@ msgstr "論理ボリュームの作成"
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr "論理ボリュームの削除"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -182,14 +150,14 @@ msgstr "論理ボリュームの削除"
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr "完了"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr "ディスクへの変更を書き込み、LVM を設定しますか?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -200,8 +168,6 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"論理ボリュームマネージャを設定する前に、現在のパーティショニング機構をディス"
-"クに書き込む必要があります。これらの変更は元に戻せません。"
 
 #. Type: boolean
 #. Description
@@ -213,16 +179,13 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"論理ボリュームマネージャが設定されると、物理ボリュームを含むディスクのパー"
-"ティショニング機構への追加のインストール中の変更はできません。続ける前に、現"
-"在のパーティショニング機構が満足のいくものかどうか確認してください。"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr "現在のパーティションレイアウトを保持して、LVM を設定しますか?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -234,37 +197,34 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"論理ボリュームマネージャが設定されると、物理ボリュームを含むディスクのパー"
-"ティションへの追加の変更はできません。続ける前に、これらのディスクの現在の"
-"パーティショニング機構が満足のいくものかどうか確認してください。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr "LVM の設定に失敗しました"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
-msgstr "ディスクへの変更の書き込み中にエラーが発生しました。"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "論理ボリュームマネージャの設定は中止されました。"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr "LVM の物理ボリューム"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -272,21 +232,21 @@ msgstr "LVM の物理ボリューム"
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr "lvm"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr "LVM 設定アクション:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr "現在の LVM 設定の概要:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -298,31 +258,27 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
-" 未使用の物理ボリューム: ${FREE_PVS}\n"
-" 利用中の物理ボリューム: ${USED_PVS}\n"
-" ボリュームグループ:     ${VGS}\n"
-" 論理ボリューム:         ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr "現在の LVM 設定:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr "新しいボリュームグループのデバイス:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr "新しいボリュームグループデバイスを選択してください。"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -336,21 +292,21 @@ msgstr "新しいボリュームグループデバイスを選択してくださ
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr "1 つ以上のデバイスを選択できます。"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr "ボリュームグループ名:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr "新しいボリュームグループに使いたい名前を入力してください。"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -364,7 +320,7 @@ msgstr "新しいボリュームグループに使いたい名前を入力して
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr "物理ボリュームが選択されていません"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -374,29 +330,27 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
-"物理ボリュームが選択されていません。新しいボリュームグループの作成が中止され"
-"ました。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr "ボリュームグループが入力されていません"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr "ボリュームグループ名が入力されていません。名前を入力してください。"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr "ボリュームグループ名はすでに使われています"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -406,15 +360,13 @@ msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
 msgstr ""
-"選択されたボリュームグループ名はすでに使われています。別の名前を選んでくださ"
-"い。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr "ボリュームグループ名はデバイス名と重なります"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -424,22 +376,20 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
-"選択されたボリュームグループ名は既存のデバイス名と重なっています。別の名前を"
-"選んでください。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "Error while creating volume group"
-msgstr "ボリュームグループ作成中のエラー"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr "ボリュームグループ ${VG} を作成できませんでした。"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -461,22 +411,20 @@ msgstr "ボリュームグループ ${VG} を作成できませんでした。"
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
-"詳細については、/var/log/syslog を確認するか、仮想コンソール 4 を見てくださ"
-"い。"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr "削除するボリュームグループ:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr "削除したいボリュームグループを選択してください。"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -493,7 +441,7 @@ msgstr "削除したいボリュームグループを選択してください。
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr "ボリュームグループが見つかりません"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -507,35 +455,35 @@ msgstr "ボリュームグループが見つかりません"
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr "ボリュームグループが見つかりませんでした。"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr "ボリュームグループ名はすでに削除されているようです。"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr "本当にボリュームグループを削除しますか?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr "${VG} ボリュームグループの削除をしてよいか確認してください。"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr "ボリュームグループの削除中のエラー"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -545,43 +493,41 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
-"選択されたボリュームグループは削除できませんでした。おそらく 1 つ以上の論理ボ"
-"リュームがまだ使われているのでしょう。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr "削除できるボリュームグループはありません。"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr "拡張するボリュームグループ:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr "拡張したいボリュームグループを選択してください。"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr "追加するボリュームグループのデバイス:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
-msgstr "ボリュームグループを追加したいデバイスを選択してください。"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -591,15 +537,13 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
-"物理ボリュームが選択されていません。ボリュームグループの拡張は中止されまし"
-"た。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr "ボリュームグループの拡張中のエラー"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -609,43 +553,41 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
-"物理ボリューム ${PARTITION} を選択されたボリュームグループに追加できませんで"
-"した。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr "縮小できるボリュームグループはありません。"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr "縮小するボリュームグループ:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr "縮小したいボリュームグループを選択してください。"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr "ボリュームグループから削除するデバイス:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr "ボリュームグループから削除したいデバイスを選択してください。"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -654,15 +596,13 @@ msgstr "ボリュームグループから削除したいデバイスを選択し
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
-"物理ボリュームが選択されていません。ボリュームグループの縮小は中断されまし"
-"た。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr "ボリュームグループの縮小中のエラー"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -672,8 +612,6 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
-"物理ボリューム ${PARTITION} を選択されたボリュームグループに追加できませんで"
-"した。"
 
 #. Type: error
 #. Description
@@ -684,30 +622,27 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
-"新しい論理ボリュームを作成するための空きボリュームグループが見つかりませんで"
-"した。さらに物理ボリュームとボリュームグループを作成するか、既存のボリューム"
-"グループを縮小してください。"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr "論理ボリューム名:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr "新しい論理ボリュームに使いたい名前を入力してください。"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr "ボリュームグループ:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -716,21 +651,21 @@ msgstr "ボリュームグループ:"
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "新しい論理ボリュームを作成するボリュームグループを選択してください。"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr "論理ボリューム名が入力されていません"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "論理ボリュームグループ名が入力されていません。名前を入力してください。"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -740,7 +675,7 @@ msgstr "論理ボリュームグループ名が入力されていません。名
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr "新しい論理ボリュームの作成中のエラー"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -750,15 +685,13 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
-"名前 ${LV} はすでに同じボリュームグループ (${VG}) のほかの論理ボリュームに"
-"よって使われています。"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr "論理ボリュームサイズ:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -769,9 +702,6 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
-"新しい論理ボリュームのサイズを入力してください。サイズは以下の書式で入力でき"
-"ます: 10K (キロバイト)、10M (メガバイト)、10G (ギガバイト)、 10T (テラバイ"
-"ト)。デフォルトの単位はメガバイトです。"
 
 #. Type: error
 #. Description
@@ -781,15 +711,13 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
-"${VG} の新しい論理ボリューム (${LV}) をサイズ ${SIZE} で作成できませんでし"
-"た。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr "論理ボリュームが見つかりません"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -797,50 +725,48 @@ msgstr "論理ボリュームが見つかりません"
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
-"論理ボリュームが見つかりませんでした。論理ボリュームを最初に作成してくださ"
-"い。"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr "論理ボリューム:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr "削除する論理ボリュームを選択してください。"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr "VG ${VG} 内"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr "論理ボリュームの削除中のエラー"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "${VG} の論理ボリューム ${LV} を削除できませんでした。"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr "利用可能な物理ボリュームが見つかりません"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -851,16 +777,13 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"システムに物理ボリューム (パーティション) が見つかりません。おそらく必要なす"
-"べての物理ボリュームがすでに使われています。カーネルモジュールをロードあるい"
-"はハードドライブを再パーティショニングする必要もあるでしょう。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr "論理ボリュームマネージャは利用できません"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -870,29 +793,27 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
-"現在のカーネルは論理ボリュームマネージャをサポートしていません。lvm-mod モ"
-"ジュールをロードする必要があるでしょう。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr "物理ボリュームの初期化中のエラー"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr "物理ボリューム ${PV} を初期化できませんでした。"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr "論理ボリュームまたはボリュームグループ名が無効です"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -905,24 +826,20 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"論理ボリュームやボリュームグループ名は、英字、-、+、.、_のみを含むことができ"
-"ます。128 文字以下である必要があり、-から始めることはできません。\".\" およ"
-"び \"..\" という名前は許されていません。加えて、論理ボリューム名は \"snapshot"
-"\" から始めることはできません。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr "別の名前を選んでください。"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr "既存の論理ボリュームデータを削除しますか?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -932,29 +849,27 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
-"選択したデバイスには、すでに削除しようとしている下記の LVM 論理ボリューム、ボ"
-"リュームグループ、物理ボリュームが含まれています:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr "削除される論理ボリューム: ${LVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr "削除されるボリュームグループ: ${VGTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr "削除される物理ボリューム: ${PVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -964,15 +879,13 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
-"これは、論理ボリュームに現在あるすべてのデータが永久に削除されることにも注意"
-"してください。"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr "LVM のデータを自動で削除できません"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -984,17 +897,13 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
-"選択したデバイスのボリュームグループはほかのデバイスの物理ボリュームグループ"
-"から成っているため、その LVM データを自動で削除することは安全とは思われませ"
-"ん。パーティションとしてこのデバイスを使いたいのであれば、その LVM データを先"
-"に削除してください。"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
 msgid "Logical Volume Management"
-msgstr "論理ボリューム管理"
+msgstr ""
 
 #. Type: note
 #. Description
@@ -1006,10 +915,6 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
-"システム管理者にとってよくある状況は、いくつかのディスクパーティション (通常"
-"最も重要なもの) の残り容量が少なくなっており、その他のいくつかのパーティショ"
-"ンがあまり使われていないということがわかった、というものです。論理ボリューム"
-"マネージャ (KVM) はこの状況を救います。"
 
 #. Type: note
 #. Description
@@ -1023,12 +928,6 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"LVM は、ディスクやパーティションデバイス (\"物理ボリューム\") を結合して、仮"
-"想パーティション (\"論理ボリューム\") に分割できる仮想ディスク (\"ボリューム"
-"グループ\") を形成できるようにします。ボリュームグループと論理ボリュームはい"
-"くつかの物理ディスクにまたがる可能性があります。新しい物理ボリュームは、ボ"
-"リュームグループにいつでも追加でき、論理ボリュームはボリュームグループの未配"
-"置領域の総量まで拡大できます。"
 
 #. Type: note
 #. Description
@@ -1040,7 +939,3 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"LVM 設定メニューの各項目は、ボリュームグループおよび論理ボリュームを編集する"
-"のに使えます。メインパーティションマネージャ画面に戻った後、論理ボリュームが"
-"通常のパーティション同様に表示され、通常のパーティション同様に扱うことができ"
-"ます。"
