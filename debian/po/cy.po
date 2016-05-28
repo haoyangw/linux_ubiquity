@@ -3,32 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of Debian Installer templates to Welsh
-# Copyright (C) 2004-2008 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Jonathan Price <mynamesnotclive@notclive.co.uk>, 2008.
-#
-# Translations from iso-codes:
-#   Alastair McKinstry <mckinstry@debian.org>, 2004.
-#   - translations from ICU-3.0
-#   Dafydd Harries <daf@muse.19inch.net>, 2002,2004,2006.
-#   Free Software Foundation, Inc., 2002,2004
-#   Alastair McKinstry <mckinstry@computer.org>, 2001
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2012-10-18 14:11-0000\n"
-"Last-Translator: Dafydd Tomos <l10n@da.fydd.org>\n"
-"Language-Team: Welsh <>\n"
-"Language: cy\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -36,14 +10,13 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Yn gwirio'r system ffeiliau ${TYPE} yn rhaniad #${PARTITION} ar ${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Yn gwirio'r gofod cyfnewid yn rhaniad #${PARTITION} ar ${DEVICE}..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -51,7 +24,6 @@ msgstr "Yn gwirio'r gofod cyfnewid yn rhaniad #${PARTITION} ar ${DEVICE}..."
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Yn creu system ffeiliau ${TYPE} yn rhaniad #${PARTITION} ar ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -61,15 +33,13 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Yn creu system ffeiliau ${TYPE} ar gyfer ${MOUNT_POINT} yn rhaniad #"
-"${PARTITION} ar ${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Yn fformatio gofod cyfnewid yn rhaniad #${PARTITION} ar ${DEVICE}..."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -80,7 +50,7 @@ msgstr "Yn fformatio gofod cyfnewid yn rhaniad #${PARTITION} ar ${DEVICE}..."
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Dychwelyd i'r ddewislen a chywiro gwallau?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -90,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Canfuodd brawf y system ffeiliau gyda'r math ${TYPE} yn rhaniad #"
-"${PARTITION} o ${DEVICE} wallau heb eu cywiro."
 
 #. Type: boolean
 #. Description
@@ -105,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Os nad ydych yn dychwelyd i'r ddewislen rhaniadu a chywiro'r gwallau hyn, "
-"caiff y rhaniad ei ddefnyddio fel y mae."
 
 #. Type: boolean
 #. Description
@@ -116,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Canfuodd brawf y gofod cyfnewid yn rhaniad #${PARTITION} o ${DEVICE} wallau "
-"heb eu cywiro."
 
 #. Type: boolean
 #. Description
@@ -128,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "A hoffech ddychwelyd i'r ddewislen rhaniadu?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -141,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Nid ydych wedi dewis unrhyw rhaniadau fel defnydd i gofod cyfnewid. Cefnogir "
-"gweithredu gofod cyfnewid fel bod y system yn medru gwneud gwell defnydd o'r "
-"cof gorfforol sydd ar gael, a fel ei bod yn ymddwyn yn well pan fod prinder "
-"cof gorfforol. Mae'n bosibl y cewch problemau gosod os nad oes gennych "
-"ddigon o gof gorfforol."
 
 #. Type: boolean
 #. Description
@@ -155,16 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Os nad ydych chi'n dychwelyd i'r ddewislen rhaniadu a penodi rhaniad "
-"cyfnewyd o'r fan honno, mi fydd y sefydliad yn parhau heb ddefnyddio gofod "
-"cyfnewid."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Methwyd a chreu system ffeil"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -174,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Mae creu system ffeil ${TYPE} yn rhaniad #${PARTITION} o ${DEVICE} wedi "
-"methu."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Methwyd creu gofod cyfnewid"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -190,7 +144,7 @@ msgstr "Methwyd creu gofod cyfnewid"
 #: ../partman-basicfilesystems.templates:10001
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
-msgstr "Methwyd creu gofod cyfnewid yn rhaniad #${PARTITION} o ${DEVICE}."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -200,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Does dim pwynt clymu wedi ei benodi ar gyfer system ffeil ${FILESYSTEM} ar "
-"raniad #${PARTITION} o ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -211,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Os nad ydych chi'n dychwelyd i'r ddewislen rhaniadu a dewis pwynt clymu o'r "
-"fan honno, ni chaiff y rhaniad hwn ei ddefnyddio o gwbl."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "System ffeil annilys ar gyfer y pwynt clymu hwn"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -230,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"Ni ellir clymu math o system ffeil ${FILESYSTEM} ar ${MOUNTPOINT}, oherwydd "
-"nad yw'n system ffeil Unix llwyr weithredol. Dewiswch math gwahanol o system "
-"ffeil, fel ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -242,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - system ffeiliau gwraidd"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -252,7 +199,7 @@ msgstr "/ - system ffeiliau gwraidd"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - ffeiliau sefydlog y llwythwyr ymgychwyn"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -262,7 +209,7 @@ msgstr "/boot - ffeiliau sefydlog y llwythwyr ymgychwyn"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - cyfeiriaduron cartref defnyddwyr"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -272,7 +219,7 @@ msgstr "/home - cyfeiriaduron cartref defnyddwyr"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - ffeiliau dros dro"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -282,7 +229,7 @@ msgstr "/tmp - ffeiliau dros dro"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - data sefydlog"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -292,7 +239,7 @@ msgstr "/usr - data sefydlog"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - data newidiol"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -302,7 +249,7 @@ msgstr "/var - data newidiol"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - data ar gyfer gwasanaethau a ddarparir gan y system hwn"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -312,7 +259,7 @@ msgstr "/srv - data ar gyfer gwasanaethau a ddarparir gan y system hwn"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - pecynnau meddalwedd ychwanegol"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -322,7 +269,7 @@ msgstr "/opt - pecynnau meddalwedd ychwanegol"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - hierarchaeth lleol"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -336,7 +283,7 @@ msgstr "/usr/local - hierarchaeth lleol"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Mewnosod â llaw"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -350,7 +297,7 @@ msgstr "Mewnosod â llaw"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Peidio a'i glymu"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -363,56 +310,56 @@ msgstr "Peidio a'i glymu"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Pwynt clymu ar gyfer y rhaniad hwn:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Pwynt clymu annilys"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Mae'r pwynt clymu a rhoddwyd yn annilys."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "Rhaid i bwyntiau clymu gychwyn efo \"/\". Ni chant gynnwys bylchau."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Label ar gyfer y system ffeiliau yn rhaniad hwn:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Fformatio'r gofod cyfnewid:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -420,7 +367,7 @@ msgstr "Fformatio'r gofod cyfnewid:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "ie"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -428,7 +375,7 @@ msgstr "ie"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "na"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -436,7 +383,7 @@ msgstr "na"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Label:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -447,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "dim"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -455,7 +402,7 @@ msgstr "dim"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Blociau neilltuedig:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -463,8 +410,6 @@ msgstr "Blociau neilltuedig:"
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
-"Canran o flociau'r system ffeiliau wedi eu neilltuo ar gyfer yr uwch-"
-"ddefnyddiwr:"
 
 #. Type: text
 #. Description
@@ -472,7 +417,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Defnydd nodweddiadol:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -480,13 +425,13 @@ msgstr "Defnydd nodweddiadol:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "safonol"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Defnydd nodweddiadol y rhaniad hwn:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -495,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Penodwch sut caiff y system ffeiliau ei ddefnyddio, fel y gellir dewis "
-"paramedrau system ffeiliau addas ar gyfer y defnydd hwnnw."
 
 #. Type: select
 #. Description
@@ -505,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = paramedrau safonol, news = un inode i bob bloc 4KB, largefile = "
-"un inode i bob megabeit, largefile4 = un inode i bob 4 megabeit."
 
 #. Type: text
 #. Description
@@ -514,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Pwynt clymu:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -525,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "dim"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "System ffeiliau ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -540,14 +481,14 @@ msgstr "System ffeiliau ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "System ffeiliau FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -555,14 +496,14 @@ msgstr "System ffeiliau FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "System ffeiliau FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -570,15 +511,14 @@ msgstr "System ffeiliau FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "System ffeiliau dyddlyfru JFS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -596,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "ardal cyfnewid"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -609,7 +549,7 @@ msgstr "ardal cyfnewid"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "cyfnewid"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -619,14 +559,14 @@ msgstr "cyfnewid"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Dewisiadau clymu:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "Gall dewisiadau clymu addasu ymddygiad y system ffeiliau."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -635,7 +575,7 @@ msgstr "Gall dewisiadau clymu addasu ymddygiad y system ffeiliau."
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - peidio a diweddaru amser cyrchu inodau ar bob cyrchiad"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -643,9 +583,8 @@ msgstr "noatime - peidio a diweddaru amser cyrchu inodau ar bob cyrchiad"
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
-#, fuzzy
 msgid "nodiratime - do not update directory inode access times"
-msgstr "noatime - peidio a diweddaru amser cyrchu inodau ar bob cyrchiad"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -654,7 +593,7 @@ msgstr "noatime - peidio a diweddaru amser cyrchu inodau ar bob cyrchiad"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - diweddaru amser cyrchu inodau cymharol i amser newid"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -663,7 +602,7 @@ msgstr "relatime - diweddaru amser cyrchu inodau cymharol i amser newid"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - peidio a chynnal dyfeisiau arbennig nod neu floc"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -672,7 +611,7 @@ msgstr "nodev - peidio a chynnal dyfeisiau arbennig nod neu floc"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - anwybyddu didau set-user-identifier/set-group-identifier"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -681,7 +620,7 @@ msgstr "nosuid - anwybyddu didau set-user-identifier/set-group-identifier"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - peidio a chaniatau gweithredu rhaglenni"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -690,7 +629,7 @@ msgstr "noexec - peidio a chaniatau gweithredu rhaglenni"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - clymu'r system ffeil fel un darllen-yn-unig"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -699,7 +638,7 @@ msgstr "ro - clymu'r system ffeil fel un darllen-yn-unig"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - mae pob gweithred mewnbwn/allbwn yn digwydd yn gydamserol"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -708,7 +647,7 @@ msgstr "sync - mae pob gweithred mewnbwn/allbwn yn digwydd yn gydamserol"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - mae cyfrifo cwota disg defnyddiwr wedi ei alluogi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -717,7 +656,7 @@ msgstr "usrquota - mae cyfrifo cwota disg defnyddiwr wedi ei alluogi"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - mae cyfrifo cwota disg grŵp wedi ei alluogi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -726,7 +665,7 @@ msgstr "grpquota - mae cyfrifo cwota disg grŵp wedi ei alluogi"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - cefnogi priodweddau ychwanegir gan ddefnyddwyr"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -735,7 +674,7 @@ msgstr "user_xattr - cefnogi priodweddau ychwanegir gan ddefnyddwyr"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - dyw newid y perchennog a chaniatad ddim yn rhoi gwallau"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -744,7 +683,7 @@ msgstr "quiet - dyw newid y perchennog a chaniatad ddim yn rhoi gwallau"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - analluogi pacio ffeiliau i'r goeden system ffeiliau"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -762,7 +701,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - cefnogi Rhestr Reoli Mynediad POSIX.1e"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -771,7 +710,7 @@ msgstr "acls - cefnogi Rhestr Reoli Mynediad POSIX.1e"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - defnyddio enwau yr hen arddull MS-DOS 8.3 yn unig"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -782,21 +721,17 @@ msgstr "shortnames - defnyddio enwau yr hen arddull MS-DOS 8.3 yn unig"
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Dychwelyd i'r ddewislen a chywiro gwallau?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Mae'r rhaniad ymgychwyn ddim wedi ei gyflunio gyda'r system ffeil ext2 neu "
-"ext3. Mae angen hwn ar y peiriant er mwyn iddo gychwyn. Dychwelwch a "
-"defnyddiwch naill ai y system ffeil ext2 neu ext3."
 
 #. Type: boolean
 #. Description
@@ -811,19 +746,13 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Os nad ydych chi'n dychwelyd i'r ddewislen rhaniadu a chywiro'r gwallau hyn, "
-"caiff y rhaniad ei ddefnyddio fel y mae."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Nid yw'ch rhaniad ymgychwyn wedi'i leoli ar y rhaniad cynradd cyntaf o'ch "
-"ddisg caled. Mae angen hwn ar eich peiriant er mwyn iddo gychwyn. Dychwelwch "
-"a defnyddiwch eich rhaniad cynradd cyntaf fel rhaniad ymgychwyn."

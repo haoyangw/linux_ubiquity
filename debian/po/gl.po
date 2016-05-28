@@ -3,34 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# THIS FILE IS GENERATED AUTOMATICALLY FROM THE D-I PO MASTER FILES
-# The master files can be found under packages/po/
-#
-# DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
-#
-# translation of gl.po to Galician
-# Galician messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Marce Villarino <mvillarino@users.sourceforge.net>, 2009.
-# marce villarino <mvillarino@users.sourceforge.net>, 2009.
-# Marce Villarino <mvillarino@gmail.com>, 2009.
-# Jorge Barreiro <xurxo@findomundo.es>, 2010, 2011, 2012, 2013, 2014.
-msgid ""
-msgstr ""
-"Project-Id-Version: gl\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2014-11-13 23:34+0100\n"
-"Last-Translator: Jorge Barreiro <xurxo@findomundo.es>\n"
-"Language-Team: Galician <proxecto@trasno.net>\n"
-"Language: gl\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -38,8 +10,6 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Estase a comprobar o sistema de ficheiros ${TYPE} na partición núm. "
-"${PARTITION} de ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -47,8 +17,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Estase a comprobar o espazo de intercambio na partición núm. ${PARTITION} de "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -56,8 +24,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Estase a crear o sistema de ficheiros ${TYPE} na partición núm. ${PARTITION} "
-"de ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -67,8 +33,6 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Estase a crear o sistema de ficheiros ${TYPE} para o punto de montaxe "
-"${MOUNT_POINT} na partición núm. ${PARTITION} de ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -76,8 +40,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Estase a formatar o espazo de intercambio na partición núm. ${PARTITION} de "
-"${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -88,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Desexa volver ao menú e corrixir os erros?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -98,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"A comprobación do sistema de ficheiros de tipo ${TYPE} na partición núm. "
-"${PARTITION} de ${DEVICE} atopou erros non corrixidos."
 
 #. Type: boolean
 #. Description
@@ -113,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Se non volta ao menú de particionamento e corrixe estes erros, a partición "
-"hase empregar tal como está."
 
 #. Type: boolean
 #. Description
@@ -124,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"A comprobación do espazo de intercambio da partición núm. ${PARTITION} de "
-"${DEVICE} atopou erros non corrixidos."
 
 #. Type: boolean
 #. Description
@@ -136,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Desexa volver ao menú de particionamento?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -149,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Non escolleu ningunha partición para empregar como espazo de intercambio. "
-"Recoméndase activar o espazo de intercambio para que o sistema poida facer "
-"un mellor uso da memoria física dispoñíbel, e para que se comporte mellor "
-"cando a memoria física sexa escasa. Pode ter problemas de instalación se non "
-"ten memoria física de abondo."
 
 #. Type: boolean
 #. Description
@@ -163,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Se non volta ao menú de particionamento e asigna unha partición de "
-"intercambio, a instalación ha continuar sen espazo de intercambio."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Non foi posíbel crear un sistema de ficheiros"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -181,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Non foi posíbel crear o sistema de ficheiros ${TYPE} na partición núm. "
-"${PARTITION} de ${DEVICE}."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Non foi posíbel crear un espazo de intercambio"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -198,8 +145,6 @@ msgstr "Non foi posíbel crear un espazo de intercambio"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Non foi posíbel crear o espazo de intercambio na partición núm. ${PARTITION} "
-"de ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -209,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Non hai ningún punto de montaxe asignado para o sistema de ficheiros "
-"${FILESYSTEM} na partición núm. ${PARTITION} de ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -220,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Se non volta ao menú de particionamento e asigna un punto de montaxe, non se "
-"ha empregar a partición."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "O sistema de ficheiro para este punto de montaxe non é válido"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -239,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"O sistema de ficheiros de tipo ${FILESYSTEM} non se pode montar en "
-"${MOUNTPOINT} porque non é un sistema de ficheiros Unix totalmente "
-"funcional. Escolla un sistema de ficheiros diferente, como ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -251,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/, o sistema de ficheiros raíz"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -261,7 +199,7 @@ msgstr "/, o sistema de ficheiros raíz"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot, ficheiros estáticos do cargador de arranque"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -271,7 +209,7 @@ msgstr "/boot, ficheiros estáticos do cargador de arranque"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home, directorios persoais dos usuarios"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -281,7 +219,7 @@ msgstr "/home, directorios persoais dos usuarios"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp, ficheiros temporais"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -291,7 +229,7 @@ msgstr "/tmp, ficheiros temporais"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr, datos estáticos"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -301,7 +239,7 @@ msgstr "/usr, datos estáticos"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var, datos variábeis"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -311,7 +249,7 @@ msgstr "/var, datos variábeis"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv, datos para os servizos fornecidos por este sistema"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -321,7 +259,7 @@ msgstr "/srv, datos para os servizos fornecidos por este sistema"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt, paquetes de software opcional"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -331,7 +269,7 @@ msgstr "/opt, paquetes de software opcional"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local, xerarquía local"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -345,7 +283,7 @@ msgstr "/usr/local, xerarquía local"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Introducir a man"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -359,7 +297,7 @@ msgstr "Introducir a man"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Non montala"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -372,35 +310,35 @@ msgstr "Non montala"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Punto de montaxe desta partición:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Punto de montaxe non válido"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "O punto de montaxe que introduciu non é válido."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -408,21 +346,20 @@ msgstr "O punto de montaxe que introduciu non é válido."
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
-"Os puntos de montaxe han de comezar por «/» e non poden conter espazos."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Etiqueta para o sistema de ficheiros desta partición:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Formatar a área de intercambio:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -430,7 +367,7 @@ msgstr "Formatar a área de intercambio:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "si"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -438,7 +375,7 @@ msgstr "si"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "non"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -446,7 +383,7 @@ msgstr "non"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Etiqueta:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -457,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "ningunha"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -465,7 +402,7 @@ msgstr "ningunha"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Bloques reservados:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -473,7 +410,6 @@ msgstr "Bloques reservados:"
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
-"Porcentaxe dos bloques do sistema de ficheiros reservado para o superusuario:"
 
 #. Type: text
 #. Description
@@ -481,7 +417,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Finalidade típica:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -489,13 +425,13 @@ msgstr "Finalidade típica:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "normal"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Uso típico desta partición:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -504,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Especifique como se vai usar o sistema de ficheiros, para escoller "
-"parámetros óptimos para o uso que se vaia facer do sistema de ficheiros."
 
 #. Type: select
 #. Description
@@ -514,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = parámetros normais, news = un inodo por bloque de 4KB, largefile "
-"= un inodo por megabyte, largefile4 = un inodo por cada 4 megabytes."
 
 #. Type: text
 #. Description
@@ -523,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Punto de montaxe:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -534,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "ningún"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "sistema de ficheiros Ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -549,14 +481,14 @@ msgstr "sistema de ficheiros Ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "sistema de ficheiros FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -564,14 +496,14 @@ msgstr "sistema de ficheiros FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "sistema de ficheiros FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -579,14 +511,14 @@ msgstr "sistema de ficheiros FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
 msgid "NTFS journaling file system"
-msgstr "sistema de ficheiros transaccional NTFS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -594,7 +526,7 @@ msgstr "sistema de ficheiros transaccional NTFS"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:37001
 msgid "ntfs"
-msgstr "ntfs"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -604,7 +536,7 @@ msgstr "ntfs"
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "espazo de intercambio"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -617,7 +549,7 @@ msgstr "espazo de intercambio"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "intercambio"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -627,7 +559,7 @@ msgstr "intercambio"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Opcións de montaxe:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -635,7 +567,6 @@ msgstr "Opcións de montaxe:"
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
 msgstr ""
-"As opcións de montaxe poden axustar o comportamento do sistema de ficheiros."
 
 #. Type: text
 #. Description
@@ -644,7 +575,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime; non actualizar o tempo de acceso aos inodos con cada acceso"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -654,7 +585,6 @@ msgstr "noatime; non actualizar o tempo de acceso aos inodos con cada acceso"
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
 msgstr ""
-"nodiratime; non actualizar o tempo de acceso aos inodos dos directorios"
 
 #. Type: text
 #. Description
@@ -663,7 +593,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime; actualizar o tempo de acceso relativo á modificación"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -672,7 +602,7 @@ msgstr "relatime; actualizar o tempo de acceso relativo á modificación"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev; non admitir dispositivos especiais de carácter ou bloque"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -682,7 +612,6 @@ msgstr "nodev; non admitir dispositivos especiais de carácter ou bloque"
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
 msgstr ""
-"nosuid; ignorar os bits SUID (fixado de usuario) e SGID (fixado de grupo)"
 
 #. Type: text
 #. Description
@@ -691,7 +620,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec; non permitir a execución de binarios"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -700,7 +629,7 @@ msgstr "noexec; non permitir a execución de binarios"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro; montar o sistema de ficheiros en modo de só lectura"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -709,7 +638,7 @@ msgstr "ro; montar o sistema de ficheiros en modo de só lectura"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync; realizar a entrada e saída de xeito síncrono"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -718,7 +647,7 @@ msgstr "sync; realizar a entrada e saída de xeito síncrono"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota; activar a contabilidade das cotas de disco dos usuarios"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -727,7 +656,7 @@ msgstr "usrquota; activar a contabilidade das cotas de disco dos usuarios"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota; activar a contabilidade das cotas de disco dos grupos"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -736,7 +665,7 @@ msgstr "grpquota; activar a contabilidade das cotas de disco dos grupos"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr; admitir atributos estendidos de usuario"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -745,7 +674,7 @@ msgstr "user_xattr; admitir atributos estendidos de usuario"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet; os trocos de usuario e permisos non producen erros"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -754,7 +683,7 @@ msgstr "quiet; os trocos de usuario e permisos non producen erros"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail; non empaquetar os ficheiros na árbore do FS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -763,7 +692,7 @@ msgstr "notail; non empaquetar os ficheiros na árbore do FS"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr "discard; notificar os bloques liberados ao dispositivo subxacente"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -772,7 +701,7 @@ msgstr "discard; notificar os bloques liberados ao dispositivo subxacente"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - permite utilizar as listas de control de acceso POSIX.1e"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -781,7 +710,7 @@ msgstr "acls - permite utilizar as listas de control de acceso POSIX.1e"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "nomes cortos - usar só nomes ao estilo do vello MS-DOS 8.3"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -792,7 +721,7 @@ msgstr "nomes cortos - usar só nomes ao estilo do vello MS-DOS 8.3"
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Desexa volver ao menú e corrixir este problema?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -803,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"A partición de inicio non está configurada co sistema de ficheiros ext2. "
-"Isto é preciso para que a máquina arranque. Volva e empregue o sistema de "
-"ficheiros ext2."
 
 #. Type: boolean
 #. Description
@@ -820,9 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Se non volta ao menú de particionamento e corrixe este erro, a partición "
-"hase empregar tal como está. Isto significa que podería non arrancar desde o "
-"disco duro."
 
 #. Type: boolean
 #. Description
@@ -833,6 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"A partición de inicio non está na primeira partición do disco duro. Isto "
-"necesítao a máquina para arrancar. Volva e empregue a primeira partición "
-"como partición de inicio."

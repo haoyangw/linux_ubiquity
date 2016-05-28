@@ -3,35 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Persian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# , 2005.
-#
-# Translations from iso-codes:
-#   Alastair McKinstry - further translations from ICU-3.0
-#   Alastair McKinstry <mckinstry@computer.org>, 2001,2004.
-#   Free Software Foundation, Inc., 2001,2003,2004
-#   Roozbeh Pournader <roozbeh@farsiweb.info>, 2004,2005.
-#   Sharif FarsiWeb, Inc., 2004
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#   Translations from kde:
-#   - FarsiKDE Team <info@farsikde.org>
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: fa\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2012-10-20 19:56+0330\n"
-"Last-Translator: Behrad Eslamifar <behrad_es@yahoo.com>\n"
-"Language-Team: Debian-l10n-persian <debian-l10n-persian@lists.debian.org>\n"
-"Language: fa\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -39,14 +10,13 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"در حال آزمون فایل سیستم ${TYPE} در پارتیشن #${PARTITION} از دیسک ${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "در حال آزمون فضای swap در پارتیشن #${PARTITION} از  ${DEVICE}..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -54,7 +24,6 @@ msgstr "در حال آزمون فضای swap در پارتیشن #${PARTITION} �
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"در حال ایجاد فایل سیستم ${TYPE}  در پارتیشن #${PARTITION} از ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -64,8 +33,6 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"در حال ایجاد فایل سیستم ${TYPE} برای ${MOUNT_POINT} بر روی پارتیشن #"
-"${PARTITION} از ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -73,7 +40,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"در حال قالب‌بندی فضای swap  بر روی پارتیشن #${PARTITION} از ${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -84,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "بازگشت به ... و تصحیح خطاها؟"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -94,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"آزمون فایل‌سیستم با نوع ${TYPE} در پارتیشن #${PARTITION} از ${DEVICE} خطاهایی "
-"تصحیح‌نشده یافت."
 
 #. Type: boolean
 #. Description
@@ -109,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"اگر شما به منوی پارتیشن‌بندی بازنگشته و خطاها را اصلاح نکنید، پارتیشن "
-"همانگونه که هست استفاده خواهد شد."
 
 #. Type: boolean
 #. Description
@@ -120,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"آزمون swap در پارتیشن #${PARTITION} از ${DEVICE} خطاهای اصلاح نشده ای پیدا "
-"کرد."
 
 #. Type: boolean
 #. Description
@@ -132,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "آیا می‌خواهید به منوی پارتیشن‌بندی بازگردید؟"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -145,10 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"شما هیچ پارتیشن‌ای برای استفاده به عنوان فضای swap انتخاب نکرده‌اید. فعال "
-"نمودن فضای swap توصیه می‌شود برای اینکه سیستم بتواند از فضای فیزیکی حافظه "
-"بهتر استفاده کند، و بنابراین وقتی حافظهٔ فیزیکی کم است بهتر رفتار نماید. اگر "
-"حافظهٔ فیزیکی کافی نداشته باشید ممکن است به مشکلات نصب برخورد کنید."
 
 #. Type: boolean
 #. Description
@@ -158,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"اگر به منوی پارتیشن‌بندی برنگردید و پارتیشن swap برنگزینید، نصب بدون فضای "
-"swap ادامه خواهد یافت."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "ساخت فایل سیستم با شکست مواجه شد."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -176,14 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"ایجاد فایل سیستم ${TYPE} در پارتیشن  #${PARTITION} از ${DEVICE} شکست خورد."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "ایجاد فضای swap شکست خورد"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -191,7 +144,7 @@ msgstr "ایجاد فضای swap شکست خورد"
 #: ../partman-basicfilesystems.templates:10001
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
-msgstr "ساخت فضای swap از پارتیشن #${PARTITION} از ${DEVICE} شکست خورد."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -201,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"هیچ نقطهٔ اتصالی برای فایل سیستم ${FILESYSTEM} در پارتیشن #${PARTITION} از  "
-"${DEVICE} منسوب نگشته است."
 
 #. Type: boolean
 #. Description
@@ -212,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"اگر شما به منوی پارتیشن‌بندی بازنگشته و نقطه اتصالی در آنجا مشخص نکنید، "
-"پارتیشن استفاده نخواهد شد."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "فایل سیستم برای این نقطه اتصال نا معتبر است"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -231,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"نوع سیستم‌فایل ${FILESYSTEM} نمی‌تواند روی ${MOUNTPOINT} ماونت شود، چون "
-"فایل‌سیستم کاملاً سازگار یونیکس نیست. لطفاً فایل‌سیستم دیگری انتخاب کنید، مانند "
-"${EXT2}."
 
 #. Type: select
 #. Choices
@@ -243,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - فایل سیستم ریشه"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -253,7 +199,7 @@ msgstr "/ - فایل سیستم ریشه"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - فایل‌های ثابت بارگذار بوت"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -263,7 +209,7 @@ msgstr "/boot - فایل‌های ثابت بارگذار بوت"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - شاخه‌های خانگی کاربر"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -273,7 +219,7 @@ msgstr "/home - شاخه‌های خانگی کاربر"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - فایل‌های موقتی"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -283,7 +229,7 @@ msgstr "/tmp - فایل‌های موقتی"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - داده‌های ثابت"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -293,7 +239,7 @@ msgstr "/usr - داده‌های ثابت"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var -داده‌های متغیر"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -303,7 +249,7 @@ msgstr "/var -داده‌های متغیر"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - داده برای سرویس‌های مهیا شده توسط این سیستم"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -313,7 +259,7 @@ msgstr "/srv - داده برای سرویس‌های مهیا شده توسط ا
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - بسته‌های نرم‌افزارهای کاربردی اضافی"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -323,7 +269,7 @@ msgstr "/opt - بسته‌های نرم‌افزارهای کاربردی اضا
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - سلسله‌مراتب محلی"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -337,7 +283,7 @@ msgstr "/usr/local - سلسله‌مراتب محلی"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "ورود دستی"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -351,7 +297,7 @@ msgstr "ورود دستی"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "متصل نکن"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -364,56 +310,56 @@ msgstr "متصل نکن"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "نقطهٔ اتصال برای این پارتیشن:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "نقطه اتصال نا معتبر است"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "نقطه اتصالی که وارد کرده اید نامعتبر است."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "نقاط ماونت باید با «/» شروع شوند. نمی‌توانند حاوی فاصله باشند."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "برچسب برای فایل سیستم در این پارتیشن:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "فرمت کردن swap:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -421,7 +367,7 @@ msgstr "فرمت کردن swap:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "بله"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -429,7 +375,7 @@ msgstr "بله"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "خیر"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -437,7 +383,7 @@ msgstr "خیر"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "برچسب:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -448,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "هیچکدام"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -456,14 +402,14 @@ msgstr "هیچکدام"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "بلاک‌های رزو شده:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "درصد بلوک‌های سیستم‌فایل اختصاص‌داده شده به super-user."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -471,7 +417,7 @@ msgstr "درصد بلوک‌های سیستم‌فایل اختصاص‌داده
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "کاربرد معمول:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -479,13 +425,13 @@ msgstr "کاربرد معمول:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "استاندارد"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "استفاده معمول از این پارتیشن:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -494,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"لطفا مورد کاربرد این پارتیش را انتخاب کنید تا پارامترهای لازم برای حداکثر "
-"کردن کارایی پارتیشن برای آن منظور خاص انتخاب گردد."
 
 #. Type: select
 #. Description
@@ -504,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = standard parameters, news = one inode per 4KB block, largefile = "
-"one inode per megabyte, largefile4 = one inode per 4 megabytes."
 
 #. Type: text
 #. Description
@@ -513,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "نقطه اتصال:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -524,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "هیچکدام"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "فایل سیستم Ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -539,14 +481,14 @@ msgstr "فایل سیستم Ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "فایل سیستم FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -554,14 +496,14 @@ msgstr "فایل سیستم FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "فایل سیستم FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -569,15 +511,14 @@ msgstr "فایل سیستم FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "فایل‌سیستم ... JFS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -595,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "فضای swap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -608,7 +549,7 @@ msgstr "فضای swap"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "swap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -618,14 +559,14 @@ msgstr "swap"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "انتخاب‌های ماونت:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "ترجیحات ماونت می‌توانند رفتار فایل‌سیستم را تنظیم کنند."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -634,7 +575,7 @@ msgstr "ترجیحات ماونت می‌توانند رفتار فایل‌سی
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - دفعات دسترسی‌های inode را برای هر دسترسی به روز نکن"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -642,9 +583,8 @@ msgstr "noatime - دفعات دسترسی‌های inode را برای هر دس
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
-#, fuzzy
 msgid "nodiratime - do not update directory inode access times"
-msgstr "noatime - دفعات دسترسی‌های inode را برای هر دسترسی به روز نکن"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -653,7 +593,7 @@ msgstr "noatime - دفعات دسترسی‌های inode را برای هر دس
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "realtime - دفعات دسترسی inode را به نسبت زمان تغییر به روز کن"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -662,7 +602,7 @@ msgstr "realtime - دفعات دسترسی inode را به نسبت زمان ت�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - ابزارهای مخصوص بلوک یا کاراکتر را پشتیبانی نکن"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -672,7 +612,6 @@ msgstr "nodev - ابزارهای مخصوص بلوک یا کاراکتر را پ
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
 msgstr ""
-"nosuid - بیت‌های set-user-identifier یا set-group-identifier را در نظر نگیر"
 
 #. Type: text
 #. Description
@@ -681,7 +620,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - اجازهٔ اجرا هرگونه باینری را نده"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -690,7 +629,7 @@ msgstr "noexec - اجازهٔ اجرا هرگونه باینری را نده"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - فایل‌سیستم را فقط‌خواندنی ماونت کنید"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -699,7 +638,7 @@ msgstr "ro - فایل‌سیستم را فقط‌خواندنی ماونت کن�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - همهٔ فعالیت‌های ورودی/خروجی همزمان باشند"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -708,7 +647,7 @@ msgstr "sync - همهٔ فعالیت‌های ورودی/خروجی همزمان
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - حسابرسی سهم دیسک کاربر فعال شود"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -717,7 +656,7 @@ msgstr "usrquota - حسابرسی سهم دیسک کاربر فعال شود"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - حسابرسی سهم دیسک گروه فعال شود"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -726,7 +665,7 @@ msgstr "grpquota - حسابرسی سهم دیسک گروه فعال شود"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - مشخصه‌های توسعه‌یافتهٔ کاربر پشتیبانی شود"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -735,7 +674,7 @@ msgstr "user_xattr - مشخصه‌های توسعه‌یافتهٔ کاربر پ
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - تغییر مالک و مجوزها خطاهایی برنگرداند"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -744,7 +683,7 @@ msgstr "quiet - تغییر مالک و مجوزها خطاهایی برنگرد�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - بسته‌بندی پرونده‌ها در درون درخت سیستم‌فایل غرفعال شود"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -762,7 +701,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - پشتیبانی از استاندارد کنترل دسترسی POSIX.1e"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -771,7 +710,7 @@ msgstr "acls - پشتیبانی از استاندارد کنترل دسترسی 
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "نام کوتاه - تنها برای مدل نام گذاری قدیمی MS-DOS 8.3 استفاده می شود."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -782,20 +721,17 @@ msgstr "نام کوتاه - تنها برای مدل نام گذاری قدیم�
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "بازگشت به منو و تصحیح این مشکل؟"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"پارتیشن بوت شما با سیستم‌فایل ext2 یا ext3 پیکربندی نشده است. اینکار برای "
-"بالا آمدن سیستم شما لازم است. لطفاً برگردید و یکی از این دو را انتخاب کنید."
 
 #. Type: boolean
 #. Description
@@ -810,20 +746,13 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"اگر شما به منوی پارتیشن‌بندی بازنگشته و این خطا را اصلاح نکنید، پارتیشن "
-"همانگونه که هست استفاده خواهد شد. این بدین معنی است که ممکن است نتوانید از "
-"دیسک‌سخت بالا بیایید."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"پارتیشن بوت شما در اولین پارتیشن اصلی دیسک سخت قرار ندارد. اینکار برای بالا "
-"آمدن سیسام شما لازم است.  لطفاً برگردید و اولین پارتیشن اصلی خود را به عنوان "
-"پارتیشن بوت برگزینید."

@@ -3,34 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Kazakh messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Talgat Daniyarov
-# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2008-2011
-# Dauren Sarsenov <daur88@inbox.ru>, 2008, 2009
-#
-# Translations from iso-codes:
-#   Alastair McKinstry <mckinstry@debian.org>, 2004.
-#   Sairan Kikkarin <sairan@sci.kz>, 2006
-#   KDE Kazakh l10n team, 2006
-#   Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2008, 2009, 2010
-#   Dauren Sarsenov <daur88@inbox.ru>, 2009
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2015-04-02 12:00+0500\n"
-"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
-"Language-Team: Kazakh\n"
-"Language: kk\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -38,15 +10,13 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміндегі ${TYPE} файлдық жүйелерін "
-"тексеру..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE} құрылғысының #${PARTITION} бөлімінде swap тексеру ..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -54,8 +24,6 @@ msgstr "${DEVICE} құрылғысының #${PARTITION} бөлімінде swap
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміндегі ${TYPE} файлдық жүйелерін "
-"құру..."
 
 #. Type: text
 #. Description
@@ -65,15 +33,13 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміне ${MOUNT_POINT} тіркеу нүктесі "
-"үшін ${TYPE} файлдық жүйесін құру..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE} құрылғысының #${PARTITION} бөлімінде swap бөлімін құру..."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -84,7 +50,7 @@ msgstr "${DEVICE} құрылғысының #${PARTITION} бөлімінде swap
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Мәзірге оралып, қателерді түзеу керек пе?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -94,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміндегі ${TYPE} түріндегі файлдық "
-"жүйені тексеру кезінде түзелмеген қателер табылды."
 
 #. Type: boolean
 #. Description
@@ -109,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Егер сіз бөлу мәзіріндегі бөлімдерге қайта оралып, қателерді түземесеңіз, "
-"бөлім сол күйінде қолданылады."
 
 #. Type: boolean
 #. Description
@@ -120,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміндегі своп орнын тексеру кезінде "
-"түзелмеген қателер табылды."
 
 #. Type: boolean
 #. Description
@@ -132,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Сіз бөлшектеу мәзіріндегі бөлімдерге оралуды қалайсыз ба?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -145,10 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Сіз бірде-бір своп бөлімін көрсетпедіңіз. Оны қолдану ұсынылады, өйткені ол "
-"кезде жүйеңізде бар физикалық жады жақсырақ қолданылады, және физикалық жады "
-"таусылған кезде қиындықтар пайда болмайды. Физикалық жадыңыз жетпесе, орнату "
-"кезінде қиындықтар пайда болуы мүмкін."
 
 #. Type: boolean
 #. Description
@@ -158,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Бөлшектеу мәзіріне оралып, своп бөлім көрсетпесеңіз, орнату своп бөлімсіз "
-"жалғасады."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Файлдық жүйені құру мүмкін болмады"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -176,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміндегі ${TYPE} файлдық жүйесін "
-"құру мүмкін болмады."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Своп орын құру мүмкін болмады"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -193,8 +145,6 @@ msgstr "Своп орын құру мүмкін болмады"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміндегі своп орынды құру мүмкін "
-"болмады."
 
 #. Type: boolean
 #. Description
@@ -204,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"${DEVICE} құрылғысының #${PARTITION} бөліміндегі ${FILESYSTEM} файлдық "
-"жүйесі үшін тіркеу нүктесі тағайындалмаған."
 
 #. Type: boolean
 #. Description
@@ -215,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Егер сіз бөлу мәзіріндегі бөлімдерге оралып, онда тіркеу нүктесін "
-"белгілемесеңіз, бөлім мүлдем қолданылмайды."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Тіркеу нүктесіне тиісті файлдық жүйе қате"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -234,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"${FILESYSTEM} типті файлдық жүйе ${MOUNTPOINT} тіркеу нүктесіне тіркелмейді, "
-"өйткені ол Unix-тің толық функционалды файлдық жүйесі емес. Файлдық "
-"жүйесінің басқа түрін таңдаңыз, мысалы ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -246,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - түбірлік файлдық жүйе (root file system)"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -256,7 +199,7 @@ msgstr "/ - түбірлік файлдық жүйе (root file system)"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot – жүйелік жүктеушінің тұрақты файлдары"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -266,7 +209,7 @@ msgstr "/boot – жүйелік жүктеушінің тұрақты файл�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home – пайдаланушының үй бумасы"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -276,7 +219,7 @@ msgstr "/home – пайдаланушының үй бумасы"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp – уақытша файлдар"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -286,7 +229,7 @@ msgstr "/tmp – уақытша файлдар"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr – тұрақты деректер"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -296,7 +239,7 @@ msgstr "/usr – тұрақты деректер"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var – ауыспалы деректер"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -306,7 +249,7 @@ msgstr "/var – ауыспалы деректер"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv – жүйе ұсынған сервистер деректері"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -316,7 +259,7 @@ msgstr "/srv – жүйе ұсынған сервистер деректері"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt – бағдарламалық қамтаманың дестелері"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -326,7 +269,7 @@ msgstr "/opt – бағдарламалық қамтаманың дестеле�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local – жергілікті иерархия"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -340,7 +283,7 @@ msgstr "/usr/local – жергілікті иерархия"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Қолдан енгізу"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -354,7 +297,7 @@ msgstr "Қолдан енгізу"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Тіркемеу"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -367,35 +310,35 @@ msgstr "Тіркемеу"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Осы бөлімнің тіркеу нүктесі:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Тіркеу нүктесі жарамсыз"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Сіз көрсеткен тіркеу нүктесі пайдалануға жарамсыз."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -403,22 +346,20 @@ msgstr "Сіз көрсеткен тіркеу нүктесі пайдалану
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
-"Тіркеу нүктелері \"/\" таңбасынан басталуы тиіс. Құрамында бос орын болмауы "
-"тиіс."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Бұл бөлімнің файлдық жүйесін белгілеу:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Своп орнын пішімдеу:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -426,7 +367,7 @@ msgstr "Своп орнын пішімдеу:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "иә"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -434,7 +375,7 @@ msgstr "иә"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "жоқ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -442,7 +383,7 @@ msgstr "жоқ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Белгі:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -453,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "жоқ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -461,14 +402,14 @@ msgstr "жоқ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Резервтелген блоктар:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "Файлдық жүйе блоктарының суперпайдаланушыға резервтелген пайызы:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -476,7 +417,7 @@ msgstr "Файлдық жүйе блоктарының суперпайдала�
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Қолданысы:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -484,13 +425,13 @@ msgstr "Қолданысы:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "қалыпты"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Осы бөлімнің қолданысы:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -499,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Файлдық жүйенің қолайлы параметрлерін таңдау үшін файлдық жүйе қалай "
-"қолданылатынын көрсетіңіз."
 
 #. Type: select
 #. Description
@@ -509,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = қалыпты параметрлер, news = 4КБ блокқа бір inode, largefile = 1МБ "
-"блокқа бір inode, largefile4 = 4МБ блокқа бір inode."
 
 #. Type: text
 #. Description
@@ -518,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Тіркеу нүктесі:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -529,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "жоқ"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Ext2 файлдық жүйе"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -544,14 +481,14 @@ msgstr "Ext2 файлдық жүйе"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "FAT16 файлдық жүйе"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -559,14 +496,14 @@ msgstr "FAT16 файлдық жүйе"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "FAT32 файлдық жүйе"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -574,14 +511,14 @@ msgstr "FAT32 файлдық жүйе"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
 msgid "NTFS journaling file system"
-msgstr "NTFS журналдаушы файлдық жүйесі"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -589,7 +526,7 @@ msgstr "NTFS журналдаушы файлдық жүйесі"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:37001
 msgid "ntfs"
-msgstr "ntfs"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -599,7 +536,7 @@ msgstr "ntfs"
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "своп орны"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -612,7 +549,7 @@ msgstr "своп орны"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "своп"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -622,14 +559,14 @@ msgstr "своп"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Тіркеу опциялары:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "Тіркеу опциялары файлдық жүйені баптауға көмектеседі."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -638,7 +575,7 @@ msgstr "Тіркеу опциялары файлдық жүйені баптау
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - inode қатынау санын бірден жаңартпау"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -647,7 +584,7 @@ msgstr "noatime - inode қатынау санын бірден жаңартпа�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "nodiratime - бумалар inode-ның қатынау уақытын жаңартпау"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -656,7 +593,7 @@ msgstr "nodiratime - бумалар inode-ның қатынау уақытын �
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - indoe қатынау санын өзгерту уақытына қатысты жаңарту"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -665,7 +602,7 @@ msgstr "relatime - indoe қатынау санын өзгерту уақытын
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - таңбалық не арнайы құрылғыларды қолдамау"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -674,7 +611,7 @@ msgstr "nodev - таңбалық не арнайы құрылғыларды қо
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - SUID және SGID биттерін елемеу"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -683,7 +620,7 @@ msgstr "nosuid - SUID және SGID биттерін елемеу"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - ешбір бағдарламаның орындалуын болдырмау"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -692,7 +629,7 @@ msgstr "noexec - ешбір бағдарламаның орындалуын бо
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - файлдық жүйені 'тек оқуға' тіркеу"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -701,7 +638,7 @@ msgstr "ro - файлдық жүйені 'тек оқуға' тіркеу"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - барлық енгізу-шығару процестері синхронды түрде іске асады"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -710,7 +647,7 @@ msgstr "sync - барлық енгізу-шығару процестері си�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - пайдаланушылардың дискілік квотасын есептеуді қосу"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -719,7 +656,7 @@ msgstr "usrquota - пайдаланушылардың дискілік квот�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - топтардың дискілік квотасын есептеуге рұқсат беру"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -728,7 +665,7 @@ msgstr "grpquota - топтардың дискілік квотасын есеп
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - пайдаланушының кеңейтілген атрибуттарын қосу"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -737,7 +674,7 @@ msgstr "user_xattr - пайдаланушының кеңейтілген атр�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet – иесі мен оның құқықтарын өзгерту қате қайтармайды"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -746,7 +683,7 @@ msgstr "quiet – иесі мен оның құқықтарын өзгерту �
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - файлдарды файлдық жүйенің ағашына қысуға тыйым салу"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -755,7 +692,7 @@ msgstr "notail - файлдарды файлдық жүйенің ағашына
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr "discard - астындағы блоктық құрылғыдан босатылған блоктарды қию (trim)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -764,7 +701,7 @@ msgstr "discard - астындағы блоктық құрылғыдан бос�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - POSIX.1e Access Control List қолдау"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -773,7 +710,7 @@ msgstr "acls - POSIX.1e Access Control List қолдау"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - тек ескі MS-DOS 8.3 түріндегі файлдар аттарын қолдану"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -784,7 +721,7 @@ msgstr "shortnames - тек ескі MS-DOS 8.3 түріндегі файлда�
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Мәзірге оралып, қателерді түзетуді қалайсыз ба?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -795,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Сіздің жүктейтін бөліміңіз ext2 файлдық жүйесімен пішімделмеді. Компьютер "
-"жүктелуі үшін бұл міндетті операция. Артқа оралып, ext2 файлдық жүйесін "
-"пайдалануды таңдаңыз."
 
 #. Type: boolean
 #. Description
@@ -812,8 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Егер сіз бөлу мәзіріне оралып, осы қатені түземесеңіз, бөлім бар күйінде "
-"пайдаланылады. Демек сіз қатты дискіңізден жүктеле алмайтын боласыз."
 
 #. Type: boolean
 #. Description
@@ -824,6 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Жүктейтін бөлім қатты дискіңіздің алғашқы бөлімде орналаспаған. Компьютер "
-"жүктелуі үшін бұл міндетті түрде керек. Артқа оралып, алғашқы бөлімді "
-"жүктейтін бөлім ретінде таңдаңыз."

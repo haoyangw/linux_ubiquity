@@ -3,45 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of el.po to
-# Greek messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-#
-# Translations from iso-codes:
-#     Translations taken from ICU SVN on 2007-09-09
-#   Panayotis Pakos <aeikineton@yahoo.com>
-# George Papamichelakis <george@step.gr>, 2004.
-# Emmanuel Galatoulas <galas@tee.gr>, 2004.
-# Konstantinos Margaritis <markos@debian.org>, 2004, 2006.
-# Greek Translation Team <debian-l10n-greek@lists.debian.org>, 2004, 2005.
-# quad-nrg.net <galaxico@quad-nrg.net>, 2005, 2006, 2007.
-# quad-nrg.net <yodesy@quad-nrg.net>, 2006, 2008.
-# QUAD-nrg.net <yodesy@quad-nrg.net>, 2006.
-# galaxico@quad-nrg.net <galaxico@quad-nrg.net>, 2009, 2011.
-# Emmanuel Galatoulas <galaxico@quad-nrg.net>, 2009, 2010, 2013, 2014.
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#   Free Software Foundation, Inc., 2004.
-#   Alastair McKinstry <mckinstry@computer.org>, 2001.
-#   QUAD-nrg.net <yodesy@quad-nrg.net>, 2006, 2010.
-#   Simos Xenitellis <simos@hellug.gr>, 2001.
-#   Konstantinos Margaritis <markos@debian.org>, 2004.
-#   Athanasios Lefteris <alefteris@gmail.com>, 2008, 2012.
-msgid ""
-msgstr ""
-"Project-Id-Version: el\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2014-05-11 13:37+0300\n"
-"Last-Translator: galaxico <galaxico@quad-nrg.net>\n"
-"Language-Team: el <debian-l10n-greek@lists.debian.org>\n"
-"Language: el\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms:  nplurals=2; plural=(n != 1);\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -49,8 +10,6 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Έλεγχος του συστήματος αρχείων ${TYPE} στην κατάτμηση #${PARTITION} της "
-"συσκευής ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -58,8 +17,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Έλεγχος του χώρου εικονικής μνήμης στην κατάτμηση #${PARTITION} της συσκευής "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -67,8 +24,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Δημιουργία συστήματος αρχείων ${TYPE} στην κατάτμηση #${PARTITION} της "
-"συσκευής ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -78,8 +33,6 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Δημιουργία συστήματος αρχείων ${TYPE} για το σημείο προσάρτησης "
-"${MOUNT_POINT} στην κατάτμηση #${PARTITION} της συσκευής ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -87,8 +40,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Διαμόρφωση χώρου εικονικής μνήμης στην κατάτμηση #${PARTITION} της συσκευής "
-"${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -99,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Θέλετε να επιστρέψετε στο μενού και να διορθώσετε τα σφάλματα;"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -109,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Ο έλεγχος του συστήματος αρχείων τύπου ${TYPE} στην κατάτμηση #${PARTITION} "
-"της ${DEVICE} ανίχνευσε μη επιδιορθωμένα σφάλματα."
 
 #. Type: boolean
 #. Description
@@ -124,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Αν δεν επιστρέψετε στο μενού διαμέρισης και δεν διορθώσετε τα σφάλματα αυτά, "
-"η κατάτμηση αυτή θα χρησιμοποιηθεί όπως είναι."
 
 #. Type: boolean
 #. Description
@@ -135,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Ο έλεγχος του χώρου εικονικής μνήμης στην κατάτμηση #${PARTITION} της "
-"συσκευής ${DEVICE} ανίχνευσε μη επιδιορθωμένα σφάλματα."
 
 #. Type: boolean
 #. Description
@@ -147,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Θέλετε να επιστρέψετε στο μενού διαμέρισης;"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -160,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Δεν έχετε επιλέξει κάποια κατάτμηση για χρήση ως εικονικής μνήμης. Η "
-"ενεργοποίηση της εικονικής μνήμης συνίσταται ώστε το σύστημα να κάνει "
-"καλύτερη χρήση της διαθέσιμης φυσικής μνήμης, και για καλύτερη συμπεριφορά "
-"όταν η φυσική μνήμη δεν είναι αρκετή. Μπορεί να αντιμετωπίσετε προβλήματα "
-"στην εγκατάσταση αν δεν έχετε αρκετή φυσική μνήμη."
 
 #. Type: boolean
 #. Description
@@ -174,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Αν δεν επιστρέψετε στο μενού διαμέρισης και δεν ορίσετε μια κατάτμηση "
-"εικονικής μνήμης, η εγκατάσταση θα προχωρήσει χωρίς εικονική μνήμη."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Απέτυχε η δημιουργία ενός συστήματος αρχείων"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -192,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Απέτυχε η δημιουργία συστήματος αρχείων ${TYPE} στην κατάτμηση #${PARTITION} "
-"της συσκευής${DEVICE}."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Απέτυχε η δημιουργία χώρου εικονικής μνήμης"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -209,8 +145,6 @@ msgstr "Απέτυχε η δημιουργία χώρου εικονικής μ�
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Απέτυχε η δημιουργία χώρου εικονικής μνήμης στην κατάτμηση #${PARTITION} της "
-"συσκευής ${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -220,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Δεν έχει οριστεί σημείο προσάρτησης για το σύστημα αρχείων ${FILESYSTEM} "
-"στην κατάτμηση #${PARTITION} της συσκευής ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -231,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Αν δεν επιστρέψετε στο μενού διαμέρισης και δεν ορίσετε ένα σημείο "
-"προσάρτησης, η κατάτμηση αυτή δεν θα χρησιμοποιηθεί."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Μη έγκυρο σύστημα αρχείων γι' αυτό το σημείο προσάρτησης"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -250,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"Το σύστημα αρχείων τύπου ${FILESYSTEM} δεν μπορεί να προσαρτηθεί στο σημείο "
-"${MOUNTPOINT}, επειδή δεν είναι ένα πλήρως λειτουργικό σύστημα αρχείων Unix. "
-"Παρακαλώ επιλέξτε ένα διαφορετικό σύστημα αρχείων, όπως το ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -262,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - το βασικό σύστημα αρχείων"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -272,7 +199,7 @@ msgstr "/ - το βασικό σύστημα αρχείων"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - στατικά αρχεία του φορτωτή εκκίνησης"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -282,7 +209,7 @@ msgstr "/boot - στατικά αρχεία του φορτωτή εκκίνησ
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - προσωπικοί κατάλογοι χρηστών"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -292,7 +219,7 @@ msgstr "/home - προσωπικοί κατάλογοι χρηστών"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - προσωρινά αρχεία"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -302,7 +229,7 @@ msgstr "/tmp - προσωρινά αρχεία"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - στατικά δεδομένα"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -312,7 +239,7 @@ msgstr "/usr - στατικά δεδομένα"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - μεταβαλλόμενα δεδομένα"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -322,7 +249,7 @@ msgstr "/var - μεταβαλλόμενα δεδομένα"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - δεδομένα των υπηρεσιών που παρέχονται από αυτό το σύστημα"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -332,7 +259,7 @@ msgstr "/srv - δεδομένα των υπηρεσιών που παρέχον�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - πρόσθετα πακέτα εφαρμογών λογισμικού"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -342,7 +269,7 @@ msgstr "/opt - πρόσθετα πακέτα εφαρμογών λογισμικ
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - τοπική ιεραρχία"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -356,7 +283,7 @@ msgstr "/usr/local - τοπική ιεραρχία"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Χειροκίνητη εισαγωγή"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -370,7 +297,7 @@ msgstr "Χειροκίνητη εισαγωγή"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Να μην προσαρτηθεί"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -383,35 +310,35 @@ msgstr "Να μην προσαρτηθεί"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Σημείο προσάρτησης γι' αυτήν την κατάτμηση:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Μη έγκυρο σημείο προσάρτησης"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Το σημείο προσάρτησης που εισάγατε δεν είναι έγκυρο."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -419,22 +346,20 @@ msgstr "Το σημείο προσάρτησης που εισάγατε δεν 
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
-"Τα σημεία προσάρτησης θα πρέπει να αρχίζουν με \"/\".  Δε μπορούν να "
-"περιέχουν κενά."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Ετικέτα για το σύστημα αρχείων αυτής της κατάτμησης:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Διαμόρφωση εικονικής μνήμης:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -442,7 +367,7 @@ msgstr "Διαμόρφωση εικονικής μνήμης:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "ναι"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -450,7 +375,7 @@ msgstr "ναι"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "όχι"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -458,7 +383,7 @@ msgstr "όχι"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Ετικέτα:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -469,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "καμία"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -477,7 +402,7 @@ msgstr "καμία"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Δεσμευμένα μπλοκ:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -485,7 +410,6 @@ msgstr "Δεσμευμένα μπλοκ:"
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
-"Ποσοστό μπλοκ του συστήματος αρχείων που δεσμεύεται για τον χρήστη root:"
 
 #. Type: text
 #. Description
@@ -493,7 +417,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Τυπική χρήση:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -501,13 +425,13 @@ msgstr "Τυπική χρήση:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "πρότυπη"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Τυπική χρήση αυτής της κατάτμησης:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -516,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Παρακαλώ ορίστε τη χρήση αυτού του συστήματος αρχείων, ώστε να γίνει "
-"βελτιστοποίηση των παραμέτρων του για τη συγκεκριμένη χρήση."
 
 #. Type: select
 #. Description
@@ -526,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = πρότυπες παράμετροι, news = ένα inode ανά μπλοκ 4KB, largefile = "
-"ένα inode ανά megabyte, largefile4 = ένα inode ανά 4 megabytes."
 
 #. Type: text
 #. Description
@@ -535,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Σημείο επαφής:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -546,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "καμία"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "σύστημα αρχείων ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -561,14 +481,14 @@ msgstr "σύστημα αρχείων ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "σύστημα αρχείων FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -576,14 +496,14 @@ msgstr "σύστημα αρχείων FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "σύστημα αρχείων FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -591,15 +511,14 @@ msgstr "σύστημα αρχείων FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "σύστημα αρχείων JFS με journal"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -617,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "χώρος εικονικής μνήμης"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -630,7 +549,7 @@ msgstr "χώρος εικονικής μνήμης"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "swap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -640,7 +559,7 @@ msgstr "swap"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Επιλογές προσάρτησης:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -648,8 +567,6 @@ msgstr "Επιλογές προσάρτησης:"
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
 msgstr ""
-"Οι επιλογές προσάρτησης μπορούν να προσαρμόσουν την απόδοση και λειτουργία "
-"του συστήματος αρχείων."
 
 #. Type: text
 #. Description
@@ -658,7 +575,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - χωρίς ανανέωση της χρονικής στιγμής προσπέλασης του αρχείου"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -667,7 +584,7 @@ msgstr "noatime - χωρίς ανανέωση της χρονικής στιγμ
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "nodiratime - μη ανανέωση των χρόνων πρόσβασης των inode του καταλόγου"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -677,8 +594,6 @@ msgstr "nodiratime - μη ανανέωση των χρόνων πρόσβαση�
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
 msgstr ""
-"relatime - ενημέρωση των χρόνων προσπέλασης των inodes σε σχέση με τους "
-"χρόνους τροποποίησης"
 
 #. Type: text
 #. Description
@@ -687,7 +602,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - χωρίς υποστήριξη αρχείων μονάδων χαρακτήρων ή block"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -696,7 +611,7 @@ msgstr "nodev - χωρίς υποστήριξη αρχείων μονάδων χ
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - θα αγνοηθούν τα bit ταυτότητας χρήστη ή ομάδος"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -705,7 +620,7 @@ msgstr "nosuid - θα αγνοηθούν τα bit ταυτότητας χρήσ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - χωρίς υποστήριξη εκτέλεσης οποιωνδήποτε εκτελέσιμων αρχείων"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -714,7 +629,7 @@ msgstr "noexec - χωρίς υποστήριξη εκτέλεσης οποιων
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - το σύστημα αρχείων θα προσαρτηθεί μόνο για ανάγνωση"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -724,7 +639,6 @@ msgstr "ro - το σύστημα αρχείων θα προσαρτηθεί μό
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
 msgstr ""
-"sync - κάθε εργασία εισόδου/εξόδου στο σύστημα αρχείων θα γίνεται σύγχρονα"
 
 #. Type: text
 #. Description
@@ -733,7 +647,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - με υποστήριξη λογιστικής χρησιμοποιούμενου χώρου χρηστών"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -743,7 +657,6 @@ msgstr "usrquota - με υποστήριξη λογιστικής χρησιμο
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
 msgstr ""
-"grpquota - με υποστήριξη λογιστικής χρησιμοποιούμενου χώρου ομάδων χρηστών"
 
 #. Type: text
 #. Description
@@ -752,7 +665,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - υποστήριξη εκτεταμένων ιδιοτήτων χρήστη"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -762,7 +675,6 @@ msgstr "user_xattr - υποστήριξη εκτεταμένων ιδιοτήτ�
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
 msgstr ""
-"quiet - η αλλαγή χρηστών και αδειών προσπέλασης δεν επιστρέφει σφάλματα"
 
 #. Type: text
 #. Description
@@ -771,7 +683,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - απενεργοποίηση συγκέντρωσης των αρχείων στο σύστημα αρχείων"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -781,7 +693,6 @@ msgstr "notail - απενεργοποίηση συγκέντρωσης των α
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
 msgstr ""
-"discard - περικοπή ελευθερωμένων μπλοκ από την αντίστοιχη συσκευή block"
 
 #. Type: text
 #. Description
@@ -790,7 +701,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - υποστηρίζει Access Control List POSIX.1e"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -799,7 +710,7 @@ msgstr "acls - υποστηρίζει Access Control List POSIX.1e"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - χρήση μόνο ονομάτων αρχείων του τύπου MS-DOS 8.3"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -810,7 +721,7 @@ msgstr "shortnames - χρήση μόνο ονομάτων αρχείων του 
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Θέλετε να επιστρέψετε στο μενού και να διορθώσετε τα σφάλματα;"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -821,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Η κατάτμηση εκκίνησης δεν έχει διαμορφωθεί με το σύστημα αρχείων ext2. Αυτό "
-"είναι απαραίτητο για το μηχάνημά σας ώστε να μπορεί να εκκινήσει. Παρακαλώ, "
-"επιστρέψτε πίσω και χρησιμοποιήστε το σύστημα αρχείων ext2."
 
 #. Type: boolean
 #. Description
@@ -838,9 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Αν δεν επιστρέψετε στο μενού διαμέρισης για να διορθώσετε αυτό το σφάλμα, η "
-"κατάτμηση θα χρησιμοποιηθεί όπως έχει. Αυτό σημαίνει ότι πιθανά δεν θα "
-"μπορείτε να εκκινήσετε από τον σκληρό σας δίσκο."
 
 #. Type: boolean
 #. Description
@@ -851,7 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Η κατάτμηση εκκίνησης δεν βρίσκεται στην πρώτη πρωτεύουσα κατάτμηση του "
-"σκληρούσας δίσκου. Αυτό είναι απαραίτητο για την εκκίνηση του συστήματός "
-"σας. Παρακαλώ, πηγαίνετε πίσω και χρησιμοποιήστε την πρώτη πρωτεύουσα "
-"κατάτμηση ως κατάτμηση εκκίνησης."

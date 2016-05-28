@@ -3,28 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Irish messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Translations from iso-codes:
-# Alastair McKinstry <mckinstry@computer.org>, 2001,2002
-# Free Software Foundation, Inc., 2001,2003
-# Kevin Patrick Scannell <scannell@SLU.EDU>, 2004, 2008, 2009, 2011.
-# Sean V. Kelley <s_oceallaigh@yahoo.com>, 1999
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2006-03-21 14:42-0500\n"
-"Last-Translator: Kevin Scannell <kscanne@gmail.com>\n"
-"Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
-"Language: ga\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -32,14 +10,13 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Córas comhad ${TYPE} i ndeighilt #${PARTITION} de ${DEVICE} á sheiceáil..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Spás babhtála i ndeighilt #${PARTITION} de ${DEVICE} á sheiceáil..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -47,7 +24,6 @@ msgstr "Spás babhtála i ndeighilt #${PARTITION} de ${DEVICE} á sheiceáil..."
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Córas comhad ${TYPE} i ndeighilt #${PARTITION} de ${DEVICE} á chruthú..."
 
 #. Type: text
 #. Description
@@ -57,15 +33,13 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Córas comhad ${TYPE} le haghaidh ${MOUNT_POINT} i ndeighilt #${PARTITION} de "
-"${DEVICE} á chruthú..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Spás babhtála i ndeighilt #${PARTITION} de ${DEVICE} á fhormáidiú..."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -76,7 +50,7 @@ msgstr "Spás babhtála i ndeighilt #${PARTITION} de ${DEVICE} á fhormáidiú..
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Fill ar an roghchlár agus ceartaigh earráidí?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -86,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Aimsíodh earráidí gan cheartú sa chóras comhad de chineál ${TYPE} i "
-"ndeighilt #${PARTITION} de ghléas ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -101,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Mura dtéann tú ar ais go dtí an roghchlár deighilte agus na hearráidí seo a "
-"cheartú, úsáidfear an deighilt mar atá."
 
 #. Type: boolean
 #. Description
@@ -112,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Aimsíodh earráidí gan cheartú sa spás babhtála i ndeighilt #${PARTITION} de "
-"ghléas ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -124,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Ar mhaith leat dul ar ais go dtí an roghchlár deighilte?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -137,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Níor roghnaigh tú aon deighilt le haghaidh spáis babhtála.  Moltar duit spás "
-"babhtála a chumasú sa chaoi gurbh fhéidir leis an gcóras úsáid níos fearr a "
-"bhaint as an gcuimhne fhisiceach atá ar fáil.  Oibríonn sé níos fearr nuair "
-"atá cuimhne i ngannchúis freisin. Seans go mbeidh fadhbanna leis an "
-"tsuiteáil mura bhfuil go leor cuimhne fhisiceach agat."
 
 #. Type: boolean
 #. Description
@@ -151,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Mura dtéann tú ar ais go dtí an roghchlár deighilte agus deighilt bhabhtála "
-"a roghnú, leanfaidh an tsuiteáil ar aghaidh gan spás babhtála."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Níorbh fhéidir córas comhad a chruthú"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -169,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Níorbh fhéidir córas comhad de chineál ${TYPE} a chruthú i ndeighilt #"
-"${PARTITION} de ${DEVICE}."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Níorbh fhéidir spás babhtála a chruthú"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -186,8 +145,6 @@ msgstr "Níorbh fhéidir spás babhtála a chruthú"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Níorbh fhéidir spás babhtála a chruthú i ndeighilt #${PARTITION} de "
-"${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -197,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Níor tugadh pointe feistithe don chóras comhad ${FILESYSTEM} i ndeighilt #"
-"${PARTITION} de ghléas ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -208,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Mura dtéann tú ar ais go dtí an roghchlár deighilte agus pointe feistithe a "
-"roghnú, ní úsáidfear an deighilt seo ar chor ar bith."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Córas comhad neamhbhailí le haghaidh an phointe feistithe seo"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -227,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"Ní féidir córas comhad de chineál ${FILESYSTEM} a fheistiú ar ${MOUNTPOINT}, "
-"toisc nach fíorchóras comhad Unix é. Roghnaigh córas comhad eile, le do "
-"thoil, mar shampla ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -239,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - an fréamhchóras comhad"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -249,7 +199,7 @@ msgstr "/ - an fréamhchóras comhad"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - comhaid statacha don luchtóir tosaithe"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -259,7 +209,7 @@ msgstr "/boot - comhaid statacha don luchtóir tosaithe"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - comhadlanna baile na n-úsáideoirí"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -269,7 +219,7 @@ msgstr "/home - comhadlanna baile na n-úsáideoirí"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - comhaid shealadacha"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -279,7 +229,7 @@ msgstr "/tmp - comhaid shealadacha"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - sonraí statacha"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -289,7 +239,7 @@ msgstr "/usr - sonraí statacha"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - sonraí inathraithe"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -299,7 +249,7 @@ msgstr "/var - sonraí inathraithe"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - sonraí le haghaidh na seirbhísí a sholáthraíonn an córas seo"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -309,7 +259,7 @@ msgstr "/srv - sonraí le haghaidh na seirbhísí a sholáthraíonn an córas se
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - bogearraí forlíontacha"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -319,7 +269,7 @@ msgstr "/opt - bogearraí forlíontacha"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - ordlathas logánta"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -333,7 +283,7 @@ msgstr "/usr/local - ordlathas logánta"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Iontráil de láimh"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -347,7 +297,7 @@ msgstr "Iontráil de láimh"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Ná feistigh"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -360,35 +310,35 @@ msgstr "Ná feistigh"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Pointe feistithe na deighilte seo:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Pointe feistithe neamhbhailí"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "D'iontráil tú pointe feistithe neamhbhailí."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -396,22 +346,20 @@ msgstr "D'iontráil tú pointe feistithe neamhbhailí."
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
-"Ní mór \"/\" a bheith ag tosach ainm an phointe feistithe.  Ní cheadaítear "
-"spásanna san ainm."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Lipéad an chórais comhad sa deighilt seo:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Formáidigh an limistéar babhtála:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -419,7 +367,7 @@ msgstr "Formáidigh an limistéar babhtála:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "tá"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -427,7 +375,7 @@ msgstr "tá"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "níl"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -435,7 +383,7 @@ msgstr "níl"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Lipéad:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -446,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "gan lipéad"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -454,7 +402,7 @@ msgstr "gan lipéad"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Bloic in áirithe:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -462,7 +410,6 @@ msgstr "Bloic in áirithe:"
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
-"Céatadán de bhloic an chórais comhad atá in áirithe ar son an fhorúsáideora:"
 
 #. Type: text
 #. Description
@@ -470,7 +417,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Úsáid thipiciúil:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -478,13 +425,13 @@ msgstr "Úsáid thipiciúil:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "caighdeánach"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Úsáid thipiciúil den deighilt seo:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -493,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Sonraigh conas a úsáidfear an córas comhad, sa chaoi gur féidir na "
-"paraiméadair is fearr a roghnú don chóras."
 
 #. Type: select
 #. Description
@@ -503,9 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = paraiméadair chaighdeánacha, news = i-nód amháin sa bhloc 4kB, "
-"largefile = i-nód amháin sa mheigibheart, largefile4 = i-nód amháin sna "
-"cheithre mheigibheart."
 
 #. Type: text
 #. Description
@@ -513,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Pointe feistithe:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -524,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "gan feistiú"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Córas comhaid Ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -539,14 +481,14 @@ msgstr "Córas comhaid Ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "Córas comhaid FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -554,14 +496,14 @@ msgstr "Córas comhaid FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "Córas comhaid FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -569,14 +511,14 @@ msgstr "Córas comhaid FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
 msgid "NTFS journaling file system"
-msgstr "Córas comhad iriseáin NTFS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -584,7 +526,7 @@ msgstr "Córas comhad iriseáin NTFS"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:37001
 msgid "ntfs"
-msgstr "ntfs"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -594,7 +536,7 @@ msgstr "ntfs"
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "spás babhtála"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -607,7 +549,7 @@ msgstr "spás babhtála"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "babhtáil"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -617,7 +559,7 @@ msgstr "babhtáil"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Roghanna feistithe:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -625,7 +567,6 @@ msgstr "Roghanna feistithe:"
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
 msgstr ""
-"Is féidir oibríocht an chórais comhad a choigeartú le roghanna feistithe."
 
 #. Type: text
 #. Description
@@ -634,7 +575,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - ná nuashonraigh amanna rochtana i-nód le gach rochtain"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -644,8 +585,6 @@ msgstr "noatime - ná nuashonraigh amanna rochtana i-nód le gach rochtain"
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
 msgstr ""
-"nodiratime - ná nuashonraigh amanna rochtana i-nód comhadlainne le gach "
-"rochtain"
 
 #. Type: text
 #. Description
@@ -655,7 +594,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
 msgstr ""
-"relatime - nuashonraigh am rochtana an i-nóid i gcoibhneas lena am athraithe"
 
 #. Type: text
 #. Description
@@ -665,8 +603,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
 msgstr ""
-"nodev - ná tacaigh le comhaid speisialta de na cineálacha \"bloc\" nó "
-"\"carachtar\""
 
 #. Type: text
 #. Description
@@ -675,7 +611,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - déan neamhaird de ghiotáin setuid agus setgid"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -684,7 +620,7 @@ msgstr "nosuid - déan neamhaird de ghiotáin setuid agus setgid"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - ná ceadaigh aon chlár dénártha a rith"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -693,7 +629,7 @@ msgstr "noexec - ná ceadaigh aon chlár dénártha a rith"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - feistigh mar chóras comhad inléite amháin"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -702,7 +638,7 @@ msgstr "ro - feistigh mar chóras comhad inléite amháin"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - tarlaíonn gníomhaíochtaí ionchurtha/aschurtha go sioncrónach"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -711,7 +647,7 @@ msgstr "sync - tarlaíonn gníomhaíochtaí ionchurtha/aschurtha go sioncrónach
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - cumasaigh cuntasaíocht cuótaí diosca"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -720,7 +656,7 @@ msgstr "usrquota - cumasaigh cuntasaíocht cuótaí diosca"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - cumasaigh cuntasaíocht cuótaí diosca de réir grúpaí"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -729,7 +665,7 @@ msgstr "grpquota - cumasaigh cuntasaíocht cuótaí diosca de réir grúpaí"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - tacaigh le haitreabúidí breise úsáideora"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -738,7 +674,7 @@ msgstr "user_xattr - tacaigh le haitreabúidí breise úsáideora"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - ná hais-seol earráidí nuair a athraítear úinéirí ná ceadanna"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -747,7 +683,7 @@ msgstr "quiet - ná hais-seol earráidí nuair a athraítear úinéirí ná cead
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - díchumasaigh pacáil de chomhaid i gcrann an chórais comhad"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -756,7 +692,7 @@ msgstr "notail - díchumasaigh pacáil de chomhaid i gcrann an chórais comhad"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr "discard - gearr bloic a saoradh ón mbunghléas bloc"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -765,7 +701,7 @@ msgstr "discard - gearr bloic a saoradh ón mbunghléas bloc"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - tacaigh le liostaí rialaithe rochtana POSIX.1e"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -774,7 +710,7 @@ msgstr "acls - tacaigh le liostaí rialaithe rochtana POSIX.1e"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - úsáid seanainmneacha de chuid MS-DOS 8.3 amháin"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -785,7 +721,7 @@ msgstr "shortnames - úsáid seanainmneacha de chuid MS-DOS 8.3 amháin"
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Fill ar an roghchlár agus ceartaigh an fhadhb seo?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -796,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Níor cumraíodh do dheighilt tosaithe leis an gcóras comhad ext2.  Ní mór "
-"duit an córas seo a úsáid chun do ríomhaire a thosú.  Téigh ar ais agus "
-"roghnaigh an córas ext2."
 
 #. Type: boolean
 #. Description
@@ -813,9 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Mura dtéann tú ar ais go dtí an roghchlár deighilte agus an earráid seo a "
-"cheartú, úsáidfear an deighilt mar atá.  Sa chás seo seans nach mbeidh tú in "
-"ann an ríomhaire a thosú ó do dhiosca crua."
 
 #. Type: boolean
 #. Description
@@ -826,6 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Níl an deighilt tosaithe suite ar chéad deighilt do dhiosca crua.  Ní mór di "
-"a bheith ar an chéad deighilt chun an ríomhaire a thosú.  Téigh ar ais agus "
-"roghnaigh do chéad deighilt mar dheighilt tosaithe."

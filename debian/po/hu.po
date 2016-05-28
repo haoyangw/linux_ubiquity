@@ -3,42 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Hungarian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# coor: SZERVÁC Attila - sas 321hu -- 2006-2008
-#
-#
-# Translations from iso-codes:
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#
-#   Arpad Biro <biro_arpad@yahoo.com>, 2001.
-#   VERÓK István <vi@fsf.hu>, 2004.
-#   SZERVÁC Attila <sas@321.hu>, 2006.
-#   Kálmán Kéménczy <kkemenczy@novell.com>, 2007, 2008.
-#   Gabor Kelemen <kelemeng@gnome.hu>, 2006, 2007.
-#   Kalman Kemenczy <kkemenczy@gmail.com>, 2010.
-#   Andras TIMAR <timar@gnome.hu>, 2000-2001.
-# SZERVÁC Attila <sas@321.hu>, 2012.
-# Dr. Nagy Elemér Károly <eknagy@omikk.bme.hu>, 2012.
-# Judit Gyimesi <judit.gyimesi.x@gmail.com>, 2013.
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2014-01-08 11:31:26 GMT+0100\n"
-"Last-Translator: Judit Gyimesi <judit.gyimesi.x@gmail.com>\n"
-"Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
-"org>\n"
-"Language: hu\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n>1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -46,14 +10,13 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${TYPE} fájlrendszer ellenőrzése ${DEVICE} ${PARTITION}. partícióján..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Cserehely ellenőrzése ${DEVICE} ${PARTITION}. partícióján..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -61,7 +24,6 @@ msgstr "Cserehely ellenőrzése ${DEVICE} ${PARTITION}. partícióján..."
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${TYPE} fájlrendszer létrehozása ${DEVICE} ${PARTITION}. partícióján..."
 
 #. Type: text
 #. Description
@@ -71,27 +33,14 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"${TYPE} fájlrendszer létrehozása ${MOUNT_POINT}-hoz ${DEVICE} ${PARTITION}. "
-"partícióján..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Cserehely formázása ${DEVICE} ${PARTITION}. partícióján..."
+msgstr ""
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl2:
-# Type: boolean
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl4:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -101,11 +50,8 @@ msgstr "Cserehely formázása ${DEVICE} ${PARTITION}. partícióján..."
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Visszalép a menübe és javítja a hibákat?"
+msgstr ""
 
-# Type: boolean
-# Description
-# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -114,15 +60,7 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Javítatlan hibákat észleltem ${DEVICE} ${PARTITION}. partíciójának ${TYPE} "
-"típusú fájlrendszerén."
 
-# Type: boolean
-# Description
-# :sl2:
-# Type: boolean
-# Description
-# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -135,12 +73,7 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Ha nem tér vissza a particionáló menübe és javítja e hibákat, a partíció így "
-"kerül használatba, ahogy van."
 
-# Type: boolean
-# Description
-# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -149,24 +82,7 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Javítatlan hibákat észleltem a ${DEVICE} ${PARTITION}. partícióján lévő "
-"cserehelyen."
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl2:
-# Type: boolean
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl4:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -176,11 +92,8 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Visszalép a particionáló-menübe?"
+msgstr ""
 
-# Type: boolean
-# Description
-# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -192,14 +105,7 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Nincs cserehelyként használandó partíció kiválasztva. Cserehely biztosítása "
-"ajánlott, így a rendszer jobban használja a fizikai memóriát és jobban "
-"működik, ha az fogy. Ha kevés a fizikai memória, gondok adódhatnak a "
-"telepítéskor is."
 
-# Type: boolean
-# Description
-# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -208,27 +114,14 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Ha nem lép vissza a particionáló menübe és jelöl ki cserepartíciót, a "
-"telepítés cserehely nélkül megy tovább."
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: error
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl4:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Fájlrendszer létrehozása meghiúsult"
+msgstr ""
 
-# Type: error
-# Description
-# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -237,33 +130,22 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"${TYPE} fájlrendszer létrehozása meghiúsult ${DEVICE} ${PARTITION}. "
-"partícióján."
 
-# Type: error
-# Description
-# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Cserehely létrehozása meghiúsult"
+msgstr ""
 
-# Type: error
-# Description
-# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
-msgstr "Cserehely létrehozása meghiúsult ${DEVICE} ${PARTITION}. partícióján."
+msgstr ""
 
-# Type: boolean
-# Description
-# :sl2:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -272,17 +154,7 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Csatolási pont nélküli ${FILESYSTEM} fájlrendszer ${DEVICE} #${PARTITION}. "
-"partícióján."
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl4:
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -291,22 +163,14 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Ha nem lép vissza a particionáló menübe, és ad meg csatolási pontot, a "
-"partíció nem lesz használva."
 
-# Type: error
-# Description
-# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Érvénytelen fájlrendszer e csatolási ponton"
+msgstr ""
 
-# Type: error
-# Description
-# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
@@ -316,16 +180,7 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"A ${FILESYSTEM} fájlrendszer típus nem csatolható ide: ${MOUNTPOINT}, mert "
-"ez nem egy teljes-értékű Unix fájlrendszer. Válasszon másik fájlrendszert, "
-"például egy ${EXT2} -et."
 
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -334,14 +189,8 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - a gyökérfájlrendszer"
+msgstr ""
 
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -350,14 +199,8 @@ msgstr "/ - a gyökérfájlrendszer"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - a rendszerbetöltő statikus fájljai"
+msgstr ""
 
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -366,14 +209,8 @@ msgstr "/boot - a rendszerbetöltő statikus fájljai"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - felhasználói könyvtárak"
+msgstr ""
 
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -382,14 +219,8 @@ msgstr "/home - felhasználói könyvtárak"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - átmeneti fájlok"
+msgstr ""
 
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -398,14 +229,8 @@ msgstr "/tmp - átmeneti fájlok"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - statikus adatok"
+msgstr ""
 
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -414,14 +239,8 @@ msgstr "/usr - statikus adatok"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - változó adatok"
+msgstr ""
 
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -430,14 +249,8 @@ msgstr "/var - változó adatok"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - a rendszer nyújtotta szolgáltatások adatai"
+msgstr ""
 
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -446,14 +259,8 @@ msgstr "/srv - a rendszer nyújtotta szolgáltatások adatai"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - külső alkalmazásszoftver-csomagok"
+msgstr ""
 
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -462,32 +269,8 @@ msgstr "/opt - külső alkalmazásszoftver-csomagok"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - saját  hierarchia"
+msgstr ""
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
-# Type: select
-# Choices
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: select
-# Choices
-# :sl4:
-# what's to be entered is a mount point
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of each choice
-# (separated by commas)
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages)
-# :sl5:
-# What's to be "entered manually" is a mount point
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -500,23 +283,8 @@ msgstr "/usr/local - saját  hierarchia"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Kézi megadás"
+msgstr ""
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: select
-# Choices
-# Note to translators : Please keep your translations of the choices
-# below a 65 columns limit (which means 65 characters
-# in single-byte languages) including the initial path
-# :sl2:
-# Type: select
-# Choices
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: select
-# Choices
-# :sl4:
-# "it" is a partition
 #. Type: select
 #. Choices
 #. Note to translators : Please keep your translations of the choices
@@ -529,19 +297,8 @@ msgstr "Kézi megadás"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Ne legyen felcsatolva"
+msgstr ""
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: select
-# Description
-# Type: select
-# Description
-# Type: string
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: select
-# Description
 #. Type: select
 #. Description
 #. Type: select
@@ -553,128 +310,81 @@ msgstr "Ne legyen felcsatolva"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "E partíció csatolási pontja:"
+msgstr ""
 
-# Type: select
-# Choices
-# :sl2:
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
-# Type: select
-# Choices
-# :sl2:
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
-# Type: error
-# Description
-# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Érvénytelen csatolási pont"
+msgstr ""
 
-# Type: error
-# Description
-# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "A megadott csatolási pont érvénytelen."
+msgstr ""
 
-# Type: error
-# Description
-# :sl2:
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "A csatolási pontok \"/\"-rel kezdődnek. Szóközt nem tartalmazhatnak."
+msgstr ""
 
-# Type: string
-# Description
-# :sl2:
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "A partíción levő fájlrendszer címkéje:"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Cserehely formázása:"
+msgstr ""
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: text
-# Description
-# In the following context: "Format the partition: yes"
-# :sl2:
-# #-#-#-#-#  templates.pot (partman-crypto)  #-#-#-#-#
-# Type: text
-# Description
-# :sl3:
 #. Type: text
 #. Description
 #. In the following context: "Format the partition: yes"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "igen"
+msgstr ""
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: text
-# Description
-# In the following context: "Format the partition: no"
-# :sl2:
-# #-#-#-#-#  templates.pot (partman-crypto)  #-#-#-#-#
-# Type: text
-# Description
-# :sl3:
 #. Type: text
 #. Description
 #. In the following context: "Format the partition: no"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "nem"
+msgstr ""
 
-# Type: text
-# Description
-# label of file system
-# :sl2:
 #. Type: text
 #. Description
 #. label of file system
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Címke:"
+msgstr ""
 
-# Type: text
-# Description
-# for partman-basicfilesystems: in the following context: "Label: none"
-# :sl2:
 #. Type: text
 #. Description
 #. for partman-basicfilesystems: in the following context: "Label: none"
@@ -684,59 +394,44 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "nincs"
+msgstr ""
 
-# Type: text
-# Description
-# Up to 24 character positions
-# :sl2:
 #. Type: text
 #. Description
 #. Up to 24 character positions
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Fenntartott blokkok:"
+msgstr ""
 
-# Type: string
-# Description
-# :sl2:
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "Fájlrendszer blokkjainak rendszergazda számára fenntartott százaléka:"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Up to 25 character positions
 #. Type: text
 #. Description
 #. :sl2:
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Jellemző használat:"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# In the following context: "Typical usage: standard"
 #. Type: text
 #. Description
 #. :sl2:
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "szokásos"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "E partíció jellemző használata:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -745,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Határozza meg a fájlrendszer használati módját, hogy optimális fájlrendszer "
-"paraméterek kerülhessenek kiválasztásra."
 
 #. Type: select
 #. Description
@@ -755,25 +448,15 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = szokásos paraméterek, news = 4kB-s blokkonként egy inode, "
-"largefile = 1MB-onként egy inode, largefile4 = 4MB-onként egy inode."
 
-# Type: text
-# Description
-# This is an item in the menu "Partition settings"
-# :sl2:
 #. Type: text
 #. Description
 #. This is an item in the menu "Partition settings"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Csatolási pont:"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# In the following context: "Mount point: none"
 #. Type: text
 #. Description
 #. :sl2:
@@ -783,17 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "nincs"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Ext2 fájlrendszer"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -801,17 +481,14 @@ msgstr "Ext2 fájlrendszer"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "FAT16 fájlrendszer"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -819,17 +496,14 @@ msgstr "FAT16 fájlrendszer"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "FAT32 fájlrendszer"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -837,19 +511,14 @@ msgstr "FAT32 fájlrendszer"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
-# Type: text
-# Description
-# File system name
-# :sl2:
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "JFS naplózó fájlrendszer"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -859,11 +528,6 @@ msgstr "JFS naplózó fájlrendszer"
 msgid "ntfs"
 msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Type: text
-# Description
 #. Type: text
 #. Description
 #. :sl2:
@@ -872,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "cserehely"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -885,13 +549,8 @@ msgstr "cserehely"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "swap"
+msgstr ""
 
-# Type: text
-# Description
-# Type: multiselect
-# Description
-# :sl2:
 #. Type: text
 #. Description
 #. Type: multiselect
@@ -900,24 +559,15 @@ msgstr "swap"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Csatolási opciók:"
+msgstr ""
 
-# Type: multiselect
-# Description
-# :sl2:
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
 msgstr ""
-"A csatolási opciók a fájlrendszer viselkedésének hangolását szolgálják."
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -925,13 +575,8 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - ne frissítse az inode-ok elérési időpontját minden eléréskor"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -939,13 +584,8 @@ msgstr "noatime - ne frissítse az inode-ok elérési időpontját minden elér�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "nodiratime - ne frissítse a könyvtár inode hozzáférési időket"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -953,13 +593,8 @@ msgstr "nodiratime - ne frissítse a könyvtár inode hozzáférési időket"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - inode elérés időpontjainak frissítése a módosításhoz képest"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -967,13 +602,8 @@ msgstr "relatime - inode elérés időpontjainak frissítése a módosításhoz 
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - ne támogasson karakter és blokk eszközfájlokat"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -981,13 +611,8 @@ msgstr "nodev - ne támogasson karakter és blokk eszközfájlokat"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - ne nézze a setuid és setgid biteket"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -995,13 +620,8 @@ msgstr "nosuid - ne nézze a setuid és setgid biteket"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - binárisok futtatásának tiltása"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -1009,13 +629,8 @@ msgstr "noexec - binárisok futtatásának tiltása"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - fájlrendszer csak-olvasható csatolása"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -1023,13 +638,8 @@ msgstr "ro - fájlrendszer csak-olvasható csatolása"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - minden i/o művelet szinkron módon történik"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -1037,13 +647,8 @@ msgstr "sync - minden i/o művelet szinkron módon történik"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - felhasználók lemezhasználati mértékének naplózása"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -1051,13 +656,8 @@ msgstr "usrquota - felhasználók lemezhasználati mértékének naplózása"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - felhasználói csoportok lemezhasználati mértékének naplózása"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -1065,13 +665,8 @@ msgstr "grpquota - felhasználói csoportok lemezhasználati mértékének napl�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - felhasználói attribútumok támogatása"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -1079,13 +674,8 @@ msgstr "user_xattr - felhasználói attribútumok támogatása"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - tulajdonos és jogok váltása sosem ad hibát"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -1093,13 +683,8 @@ msgstr "quiet - tulajdonos és jogok váltása sosem ad hibát"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - fájloknak a fájlrendszer-fába suvasztása elmarad"
+msgstr ""
 
-# Type: text
-# Description
-# :sl2:
-# Note to translators: Please keep your translations of this string below
-# a 65 columns limit (which means 65 characters in single-byte languages)
 #. Type: text
 #. Description
 #. :sl2:
@@ -1107,7 +692,7 @@ msgstr "notail - fájloknak a fájlrendszer-fába suvasztása elmarad"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr "discard - használja a TRIM utasítást a blokkok felszabadítására"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1116,7 +701,7 @@ msgstr "discard - használja a TRIM utasítást a blokkok felszabadítására"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - POSIX.1e Access Control List támogatása"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1125,39 +710,8 @@ msgstr "acls - POSIX.1e Access Control List támogatása"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "rövid nevek - csak a régi MS-DOS 8.3 stílusú fájlnevek használata"
+msgstr ""
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl5:
-# Type: boolean
-# Description
-# :sl5:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl2:
-# Type: boolean
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl4:
-# Type: boolean
-# Description
-# :sl4:
-# Type: boolean
-# Description
-# :sl4:
-# #-#-#-#-#  templates.pot (partman-zfs)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl4:
-# Type: boolean
-# Description
-# :sl4:
 #. Type: boolean
 #. Description
 #. :sl5:
@@ -1167,36 +721,18 @@ msgstr "rövid nevek - csak a régi MS-DOS 8.3 stílusú fájlnevek használata"
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Visszalép a menübe és javítja e hibát?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"A rendszerindító partíciót nem a ext2 vagy ext3 fájlrendszerrel "
-"konfiguráltad. Ez szükséges az indításhoz. Lépj vissza és válaszd a régi "
-"ext2 vagy ext3 fájlrendszert."
 
-# #-#-#-#-#  templates.pot (partman-basicfilesystems)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl5:
-# Type: boolean
-# Description
-# :sl5:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl2:
-# Type: boolean
-# Description
-# :sl2:
 #. Type: boolean
 #. Description
 #. :sl5:
@@ -1210,19 +746,13 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Ha nem lép vissza a particionáló menübe és javítja e hibát, a partíció így "
-"kerül használatba, ahogy van. A merevlemezről való indítás meghiúsulhat."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"A rendszerindító partíció nem a merevlemez legelső elsődleges partícióján "
-"található. Ez szükséges az indításhoz. Lépj vissza és rendszerindító "
-"partíciónak válaszd a legelső elsődleges partíciót."

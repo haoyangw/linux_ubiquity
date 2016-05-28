@@ -3,49 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of ro.po to Romanian
-# Romanian translation
-#
-#    Translators, if you are not familiar with the PO format, gettext
-#    documentation is worth reading, especially sections dedicated to
-#    this format, e.g. by running:
-#         info -n '(gettext)PO Files'
-#         info -n '(gettext)Header Entry'
-#
-#    Some information specific to po-debconf are available at
-#            /usr/share/doc/po-debconf/README-trans
-#         or http://www.debian.org/intl/l10n/po-debconf/README-trans
-#
-#    Developers do not need to manually edit POT or PO files.
-#
-# Eddy Petrișor <eddy.petrisor@gmail.com>, 2004, 2005, 2006, 2007, 2008, 2009, 2010.
-#
-# Translations from iso-codes:
-# Alastair McKinstry <mckinstry@debian.org>, 2004
-# Andrei Popescu <andreimpopescu@gmail.com>, 2010.
-# Eddy Petrișor <eddy.petrisor@gmail.com>, 2004, 2006, 2007, 2008, 2009.
-# Free Software Foundation, Inc., 2000, 2001
-# Lucian Adrian Grijincu <lucian.grijincu@gmail.com>, 2009, 2010.
-# Mişu Moldovan <dumol@go.ro>, 2000, 2001.
-# Tobias Toedter <t.toedter@gmx.net>, 2007.
-# Translations taken from ICU SVN on 2007-09-09
-# Ioan Eugen Stan <stan.ieugen@gmail.com>, 2011.
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: ro\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2015-04-08 22:04+0300\n"
-"Last-Translator: Ioan Eugen Stan <stan.ieugen@gmail.com>\n"
-"Language-Team: Romanian <debian-l10n-romanian@lists.debian.org>\n"
-"Language: ro\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: utf-8\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
-"20)) ? 1 : 2;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -53,8 +10,6 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Se verifică sistemul de fișiere ${TYPE} de pe partiția nr.${PARTITION} a "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -62,7 +17,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Se verifică spațiul de swap de pe partiția nr.${PARTITION} a ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -70,8 +24,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Se creează sistemul de fișiere ${TYPE} pe partiția nr.${PARTITION} a "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -81,8 +33,6 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Se creează sistemul de fișiere ${TYPE} pentru ${MOUNT_POINT} pe partiția nr."
-"${PARTITION} a ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -90,7 +40,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Se formatează spațiul de swap pe partiția nr.${PARTITION} a ${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -101,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Vă întoarceți la meniu și corectați erorile?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -111,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Verificarea sistemului de fișiere de tipul ${TYPE} de pe partiția nr."
-"${PARTITION} a ${DEVICE} a găsit erori necorectate."
 
 #. Type: boolean
 #. Description
@@ -126,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Dacă nu vă întoarceți la meniul de partiționare să corectați aceste erori, "
-"partiția va fi folosită așa cum este."
 
 #. Type: boolean
 #. Description
@@ -137,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Verificarea spațiului swap de pe partiția nr.${PARTITION} a ${DEVICE} a "
-"găsit erori necorectate."
 
 #. Type: boolean
 #. Description
@@ -149,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Doriți să vă întoarceți la meniul de partiționare?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -162,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Nu ați selectat nici o partiție pentru a fi utilizată ca spațiu de swap. "
-"Activarea spațiului de swap este recomandată pentru ca sistemul să poată "
-"utiliza mai bine memoria fizică existentă și se va comporta mai bine când "
-"memoria fizică este puțină. Ați putea avea probleme la instalare dacă nu "
-"aveți destulă memorie."
 
 #. Type: boolean
 #. Description
@@ -176,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Dacă nu vă întoarceți la meniul de partiționare să desemnați o partiție de "
-"swap, instalarea va continua fără spațiu de swap."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Eșec la crearea unui sistem de fișiere"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -194,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Crearea sistemului de fișiere ${TYPE} pe partiția nr.${PARTITION} a "
-"${DEVICE} a eșuat."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Eșec la crearea unui spațiu swap"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -211,7 +145,6 @@ msgstr "Eșec la crearea unui spațiu swap"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Crearea spațiului swap de pe partiția nr.${PARTITION} a ${DEVICE} a eșuat."
 
 #. Type: boolean
 #. Description
@@ -221,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Nu este desemnat nici un punct de montare pentru sistemul de fișiere "
-"${FILESYSTEM} pe partiția nr.${PARTITION} a ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -232,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Dacă nu vă întoarceți la meniul de partiționare să asociați un punct de "
-"montare de acolo, partiția nu va fi folosită deloc."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Sistemul de fișiere invalid pentru acest punct de montare"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -251,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"Sistemul de fișiere de tipul ${FILESYSTEM} nu poate fi montat la "
-"${MOUNTPOINT}, deoarece nu este un sistem de fișiere Unix complet "
-"funcțional. Vă rugăm să alegeți un alt sistem de fișiere, cum ar fi ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -263,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - sistemul de fișiere rădăcină"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -273,7 +199,7 @@ msgstr "/ - sistemul de fișiere rădăcină"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - fișiere statice ale încărcătorului de sistem"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -283,7 +209,7 @@ msgstr "/boot - fișiere statice ale încărcătorului de sistem"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - directoarele „acasă” ale utilizatorilor"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -293,7 +219,7 @@ msgstr "/home - directoarele „acasă” ale utilizatorilor"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - fișiere temporare"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -303,7 +229,7 @@ msgstr "/tmp - fișiere temporare"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - date statice"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -313,7 +239,7 @@ msgstr "/usr - date statice"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - date variabile"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -323,7 +249,7 @@ msgstr "/var - date variabile"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - date pentru servicii oferite de acest sistem"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -333,7 +259,7 @@ msgstr "/srv - date pentru servicii oferite de acest sistem"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - pachete de aplicații suplimentare"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -343,7 +269,7 @@ msgstr "/opt - pachete de aplicații suplimentare"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - ierarhie locală"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -357,7 +283,7 @@ msgstr "/usr/local - ierarhie locală"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Introducere manuală"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -371,7 +297,7 @@ msgstr "Introducere manuală"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Nu monta"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -384,35 +310,35 @@ msgstr "Nu monta"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Punctul de montare pentru acestă partiție:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Punct de montare invalid"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Punctul de montare introdus este invalid."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -420,21 +346,20 @@ msgstr "Punctul de montare introdus este invalid."
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
-"Punctele de montare trebuie să înceapă cu „/”. Ele nu pot conține spații."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Eticheta pentru sistemul de fișiere în această partiție:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Formatează zona de swap:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -442,7 +367,7 @@ msgstr "Formatează zona de swap:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "da"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -450,7 +375,7 @@ msgstr "da"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "nu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -458,7 +383,7 @@ msgstr "nu"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Eticheta:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -469,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "nici una"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -477,7 +402,7 @@ msgstr "nici una"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Blocuri rezervate:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -485,8 +410,6 @@ msgstr "Blocuri rezervate:"
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
-"Procentajul blocurilor de fișiere de sistem rezervate pentru super-"
-"utilizator:"
 
 #. Type: text
 #. Description
@@ -494,7 +417,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Utilizare tipică:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -502,13 +425,13 @@ msgstr "Utilizare tipică:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "standard"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Utilizare tipică pentru această partiție:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -517,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Vă rugăm să specificați cum va fi utilizat sistemul de fișiere, astfel ca "
-"parametrii optimi pot fi aleși pentru utilizare."
 
 #. Type: select
 #. Description
@@ -527,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = parametri standard, news = un inod la 4KO bloc, largefile = un "
-"inod la un megaoctet, largefile4 = un inod la 4 megaocteți."
 
 #. Type: text
 #. Description
@@ -536,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Punct de montare:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -547,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "nici unul"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Sistem de fișiere ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -562,14 +481,14 @@ msgstr "Sistem de fișiere ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "sistem de fișiere FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -577,14 +496,14 @@ msgstr "sistem de fișiere FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "sistem de fișiere FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -592,14 +511,14 @@ msgstr "sistem de fișiere FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
 msgid "NTFS journaling file system"
-msgstr "sistem de fișiere NTFS cu jurnalizare"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -607,7 +526,7 @@ msgstr "sistem de fișiere NTFS cu jurnalizare"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:37001
 msgid "ntfs"
-msgstr "ntfs"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -617,7 +536,7 @@ msgstr "ntfs"
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "zonă de swap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -630,7 +549,7 @@ msgstr "zonă de swap"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "swap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -640,14 +559,14 @@ msgstr "swap"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Opțiuni de montare:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "Opțiunile de montare pot regla comportamentul sistemului de fișiere."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -656,7 +575,7 @@ msgstr "Opțiunile de montare pot regla comportamentul sistemului de fișiere."
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - nu actualiza timpii de acces (în inod) la fiecare acces"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -665,7 +584,7 @@ msgstr "noatime - nu actualiza timpii de acces (în inod) la fiecare acces"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "nodiratime - nu actualiza timpii de acces ai directorului"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -674,7 +593,7 @@ msgstr "nodiratime - nu actualiza timpii de acces ai directorului"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - reține timpii de acces relativ la timpul de modificare"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -683,7 +602,7 @@ msgstr "relatime - reține timpii de acces relativ la timpul de modificare"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - nu suporta dispozitive caracter sau bloc speciale"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -692,7 +611,7 @@ msgstr "nodev - nu suporta dispozitive caracter sau bloc speciale"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - ignoră biții „set user ID” sau „set group ID”"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -701,7 +620,7 @@ msgstr "nosuid - ignoră biții „set user ID” sau „set group ID”"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - nu permite execuția unui fișier binar"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -710,7 +629,7 @@ msgstr "noexec - nu permite execuția unui fișier binar"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - montează sistemul de fișiere în mod „doar citire”"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -719,7 +638,7 @@ msgstr "ro - montează sistemul de fișiere în mod „doar citire”"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - toate activitățile de intrare/ieșire de desfășoară sincron"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -728,7 +647,7 @@ msgstr "sync - toate activitățile de intrare/ieșire de desfășoară sincron"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - activează cota de disc per utilizator"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -737,7 +656,7 @@ msgstr "usrquota - activează cota de disc per utilizator"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - activează cota de disc per grup"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -746,9 +665,8 @@ msgstr "grpquota - activează cota de disc per grup"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - suport pentru atribute extinse utilizator"
+msgstr ""
 
-#  Acest câmp nu a fost tradus altfel pentru că există o restricție de 65 de caractere la elementele de tip chioce
 #. Type: text
 #. Description
 #. :sl2:
@@ -756,7 +674,7 @@ msgstr "user_xattr - suport pentru atribute extinse utilizator"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - fără erori la schimbarea proprietarului și a drepturilor"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -765,7 +683,7 @@ msgstr "quiet - fără erori la schimbarea proprietarului și a drepturilor"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - fără împachetarea fișierelor în sistemul de fișiere"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -774,7 +692,7 @@ msgstr "notail - fără împachetarea fișierelor în sistemul de fișiere"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr "discard - curăță blocurile libere de pe dispozitiv"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -783,7 +701,7 @@ msgstr "discard - curăță blocurile libere de pe dispozitiv"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - suportă liste pentru accesul controlului POSIX.1e"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -792,7 +710,7 @@ msgstr "acls - suportă liste pentru accesul controlului POSIX.1e"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - doar nume de fișiere de tip vechi MS-DOS 8.3"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -803,7 +721,7 @@ msgstr "shortnames - doar nume de fișiere de tip vechi MS-DOS 8.3"
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Înapoi la meniu pentru a corecta această problemă?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -814,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Partiția dumneavoastră de pornire nu a fost configurată cu sistemul de "
-"fișiere ext2. Acest lucru este necesar sistemului dumneavoastră pentru a "
-"putea porni. Vă rugăm folosiți sistemul de fișiere ext2."
 
 #. Type: boolean
 #. Description
@@ -831,9 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Dacă nu vă întoarceți la meniul de partiționare să corectați aceste erori, "
-"partiția va fi folosită așa cum este. În acest caz este posibil să nu puteți "
-"porni de pe discul fix."
 
 #. Type: boolean
 #. Description
@@ -844,7 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Partiția dumneavoastră de pornire nu se află pe prima partiție a discului "
-"fix. Acest lucru este necesar pentru ca sistemul dumneavoastră să pornească. "
-"Vă rugăm să vă întoarceți și să utilizați prima partiție ca partiție de "
-"pornire."

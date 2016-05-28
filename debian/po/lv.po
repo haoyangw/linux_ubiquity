@@ -3,62 +3,27 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of lv.po to Latvian
-# Latvian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Translations from iso-codes:
-# Copyright (C) Free Software Foundation, Inc., 2001,2003.
-# Translations from KDE:
-# Andris Maziks <andzha@latnet.lv>
-#
-#
-# Aigars Mahinovs <aigarius@debian.org>, 2006, 2008.
-# Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
-# Aigars Mahinovs <aigarius@debian.org>, 2006.
-# Alastair McKinstry <mckinstry@computer.org>, 2001, 2002.
-# Free Software Foundation, Inc., 2002,2004.
-# Juris Kudiņš <cooker@inbox.lv>, 2001.
-# Rihards Priedītis <rprieditis@gmail.com>, 2009, 2010.
-# Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012, 2013.
-# Peteris Krisjanis <pecisk@gmail.com>, 2008, 2012.
-msgid ""
-msgstr ""
-"Project-Id-Version: lv\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2013-10-06 13:45+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
-"Language: lv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
-"2)\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:1001
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Pārbauda ${DEVICE} #${PARTITION} nodalījuma ${TYPE} datņu sistēmu ..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Pārbauda ${DEVICE} #${PARTITION} nodalījuma maiņvietu..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Veido ${TYPE} datņu sistēmu ${DEVICE} #${PARTITION} nodalījumam..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -68,15 +33,13 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Veido ${TYPE} datņu sistēmu ${MOUNT_POINT} montēšanas punktam ${DEVICE} #"
-"${PARTITION} nodalījumā..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Formatē ${DEVICE} #${PARTITION} nodalījuma maiņvietu..."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -87,7 +50,7 @@ msgstr "Formatē ${DEVICE} #${PARTITION} nodalījuma maiņvietu..."
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Atgriezties izvēlnē un izlabot kļūdas?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -97,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"${TYPE} datņu sistēmas pārbaude ${DEVICE} #${PARTITION} nodalījumam atklāja "
-"neizlabotas kļūdas."
 
 #. Type: boolean
 #. Description
@@ -112,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Ja neatgriezīsieties un neatrisināsiet radušās kļūdas, šis nodalījums tiks "
-"izmantots tāds, kāds tas šobrīd ir."
 
 #. Type: boolean
 #. Description
@@ -123,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Maiņvietas pārbaude ${DEVICE} #${PARTITION} nodalījumam atklāja neizlabotas "
-"kļūdas."
 
 #. Type: boolean
 #. Description
@@ -135,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Vai vēlaties atgriezties disku dalīšanas izvēlnē?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -148,10 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Jūs neizvēlējāties nevienu nodalījumu, ko izmantot kā maiņvietu. Maiņvietas "
-"aktivizēšana ļaus jūsu sistēmai labāk izmantot pieejamo fizisko atmiņu, kā "
-"arī darboties sekmīgāk atmiņas trūkuma apstākļos. Ja jums nebūs pietiekami "
-"daudz fiziskās atmiņas, instalēšanas procesā iespējami sarežģījumi."
 
 #. Type: boolean
 #. Description
@@ -161,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Ja neatgriezīsieties uz disku dalīšanas izvēlni un nenorādīsiet maiņvietas "
-"nodalījumu, instalēšana tiks turpināta bez tās."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Neizdevās izveidot datņu sistēmu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -179,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"${TYPE} datņu sistēmas izveide ${DEVICE} #${PARTITION} nodalījumā nav "
-"izdevusies."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Neizdevās izveidot maiņvietu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -196,7 +145,6 @@ msgstr "Neizdevās izveidot maiņvietu"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Maiņvietas izveide uz ${DEVICE} #${PARTITION} nodalījuma nav izdevusies."
 
 #. Type: boolean
 #. Description
@@ -206,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Nav norādīts montēšanas punkts datņu sistēmai ${FILESYSTEM}, kas atrodas "
-"ierīces ${DEVICE} nodalījuma #${PARTITION}"
 
 #. Type: boolean
 #. Description
@@ -217,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Ja neatgriezīsieties uz disku dalīšanas izvēlni un nenorādīsiet montēšanas "
-"punktu, šis nodalījums vispār netiks izmantots."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Nederīga datņu sistēma šim montēšanas punktam"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -236,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"${FILESYSTEM} datņu sistēmu nevar piemontēt ${MOUNTPOINT}, jo tā nav pilnībā "
-"funkcionāla Unix datņu sistēma. Lūdzu, izvēlieties citu datņu sistēmu, "
-"piemēram, ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -248,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - saknes datņu sistēma"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -258,7 +199,7 @@ msgstr "/ - saknes datņu sistēma"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - palaidēja statiskās datnes"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -268,7 +209,7 @@ msgstr "/boot - palaidēja statiskās datnes"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - lietotāju mājas mapes"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -278,7 +219,7 @@ msgstr "/home - lietotāju mājas mapes"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - pagaidu datnes"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -288,7 +229,7 @@ msgstr "/tmp - pagaidu datnes"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - statiskie dati"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -298,7 +239,7 @@ msgstr "/usr - statiskie dati"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - mainīgie dati"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -308,7 +249,7 @@ msgstr "/var - mainīgie dati"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - šīs sistēmas pakalpojumu dati"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -318,7 +259,7 @@ msgstr "/srv - šīs sistēmas pakalpojumu dati"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - programmatūras papildinājumu pakotnes"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -328,7 +269,7 @@ msgstr "/opt - programmatūras papildinājumu pakotnes"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - lokālā hierarhija"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -342,7 +283,7 @@ msgstr "/usr/local - lokālā hierarhija"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Norādīt manuāli"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -356,7 +297,7 @@ msgstr "Norādīt manuāli"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Nemontēt to"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -369,56 +310,56 @@ msgstr "Nemontēt to"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Šī nodalījuma montēšanas punkts:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Nederīgs montēšanas punkts"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Ievadītais montēšanas punkts nav derīgs."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "Montēšanas punktam jāsākas ar \"/\". Tajā nevar būt atstarpes."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Šī nodalījuma datņu sistēmas etiķete:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Formatēt maiņvietas apgabalu:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -426,7 +367,7 @@ msgstr "Formatēt maiņvietas apgabalu:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "jā"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -434,7 +375,7 @@ msgstr "jā"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "nē"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -442,7 +383,7 @@ msgstr "nē"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Etiķete:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -453,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "nekāda"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -461,14 +402,14 @@ msgstr "nekāda"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Rezervētie bloki:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "Superlietotājam rezervētais datņu sistēmas apjoms procentos:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -476,7 +417,7 @@ msgstr "Superlietotājam rezervētais datņu sistēmas apjoms procentos:"
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Tipiskais izmantojums:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -484,13 +425,13 @@ msgstr "Tipiskais izmantojums:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "standarta"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Tipisks šī nodalījuma pielietojums:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -499,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Lūdzu, norādiet, kā tiks lietota šī datņu sistēma, lai varētu noteikt "
-"attiecīgajam pielietojumam optimālos parametrus."
 
 #. Type: select
 #. Description
@@ -509,9 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standarta = standarta parametri, news = inodes apgabali pa 4KB blokiem, "
-"largefile = inode apgabalos pa megabaitam, largefile4 = inode apgabalos pa 4 "
-"megabaitiem."
 
 #. Type: text
 #. Description
@@ -519,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Montēšanas punkts:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -530,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "nav norādīts"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Ext2 datņu sistēma"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -545,14 +481,14 @@ msgstr "Ext2 datņu sistēma"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "FAT16 datņu sistēma"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -560,14 +496,14 @@ msgstr "FAT16 datņu sistēma"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "FAT32 datņu sistēma"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -575,15 +511,14 @@ msgstr "FAT32 datņu sistēma"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "JFS datņu sistēma ar žurnālu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -601,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "maiņvietas apgabals"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -614,7 +549,7 @@ msgstr "maiņvietas apgabals"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "maiņvieta"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -624,14 +559,14 @@ msgstr "maiņvieta"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Montēšanas opcijas:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "Montēšanas opcijas nosaka datņu sistēmas uzvedību."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -640,7 +575,7 @@ msgstr "Montēšanas opcijas nosaka datņu sistēmas uzvedību."
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - piekļūstot inode, neatjaunināt tā pieejas laikus"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -648,9 +583,8 @@ msgstr "noatime - piekļūstot inode, neatjaunināt tā pieejas laikus"
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
-#, fuzzy
 msgid "nodiratime - do not update directory inode access times"
-msgstr "noatime - piekļūstot inode, neatjaunināt tā pieejas laikus"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -660,7 +594,6 @@ msgstr "noatime - piekļūstot inode, neatjaunināt tā pieejas laikus"
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
 msgstr ""
-"relatime - atjaunināt inode piekļuves laiku attiecībā pret izmainīšanas laiku"
 
 #. Type: text
 #. Description
@@ -669,7 +602,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - neatbalstīt rakstzīmju vai bloku speciālas ierīces"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -678,7 +611,7 @@ msgstr "nodev - neatbalstīt rakstzīmju vai bloku speciālas ierīces"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - ignorēt set-user-identifier vai set-group-identifier bitus"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -687,7 +620,7 @@ msgstr "nosuid - ignorēt set-user-identifier vai set-group-identifier bitus"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - neļaut izpildīt izpildāmās datnes"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -696,7 +629,7 @@ msgstr "noexec - neļaut izpildīt izpildāmās datnes"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - montēt datņu sistēmu vienīgi lasīšanas režīmā"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -705,7 +638,7 @@ msgstr "ro - montēt datņu sistēmu vienīgi lasīšanas režīmā"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - visas ievades un izvades darbības notiek sinhroni"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -714,7 +647,7 @@ msgstr "sync - visas ievades un izvades darbības notiek sinhroni"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - ierobežot lietotāja izmantoto diska apjomu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -723,7 +656,7 @@ msgstr "usrquota - ierobežot lietotāja izmantoto diska apjomu"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - ierobežot lietotāju grupas izmantoto diska apjomu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -732,7 +665,7 @@ msgstr "grpquota - ierobežot lietotāju grupas izmantoto diska apjomu"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - atbalstīt lietotāju paplašinātos atribūtus"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -741,7 +674,7 @@ msgstr "user_xattr - atbalstīt lietotāju paplašinātos atribūtus"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - īpašnieku un atļauju maiņas neatgriež kļūdu paziņojumus"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -750,7 +683,7 @@ msgstr "quiet - īpašnieku un atļauju maiņas neatgriež kļūdu paziņojumus"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - atslēgt datņu pakošanu datņu sistēmas kokā"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -768,7 +701,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - atbalsts POSIX.1e piekļuves vadības sarakstiem (ACL)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -777,7 +710,7 @@ msgstr "acls - atbalsts POSIX.1e piekļuves vadības sarakstiem (ACL)"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - lietot tikai vecā MSDOS stila 8.3 datņu nosaukumus"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -788,22 +721,17 @@ msgstr "shortnames - lietot tikai vecā MSDOS stila 8.3 datņu nosaukumus"
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Atgriezties uz galveno izvēlni un izlabot kļūdas?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Jūsu palaišanas (boot) nodalījums nav nokonfigurēts ar ext2 vai ext3 datņu "
-"sistēmu. Taču šāda konfigurācija ir nepieciešama, lai jūsu dators varētu "
-"tikt palaists. Lūdzu, atgriezieties un izvēlieties ext2 vai ext3 datņu "
-"sistēmu."
 
 #. Type: boolean
 #. Description
@@ -818,21 +746,13 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Ja neatgriezīsieties uz nodalījumu veidošanas izvēlni un neizlabosiet "
-"radušās kļūdas, nodalījumi tiks izmantoti esošajā konfigurācijā. Tas nozīmē, "
-"ka, iespējams, jūs vēlāk nevarēsiet palaist savu datoru no cietā diska."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Jūsu palaišanas (boot) nodalījums neatrodas uz jūsu cietā diska pirmā "
-"primārā nodalījuma. Taču tas ir nepieciešams, lai jūsu dators varētu tikt "
-"palaists. Lūdzu, atgriezieties un palaišanas nodalījumam izvēlieties sava "
-"diska pirmo primāro nodalījumu."

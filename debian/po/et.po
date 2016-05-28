@@ -3,43 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Estonian translation of Debian-installer
-#
-# This translation is released under the same licence as the debian-installer.
-#
-# Siim Põder <siim@p6drad-teel.net>, 2007.
-#
-# Thanks to following Ubuntu Translators for review and fixes:
-#     Laur Mõtus
-#     Heiki Nooremäe
-#     tabbernuk
-#
-#
-# Translations from iso-codes:
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#   Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
-#   Free Software Foundation, Inc., 2000, 2004, 2006
-#   Hasso Tepper <hasso@estpak.ee>, 2006.
-#   Margus Väli <mvali@hot.ee>, 2000.
-#   Siim Põder <windo@p6drad-teel.net>, 2006.
-#   Tõivo Leedjärv <leedjarv@interest.ee>, 2000, 2001, 2008.
-#   Mattias Põldaru <mahfiaz@gmail.com>, 2009-2012, 2014.
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2014-08-23 09:54+0300\n"
-"Last-Translator: Mattias Põldaru <mahfiaz@gmail.com>\n"
-"Language-Team: Estonian <>\n"
-"Language: et\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n!=1);\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -47,15 +10,13 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Seadme ${DEVICE} partitsiooni #${PARTITION} ${TYPE} failisüsteemi "
-"kontrollimine..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Seadme ${DEVICE} partitsiooni #${PARTITION} saaleala kontrollimine..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -63,8 +24,6 @@ msgstr "Seadme ${DEVICE} partitsiooni #${PARTITION} saaleala kontrollimine..."
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Seadme ${DEVICE} partitsioonile #${PARTITION} ${TYPE} failisüsteemi "
-"loomine..."
 
 #. Type: text
 #. Description
@@ -74,15 +33,13 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Seadme ${DEVICE} partitsioonile #${PARTITION} haakepunkti ${MOUNT_POINT} "
-"tarvis ${TYPE} failisüsteemi loomine..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Seadme ${DEVICE} partitsiooni #${PARTITION} vormindamine saalealaks..."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -93,7 +50,7 @@ msgstr "Seadme ${DEVICE} partitsiooni #${PARTITION} vormindamine saalealaks..."
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Kas minna tagasi menüüsse ja vead parandada?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -103,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Seadme ${DEVICE} partitsiooni #${PARTITION} failisüsteemi ${TYPE} test "
-"leidis parandamata vigasid..."
 
 #. Type: boolean
 #. Description
@@ -118,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Kui sa ei lähe partitsioneerimismenüüsse tagasi vigasid parandama, "
-"kasutatakse partitsioone nagu need on."
 
 #. Type: boolean
 #. Description
@@ -129,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Seadme ${DEVICE} partitsioonil #${PARTITION} leiti saaleala kontrollimise "
-"käigus parandamata vigu."
 
 #. Type: boolean
 #. Description
@@ -141,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Kas soovid minna tagasi partitsioneerimise menüü juurde?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -154,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Sa pole ühtki partitsiooni valinud saalealana kasutamiseks. Saaleala "
-"kasutamine on soovitatav, et süsteem saaks füüsilist mälu tõhusamalt "
-"rakendada ning edukalt toimida ka juhul, kui füüsilist mälu hakkab väheks "
-"jääma. Juhul, kui süsteemis pole piisavalt füüsilist mälu, võib paigaldamise "
-"käigus probleeme esineda."
 
 #. Type: boolean
 #. Description
@@ -168,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Kui sa ei lähe tagasi partitsioneerimise menüüsse ja ei määra saaleala-"
-"partitsiooni, jätkub paigaldamine ilma saalealata."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Failisüsteemi loomine nurjus"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -186,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Seadme ${DEVICE} partitsioonile #${PARTITION} failisüsteemi ${TYPE} loomine "
-"nurjus..."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Saaleala loomine nurjus"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -203,7 +145,6 @@ msgstr "Saaleala loomine nurjus"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Seadme ${DEVICE} partitsioonile #${PARTITION} ei õnnestunud saaleala luua..."
 
 #. Type: boolean
 #. Description
@@ -213,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Seadme ${DEVICE} partitsiooni #${PARTITION} failisüsteemile ${FILESYSTEM} "
-"pole haakepunkti määratud."
 
 #. Type: boolean
 #. Description
@@ -224,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Kui sa ei lähe tagasi partitsioneerimise menüüsse ja ei määra seal "
-"haakepunkti, jääb see partitsioon täielikult kasutamata."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Antud haakepunktile sobimatu failisüsteem"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -243,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"${FILESYSTEM}-tüüpi failisüsteemi pole võimalik haakepunkti ${MOUNTPOINT} "
-"külge haakida, kuna tegemist pole täielikult Unix'i funktsionaalsust toetava "
-"failisüsteemiga. Palun vali mõni teine failisüsteem, näiteks ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -255,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - failisüsteemi juur"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -265,7 +199,7 @@ msgstr "/ - failisüsteemi juur"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - alglaaduri staatilised failid"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -275,7 +209,7 @@ msgstr "/boot - alglaaduri staatilised failid"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - kasutajate kodukataloogid"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -285,7 +219,7 @@ msgstr "/home - kasutajate kodukataloogid"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - ajutised failid"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -295,7 +229,7 @@ msgstr "/tmp - ajutised failid"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - staatilised andmed"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -305,7 +239,7 @@ msgstr "/usr - staatilised andmed"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - muutuvad andmed"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -315,7 +249,7 @@ msgstr "/var - muutuvad andmed"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - andmed süsteemi poolt pakutavate teenuste jaoks"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -325,7 +259,7 @@ msgstr "/srv - andmed süsteemi poolt pakutavate teenuste jaoks"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - lisatavad rakendustarkvara paketid"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -335,7 +269,7 @@ msgstr "/opt - lisatavad rakendustarkvara paketid"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - kohalik hierarhia"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -349,7 +283,7 @@ msgstr "/usr/local - kohalik hierarhia"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Sisesta käsitsi"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -363,7 +297,7 @@ msgstr "Sisesta käsitsi"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Ära seda haagi"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -376,56 +310,56 @@ msgstr "Ära seda haagi"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Selle partitsiooni haakepunkt:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Sobimatu haakepunkt"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Sisestatud haakepunkt on sobi."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "Haakepunktid peavad algama \"/\". Need ei tohi tühikuid sisaldada."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Silt sellel partitsioonil asuvale failisüsteemile:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Vormindada saaleala:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -433,7 +367,7 @@ msgstr "Vormindada saaleala:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "jah"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -441,7 +375,7 @@ msgstr "jah"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "ei"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -449,7 +383,7 @@ msgstr "ei"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Silt:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -460,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "pole"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -468,14 +402,14 @@ msgstr "pole"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Reserveeritud blokid:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "Protsent superkasutajale reserveeritud failisüsteemi blokkidest:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -483,7 +417,7 @@ msgstr "Protsent superkasutajale reserveeritud failisüsteemi blokkidest:"
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Tüüpiline kasutus:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -491,13 +425,13 @@ msgstr "Tüüpiline kasutus:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "tavaline"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Selle partitsiooni tavaline kasutus:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -506,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Palun täpsusta, kuidas seda failisüsteemi kasutama hakatakse, et valida "
-"selleks kasutusviisiks optimaalsed parameetrid."
 
 #. Type: select
 #. Description
@@ -516,9 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"tavaline = standardsed parameetrid, news = üks inode 4KB ploki kohta, "
-"largefile = üks inode megabaidi kohta, largefile4 = üks inode 4 megabaidi "
-"kohta."
 
 #. Type: text
 #. Description
@@ -526,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Haakepunkt:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -537,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "pole"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Ext2 failisüsteem"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -552,14 +481,14 @@ msgstr "Ext2 failisüsteem"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "FAT16 failisüsteem"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -567,14 +496,14 @@ msgstr "FAT16 failisüsteem"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "FAT32 failisüsteem"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -582,15 +511,14 @@ msgstr "FAT32 failisüsteem"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "Žurnaaliv failisüsteem JFS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -608,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "saaleala"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -621,7 +549,7 @@ msgstr "saaleala"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "saaleala"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -631,14 +559,14 @@ msgstr "saaleala"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Haakimise valikud:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "Haakimise valikud võimaldavad häälestada failisüsteemi käitumist."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -647,7 +575,7 @@ msgstr "Haakimise valikud võimaldavad häälestada failisüsteemi käitumist."
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - igal pöördumisel ei uuendata inode pöördusaega"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -656,7 +584,7 @@ msgstr "noatime - igal pöördumisel ei uuendata inode pöördusaega"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "noadirtime - igal pöördumisel ei uuendata kausta inode pöördusaega"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -665,7 +593,7 @@ msgstr "noadirtime - igal pöördumisel ei uuendata kausta inode pöördusaega"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - inode pöördusaega uuendatakse muutmisaja suhtes"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -674,7 +602,7 @@ msgstr "relatime - inode pöördusaega uuendatakse muutmisaja suhtes"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - märk- või erilised plokkseadmed pole toetatud"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -683,7 +611,7 @@ msgstr "nodev - märk- või erilised plokkseadmed pole toetatud"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - grupi ja kasutaja määramise bitte eiratakse"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -692,7 +620,7 @@ msgstr "nosuid - grupi ja kasutaja määramise bitte eiratakse"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - käivitamise keelamine"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -701,7 +629,7 @@ msgstr "noexec - käivitamise keelamine"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - failisüsteem haakimine vaid lugemiseks"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -710,7 +638,7 @@ msgstr "ro - failisüsteem haakimine vaid lugemiseks"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - kõik sisend/väljund tegevused toimuvad sünkroonselt"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -719,7 +647,7 @@ msgstr "sync - kõik sisend/väljund tegevused toimuvad sünkroonselt"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - kasutajate kettakvootide arvestamine"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -728,7 +656,7 @@ msgstr "usrquota - kasutajate kettakvootide arvestamine"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - gruppide kettakvootide arvestamine"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -737,7 +665,7 @@ msgstr "grpquota - gruppide kettakvootide arvestamine"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - kasutaja laiendatud atribuutide tugi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -746,7 +674,7 @@ msgstr "user_xattr - kasutaja laiendatud atribuutide tugi"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - omaniku ja õiguste muutmine ei tagasta vigasid"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -755,7 +683,7 @@ msgstr "quiet - omaniku ja õiguste muutmine ei tagasta vigasid"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - keela failide pakkimine failisüsteemi puu külge"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -764,7 +692,7 @@ msgstr "notail - keela failide pakkimine failisüsteemi puu külge"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr "discard - vabastatud plokid kustutatakse alumiselt plokkseadmelt"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -773,7 +701,7 @@ msgstr "discard - vabastatud plokid kustutatakse alumiselt plokkseadmelt"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - POSIX.1e Access Control List tugi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -782,7 +710,7 @@ msgstr "acls - POSIX.1e Access Control List tugi"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "lühinimed - kasutatakse ainult vanu MS-DOS 8.3 laadis failinimesid"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -793,7 +721,7 @@ msgstr "lühinimed - kasutatakse ainult vanu MS-DOS 8.3 laadis failinimesid"
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Kas minna tagasi menüüsse ja viga parandada?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -804,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Su alglaaduripartitsiooni ei ole seadistatud ext2 failisüsteemile. See on "
-"aga vajalik selleks, et su masin alglaaduks. Palun mine tagasi ja kasuta "
-"ext2 failisüsteemi."
 
 #. Type: boolean
 #. Description
@@ -821,9 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Kui sa ei naase partitsioneerimismenüüsse ega paranda seda viga, kasutatakse "
-"partitsiooni nii nagu ta on. Selle tulemusena võib juhtuda, et sa ei saa oma "
-"kõvakettalt alglaadimist sooritada."
 
 #. Type: boolean
 #. Description
@@ -834,6 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Su alglaaduripartitsioon ei asu kõvaketta esimesel partitsioonil. See on aga "
-"vajalik, et su masin alglaaduks. Palun mine tagasi ja kasuta "
-"alglaaduripartitsioonina oma kõvaketta esimest partitsiooni."

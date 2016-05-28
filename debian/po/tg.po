@@ -3,28 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-#
-# Debian Installer master translation file template
-# Don't forget to properly fill-in the header of PO files
-#
-# Debian Installer translators, please read the D-I i18n documentation
-# in doc/i18n/i18n.txt
-# Victor Ibragimov <victor.ibragimov@gmail.com>, 2013
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2014-01-05 13:26+0500\n"
-"Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
-"Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
-"Language: Tajik\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -32,8 +10,6 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Санҷиши системаи файлии ${TYPE} дар қисми диски #${PARTITION} дар ${DEVICE} "
-"иҷро шуда истодааст..."
 
 #. Type: text
 #. Description
@@ -41,8 +17,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Санҷиши фазои мубодилакунӣ дар қисми диски #${PARTITION} дар ${DEVICE} иҷро "
-"шуда истодааст..."
 
 #. Type: text
 #. Description
@@ -50,8 +24,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Эҷодкунии системаи файлии ${TYPE} дар қисми диски #${PARTITION} дар дастгоҳи "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -61,8 +33,6 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Эҷодкунии системаи файлии ${TYPE} барои ${MOUNT_POINT} дар қисми диски #"
-"${PARTITION} дар дастгоҳи ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -70,7 +40,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Форматкунии фазои мубодилакунӣ дар қисми диски #${PARTITION} дар ${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -81,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Ба меню бармегардед ва хатоҳоро ислоҳ мекунед?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -91,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Санҷиши системаи файлии намуди ${TYPE} дар қисми диски #${PARTITION} дар "
-"${DEVICE} хатогиҳои ислоҳнашударо пайдо кард."
 
 #. Type: boolean
 #. Description
@@ -106,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Агар шумо ба менюи қисмбандӣ бар нагардед, ва ин хатогиҳоро ислоҳ накунед, "
-"ин қисми диск чӣ хеле ки ҳаст, истифода мешавад."
 
 #. Type: boolean
 #. Description
@@ -117,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Санҷиши фазои мубодилакунӣ дар қисми диски #${PARTITION} дар ${DEVICE} "
-"хатогиҳои ислоҳнашударо пайдо кард."
 
 #. Type: boolean
 #. Description
@@ -129,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Шумо мехоҳед, ки ба менюи қисмбандӣ баргардонед?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -142,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Шумо ягон қисми дискро барои истифода ҳамчун фазои мубодилакунӣ интихоб "
-"накардед. Фаъолкунии фазои мубодилакунӣ тавсия мешавад, то ин ки система "
-"ҳофизаи дастраси физикиро хубтар истифода барад, ва ҳангоми кам шудани "
-"ҳофизаи дастрас рафтори он беҳтар гардад. Агар миқдори ҳофизаи физикии шумо "
-"кофӣ набошад, шумо метавонед ҳангоми насбкунӣ бо мушкилиҳо дучор шавед."
 
 #. Type: boolean
 #. Description
@@ -156,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Агар шумо ба менюи қисмбандӣ бар нагардед, ва қисми диски мубодилакуниро "
-"таъин накунед, насбкунӣ бе фазои мубодилакунӣ идома медиҳад."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Эҷодкунии системаи файлӣ қатъ карда шуд"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -174,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Эҷодкунии системаи файлии ${TYPE} дар қисми диски #${PARTITION} дар "
-"${DEVICE} ба анҷом нарасид."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Эҷодкунии фазои мубодила қатъ карда шуд"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -191,8 +145,6 @@ msgstr "Эҷодкунии фазои мубодила қатъ карда шу�
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Эҷодкунии фазои мубодила дар қисми диски #${PARTITION} дар ${DEVICE} бо "
-"нокомӣ дучор шуд."
 
 #. Type: boolean
 #. Description
@@ -202,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Барои системаи файлии ${FILESYSTEM} дар қисми диски #${PARTITION} дар "
-"${DEVICE} ягон нуқтаи васлкунӣ таъин нашудааст."
 
 #. Type: boolean
 #. Description
@@ -213,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Агар шумо ба менюи қисмбандӣ бар нагардед, ва аз он ҷо нуқтаи васлкуниро "
-"таъин накунед, ин қисми диск тамоман истифода намешавад."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Системаи файлии нодуруст барои ин нуқтаи васл"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -232,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"Намуди системаи файлии ${FILESYSTEM} наметавонад дар ${MOUNTPOINT} васл "
-"карда шавад, чунки он системаи файлии пуриқтидори Unix намебошад. Лутфан, "
-"системаи файлии дигарро интихоб кунед, ба монанди ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -244,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - системаи файлии root"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -254,7 +199,7 @@ msgstr "/ - системаи файлии root"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - файлҳои статикии боркунандаи роҳандозӣ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -264,7 +209,7 @@ msgstr "/boot - файлҳои статикии боркунандаи роҳа�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - директорияҳои хонагии корбарӣ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -274,7 +219,7 @@ msgstr "/home - директорияҳои хонагии корбарӣ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - файлҳои муваққатӣ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -284,7 +229,7 @@ msgstr "/tmp - файлҳои муваққатӣ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - иттилооти статикӣ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -294,7 +239,7 @@ msgstr "/usr - иттилооти статикӣ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - иттилооти тағйирёбанда"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -304,7 +249,7 @@ msgstr "/var - иттилооти тағйирёбанда"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - иттилооти хидматҳои таъминшуда аз ҷониби система"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -314,7 +259,7 @@ msgstr "/srv - иттилооти хидматҳои таъминшуда аз �
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - бастаҳои нармафзори барномаҳои ҷузъи иловагӣ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -324,7 +269,7 @@ msgstr "/opt - бастаҳои нармафзори барномаҳои ҷуз
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - иерархияи маҳаллӣ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -338,7 +283,7 @@ msgstr "/usr/local - иерархияи маҳаллӣ"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Ворид кардан ба таври дастӣ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -352,7 +297,7 @@ msgstr "Ворид кардан ба таври дастӣ"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Васл накардан"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -365,35 +310,35 @@ msgstr "Васл накардан"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Васл кардани нуқта барои ин қисми диск:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Нуқтаи васли нодуруст"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Нуқтаи васле, ки шумо ворид кардед, нодуруст аст."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -401,22 +346,20 @@ msgstr "Нуқтаи васле, ки шумо ворид кардед, ноду
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
-"Нуқтаҳои васл бояд бо аломати \"/\" сар шаванд. Истифодаи фосилаҳо мумкин "
-"нест."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Барчасп барои системаи файлӣ дар ин қисми диск:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Формат кардани ноҳияи мубодила:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -424,7 +367,7 @@ msgstr "Формат кардани ноҳияи мубодила:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "ҳа"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -432,7 +375,7 @@ msgstr "ҳа"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "не"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -440,7 +383,7 @@ msgstr "не"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Барчасп:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -451,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "ҳеҷ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -459,7 +402,7 @@ msgstr "ҳеҷ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Блокҳои истифодашуда:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -467,7 +410,6 @@ msgstr "Блокҳои истифодашуда:"
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
-"Фоизҳои блокҳои системаи файлӣ, ки барои super-user нигоҳ дошта шудааст:"
 
 #. Type: text
 #. Description
@@ -475,7 +417,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Истифодабарии намунавӣ:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -483,13 +425,13 @@ msgstr "Истифодабарии намунавӣ:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "стандартӣ"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Истифодабарии намунавӣ барои ин қисми диск:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -498,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Лутфан, муайян кунед, ки системаи файлӣ чӣ тавр истифода мешавад, то ин ки "
-"параметрҳои беҳтарини системаи файлӣ барои он истифода интихоб карда шаванд."
 
 #. Type: select
 #. Description
@@ -508,9 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = параметрҳои стандартӣ, news = як гиреҳи индекс барои ҳар як блоки "
-"4 КБ, largefile = як гиреҳи индекс барои ҳар як мегабайт, largefile4 = як "
-"барои ҳар 4 мегабайт."
 
 #. Type: text
 #. Description
@@ -518,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Нуқтаи васл:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -529,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "ҳеҷ"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Системаи файлии Ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -544,14 +481,14 @@ msgstr "Системаи файлии Ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "Системаи файлии FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -559,14 +496,14 @@ msgstr "Системаи файлии FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "Системаи файлии FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -574,15 +511,14 @@ msgstr "Системаи файлии FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "Системаи файлии JFS journaling"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -600,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "ноҳияи мубодилакунӣ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -613,7 +549,7 @@ msgstr "ноҳияи мубодилакунӣ"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "swap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -623,14 +559,14 @@ msgstr "swap"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Имконоти васлкунӣ:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "Имконоти васлкунӣ метавонанд рафтори системаи файлиро танзим кунанд."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -640,7 +576,6 @@ msgstr "Имконоти васлкунӣ метавонанд рафтори с
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
 msgstr ""
-"noatime - вақтҳои дастрасии inode-ро дар ҳар як дастрасӣ навсозӣ накунед"
 
 #. Type: text
 #. Description
@@ -649,7 +584,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "nodiratime - навсозӣ накардани вақтҳои дастрасии inode"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -659,7 +594,6 @@ msgstr "nodiratime - навсозӣ накардани вақтҳои дастр
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
 msgstr ""
-"relatime - навсозии нисбии вақтҳои дастрасии inode барои тағйир додани вақт"
 
 #. Type: text
 #. Description
@@ -669,7 +603,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
 msgstr ""
-"nodev - аломатро дастгирӣ накунед, ё ки дастгоҳҳои мушаххасро манъ накунед"
 
 #. Type: text
 #. Description
@@ -679,7 +612,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
 msgstr ""
-"nosuid - нодида гирифтани set-user-identifier ё set-group-identifier bits"
 
 #. Type: text
 #. Description
@@ -688,7 +620,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - иҷрошавии ягон файлҳои дуиҳоро иҷозат надиҳед"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -697,7 +629,7 @@ msgstr "noexec - иҷрошавии ягон файлҳои дуиҳоро иҷ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - васл кардани системаи файлӣ танҳо барои хондан"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -707,7 +639,6 @@ msgstr "ro - васл кардани системаи файлӣ танҳо ба
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
 msgstr ""
-"sync - ҳамаи амалиётҳои воридот/содирот ба таври ҳамоҳанг ба вуҷуд меоянд"
 
 #. Type: text
 #. Description
@@ -716,7 +647,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - ҳисобдории квотаҳои дискҳои корбарон фаъол аст"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -725,7 +656,7 @@ msgstr "usrquota - ҳисобдории квотаҳои дискҳои корб
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - ҳисобдории квотаи диски гурӯҳӣ фаъол шуд"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -734,7 +665,7 @@ msgstr "grpquota - ҳисобдории квотаи диски гурӯҳӣ ф�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - дастгирии сифатҳои васеъшудаи корбар"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -743,7 +674,7 @@ msgstr "user_xattr - дастгирии сифатҳои васеъшудаи к
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - ивазкунии соҳиб ва иҷозатҳо хаотгиҳоро бар намегардонад"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -752,7 +683,7 @@ msgstr "quiet - ивазкунии соҳиб ва иҷозатҳо хаотги
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - файлҳоро ба дарахти система дар бастаҳо нагузоред"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -761,7 +692,7 @@ msgstr "notail - файлҳоро ба дарахти система дар ба
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr "рад кардан - тоза кардани блокҳои озодшуда аз дастгоҳ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -770,7 +701,7 @@ msgstr "рад кардан - тоза кардани блокҳои озодш�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - бо дастгирии Рӯйхати идоракунии дастрасии POSIX.1e"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -780,7 +711,6 @@ msgstr "acls - бо дастгирии Рӯйхати идоракунии да�
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
 msgstr ""
-"shortnames - истифода бурдани танҳо номҳои файлҳои кӯҳнаи сабки MS-DOS 8.3"
 
 #. Type: boolean
 #. Description
@@ -791,7 +721,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Ба меню бармегардед ва ин мушкилиро ҳал мекунед?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -802,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Қисми диски роҳандозии шумо бо системаи файлии ext2 конфигуратсия нашудааст. "
-"Ин барои роҳандозии компютери шумо лозим аст. Лутфан, баргардед ва системаи "
-"файлии ext2 истифода баред."
 
 #. Type: boolean
 #. Description
@@ -819,9 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Агар шумо ба менюи қисмбандӣ бар нагардед, ва ин хатогиро ислоҳ накунед, ин "
-"қисми диск чӣ хеле ки ҳаст, истифода мешавад. Ин маънои онро дорад, ки "
-"эҳтимолан шумо аз диски сахти худ роҳандозӣ намекунед."
 
 #. Type: boolean
 #. Description
@@ -832,6 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Қисми диски роҳандозии шумо дар қисми диски аввалини диски компютерии шумо "
-"ҷойгир нашудааст. Ин барои роҳандозии компютери шумо лозим аст. Лутфан, "
-"баргардед ва системаи файлии ext2 истифода баред."
