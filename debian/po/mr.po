@@ -3,35 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# 
-# 
-# Debian Installer master translation file template
-# Don't forget to properly fill-in the header of PO files
-# 
-# Debian Installer translators, please read the D-I i18n documentation
-# in doc/i18n/i18n.txt
-# 
-# 
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
-"POT-Creation-Date: 2010-10-26 22:47+0000\n"
-"PO-Revision-Date: 2010-03-12 21:00+0530\n"
-"Last-Translator: Sampada <sampadanakhare@gmail.com>\n"
-"Language-Team: Marathi, janabhaaratii, C-DAC, Mumbai, India "
-"<janabhaaratii@cdacmumbai.in>\n"
-"Language: \n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr "अधिष्ठापना करण्यासाठी डेबियनची आवृत्तीः"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -43,38 +20,34 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
-"डेबियन वेगवेगळ्या प्रकारांत उपलब्ध आहे.  स्थिर ची व्यवस्थित चाचणी झालेली असते व त्यात "
-"क्वचितच बदल होतो.  अस्थिर ची चाचणी झालेली नसते आणि त्यात वारंवार बदल होत असतात. "
-"चाचणीखाली हे दोहोंमधे असते, ज्यात फारशा दोषपूर्ण नसलेल्या अनेक नवीन आवृत्या अस्थिर मधून "
-"समाविष्ट होत असतात."
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
-msgstr "फक्त निवडलेल्या दर्पणवर उपलब्ध असलेले प्रकारच यादीत आहेत."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr "डेबियन अर्काइव्ह दर्पण तपासत आहे"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr "रिलिज ची संचिका डाउनलोड होत आहे..."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr "मागे जाऊन वेगळ्या दर्पणसाठी प्रयत्न करायचा?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -86,16 +59,13 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
-"निश्चित केलेली (मूलनिर्धारित) डेबियन आवृत्ती (${RELEASE}) निवडलेल्या दर्पणकडे उपलब्ध "
-"नाही.  असेच पुढे जाऊन तुमच्या प्रतिष्ठापनेच्रे अन्य वितरण निवडणे शक्य आहे, पण सामान्यतः "
-"तुम्ही मागे जाऊन योग्य आवृत्तीला समर्थन देणारा अन्य दर्पण निवडणे इष्ट ठरेल."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr "खराब अर्काइव्ह दर्पण"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -104,7 +74,7 @@ msgstr "खराब अर्काइव्ह दर्पण"
 msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
-msgstr "निर्धारित डेबियन अर्काइव्ह दर्पण वापरण्याचा प्रयत्न करताना त्रुटी आढळून आली."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -116,9 +86,6 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
-"या त्रुटीकरिता ही कारणे असू शकतीलः चुकीचा दर्पण निर्धारित केला;  दर्पण उपलब्ध नाही "
-"(बहुतेक्दा बेभरवशाची नेटवर्क जोडणी); दर्पण तुटलेला आहे (उदाहरणार्थ अवैध वितरण फाईल "
-"सापडल्यामुळे); दर्पण योग्य डेबियन आवृत्तीला समर्थन देत नाही."
 
 #. Type: error
 #. Description
@@ -127,21 +94,21 @@ msgstr ""
 msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
-msgstr "आणखी तपशील /var/log/syslog मध्ये किंवा आभासी कन्सोल ४ वर मिळेल."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr "कृपया निर्धारित दर्पण तपासा किंवा अन्य दर्पण वापरा."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr "रचनेस पाठबळ नाही"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -151,36 +118,34 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
-"निर्धारित केलेला डेबियन अर्काइव्ह दर्पण तुमच्या संगणकाच्या रचनेस पाठबळ देत असल्याचे वाटत "
-"नाही.  कृपया दुसऱ्या दर्पणसाठी प्रयत्न करा."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr "जुनेस्थिर"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr "स्थिर"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr "चाचणीखाली"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr "अस्थिर"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -188,14 +153,14 @@ msgstr "अस्थिर"
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr "या डेबियन अर्काइव्हचा दर्पण निवडा"
+msgstr ""
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr "माहिती स्वहस्ते द्या"
+msgstr ""
 
 #. Type: select
 #. Default
@@ -216,7 +181,7 @@ msgstr "माहिती स्वहस्ते द्या"
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr "IN"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -227,7 +192,7 @@ msgstr "IN"
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr "डेबियन अर्काइव्ह दर्पणचा देशः"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -242,9 +207,6 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
-"याचा उद्देश तुमच्या नेटवर्कवरील सर्वात जवळच्या डेबियन अर्काइव्ह दर्पणचा शोध घेणे हा आहे -- "
-"तुमच्या जवळपासच्या, किंवा अगदी स्वतःच्या देशातील दर्पण देखील उत्तम पर्याय नसेलही, याची "
-"जाणीव असू द्या."
 
 #. Type: select
 #. Description
@@ -255,7 +217,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr "डेबियन अर्काइव्ह दर्पणः"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -270,9 +232,6 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
-"डेबियन अर्काइव्ह दर्पण निवडा. तुम्हाला कोणत्या दर्पणसाठी सर्वोत्कृष्ट आंतरजाल जोडणी "
-"तुम्हाला उपलब्ध आहे  याची माहिती नसल्यास तुमच्या प्रदेशातील वा देशातील दर्पणची निवड "
-"करावी."
 
 #. Type: select
 #. Description
@@ -283,7 +242,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr "बहुतेकदा, ftp<तुमच्या देशाचा कोड>.debian.org हा चांगला पर्याय असतो."
+msgstr ""
 
 #. Type: string
 #. Description
@@ -294,7 +253,7 @@ msgstr "बहुतेकदा, ftp<तुमच्या देशाचा �
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr "डेबियन अर्काइव्ह दर्पण यजमाननामः"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -306,7 +265,7 @@ msgstr "डेबियन अर्काइव्ह दर्पण यजम
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr "डेबियन जेथून डाउनलोड करायचे त्या दर्पणचे यजमाननाम द्या."
+msgstr ""
 
 #. Type: string
 #. Description
@@ -319,7 +278,7 @@ msgstr "डेबियन जेथून डाउनलोड करायच
 msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
-msgstr "पर्यायी पोर्ट आपण नेहमीच्या [hostname]:[port] या स्वरुपात देऊ शकता."
+msgstr ""
 
 #. Type: string
 #. Description
@@ -327,7 +286,7 @@ msgstr "पर्यायी पोर्ट आपण नेहमीच्य
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr "डेबियन अर्काइव्ह दर्पण निर्देशिकाः"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -337,14 +296,14 @@ msgstr "डेबियन अर्काइव्ह दर्पण निर
 msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
-msgstr "डेबियन अर्काइव्ह दर्पण असणाऱ्या निर्देशिकेचे नाव द्यावेः"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr "एचटीटीपी प्रॉक्सीची माहिती (काहीच नसल्यास रिक्त सोडा): "
+msgstr ""
 
 #. Type: string
 #. Description
@@ -354,8 +313,6 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"बाह्य नेटवर्क वर एचटीटीपी प्रॉक्सी द्वारे प्रवेश हवा असेल तर त्या प्रॉक्सी बाबत माहिती "
-"द्या, अन्यथा रिक्त सोडा."
 
 #. Type: string
 #. Description
@@ -369,15 +326,13 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
-"प्रॉक्सी बाबतची माहिती नेहमीच्या \"http://[[user][:pass]@]host[:port]/\" या "
-"स्वरुपात द्यावी."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr "एफटीपी प्रॉक्सी माहिती (नसल्यास रिक्त सोडा):"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -387,8 +342,6 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"बाहेरील नेटवर्क वर एफटीपी प्रॉक्सी द्वारे प्रवेश हवा असेल, तर त्या प्रॉक्सी बाबत माहिती "
-"द्यावी, अन्यथा रिक्त सोडा."
 
 #. Type: select
 #. Default
@@ -409,14 +362,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr "IN"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr "संचिका डाउनलोडससाठी शिष्टाचारः"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -426,6 +379,3 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
-"कृपया संचिका डाउनलोड करताना वापरायचा शिष्टाचार निवडा.  निश्चित खात्री नसल्यास "
-"\"http\"; ची निवड करावी. सुरक्षाभिंतींमुळे निर्माण होणाऱ्या तांत्रिक गुंत्यांपासून तुलनेने "
-"त्यात अधिक स्थिरता आहे."

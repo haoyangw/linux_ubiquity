@@ -3,37 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of dz.po to Dzongkha
-# Translation of debian-installer level 1 Dzongkha
-# Debian Installer master translation file template
-# Copyright @ 2006 Free Software Foundation, Inc.
-# Sonam Rinchen <somchen@druknet.bt>, 2006.
-#
-#
-# Translations from iso-codes:
-#   Free Software Foundation, Inc., 2006
-#   Kinley Tshering <gaseokuenden2k3@hotmail.com>, 2006
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: dDz.po\n"
-"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
-"POT-Creation-Date: 2010-10-26 22:47+0000\n"
-"PO-Revision-Date: 2012-02-29 04:41-0500\n"
-"Last-Translator: Jurmey Rabgay <jrabgay@dit.gov.bt>\n"
-"Language-Team: Dzongkha <pgeyleg@dit.gov.bt>\n"
-"Language: dz\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr "གཞི་བཙུགས་ཀྱི་དོན་ལུ་ཌི་བི་ཡཱན་ཐོན་རིམ།"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -45,38 +20,34 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
-"ཌི་བ་ཡཱན་འདི་ཁྱད་ཆོས་མ་འདྲབ་སོ་སོ་འབད་འོངམ་ཨིན་ རྩ་བརྟན་འདི་ལེགས་ཤོམ་སྦེ་རྟག་ཞིབ་འབདཝ་ལས་ན་མེད་ས་"
-"མེད་འགྱུར་འདི་འགྱོ་ནི་མེད་ རྩ་བརྟན་མེད་མི་འདི་རྟག་ཞིབ་མ་འབདཝ་ལས་འཕྲལ་འཕྲལ་རང་འགྱུར་འགྱོཝ་ཨིན་ རྟག་"
-"ཞིབ་འབད་ནི་འདི་བར་ནའི་ས་སྒོ་ཅིག་ཨིནམ་ལས་་ རྩ་བརྟན་དེ་ན་མེད་ས་མེད་རྐྱེན་མེད་པ་ཅིན་ཐོན་རིམ་གསརཔ་ལེ་"
-"ཤ་ལེནམ་ཨིན།"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
-msgstr "སེལ་འཐུ་འབད་ཡོད་མི་ མི་རོར་གུ་ཡོད་མི་ ཕི་ལེ་བོརསི་རྐྱངམ་གཅིག་ཐོ་བཀོད་འབད་ཡོདཔ།"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr "ཌི་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་འདི་ཞིབ་དཔྱད་འབད་དོ།"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr "གསར་བཏོན་ཡིག་སྣོད་ཚུ་ཕབ་ལེན་འབད་དོ..."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr "ལོག་འགྱོ་ཞིནམ་ལས་མི་རོར་སོ་སོ་གཅིག་འབད་རྩོལབསྐྱེད་ཡ?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -88,17 +59,13 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
-"གསལ་བཀོད་འབད་ཡོན་མི་(སྔོན་སྒྲིག) ཌི་བི་ཡཱན་ཐོན་རིམ་ (${RELEASE}) འདི་ སེལ་འཐུ་འབད་ཡོད་མི་མི་རོར་"
-"ལས་འཐོབ་མི་ཚུགས་པས། འཕྲོ་མཐུད་དེ་འབད་ནི་དང་ཁྱོད་ཀྱི་གཞི་བཙུགས་ཀྱི་དོན་ལུ་གསར་སྟོན་སོ་སོ་སེལ་འཐུ་འབད་"
-"བཏུབ་ དེ་འབདཝ་ད་ སྤྱིར་གཏང་ལུ་ཁྱོད་ཀྱིས་ལོག་འགྱོ་ཞིནམ་ལས་ ཐོན་རིམ་ངེས་བདེན་ལུ་བརྒྱབ་བསྐྱོར་ཡོད་མི་ མི་"
-"རོར་སོ་སོ་གཅིག་སེལ་འཐུ་འབད་དགོ"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr "ཡིག་མཛོད་ངོ་འཆར་བྱང་ཉེས།"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -108,8 +75,6 @@ msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
 msgstr ""
-"གསལ་བཀོད་འབད་ཡོད་མི་ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་ལག་ལེན་འཐབ་ནིའི་འབད་རྩོལ་བསྐྱེད་བའི་སྐབས་འཛོལ་བ་"
-"གཅིག་སྐྱོན་འཛིན་འབད་ནུག།"
 
 #. Type: error
 #. Description
@@ -121,9 +86,6 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
-"འབྱུང་སྲིད་པའི་འཛོལ་བ་ཚུ: བདེན་མེད་མི་རོར་གསལ་བཀོད་འབད་ཡོདཔ་དང་ མི་རོར་འཐོབ་མ་ཚུགསཔ(བློ་གཏད་མ་"
-"ཚུགས་པའི་ཡོངས་འབྲེལ་མཐུད་ལམ་ལས་བརྟེན) དེ་ལས་ མི་རོར་ཆག་ཆགཔ(དཔེར་ན་ ནུས་མེད་གསར་སྟོན་ཡིག་སྣོད་ཐོབ་"
-"ཡོདཔ) དང་ མི་རོར་གྱིས་ཌེ་བི་ཡཱན་གྱི་ཐོན་རིམ་ངེས་བདེན་བརྒྱབ་བསྐྱོར་མ་འབད་མི།"
 
 #. Type: error
 #. Description
@@ -132,21 +94,21 @@ msgstr ""
 msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
-msgstr "རྒྱས་བཤད་ཧེང་སྐལ་ཚུ་ /var/log/syslog or on virtual console 4. ནང་ཡོདཔ་འོང་།"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr "གསལ་བཀོད་འབད་ཡོད་མི་ངོ་འཆར་ཞིབ་དཔྱད་འབད་ ཡང་ན་ སོ་སོ་གཅིག་འབད་རྩོལབསྐྱེད་གནང་།"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr "བཟོ་བཀོད་རྒྱབ་སྐྱོར་མེདཔ།"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -156,36 +118,34 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
-"ཁྱོད་ཀྱི་བཟོ་བཀོད་ལུ་གསོལ་བཀོད་འབད་མི་ཡིག་མཛོད་ངོ་འཆར་འདི་གིས་རྒྱབ་སྐྱོར་འབད་དོ་བཟུམ་མི་མཐོང་པས་ ངོ་"
-"འཆར་སོ་སོ་ལུ་འབད་རྩོལ་བསྐྱེད་གནང་།"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr "oldstable"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr "རྩ་བརྟན།"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr "བརྟག་ཞིབ་འབད་དོ།"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr "རྩ་བརྟན་མེན་པ།"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -193,14 +153,14 @@ msgstr "རྩ་བརྟན་མེན་པ།"
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ཀྱི་ངོ་འཆར་གདམ་ཁ་རྐྱབས།"
+msgstr ""
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr "བརྡ་དོན་ལག་ཐོག་ལས་བཙུགས་ནི།"
+msgstr ""
 
 #. Type: select
 #. Default
@@ -221,7 +181,7 @@ msgstr "བརྡ་དོན་ལག་ཐོག་ལས་བཙུགས་
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr "IN"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -232,7 +192,7 @@ msgstr "IN"
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་རྒྱལ་ཁབ:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -247,8 +207,6 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
-"ཁྱོད་ལུ་ཡོངས་འབྲེལ་ནང་ཁ་བསྡམས་མི་འདི་ཌེ་བི་ཡཱན་ཡིག་མཛོད་འཚོལ་ནིའི་དམིགས་ཡུལ་ཨིན་ ཁྱོད་རའི་རང་དབང་དང་"
-"ཡང་ན་སྦོ་ལོག་ཁར་ཡོད་པའི་རྒྱལ་ཁབ་ཚུ་དྲན་ཚོར་འབད་ ཡང་ཅིན་གདམ་ཁ་དྲག་ཤོས་མེནམ་འོང་།"
 
 #. Type: select
 #. Description
@@ -259,7 +217,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར།"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -274,8 +232,6 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
-"ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་སེལ་འཐུ་འབད་གནང་ ཁྱོད་ཀྱིས་ངོ་འཆར་ག་ལུ་ཨིན་ཊར་ནེཊི་འཕྲོ་མཐུད་དྲག་ཤོས་ཡོད་"
-"ག་མ་ཤེས་པ་ཅིན་ ཁྱོད་ཀྱི་རྒྱལ་ཁབ་ ཡང་ན་ལུང་ཕྱོགས་ཀྱི་ངོ་འཆར་ལག་ལེན་འཐབ་དགོ།"
 
 #. Type: select
 #. Description
@@ -286,7 +242,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr "སྤྱིར་བཏང་ལུ་ftp.bt.debian.org འདི་གདམ་ཁ་ལེགས་ཤོམ་ཨིན།"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -297,7 +253,7 @@ msgstr "སྤྱིར་བཏང་ལུ་ftp.bt.debian.org འདི་ག
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་ཀྱི་ཧོསཊི་མིང་།"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -309,7 +265,7 @@ msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆ
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr "ཌེ་བི་ཡཱན་ག་སྟེ་ལས་ཕབ་ལེན་འབད་ནི་ཨིན་ན་ངོ་འཆར་ཀྱི་ཧོསཊི་མིང་བཙུགས་གནང་།"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -322,7 +278,7 @@ msgstr "ཌེ་བི་ཡཱན་ག་སྟེ་ལས་ཕབ་ལེ
 msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
-msgstr "[ཧོསཊི་མིང་]:[འདྲེན་ལམ]རྩ་སྒྲིག་ཚད་ལྡན་ལག་ལེན་འཐབ་འདི་འདྲེན་ལམ་སོ་སོ་གསལ་བཀོད་འབད་ཚུགས།"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -330,7 +286,7 @@ msgstr "[ཧོསཊི་མིང་]:[འདྲེན་ལམ]རྩ་ས�
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་སྣོད་ཐོ།"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -341,14 +297,13 @@ msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
 msgstr ""
-"ཌེ་བི་ཡཱན་ཡིག་མཛོད་ཀྱི་ངོ་འཆར་འདི་ག་སྟེ་ལུ་གནས་འདི་ཡོདཔ་ཨིན་ན་འདི་ནང་ལུ་སྣོད་ཐོ་འདི་བཙུགས་གནང་།"
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr "ཨེཆ་ཊི་ཊི་པི་པོརོག་སི་བརྡ་དོན་(blank for none):"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -358,8 +313,6 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"ཁྱོད་ཀྱིས་ཕྱི་རྒྱལ་ཁབ་ནང་འཛུལ་སྤྱོད་འབད་ནི་ལུ་ཨེཆ་ཊི་ཊི་པི་པོརོག་སི་ལག་ལེན་འཐབ་དགོ་པ་ཅིན་ འ་ནཱ་ལུ་བརྡ་"
-"དོན་པོརོག་སི་འདི་བཙུགས་ དེ་མིན་པ་ཅིན་འདི་སྟོངམ་བཞག།"
 
 #. Type: string
 #. Description
@@ -373,15 +326,13 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
-"པོརོག་སི་བརྡ་དོན་ལུ་\"http://[[user][:pass]@]host[:port]/\".འདི་ཚད་ལྡན་གྱི་རྣམ་པ་ནང་ལུ་གྲ་"
-"སྒྲིག་འབད་དགོ།"
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr "ཨེཕ་ཊི་པི་པོརོག་སི་བརྡ་དོན་(ག་ནི་ཡང་མེད་པར་སྟོངམ):"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -391,8 +342,6 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"ཁྱོད་ཀྱིས་ཕྱི་རྒྱལ་གབ་ནང་འཛུལ་སྤྱོད་འབད་ནི་ལུ་ཨེཕ་ཊི་པི་པོརོག་སི་ལག་ལེན་འཐབ་འགོ་པ་ཅིན་ འ་ནཱ་ལུ་པོརོག་སི་"
-"བརྡ་དུན་བཙུགས་ དེ་མིན་པ་ཅིན་འདི་སྟོངམ་བཞག།"
 
 #. Type: select
 #. Default
@@ -413,14 +362,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr "IN"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr "ཡིག་སྣོད་ཕབ་ལེན་འབད་ནིའི་དོན་ལུ་གནད་སྤེལ་ལམ་ལུགས:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -430,6 +379,3 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
-"ཡིག་སྣོད་ཚུ་ཕབ་ལེན་འབདཝ་ད་ལག་ལེན་འཐབ་ནིའི་དོན་ལུ་གནད་སྤེལ་ལམ་ལུགས་སེལ་འཐུ་འབད་གནང་ ངེས་བདེན་"
-"མེད་པ་ཅིན་\"http\"སེལ་འཐུ་འབད་ འ་ནི་འདི་ཕ་ཡེར་ཝཱལ་ཚུ་འཚུད་འདི་དཀའ་ངལ་ཚུ་འབྱུང་ནི་ལུ་ཉེན་ཁ་ཆུང་"
-"ནི་ཨིན།"

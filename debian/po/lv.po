@@ -3,47 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of lv.po to Latvian
-# Latvian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Translations from iso-codes:
-# Copyright (C) Free Software Foundation, Inc., 2001,2003.
-# Translations from KDE:
-# Andris Maziks <andzha@latnet.lv>
-#
-# Aigars Mahinovs <aigarius@debian.org>, 2006, 2008.
-# Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
-# Aigars Mahinovs <aigarius@debian.org>, 2006.
-# Alastair McKinstry <mckinstry@computer.org>, 2001, 2002.
-# Free Software Foundation, Inc., 2002,2004.
-# Juris Kudiņš <cooker@inbox.lv>, 2001.
-# Rihards Priedītis <rprieditis@gmail.com>, 2009, 2010.
-# Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
-# Peteris Krisjanis <pecisk@gmail.com>, 2008, 2012.
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: lv\n"
-"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
-"POT-Creation-Date: 2010-10-26 22:47+0000\n"
-"PO-Revision-Date: 2012-05-27 12:29+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latviešu <locale-l10n@googlegroups.com>\n"
-"Language: lv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
-"2)\n"
-
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr "Pieejamās Debian versijas:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -55,11 +20,6 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
-"Debian ir pieejams dažādās versijās. Stabilā versija ir ļoti labi notestēta "
-"un tiek mainīta ļoti reti. Nestabilā versija ir praktiski netestēta un bieži "
-"mainās. Testēšanas versija ir vidusceļš — tajā tiek pievienotas jaunas pakas "
-"no nestabilās versijas, ja tajās testēšanas gaitā netiek atrastas nopietnas "
-"problēmas."
 
 #. Type: select
 #. Description
@@ -67,28 +27,27 @@ msgstr ""
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
 msgstr ""
-"Tikai izvēlētajā spoguļserverī pieejamās versijas ir attēlotas sarakstā."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr "Pārbaudu Debian arhīva spoguļserveri"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr "Lejupielādē Release datnes..."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr "Atgriezties atpakaļ un mēģināt citu spoguļserveri?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -100,17 +59,13 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
-"Pēc noklusējuma (izvēlētā) Debian versija (${RELEASE}) nav pieejama no "
-"izvēlētā spoguļservera. Var turpināt un izvēlēties citu versiju, bet parasti "
-"vajadzētu atgriezties un izvēlēties citu spoguļserveri, kas ļautu uzstādīt "
-"pareizo versiju."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr "Nederīgs arhīva spoguļserveris"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -119,7 +74,7 @@ msgstr "Nederīgs arhīva spoguļserveris"
 msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
-msgstr "Kļūda, mēģinot izmantot uzdoto Debian arhīva spoguļserveri"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -131,10 +86,6 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
-"Iespējamie kļūmes iemesli: nepareizi uzdots spoguļserveris; spoguļserveris "
-"nav pieejams (iespējams, nestabila Interneta savienojuma dēļ); "
-"spoguļserveris ir bojāts (piemēram satur nepareizu Release datni) vai arī "
-"spoguļserveris nesatur pareizo Debian versiju."
 
 #. Type: error
 #. Description
@@ -144,22 +95,20 @@ msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
 msgstr ""
-"Papildu informāciju var atrast /var/log/syslog datnē vai ceturtajā "
-"virtuālajā konsolē."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr "Lūdzu, pārbaudiet norādīto spoguļserveri, vai izvēlieties citu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr "Arhitektūra nav atbalstīta"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -169,36 +118,34 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
-"Šis Debian arhīva spoguļserveris neatbalsta jūsu datora arhitektūru. Lūdzu, "
-"izmēģiniet citu serveri."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr "vecā stabilā"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr "stabilā"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr "testēšanas"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr "nestabilā"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -206,14 +153,14 @@ msgstr "nestabilā"
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr "Izvēlieties Debian arhīva spoguļserveri"
+msgstr ""
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr "ievadiet informāciju pašrocīgi"
+msgstr ""
 
 #. Type: select
 #. Default
@@ -234,7 +181,7 @@ msgstr "ievadiet informāciju pašrocīgi"
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr "LV"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -245,7 +192,7 @@ msgstr "LV"
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr "Valsts, kurā atrodas Debian arhīva spoguļserveris:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -260,8 +207,6 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
-"Mērķis ir atrast jums tīklā tuvāko Debian arhīva spoguļserveri. Ņemiet vērā, "
-"ka šķietami ģeogrāfiski tuvie serveri var arī nebūt labākā izvēle."
 
 #. Type: select
 #. Description
@@ -272,7 +217,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr "Debian arhīva spoguļserveris:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -287,9 +232,6 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
-"Izvēlieties Debian arhīva spoguļserveri. Ja nezināt, ar kuru no "
-"spoguļserveriem ir vislabākais savienojums, izvēlieties tādu, kas atrodas "
-"jūsu valstī vai reģionā."
 
 #. Type: select
 #. Description
@@ -300,7 +242,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr "Parasti ftp.<valsts divu burtu kods>.debian.org ir laba izvēle."
+msgstr ""
 
 #. Type: string
 #. Description
@@ -311,7 +253,7 @@ msgstr "Parasti ftp.<valsts divu burtu kods>.debian.org ir laba izvēle."
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr "Debian arhīva spoguļservera nosaukums:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -324,8 +266,6 @@ msgstr "Debian arhīva spoguļservera nosaukums:"
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
 msgstr ""
-"Lūdzu, ievadiet Debian spoguļa servera nosaukumu, no kura tiks lejupielādēts "
-"Debian."
 
 #. Type: string
 #. Description
@@ -338,7 +278,7 @@ msgstr ""
 msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
-msgstr "Var norādīt citu portu standarta formātā [nosaukums]:[ports]."
+msgstr ""
 
 #. Type: string
 #. Description
@@ -346,7 +286,7 @@ msgstr "Var norādīt citu portu standarta formātā [nosaukums]:[ports]."
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr "Debian arhīva spoguļa mape:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -356,14 +296,14 @@ msgstr "Debian arhīva spoguļa mape:"
 msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
-msgstr "Lūdzu ievadiet mapi, kurā atrodas Debian arhīva spogulis."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr "HTTP starpniekservera informācija (atstāt tukšu, ja tāda nav):"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -373,8 +313,6 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"Ja jums jālieto HTTP starpniekserveris, lai piekļūtu ārpasaulei, ievadiet "
-"šeit informāciju par to. Pretējā gadījumā atstājiet šo lauku tukšu."
 
 #. Type: string
 #. Description
@@ -388,15 +326,13 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
-"Starpniekservera informācija jāievada standarta formā - \"http://[[lietotājs]"
-"[:parole]@]serveris[:ports]/\""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr "FTP starpniekservera informācija (atstāt tukšu, ja tāda nav):"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -406,8 +342,6 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"Ja jums jālieto FTP starpniekserveris, lai piekļūtu ārpasaulei, ievadiet "
-"šeit informāciju par to. Pretējā gadījumā atstājiet šo lauku tukšu."
 
 #. Type: select
 #. Default
@@ -428,14 +362,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr "LV"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr "Protokols datņu lejupielādēšanai:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -445,5 +379,3 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
-"Lūdzu, izvēlieties lejupielādes protokolu. Ja neesat pārliecināts, "
-"izvēlieties \"http\" - šim protokolam ir mazāk problēmu ar ugunsmūriem."

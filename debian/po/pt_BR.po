@@ -3,40 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Translation of Debian Installer templates to Brazilian Portuguese.
-# This file is distributed under the same license as debian-installer.
-#
-# Felipe Augusto van de Wiel (faw) <faw@debian.org>, 2008-2012.
-#
-# Translations from iso-codes:
-#   Alastair McKinstry <mckinstry@computer.org>, 2001-2002.
-#   Free Software Foundation, Inc., 2000
-#   Juan Carlos Castro y Castro <jcastro@vialink.com.br>, 2000-2005.
-#   Leonardo Ferreira Fontenelle <leonardof@gnome.org>, 2006-2009.
-#   Lisiane Sztoltz <lisiane@conectiva.com.br>
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
-"POT-Creation-Date: 2010-10-26 22:47+0000\n"
-"PO-Revision-Date: 2012-04-07 19:57-0300\n"
-"Last-Translator: Felipe Augusto van de Wiel (faw) <faw@debian.org>\n"
-"Language-Team: Brazilian Portuguese <debian-l10n-portuguese@lists.debian."
-"org>\n"
-"Language: pt_BR\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr "Versão do Debian a ser instalada:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -48,39 +20,34 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
-"O Debian é distribuído em diversos sabores. A versão chamada \"stable"
-"\" (estável) é bem testada e raramente muda. A versão chamada \"unstable"
-"\" (instável) não é testada e muda com frequência. A versão chamada \"testing"
-"\" (testes) é um meio termo, recebendo muitas das novas versões de softwares "
-"da \"unstable\" caso os mesmos não estejam com muitos bugs."
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
-msgstr "Somente sabores disponíveis no espelho selecionado são listados."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr "Checando o espelho do repositório Debian"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr "Baixando os arquivos 'Release'..."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr "Voltar e tentar um espelho diferente?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -92,17 +59,13 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
-"A versão Debian (${RELEASE}) especificada (por padrão) não está disponível a "
-"partir do espelho de rede selecionado. É possível continuar e selecionar uma "
-"versão diferente para sua instalação, mas normalmente você deveria voltar e "
-"selecionar um espelho diferente que dê suporte à versão correta."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr "Problemas no repositório do espelho de rede"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -112,8 +75,6 @@ msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
 msgstr ""
-"Um erro foi detectado durante a tentativa de usar o repositório Debian do "
-"espelho de rede especificado."
 
 #. Type: error
 #. Description
@@ -125,11 +86,6 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
-"Razões possíveis para o erro são: espelho de rede especificado "
-"incorretamente; espelho de rede indisponível (possivelmente devido a uma "
-"conexão de rede não confiável); espelho de rede quebrado (por exemplo, "
-"porque um arquivo 'Release' inválido foi encontrado); espelho de rede não dá "
-"suporte à versão correta do Debian."
 
 #. Type: error
 #. Description
@@ -139,8 +95,6 @@ msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
 msgstr ""
-"Detalhes adicionais podem estar disponíveis em /var/log/syslog ou no console "
-"virtual 4."
 
 #. Type: error
 #. Description
@@ -148,14 +102,13 @@ msgstr ""
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
 msgstr ""
-"Por favor, verifique o espelho de rede especificado ou tente um diferente."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr "Arquitetura não suportada"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -165,36 +118,34 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
-"O espelho do repositório Debian especificado não parece dar suporte à sua "
-"arquitetura. Por favor, tente um espelho diferente."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr "oldstable"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr "stable"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr "testing"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr "unstable"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -202,14 +153,14 @@ msgstr "unstable"
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr "Escolha um espelho do repositório Debian"
+msgstr ""
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr "digitar informação manualmente"
+msgstr ""
 
 #. Type: select
 #. Default
@@ -230,7 +181,7 @@ msgstr "digitar informação manualmente"
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr "BR"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -241,7 +192,7 @@ msgstr "BR"
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr "País do espelho do repositório Debian:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -256,9 +207,6 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
-"O objetivo é encontrar um espelho do repositório Debian que esteja perto de "
-"você na rede -- esteja ciente de que países próximos, ou mesmo seu próprio "
-"país, podem não ser a melhor escolha."
 
 #. Type: select
 #. Description
@@ -269,7 +217,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr "Espelho do repositório Debian:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -284,9 +232,6 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
-"Por favor, selecione um espelho do repositório Debian. Você deverá usar um "
-"espelho em seu país ou região se não souber qual espelho possui a melhor "
-"conexão de Internet até você."
 
 #. Type: select
 #. Description
@@ -297,7 +242,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr "Normalmente, ftp.<código de seu país>.debian.org é uma boa escolha."
+msgstr ""
 
 #. Type: string
 #. Description
@@ -308,7 +253,7 @@ msgstr "Normalmente, ftp.<código de seu país>.debian.org é uma boa escolha."
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr "Nome de máquina do espelho do repositório Debian:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -321,8 +266,6 @@ msgstr "Nome de máquina do espelho do repositório Debian:"
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
 msgstr ""
-"Por favor, informe o nome da máquina do espelho a partir da qual o Debian "
-"será baixado."
 
 #. Type: string
 #. Description
@@ -336,8 +279,6 @@ msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
 msgstr ""
-"Uma porta alternativa pode ser especificada usando o formato padrão [nome-de-"
-"máquina]:[porta]."
 
 #. Type: string
 #. Description
@@ -345,7 +286,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr "Diretório do repositório Debian no espelho de rede:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -356,15 +297,13 @@ msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
 msgstr ""
-"Por favor, informe o diretório no qual o espelho de rede do repositório "
-"Debian está localizado."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr "Informação sobre proxy HTTP (deixe em branco para nenhum):"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -374,8 +313,6 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"Se você precisa usar um proxy HTTP para acessar locais fora de sua rede "
-"local, insira a informação de proxy aqui. Caso contrário, deixe em branco."
 
 #. Type: string
 #. Description
@@ -389,15 +326,13 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
-"A informação sobre o proxy deverá ser fornecida no formato padrão \"http://"
-"[[usuário][:senha]@]máquina[:porta]/\"."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr "Informações sobre proxy FTP (deixe em branco para nenhum):"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -407,8 +342,6 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"Se você precisa usar um proxy FTP para acessar locais fora da sua rede "
-"local, insira a informação de proxy aqui. Caso contrário, deixe em branco."
 
 #. Type: select
 #. Default
@@ -429,14 +362,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr "BR"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr "Protocolo para baixar arquivos:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -446,6 +379,3 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
-"Por favor, selecione o protocolo a ser usado para baixar arquivos. Se "
-"estiver em dúvida, selecione \"http\"; ele possui uma menor probabilidade de "
-"apresentar problemas relacionados a firewalls."

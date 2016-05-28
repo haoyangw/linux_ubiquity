@@ -3,34 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of nb.po to Norwegian Bokmål
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Knut Yrvin <knuty@skolelinux.no>, 2004.
-# Klaus Ade Johnstad <klaus@skolelinux.no>, 2004.
-# Axel Bojer <axelb@skolelinux.no>, 2004.
-# Bjørn Steensrud <bjornst@powertech.no>, 2004-2007.
-# Hans Fredrik Nordhaug <hans@nordhaug.priv.no>, 2005, 2007-2009.
-msgid ""
-msgstr ""
-"Project-Id-Version: nb\n"
-"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
-"POT-Creation-Date: 2010-10-26 22:47+0000\n"
-"PO-Revision-Date: 2009-11-27 01:25+0100\n"
-"Last-Translator: Hans Fredrik Nordhaug <hans@nordhaug.priv.no>\n"
-"Language-Team: Norwegian Bokmål <i18n-nb@lister.ping.uio.no>\n"
-"Language: \n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr "Velg hvilken Debian-versjon som skal installeres:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -42,38 +20,34 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
-"Debian finnes i flere utgaver. «Stabil» er en velprøvd utgave, som sjelden "
-"endres. «Ustabil» er uprøvd og endres ofte. «Test» er en mellomting, som "
-"mottar mange av de nye programversjonene fra «ustabil», hvis de ikke har for "
-"mange feil."
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
-msgstr "Kan varianter tilgjengelig på det valgte speilet er listet."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr "Sjekker arkivet på Debian-speilet"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr "Laster ned Release-filene ..."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr "Gå tilbake og prøve en annen nettleser?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -85,17 +59,13 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
-"Den valgte (standard) Debian versjonen (${RELEASE}) er ikke tilgjengelig fra "
-"det valgte speilet. Det er mulig å fortsette og velge en annen utgave for "
-"din installasjon, men vanligvis bør du gå tilbake og velge et annet speil "
-"som støtter korrekt versjon."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr "Feil (ved) arkiv-speil"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -105,7 +75,6 @@ msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
 msgstr ""
-"Det oppsto en feil under forsøket på å bruke det spesifiserte Debian-arkivet."
 
 #. Type: error
 #. Description
@@ -117,10 +86,6 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
-"Mulige grunner for feilen er: Feil speil spesifisert, speilet er ikke "
-"tilgjengelig (muligens på grunn av en upålitelig nettverksforbindelse), "
-"speilet er ødelagt (for eksempel fordi en ugyldig Release-fil ble funnet) "
-"eller speilet støtter ikke korrekt versjon av Debian."
 
 #. Type: error
 #. Description
@@ -130,22 +95,20 @@ msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
 msgstr ""
-"Ekstra detaljer kan være tilgjengelig i /var/log/syslog eller i virtuelt "
-"konsoll 4."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr "Sjekk det valgte speilet eller prøv et annet."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr "Arkitekturen er ikke støttet"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -155,36 +118,34 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
-"Det angitte Debian-speilet til et arkiv ser ikke ut til å ha støtte fordin "
-"maskintype. Prøv heller et annet speil."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr "gammelstabil"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr "stabil"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr "test"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr "ustabil"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -192,14 +153,14 @@ msgstr "ustabil"
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr "Velg et speil av Debian-arkivet"
+msgstr ""
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr "skriv inn informasjon manuelt"
+msgstr ""
 
 #. Type: select
 #. Default
@@ -220,7 +181,7 @@ msgstr "skriv inn informasjon manuelt"
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr "NO"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -231,7 +192,7 @@ msgstr "NO"
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr "Landet til speilet for Debian-arkivet:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -246,8 +207,6 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
-"Du bør bruke et speil som er nær deg i nettverket. Husk at land som ligger "
-"nær deg, eller ditt eget land, ikke nødvendigvis er det beste valget."
 
 #. Type: select
 #. Description
@@ -258,7 +217,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr "Debian-speil:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -273,9 +232,6 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
-"Velg et Debian-speil. Hvis du ikke vet hvilket speil du har best internett-"
-"tilknytning til, bør du bruke et speil som er plassert i landet eller "
-"området du er i."
 
 #. Type: select
 #. Description
@@ -286,7 +242,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr "Som regel kan du bruke ftp.<landskode>.debian.org."
+msgstr ""
 
 #. Type: string
 #. Description
@@ -297,7 +253,7 @@ msgstr "Som regel kan du bruke ftp.<landskode>.debian.org."
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr "Vertsnavnet til Debian-speilet:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -309,7 +265,7 @@ msgstr "Vertsnavnet til Debian-speilet:"
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr "Skriv inn navnet på den apt-kilden du vil laste ned Debian fra."
+msgstr ""
 
 #. Type: string
 #. Description
@@ -322,7 +278,7 @@ msgstr "Skriv inn navnet på den apt-kilden du vil laste ned Debian fra."
 msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
-msgstr "En annen port kan oppgis i standardformatet [vertsnavn]:[port]."
+msgstr ""
 
 #. Type: string
 #. Description
@@ -330,7 +286,7 @@ msgstr "En annen port kan oppgis i standardformatet [vertsnavn]:[port]."
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr "Katalogen der arkivet ligger:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -340,14 +296,14 @@ msgstr "Katalogen der arkivet ligger:"
 msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
-msgstr "Skriv inn katalogen der Debian-speilet er plassert."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr "Gi informasjon om http-mellomtjener (eller la feltet stå tomt):"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -357,9 +313,6 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"Hvis du trenger en http-mellomtjener for å få tilgang til verden utenfor, så "
-"skriv inn informasjon om mellomtjeneren her. La det stå tomt hvis du ikke "
-"trenger det."
 
 #. Type: string
 #. Description
@@ -373,8 +326,6 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
-"Informasjon om mellomtjener bør gis på standardformen «http://[[bruker][:"
-"passord]@]vert[:port]/»."
 
 #. Type: string
 #. Description
@@ -382,8 +333,6 @@ msgstr ""
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
 msgstr ""
-"Gi informasjon om FTP-mellomtjener (hvis du ikke har noen, la feltet stå "
-"tomt):"
 
 #. Type: string
 #. Description
@@ -393,9 +342,6 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
-"Hvis du trenger en FTP-mellomtjener for å få tilgang til verden utenfor, så "
-"skriv inn informasjon om mellomtjeneren her. La det stå tomt hvis du ikke "
-"trenger det."
 
 #. Type: select
 #. Default
@@ -416,14 +362,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr "NO"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr "Protokoll for nedlasting av filer:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -433,6 +379,3 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
-"Velg hvilken protokoll du vil bruke for å laste ned filer. Dersom du er "
-"usikker, bør du velge «HTTP», siden det er mindre utsatt for problemer med "
-"brannmurer."
