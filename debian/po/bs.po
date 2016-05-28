@@ -3,44 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of debian-installer_packages_po_sublevel1_bs.po to Bosnian
-# Bosnian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Safir Secerovic <sapphire@linux.org.ba>, 2006.
-# Armin Besirovic <armin@linux.org.ba>, 2008.
-#
-# Translations from iso-codes:
-#   Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
-#   Free Software Foundation, Inc., 2001,2002,2003,2004
-#   Safir Šećerović <sapphire@linux.org.ba>, 2004,2006.
-#   Vedran Ljubovic <vljubovic@smartnet.ba>, 2001
-#   (translations from drakfw).
-#   Translations from KDE:
-#   Nesiren Armin <bianchi@lugbih.org>, 2002
-#   Vedran Ljubovic <vljubovic@smartnet.ba>, 2002
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer_packages_po_sublevel1_bs\n"
-"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: 2013-11-29 19:21+0100\n"
-"Last-Translator: Amila Valjevčić <valjevcic.amila@gmail.com>\n"
-"Language-Team: Bosnian <lokal@linux.org.ba>\n"
-"Language: bs\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: 3;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr "Pokrećem program za particionisanje"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -50,28 +18,28 @@ msgstr "Pokrećem program za particionisanje"
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr "Molim pričekajte..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr "Pretražujem diskove..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr "Pronalazim datotečne sisteme..."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr "Uređaj se koristi"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -81,15 +49,13 @@ msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
 msgstr ""
-"Nikakve izmjene se ne mogu uraditi nad uređajem ${DEVICE} iz sljedećih "
-"razloga:"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr "Particija se koristi"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -102,8 +68,6 @@ msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
 msgstr ""
-"Nikakve izmjene se ne mogu vršiti nad particijom ${PARTITION} na uređaju "
-"${DEVICE} iz sljedećih razloga:"
 
 #. Type: select
 #. Description
@@ -115,17 +79,13 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
-"Ovo je pregled Vaših trenutno podešenih particija i tačaka montiranja. "
-"Izaberite particiju da bi ste izmijenili njene postavke (datotečni sistem, "
-"tačku montiranja, itd.), slobodni prostor kako biste kreirali nove "
-"particije, ili disk kako bi ste inicijalizirali njegovu particionu tabelu."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr "Nastaviti sa instalacijom?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -134,7 +94,6 @@ msgstr "Nastaviti sa instalacijom?"
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
 msgstr ""
-"Promjene na particionoj tabeli i kreiranje datotečnih sistema nije planirano."
 
 #. Type: boolean
 #. Description
@@ -144,8 +103,6 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
-"Ako planirate koristiti već kreirane datotečne sisteme, budite svjesni da "
-"postojeće datoteke mogu spriječiti uspješnu instalaciju osnovnog sistema."
 
 #. Type: boolean
 #. Description
@@ -155,7 +112,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr "Zapisati promjene na diskove?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -168,8 +125,6 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
-"Ako nastavite, promjene navedene ispod će biti zapisane na diskove. U "
-"suprotnom, moći ćete ručno praviti daljnje izmjene."
 
 #. Type: boolean
 #. Description
@@ -179,15 +134,13 @@ msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
 msgstr ""
-"UPOZORENJE: Ovo će uništiti sve podatke na particijama koje ste uklonili kao "
-"i na particijama koje se trebaju formatirati."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr "Sljedeće particije će biti formatirane:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -195,7 +148,7 @@ msgstr "Sljedeće particije će biti formatirane:"
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr "particija #${PARTITION} na ${DEVICE} kao ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -204,35 +157,35 @@ msgstr "particija #${PARTITION} na ${DEVICE} kao ${TYPE}"
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr "${DEVICE} kao ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr "Particione tabele sljedećih uređaja će biti promijenjene:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr "Šta uraditi s ovim uređajem:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr "Kako iskoristiti ovaj slobodni prostor:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr "Postavke particije:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -242,56 +195,55 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"Vi uređujete particiju #${PARTITION} na ${DEVICE}. ${OTHERINFO} ${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr "Ova particija formatirana je kao ${FILESYSTEM}."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr "Postojeći datotečni sistem nije detektovan na ovoj particiji."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr "Svi podaci unutar diska ĆE BITI UNIŠTENI!"
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Particija počinje na ${FROMCHS} i završava na ${TOCHS}."
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Slobodni prostor počinje na ${FROMCHS} i završava na ${TOCHS}."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr "Formatiranje particija"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr "Procesuiranje..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -301,28 +253,28 @@ msgstr "Procesuiranje..."
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr "Prikaži Cylinder/Head/Sector informaciju"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
 msgid "Done setting up the partition"
-msgstr "Završeno podešavanje particije"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr "Završi particionisanje i zapiši promjene na disk"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr "Poništi promjene na particijama"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -330,7 +282,7 @@ msgstr "Poništi promjene na particijama"
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr "Zapiši informaciju o particiji u %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -338,7 +290,7 @@ msgstr "Zapiši informaciju o particiji u %s"
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr "SLOBODNI PROSTOR"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -346,7 +298,7 @@ msgstr "SLOBODNI PROSTOR"
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr "neiskoristivo"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -354,7 +306,7 @@ msgstr "neiskoristivo"
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr "primarna"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -362,7 +314,7 @@ msgstr "primarna"
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr "logička"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -370,7 +322,7 @@ msgstr "logička"
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr "pri/log"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -383,7 +335,7 @@ msgstr "pri/log"
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr "#%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -392,7 +344,7 @@ msgstr "#%s"
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr "ATA%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -401,7 +353,7 @@ msgstr "ATA%s (%s)"
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr "ATA%s, particija #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -410,7 +362,7 @@ msgstr "ATA%s, particija #%s (%s)"
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr "IDE%s master (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -419,7 +371,7 @@ msgstr "IDE%s master (%s)"
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr "IDE%s slave (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -428,7 +380,7 @@ msgstr "IDE%s slave (%s)"
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr "IDE%s master, particija #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -437,7 +389,7 @@ msgstr "IDE%s master, particija #%s (%s)"
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr "IDE%s slave, particija #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -445,7 +397,7 @@ msgstr "IDE%s slave, particija #%s (%s)"
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr "SCSI%s (%s,%s,%s) (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -453,7 +405,7 @@ msgstr "SCSI%s (%s,%s,%s) (%s)"
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr "SCSI%s (%s,%s,%s), particija #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -461,7 +413,7 @@ msgstr "SCSI%s (%s,%s,%s), particija #%s (%s)"
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr "SCSI%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -469,7 +421,7 @@ msgstr "SCSI%s (%s)"
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr "SCSI%s, particija #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -478,7 +430,7 @@ msgstr "SCSI%s, particija #%s (%s)"
 #: ../partman-base.templates:51001
 #, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "MMC/SD kartica #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -487,7 +439,7 @@ msgstr "MMC/SD kartica #%s (%s)"
 #: ../partman-base.templates:52001
 #, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "MMC/SD kartica #%s, particija #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -495,7 +447,7 @@ msgstr "MMC/SD kartica #%s, particija #%s (%s)"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr "RAID%s uređaj #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -503,7 +455,7 @@ msgstr "RAID%s uređaj #%s"
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr "Enkriptovani disk (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -512,7 +464,7 @@ msgstr "Enkriptovani disk (%s)"
 #: ../partman-base.templates:55001
 #, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr "Serial ATA RAID %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -521,7 +473,7 @@ msgstr "Serial ATA RAID %s (%s)"
 #: ../partman-base.templates:56001
 #, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "Serial ATA RAID %s (particija #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -540,7 +492,7 @@ msgstr "Serial ATA RAID %s (particija #%s)"
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr "Multipath %s (WWID %s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -548,7 +500,7 @@ msgstr "Multipath %s (WWID %s)"
 #: ../partman-base.templates:58001
 #, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "Multipath %s (particija #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -556,7 +508,7 @@ msgstr "Multipath %s (particija #%s)"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr "LVM VG %s, LV %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -564,7 +516,7 @@ msgstr "LVM VG %s, LV %s"
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr "ZFS pool %s, volumen %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -572,7 +524,7 @@ msgstr "ZFS pool %s, volumen %s"
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr "Loopback (loop%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -580,7 +532,7 @@ msgstr "Loopback (loop%s)"
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -588,7 +540,7 @@ msgstr "DASD %s (%s)"
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "DASD %s (%s), particija #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -597,7 +549,7 @@ msgstr "DASD %s (%s), particija #%s"
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr "Virtualni disk %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -606,14 +558,14 @@ msgstr "Virtualni disk %s (%s)"
 #: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "Virtualni disk %s, particija #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr "Izađi iz ovog menija"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -621,4 +573,4 @@ msgstr "Izađi iz ovog menija"
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr "Dijeljenje diskova"
+msgstr ""

@@ -3,43 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of debian-installer_packages_po_sublevel1_is.po to Icelandic
-# Icelandic messages for debian-installer.
-# This file is distributed under the same license as debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-#
-# Copyright (C) 2010 Free Software Foundation
-#
-# zorglubb <debian-user-icelandic@lists.debian.org>, 2008.
-# Sveinn í Felli <sveinki@nett.is>, 2010.
-# Alastair McKinstry, <mckinstry@computer.org>, 2002.
-# Sveinn í Felli <sveinki@nett.is>, 2010, 2011, 2012.
-# Alastair McKinstry <mckinstry@computer.org>, 2002.
-# Translations from iso-codes:
-# Copyright (C) 2002,2003, 2010, 2011, 2012 Free Software Foundation, Inc.
-# Translations from KDE:
-# Þórarinn Rúnar Einarsson <thori@mindspring.com>
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer_packages_po_sublevel1_is\n"
-"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: 2012-04-28 09:38+0000\n"
-"Last-Translator: Sveinn í Felli <sveinki@nett.is>\n"
-"Language-Team: Icelandic <translation-team-is@lists.sourceforge.net>\n"
-"Language: is\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-">\n"
-"Plural-Forms: Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr "Keyri upp disksneiðiforritið"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -49,28 +18,28 @@ msgstr "Keyri upp disksneiðiforritið"
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr "Bíddu aðeins..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr "Skanna diska..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr "Greini skráarkerfi..."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr "Tæki í notkun"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -80,15 +49,13 @@ msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
 msgstr ""
-"Ekki var hægt að gera breytingar á tækinu ${DEVICE} vegna eftirfarandi "
-"ástæðna:"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr "Disksneiðar í notkun"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -101,8 +68,6 @@ msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
 msgstr ""
-"Engar breytingar eru leyfðar á sneiðina #${PARTITION} á drifinu ${DEVICE} "
-"vegna eftirfarandi:"
 
 #. Type: select
 #. Description
@@ -114,17 +79,13 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
-"Þetta er yfirlit yfir núverandi uppsettar disksneiðar og tengipunkta. Veldu "
-"disksneið til að breyta stillingum hennar (skráarkerfi, tengipunktur, o.s."
-"frv.), laust pláss til að búa til disksneiðar, eða disk til að frumstilla "
-"disksneiðitöflur á."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr "Halda áfram með uppsetningu?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -133,7 +94,6 @@ msgstr "Halda áfram með uppsetningu?"
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
 msgstr ""
-"Engar breytingar á disksneiðatöflu og engin ný skrárkerfi hafa verið áætluð."
 
 #. Type: boolean
 #. Description
@@ -143,8 +103,6 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
-"Athugaðu að ef þú ætlar þér að nota skráarkerfi sem þegar eru til, gæti það "
-"komið í veg fyrir farsæla uppsetningu á grunnkerfinu."
 
 #. Type: boolean
 #. Description
@@ -154,7 +112,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr "Skrifa breytingarnar á disk?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -167,8 +125,6 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
-"Ef þú heldur áfram, verða neðangreindar breytingar skrifaðar á diskana. "
-"Annar, getur þú gert frekari breytingar handvirkt."
 
 #. Type: boolean
 #. Description
@@ -178,15 +134,13 @@ msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
 msgstr ""
-"VARÚÐ: Þetta eyðir öllum gögnum á disksneiðum sem þú hefur eytt og einnig á "
-"þeim sneiðum sem verða forsniðnar."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr "Eftirfarandi disksneiðar verða forsniðnar:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -194,7 +148,7 @@ msgstr "Eftirfarandi disksneiðar verða forsniðnar:"
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr "sneið #${PARTITION} á ${DEVICE} sem ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -203,35 +157,35 @@ msgstr "sneið #${PARTITION} á ${DEVICE} sem ${TYPE}"
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr "${DEVICE} sem ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr "Sneiðatöflum eftirfarandi tækja hefur verið breytt:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr "Hvað gera á við þetta tæki:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr "Hvernig á að nota þetta lausa pláss:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr "Stillingar disksneiðar:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -241,57 +195,55 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"Þú er að breyta disksneið #${PARTITION} á ${DEVICE}. ${OTHERINFO} "
-"${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr "Þessi disksneið er forsniðin með ${FILESYSTEM}."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr "Ekkert tilbúið skráakerfi fannst á disksneiðinni."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr "Öllum gögnum VERÐUR EYTT!"
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Sneiðin byrjar á ${FROMCHS} og endar á ${TOCHS}."
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Lausa plássið byrjar á ${FROMCHS} og endar á ${TOCHS}."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr "Forsnið sneiða"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr "Vinn..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -301,28 +253,28 @@ msgstr "Vinn..."
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr "Sýna upplýsingar um Cylinder/Head/Sector"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
 msgid "Done setting up the partition"
-msgstr "Búið að setja upp disksneiðina"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr "Klára disksneiðingu og skrifa breytingar á disk"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr "Afturkalla breytingar á sneiðum"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -330,7 +282,7 @@ msgstr "Afturkalla breytingar á sneiðum"
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr "Hella upplýsingum um disksneiðar í %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -338,7 +290,7 @@ msgstr "Hella upplýsingum um disksneiðar í %s"
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr "LAUST PLÁSS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -346,7 +298,7 @@ msgstr "LAUST PLÁSS"
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr "ónothæft"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -354,7 +306,7 @@ msgstr "ónothæft"
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr "aðal (primary)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -362,7 +314,7 @@ msgstr "aðal (primary)"
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr "rökeining (logical)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -370,7 +322,7 @@ msgstr "rökeining (logical)"
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr "pri/log"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -383,7 +335,7 @@ msgstr "pri/log"
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr "#%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -392,7 +344,7 @@ msgstr "#%s"
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr "ATA%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -401,7 +353,7 @@ msgstr "ATA%s (%s)"
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr "ATA%s, disksneið #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -410,7 +362,7 @@ msgstr "ATA%s, disksneið #%s (%s)"
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr "IDE%s master (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -419,7 +371,7 @@ msgstr "IDE%s master (%s)"
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr "IDE%s slave (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -428,7 +380,7 @@ msgstr "IDE%s slave (%s)"
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr "IDE%s master, disksneið #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -437,7 +389,7 @@ msgstr "IDE%s master, disksneið #%s (%s)"
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr "IDE%s slave, disksneið #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -445,7 +397,7 @@ msgstr "IDE%s slave, disksneið #%s (%s)"
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr "SCSI%s (%s,%s,%s) (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -453,7 +405,7 @@ msgstr "SCSI%s (%s,%s,%s) (%s)"
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr "SCSI%s (%s,%s,%s), sneið #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -461,7 +413,7 @@ msgstr "SCSI%s (%s,%s,%s), sneið #%s (%s)"
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr "SCSI%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -469,7 +421,7 @@ msgstr "SCSI%s (%s)"
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr "SCSI%s, disksneið #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -478,7 +430,7 @@ msgstr "SCSI%s, disksneið #%s (%s)"
 #: ../partman-base.templates:51001
 #, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "MMC/SD kort #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -487,7 +439,7 @@ msgstr "MMC/SD kort #%s (%s)"
 #: ../partman-base.templates:52001
 #, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "MMC/SD kort #%s, disksneið #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -495,7 +447,7 @@ msgstr "MMC/SD kort #%s, disksneið #%s (%s)"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr "RAID%s tæki #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -503,7 +455,7 @@ msgstr "RAID%s tæki #%s"
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr "Dulritað drif (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -512,7 +464,7 @@ msgstr "Dulritað drif (%s)"
 #: ../partman-base.templates:55001
 #, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr "Serial ATA RAID %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -521,7 +473,7 @@ msgstr "Serial ATA RAID %s (%s)"
 #: ../partman-base.templates:56001
 #, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "Serial ATA RAID %s (disksneið #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -540,7 +492,7 @@ msgstr "Serial ATA RAID %s (disksneið #%s)"
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr "Fjölleiða %s (WWID %s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -548,7 +500,7 @@ msgstr "Fjölleiða %s (WWID %s)"
 #: ../partman-base.templates:58001
 #, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "Serial ATA RAID %s (disksneið #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -556,7 +508,7 @@ msgstr "Serial ATA RAID %s (disksneið #%s)"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr "LVM VG %s, LV %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -564,7 +516,7 @@ msgstr "LVM VG %s, LV %s"
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr "ZFS gagnasafn (pool) %s, gagnahirsla %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -572,7 +524,7 @@ msgstr "ZFS gagnasafn (pool) %s, gagnahirsla %s"
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr "Loopback (loop%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -580,7 +532,7 @@ msgstr "Loopback (loop%s)"
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -588,7 +540,7 @@ msgstr "DASD %s (%s)"
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "DASD %s (%s), partur #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -597,7 +549,7 @@ msgstr "DASD %s (%s), partur #%s"
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr "Sýndardiskur %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -606,14 +558,14 @@ msgstr "Sýndardiskur %s (%s)"
 #: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "Sýndardiskur %s, disksneið #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr "Hætta við þessa valmynd"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -621,4 +573,4 @@ msgstr "Hætta við þessa valmynd"
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr "Sneiða diska"
+msgstr ""

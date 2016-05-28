@@ -3,47 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of lv.po to Latvian
-# Latvian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Translations from iso-codes:
-# Copyright (C) Free Software Foundation, Inc., 2001,2003.
-# Translations from KDE:
-# Andris Maziks <andzha@latnet.lv>
-#
-# Aigars Mahinovs <aigarius@debian.org>, 2006, 2008.
-# Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
-# Aigars Mahinovs <aigarius@debian.org>, 2006.
-# Alastair McKinstry <mckinstry@computer.org>, 2001, 2002.
-# Free Software Foundation, Inc., 2002,2004.
-# Juris Kudiņš <cooker@inbox.lv>, 2001.
-# Rihards Priedītis <rprieditis@gmail.com>, 2009, 2010.
-# Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
-# Peteris Krisjanis <pecisk@gmail.com>, 2008, 2012.
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: lv\n"
-"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: 2012-05-27 12:29+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latviešu <locale-l10n@googlegroups.com>\n"
-"Language: lv\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
-"2)\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr "Palaiž disku dalīšanas rīku"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -53,28 +18,28 @@ msgstr "Palaiž disku dalīšanas rīku"
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr "Lūdzu, uzgaidiet..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr "Skenē diskus..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr "Nosaka datņu sistēmas..."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr "Ierīce tiek izmantota"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -83,14 +48,14 @@ msgstr "Ierīce tiek izmantota"
 msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
-msgstr "Ierīcē ${DEVICE} nav iespējams veikt izmaiņas, jo:"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr "Nodalījums tiek izmantots"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -103,7 +68,6 @@ msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
 msgstr ""
-"Ierīces ${DEVICE} nodalījumā #${PARTITION} nav iespējams veikt izmaiņas, jo:"
 
 #. Type: select
 #. Description
@@ -115,17 +79,13 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
-"Šis ir jūsu pašreiz iestatīto nodalījumu un montēšanas punktu pārskats. "
-"Izvēlieties nodalījumu, kura iestatījumus vēlaties izmainīt (datņu sistēmu, "
-"montēšanas punktu, utt.), izvēlieties brīvo vietu, lai izveidotu jaunu "
-"nodalījumu vai izvēlieties ierīci, lai inicializētu tās nodalījumu tabulu."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr "Turpināt instalēšanu?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -134,7 +94,6 @@ msgstr "Turpināt instalēšanu?"
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
 msgstr ""
-"Nav plānotas ne izmaiņas nodalījumu tabulā, ne jaunu datņu sistēmu izveide."
 
 #. Type: boolean
 #. Description
@@ -144,8 +103,6 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
-"Ja plānojat izmantot esošās datņu sistēmas, atcerieties, ka esošās datnes "
-"var traucēt sekmīgai bāzes sistēmas instalēšanai."
 
 #. Type: boolean
 #. Description
@@ -155,7 +112,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr "Ierakstīt izmaiņas diskos?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -168,8 +125,6 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
-"Ja turpināsiet, zemāk nosauktās izmaiņas tiks ierakstītas diskos. Pretējā "
-"gadījumā varēsiet veikt izmaiņas ar roku."
 
 #. Type: boolean
 #. Description
@@ -179,15 +134,13 @@ msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
 msgstr ""
-"UZMANĪBU — visi dati, kas atrodas uz nodalījumiem, kas atzīmēti kā dzēšami "
-"vai formatējami, tiks dzēsti."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr "Tiks formatēti šādi nodalījumi:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -195,7 +148,7 @@ msgstr "Tiks formatēti šādi nodalījumi:"
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr "nodalījums #${PARTITION} uz ${DEVICE} kā ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -204,35 +157,35 @@ msgstr "nodalījums #${PARTITION} uz ${DEVICE} kā ${TYPE}"
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr "${DEVICE} kā ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr "Šādu ierīču nodalījumu tabulas ir izmainītas:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr "Ko darīt ar šo ierīci:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr "Kā izmantot šo brīvo vietu:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr "Nodalījuma iestatījumi:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -242,56 +195,55 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"Jūs rediģējat ${DEVICE} nodalījumu #${PARTITION}. ${OTHERINFO} ${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr "Šis nodalījums ir formatēts ${FILESYSTEM} datņu sistēmas formātā."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr "Šajā nodalījumā datņu sistēma nav atrasta."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr "Visi dati tajā TIKS IZNĪCINĀTI!"
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Nodalījums sākas ${FROMCHS} un beidzas ${TOCHS}."
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Brīvā diska vieta sākas ${FROMCHS} un beidzas ${TOCHS}."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr "Nodalījumu formatēšana"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr "Apstrādā..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -301,28 +253,28 @@ msgstr "Apstrādā..."
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr "Parādīt informāciju par cilindriem/galviņām/sektoriem."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
 msgid "Done setting up the partition"
-msgstr "Nodalījums sagatavots"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr "Beidz dalīšanu un saglabā izmaiņas diskā"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr "Atcelt izmaiņas nodalījumos"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -330,7 +282,7 @@ msgstr "Atcelt izmaiņas nodalījumos"
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr "Saglabāt nodalījumu informāciju %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -338,7 +290,7 @@ msgstr "Saglabāt nodalījumu informāciju %s"
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr "BRĪVĀ VIETA"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -346,7 +298,7 @@ msgstr "BRĪVĀ VIETA"
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr "nelietot"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -354,7 +306,7 @@ msgstr "nelietot"
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr "primārā"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -362,7 +314,7 @@ msgstr "primārā"
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr "loģiskā"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -370,7 +322,7 @@ msgstr "loģiskā"
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr "pri/log"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -383,7 +335,7 @@ msgstr "pri/log"
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr "#%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -392,7 +344,7 @@ msgstr "#%s"
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr "ATA %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -401,7 +353,7 @@ msgstr "ATA %s (%s)"
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr "ATA%s, nodalījums #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -410,7 +362,7 @@ msgstr "ATA%s, nodalījums #%s (%s)"
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr "IDE%s master (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -419,7 +371,7 @@ msgstr "IDE%s master (%s)"
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr "IDE%s slave (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -428,7 +380,7 @@ msgstr "IDE%s slave (%s)"
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr "IDE%s master, nodalījums #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -437,7 +389,7 @@ msgstr "IDE%s master, nodalījums #%s (%s)"
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr "IDE%s slave, nodalījums #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -445,7 +397,7 @@ msgstr "IDE%s slave, nodalījums #%s (%s)"
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr "SCSI%s (%s,%s,%s) (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -453,7 +405,7 @@ msgstr "SCSI%s (%s,%s,%s) (%s)"
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr "SCSI%s (%s,%s,%s), nodalījums #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -461,7 +413,7 @@ msgstr "SCSI%s (%s,%s,%s), nodalījums #%s (%s)"
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr "SCSI%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -469,7 +421,7 @@ msgstr "SCSI%s (%s)"
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr "SCSI%s, nodalījums #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -478,7 +430,7 @@ msgstr "SCSI%s, nodalījums #%s (%s)"
 #: ../partman-base.templates:51001
 #, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "MMC/SD karte #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -487,7 +439,7 @@ msgstr "MMC/SD karte #%s (%s)"
 #: ../partman-base.templates:52001
 #, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "MMC/SD karte #%s, nodalījums #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -495,7 +447,7 @@ msgstr "MMC/SD karte #%s, nodalījums #%s (%s)"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr "RAID%s ierīce #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -503,7 +455,7 @@ msgstr "RAID%s ierīce #%s"
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr "Šifrēts sējums (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -512,7 +464,7 @@ msgstr "Šifrēts sējums (%s)"
 #: ../partman-base.templates:55001
 #, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr "SATA RAID %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -521,7 +473,7 @@ msgstr "SATA RAID %s (%s)"
 #: ../partman-base.templates:56001
 #, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "SATA RAID %s (nodalījums #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -540,7 +492,7 @@ msgstr "SATA RAID %s (nodalījums #%s)"
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr "Daudzceļu %s (WWID %s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -548,7 +500,7 @@ msgstr "Daudzceļu %s (WWID %s)"
 #: ../partman-base.templates:58001
 #, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "Daudzceļu %s (nodalījums #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -556,7 +508,7 @@ msgstr "Daudzceļu %s (nodalījums #%s)"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr "LVM VG %s, LV %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -564,7 +516,7 @@ msgstr "LVM VG %s, LV %s"
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr "ZFS pūls %s, sējums %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -572,7 +524,7 @@ msgstr "ZFS pūls %s, sējums %s"
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr "Cilpa (loop%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -580,7 +532,7 @@ msgstr "Cilpa (loop%s)"
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -588,7 +540,7 @@ msgstr "DASD %s (%s)"
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "DASD %s (%s), nodalījums #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -597,7 +549,7 @@ msgstr "DASD %s (%s), nodalījums #%s"
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr "Virtuālais disks %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -606,14 +558,14 @@ msgstr "Virtuālais disks %s (%s)"
 #: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "Virtuālais disks %s, nodalījums #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr "Atcelt šo izvēlni"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -621,4 +573,4 @@ msgstr "Atcelt šo izvēlni"
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr "Sadalīt diskus"
+msgstr ""
