@@ -3,12 +3,42 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# translation of debian-installer_packages_po_sublevel1_mk.po to Macedonian
+# translation of mk.po to
+# Macedonian strings from the debian-installer.
+#
+# Georgi Stanojevski, <glisha@gmail.com>, 2004, 2005, 2006.
+# Georgi Stanojevski <georgis@unet.com.mk>, 2005, 2006.
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@computer.org>, 2002
+#   Arangel Angov <ufo@linux.net.mk>, 2008.
+#   Free Software Foundation, Inc., 2002,2004
+#   Georgi Stanojevski <glisha@gmail.com>, 2004, 2006.
+# Translations from KDE:
+#   Danko Ilik <danko@mindless.com>
+# Arangel Angov <arangel@linux.net.mk>, 2008, 2011.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer_packages_po_sublevel1_mk\n"
+"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
+"POT-Creation-Date: 2010-10-26 22:47+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: Macedonian <>\n"
+"Language: mk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n!=1);\n"
+
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr ""
+msgstr "Верзија на Debian да се инсталира:"
 
 #. Type: select
 #. Description
@@ -20,34 +50,38 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
+"Debian доаѓа во неколку вкусови. Stable (стабилен) е тестиран и ретко се "
+"менува. Unstable (нестабилен) многу често се менува и не е тестиран. Testing "
+"(тестиран) е нешто во средина, ги има новите верзии на програмите од "
+"Unstable ако не се премногу со бубачки."
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
-msgstr ""
+msgstr "Излистани се само типови достапни на избраното огледало."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr ""
+msgstr "Го проверувам алтернативниот сервер за архивите на Debian"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr ""
+msgstr "Ги преземам датотекатите со објави..."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr ""
+msgstr "Да одам назад и да пробам со друго огледало?"
 
 #. Type: boolean
 #. Description
@@ -59,13 +93,17 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
+"Верзијата на Debian (${RELEASE}) не е достапна од одбраното огледало. Можете "
+"да продолжите и да изберете друга верзија за Вашата инсталација, но обично "
+"треба да се вратите назад и да изберете друго огледало кое што ја поддржува "
+"точната верзија."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr ""
+msgstr "Лош алтернативен сервер"
 
 #. Type: error
 #. Description
@@ -74,7 +112,7 @@ msgstr ""
 msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
-msgstr ""
+msgstr "Се случи грешка при обидот за користење на избраното Debian огледало."
 
 #. Type: error
 #. Description
@@ -86,6 +124,10 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
+"Можни прични за грешката се: погрешно огледало; огледалото не е достапно "
+"(можеби поради нестабилна мрежна врска); огледалото е расипано (можеби "
+"поради невалидна датотека со објави); огледалото не ја поддржува точната "
+"верзија на Debian."
 
 #. Type: error
 #. Description
@@ -95,20 +137,22 @@ msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
 msgstr ""
+"Повеќе детали може да се достапни во /var/log/syslog на виртуелната конзола "
+"4."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr ""
+msgstr "Ве молам проверете го огледалото или пробајте со друго."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr ""
+msgstr "Архитектурата не е поддржана"
 
 #. Type: error
 #. Description
@@ -118,34 +162,36 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
+"Внесениот алтернативен сервер за Debian излгледа дека не ја подржува твојата "
+"архитектура. Те молам пробај друг."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr ""
+msgstr "старо стабилно"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr ""
+msgstr "стабилно"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr ""
+msgstr "тестирање"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr ""
+msgstr "нестабилно"
 
 #. Type: text
 #. Description
@@ -153,14 +199,14 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr ""
+msgstr "Одбери алтернативен сервер за Debian архивите"
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr ""
+msgstr "внеси ги информациите рачно"
 
 #. Type: select
 #. Default
@@ -181,7 +227,7 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr ""
+msgstr "US"
 
 #. Type: select
 #. Description
@@ -192,7 +238,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr ""
+msgstr "Држава за алтернативна локација на Debian архивите:"
 
 #. Type: select
 #. Description
@@ -207,6 +253,9 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
+"Целта е да се најде алтернативен сервер со архивите на Debian кој е "
+"најблиску до тебе на интернет -- географската локација не мора да значи дека "
+"е најдобар избор."
 
 #. Type: select
 #. Description
@@ -217,7 +266,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr ""
+msgstr "Алтернативна локација за Dеbian архивите:"
 
 #. Type: select
 #. Description
@@ -232,6 +281,9 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
+"Одбери алетернативна локација за архивите на Debian. Најубаво е да користиш "
+"алтернативна локација во твојата држава или регион ако не си сигурен која "
+"локација има најдобра интернет врска во однос на тебе."
 
 #. Type: select
 #. Description
@@ -242,7 +294,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr ""
+msgstr "Најчесто, ftp.<кодот на твојата држава>.debian.org е добар избор."
 
 #. Type: string
 #. Description
@@ -253,7 +305,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr ""
+msgstr "Името на алтернативната локација за Debian архивите:"
 
 #. Type: string
 #. Description
@@ -265,7 +317,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr ""
+msgstr "Внеси го името на хостот на серверот од кој Debian ќе биде преземен."
 
 #. Type: string
 #. Description
@@ -279,6 +331,8 @@ msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
 msgstr ""
+"Дополнителна порта може да биде зададена користејќи го стандардниот [име на "
+"хост]:[порта] формат."
 
 #. Type: string
 #. Description
@@ -286,7 +340,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr ""
+msgstr "Директориумот во алтернативната локација за Debian архивите:"
 
 #. Type: string
 #. Description
@@ -297,13 +351,15 @@ msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
 msgstr ""
+"Те молам внеси го директориумот на алтернативниот сервер каде што се наоѓаат "
+"архивите на Debian."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr ""
+msgstr "Информации за HTTP посредник (празно доколку нема):"
 
 #. Type: string
 #. Description
@@ -313,6 +369,8 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"Ако за да можеш да пристапиш на интернет е потребен HTTP посредник, внеси го "
+"тука или остави го празно ако не е потребно."
 
 #. Type: string
 #. Description
@@ -326,13 +384,15 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
+"Информациите за посредникот треба да се внесат во стандардана форма „http://"
+"[[user][:pass]@]host[:port]/“."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr ""
+msgstr "Информации за FTP посредник (празно доколку нема):"
 
 #. Type: string
 #. Description
@@ -342,6 +402,8 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"Ако, за да можеш да пристапиш на интернет е потребен ФТП посредник, внеси "
+"го  тука или остави го празно ако не е потребно."
 
 #. Type: select
 #. Default
@@ -362,14 +424,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr ""
+msgstr "US"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr ""
+msgstr "Протокол за преземање на датотеките:"
 
 #. Type: select
 #. Description
@@ -379,3 +441,5 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
+"Одбери го протоколот за преземање на датотеки. Ако не си сигурен, одбери "
+"„http“, бидејќи најверојатно е да нема проблеим со огнените ѕидови."

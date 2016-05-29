@@ -3,12 +3,36 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Amharic translation for debian-installer
+# This file is distributed under the same license as the debian-installer package.
+# tegegne tefera <tefera@mekuria.com>, 2006.
+#
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@debian.org>, 2004.
+#   Data taken from ICU-2.8; contributed by:
+#   - Daniel Yacob <yacob@geez.org>, Ge'ez Frontier Foundation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
+"POT-Creation-Date: 2010-10-26 22:47+0000\n"
+"PO-Revision-Date: 2014-04-04 22:07+0100\n"
+"Last-Translator: Tegegne Tefera <tefera@mekuria.com>\n"
+"Language-Team: Amharic <linux-ethiopia@googlegroups.com>\n"
+"Language: am\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: n>1;\n"
+
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr ""
+msgstr "የሚተከለው የደቢያን ዝርያ"
 
 #. Type: select
 #. Description
@@ -20,34 +44,37 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
+"ደቢያን በተለያየ ዝርያ ይመጣል። Stable (የተገራ) የሚባለው በደምብ የተሞከረና አምብዛም የማይቀያየር፤ Unstable "
+"(ያልተገራ) ያልተሞከረና ብዙ ለውጦች የሚደረጉበት፤ Testing (ተሞካሪ) በመሃከል ላይ ያለና ብዙ አዲስ ተውሳክ "
+"የሌለባቸው ዝርያዎችን ከያልተገራ የሚቀበል በመባል ይታወቃሉ "
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
-msgstr ""
+msgstr "የተመረጠው መስተዋት ናሙናዎች ብቻ አሉ"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr ""
+msgstr "የደቢያን ማኅደር መስተዋቶችን በመፈተሽ ላይ"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr ""
+msgstr "መልቀቂያ ፋይሎችን በመጫን ላይ..."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr ""
+msgstr "ይመለሱና ሌላ መስተዋት ይሞክሩ"
 
 #. Type: boolean
 #. Description
@@ -59,13 +86,15 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
+"የተጠቀሰው (ቀዳሚ) የደቢያን ዝርያ (${RELEASE}) በተመረጠው መስተዋት ላይ አልተገኘም። ሌላ ዝርያ በመምረጥ "
+"መቀጠል ይቻላል። ግን ወደ ኋላ በመሄድ ትክክለኛውን ዝርያ የያዘ መስተዋት ቢመርጡ ይሻላል።"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr ""
+msgstr "የተሳሳተ የማኅደር-መስተዋት"
 
 #. Type: error
 #. Description
@@ -74,7 +103,7 @@ msgstr ""
 msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
-msgstr ""
+msgstr "የተጠቀሰውን የደቢያን መስተዋት ለመጠቀም ችግር ተከስቷል፡፡"
 
 #. Type: error
 #. Description
@@ -86,6 +115,9 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
+"ለስህተቱ ንክንያት የሚሆኑት፤ ትክክል ያልሆነ መስተዋት መስጠት፣ መስተዋቱ በስራ ላይ አለመሆን (ምናልባትም የመረብ "
+"ግንኙነት ላይኖረው ይችላል)፣ መስተዋቱ ተሰብሮ ይሆናል (ትክክል ያልሆነ የመልቀቂያ ፋይል ሲገኝ)፣ መስተውቱ ትክክለኛውን "
+"የደቢያን ዝርያ አልያዘ ይሆናል"
 
 #. Type: error
 #. Description
@@ -94,21 +126,21 @@ msgstr ""
 msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
-msgstr ""
+msgstr "ተጨማሪ መረጃዎች /var/log/syslog ወይም በvirtual console 4 ውስጥ ይገኛል።"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr ""
+msgstr "የተሰጠውን መስተዋት ወይም ሌላ ይሞክሩ።"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr ""
+msgstr "መዋቅር አልተደገፈም"
 
 #. Type: error
 #. Description
@@ -117,35 +149,35 @@ msgstr ""
 msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
-msgstr ""
+msgstr "የተሰጠው የደቢያን ማኅደር መስተዋት ውስጥ ለርስዎ አስሊ የሚሆን ስልት የለም። እባክዎ ሌላ ይሞክሩ።"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr ""
+msgstr "የቆየ የተደላደለ"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr ""
+msgstr "የተደላደለ"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr ""
+msgstr "በመመርመር ላይ"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr ""
+msgstr "ያልተደላደለ"
 
 #. Type: text
 #. Description
@@ -153,14 +185,14 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr ""
+msgstr "የደቢያን ማኅደር-መስተዋት ምረጥ"
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr ""
+msgstr "መረጃን በእጅ አስገባ"
 
 #. Type: select
 #. Default
@@ -181,7 +213,7 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr ""
+msgstr "US"
 
 #. Type: select
 #. Description
@@ -192,7 +224,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr ""
+msgstr "የደቢያን ማኅደር-መስተዋት አገር"
 
 #. Type: select
 #. Description
@@ -207,6 +239,8 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
+"አላማው ለርስዎ አውታር የሚቀርበው መስተዋት ማኅደርን ለማግኘት ነው። ብዙ ጊዜ በቅርብ የሚገኝ ወይም ራስዎ አገር ውስጥ "
+"ያለ ማኅደር ጥሩ ምርጫ ሲሆን አንዳንድ ጊዜ ይህ ላይሆን ይችላል።"
 
 #. Type: select
 #. Description
@@ -217,7 +251,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr ""
+msgstr "የደቢያን ማኅደር-መስተዋት"
 
 #. Type: select
 #. Description
@@ -232,6 +266,8 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
+"እባክዎ የደቢያን መስተዋት ማኅደርን ይምረጡ፡፡ የትኛው መስተዋት የተሻለ ኢንተርኔት ግንኙነት እንዳለው ካላወቁ ባሉበት "
+"አገር ወይም ባካባቢዎ ያለውን መስተዋት ይምረጡ ፡፡ል"
 
 #. Type: select
 #. Description
@@ -242,7 +278,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr ""
+msgstr "ftp.<your country code>.debian.org ጥሩ ምርጫ ሊሆን ይችላል."
 
 #. Type: string
 #. Description
@@ -253,7 +289,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr ""
+msgstr "የደቢያን ማኅደር-መስተዋት አገልጋይ ስም፦"
 
 #. Type: string
 #. Description
@@ -265,7 +301,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr ""
+msgstr "እባክዎ ደቢያን የሚመጣበትን የመስተዋት ተጠሪ ስም ይጻፉ።"
 
 #. Type: string
 #. Description
@@ -278,7 +314,7 @@ msgstr ""
 msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
-msgstr ""
+msgstr "የተለመደውን የ [hostname]:[port] ፎርማት በመጠቀም ተለዋጭ በር መስጠት ይቻላል"
 
 #. Type: string
 #. Description
@@ -286,7 +322,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr ""
+msgstr "የደቢያን ማኅደር-መስተዋት ዶሴ፦"
 
 #. Type: string
 #. Description
@@ -296,14 +332,14 @@ msgstr ""
 msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
-msgstr ""
+msgstr "እባክዎ የደቢያን መስተዋት የተቀመጠበትን ዶሴ ያስገቡ"
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr ""
+msgstr "የHTTP proxy መረጃ (ከሌለ ባዶ ይተዉት)፦"
 
 #. Type: string
 #. Description
@@ -313,6 +349,8 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"ከውጪው ዓለ ጋር ለመገናኘት HTTP ምስለኔ የሚጠቀሙ ከሆነ የምስለኔውን መረጃ እዚህ ያስገቡ፡፡ ያለዚያ ይህንን ባዶ "
+"ይትዉት፡፡"
 
 #. Type: string
 #. Description
@@ -326,13 +364,15 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
+"የምስለኔ መረጃ መሰጠት በተለመደው  \"http://[[user][:pass]@]host[:port]/\" አይነት መሆን "
+"ይኖርበታል፡፡"
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr ""
+msgstr "የFTP proxy መረጃ (ከሌለ ባዶ ይተዉት)፦"
 
 #. Type: string
 #. Description
@@ -342,6 +382,8 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"ከውጪው ዓለ ጋር ለመገናኘት የFTP ምስለኔ የሚጠቀሙ ከሆነ የምስለኔውን መረጃ እዚህ ያስገቡ፡፡ ያለዚያ ይህንን ባዶ "
+"ይትዉት፡፡"
 
 #. Type: select
 #. Default
@@ -362,14 +404,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr ""
+msgstr "US"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr ""
+msgstr "ፋይልን የማምጣት ፕሮቶኮል፦"
 
 #. Type: select
 #. Description
@@ -379,3 +421,5 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
+"እባክዎ ፋይልን ለማምጣት የመጠቀሚያ ወግን ይሰይሙ። እርግጠኛ ካልሆኑ \"http\"; ይምረጡ። በሳትግምብ ምክንያት "
+"ለሚመጥ ችግሮን እምብዛም አይበላሽም።"
