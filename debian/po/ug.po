@@ -3,12 +3,36 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+#
+#
+# Debian Installer master translation for Uyghur
+# Don't forget to properly fill-in the header of PO files
+#
+# Debian Installer translators, please read the D-I i18n documentation
+# in doc/i18n/i18n.txt
+#
+#
+# Translations from iso-codes:
+# Sahran <sahran.ug@gmail.com>, 2010.
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
+"POT-Creation-Date: 2011-07-27 22:47+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
+"Language: ug\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr ""
+msgstr "دىسكىنى رايونغا ئايرىغۇچنى قوزغىتىۋاتىدۇ"
 
 #. Type: text
 #. Description
@@ -18,28 +42,28 @@ msgstr ""
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr ""
+msgstr "ساقلاپ تۇرۇڭ…"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr ""
+msgstr "دىسكا تەكشۈرۈۋاتىدۇ…"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr ""
+msgstr "ھۆججەت سىستېمىسىنى تەكشۈرۈۋاتىدۇ…"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr ""
+msgstr "قوزغاتقۇچ ئىشلىتىلىۋاتىدۇ"
 
 #. Type: error
 #. Description
@@ -49,13 +73,15 @@ msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
 msgstr ""
+"تۆۋەندىكى سەۋەب تۈپەيلىدىن ${DEVICE} ئۈسكۈنىگە ھېچقانداق ئۆزگەرتىش ئېلىپ "
+"بارالمايسىز:"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr ""
+msgstr "رايون ئىشلىتىلىۋاتىدۇ"
 
 #. Type: error
 #. Description
@@ -68,6 +94,8 @@ msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
 msgstr ""
+"تۆۋەندىكى سەۋەب تۈپەيلىدىن ${DEVICE} ئۈسكۈنىدىكى #${PARTITION} رايونغا "
+"ھېچقانداق ئۆزگەرتىش ئېلىپ بارالمايسىز:"
 
 #. Type: select
 #. Description
@@ -79,13 +107,17 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
+"بۇ نۆۋەتتە سەپلەنگەن رايون ۋە ئېگەرلەش نۇقتا ھەققىدىكى ئۇچۇرلار. رايوندىن "
+"بىرنى تاللاپ ئۇنىڭ تەڭشىكىنى ئۆزگەرتىڭ (ھۆججەت سىستېمىسى، يۈكلەش نۇقتىسى "
+"قاتارلىق) ياكى بىكار بوشلۇقتىن بىرنى تاللاپ يېڭى رايون قۇرۇڭ ۋە ياكى "
+"ئۈسكۈنىدىن بىرنى تاللاپ رايونغا ئايرىش جەدۋىلىنى دەسلەپلەشتۈرۈڭ."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr ""
+msgstr "ئورنىتىشنى داۋاملاشتۇرامسىز؟"
 
 #. Type: boolean
 #. Description
@@ -93,7 +125,7 @@ msgstr ""
 #: ../partman-base.templates:10001
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
-msgstr ""
+msgstr "ھېچقانداق رايون ئۆزگەرتىش ياكى ھۆججەت سىستېمىسى قۇرۇش پىلانلانمىدى."
 
 #. Type: boolean
 #. Description
@@ -103,6 +135,9 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
+"ئەگەر قۇرۇلۇپ بولغان ھۆججەت سىستېمىسىنى ئىشلەتمەكچى بولسىڭىز، مەۋجۇت "
+"ھۆججەتلەر ئاساسىي سىستېمىنىڭ مۇۋەپپەقىيەتلىك ئورنىتىلىشىغا كاشىلا بولۇشى "
+"مۇمكىن."
 
 #. Type: boolean
 #. Description
@@ -112,7 +147,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr ""
+msgstr "ئۆزگەرتىشنى دىسكىغا ساقلامسىز؟"
 
 #. Type: boolean
 #. Description
@@ -125,6 +160,9 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
+"ئەگەر داۋاملاشتۇرسىڭىز، تۆۋەندە كۆرسىتىلگەن ئۆزگەرتىش مەزمۇنى دىسكىغا "
+"يېزىلىدۇ. ئۇنداق بولمىسا يەنىمۇ ئىلگىرىلەپ ئۆزىڭىز مەشغۇلات قىلىپ "
+"ئۆزگەرتەلەيسىز."
 
 #. Type: boolean
 #. Description
@@ -134,13 +172,15 @@ msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
 msgstr ""
+"ئاگاھلاندۇرۇش: ھەر قانداق ئۆچۈرۈلگەن ۋە فورماتلانماقچى بولغان رايوندىكى "
+"سانلىق مەلۇماتلارنىڭ ھەممىسى ئۆچۈرۈلىدۇ."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr ""
+msgstr "تۆۋەندىكى رايون فورماتلىنىدۇ:"
 
 #. Type: text
 #. Description
@@ -148,7 +188,7 @@ msgstr ""
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr ""
+msgstr "${DEVICE} دىكى #${PARTITION} رايوننىڭ تىپى ${TYPE}"
 
 #. Type: text
 #. Description
@@ -157,35 +197,35 @@ msgstr ""
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr ""
+msgstr "${DEVICE} نىڭ تىپى ${TYPE}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr ""
+msgstr "تۆۋەندىكى قوزغاتقۇچنىڭ رايون تەقسىمات جەدۋىلى ئۆزگەرتىلدى:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr ""
+msgstr "بۇ ئۈسكۈنىنى قانداق قىلىسىز؟"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr ""
+msgstr "بۇ ئەركىن بوشلۇقنى قانداق ئىشلىتىدۇ:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr ""
+msgstr "رايون تەڭشىكى:"
 
 #. Type: select
 #. Description
@@ -195,55 +235,57 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
+"${DEVICE} دىكى #${PARTITION} رايوننى تەھرىرلەۋاتىسىز. ${OTHERINFO} "
+"${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr ""
+msgstr "بۇ رايون  ${FILESYSTEM} شەكلىدە فورماتلاندى."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr ""
+msgstr "بۇ رايوندا نۆۋەتتىكى ھۆججەت سىستېمىسى بايقالمىدى"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr ""
+msgstr "بارلىق سانلىق مەلۇماتلار يوقىلىدۇ!"
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr ""
+msgstr "بۇ رايون ${FROMCHS} دىن باشلىنىپ ${TOCHS} دا ئاخىرلىشىدۇ."
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr ""
+msgstr "بۇ ئەركىن بوشلۇق ${FROMCHS} دىن باشلىنىپ ${TOCHS} دا ئاخىرلىشىدۇ."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr ""
+msgstr "رايون فورماتلىنىۋاتىدۇ"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr ""
+msgstr "بىر تەرەپ قىلىۋاتىدۇ…"
 
 #. Type: text
 #. Description
@@ -253,28 +295,28 @@ msgstr ""
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr ""
+msgstr "سىلىندىر/باش/سېكتور ئۇچۇرىنى كۆرسەت"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
 msgid "Done setting up the partition"
-msgstr ""
+msgstr "رايون سەپلەش تاماملىنىۋاتىدۇ"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr ""
+msgstr "رايونغا ئايرىش ۋە ئۆزگەرتىشنى دىسكىغا يېزىش تامام"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr ""
+msgstr "رايون ئۆزگەرتىشتىن يېنىۋال"
 
 #. Type: text
 #. Description
@@ -282,7 +324,7 @@ msgstr ""
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr ""
+msgstr "رايون تەقسىمات ئۇچۇرىنى %s غا ساقلا"
 
 #. Type: text
 #. Description
@@ -290,7 +332,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr ""
+msgstr "ئەركىن بوشلۇق"
 
 #. Type: text
 #. Description
@@ -298,7 +340,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr ""
+msgstr "ئىشلەتكىلى بولمايدىغان"
 
 #. Type: text
 #. Description
@@ -306,7 +348,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr ""
+msgstr "ئاساسلىق(primary)"
 
 #. Type: text
 #. Description
@@ -314,7 +356,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr ""
+msgstr "لوگىكىلىق"
 
 #. Type: text
 #. Description
@@ -322,7 +364,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr ""
+msgstr "ئاساسلىق/لوگىكىلىق"
 
 #. Type: text
 #. Description
@@ -335,7 +377,7 @@ msgstr ""
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr ""
+msgstr "#%s"
 
 #. Type: text
 #. Description
@@ -344,7 +386,7 @@ msgstr ""
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr ""
+msgstr "ATA%s (%s)"
 
 #. Type: text
 #. Description
@@ -353,7 +395,7 @@ msgstr ""
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr ""
+msgstr "ATA%s، رايون #%s (%s)"
 
 #. Type: text
 #. Description
@@ -362,7 +404,7 @@ msgstr ""
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr ""
+msgstr "IDE%s ئاساسىي (%s)"
 
 #. Type: text
 #. Description
@@ -371,7 +413,7 @@ msgstr ""
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr ""
+msgstr "IDE%s قوشۇمچە (%s)"
 
 #. Type: text
 #. Description
@@ -380,7 +422,7 @@ msgstr ""
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr ""
+msgstr "IDE%s ئاساسىي دىسكا، #%s رايون (%s)"
 
 #. Type: text
 #. Description
@@ -389,7 +431,7 @@ msgstr ""
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr ""
+msgstr "IDE%s قوشۇمچە دىسكا، #%s رايون (%s)"
 
 #. Type: text
 #. Description
@@ -397,7 +439,7 @@ msgstr ""
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr ""
+msgstr "SCSI%s (%s,%s,%s) (%s)"
 
 #. Type: text
 #. Description
@@ -405,7 +447,7 @@ msgstr ""
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr ""
+msgstr "SCSI%s (%s,%s,%s)، #%s رايون (%s)"
 
 #. Type: text
 #. Description
@@ -413,7 +455,7 @@ msgstr ""
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr ""
+msgstr "SCSI%s (%s)"
 
 #. Type: text
 #. Description
@@ -421,7 +463,7 @@ msgstr ""
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr ""
+msgstr "SCSI%s، رايون #%s (%s)"
 
 #. Type: text
 #. Description
@@ -430,7 +472,7 @@ msgstr ""
 #: ../partman-base.templates:51001
 #, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr ""
+msgstr "MMC/SD كارتا #%s (%s)"
 
 #. Type: text
 #. Description
@@ -439,7 +481,7 @@ msgstr ""
 #: ../partman-base.templates:52001
 #, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr ""
+msgstr "MMC/SD كارتا #%s، رايون #%s (%s)"
 
 #. Type: text
 #. Description
@@ -447,7 +489,7 @@ msgstr ""
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr ""
+msgstr "RAID%s ئۈسكۈنىسى #%s"
 
 #. Type: text
 #. Description
@@ -455,7 +497,7 @@ msgstr ""
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr ""
+msgstr "شىفىرلىق دىسكا (%s)"
 
 #. Type: text
 #. Description
@@ -464,7 +506,7 @@ msgstr ""
 #: ../partman-base.templates:55001
 #, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr ""
+msgstr "ئارقىمۇئارقا ATA RAID %s (%s)"
 
 #. Type: text
 #. Description
@@ -473,7 +515,7 @@ msgstr ""
 #: ../partman-base.templates:56001
 #, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr ""
+msgstr "ئارقىمۇئارقا ATA RAID %s  (#%s رايون)"
 
 #. Type: text
 #. Description
@@ -492,7 +534,7 @@ msgstr ""
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr ""
+msgstr "كۆپ يول %s (WWID %s)"
 
 #. Type: text
 #. Description
@@ -500,7 +542,7 @@ msgstr ""
 #: ../partman-base.templates:58001
 #, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr ""
+msgstr "كۆپ يول %s (#%s رايون)"
 
 #. Type: text
 #. Description
@@ -508,7 +550,7 @@ msgstr ""
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr ""
+msgstr "LVM VG %s, LV %s"
 
 #. Type: text
 #. Description
@@ -516,7 +558,7 @@ msgstr ""
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr ""
+msgstr "ZFS كۆلچىكى %s، دسىكا %s"
 
 #. Type: text
 #. Description
@@ -524,7 +566,7 @@ msgstr ""
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr ""
+msgstr "Loopback (loop%s)"
 
 #. Type: text
 #. Description
@@ -532,7 +574,7 @@ msgstr ""
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr ""
+msgstr "DASD %s (%s)"
 
 #. Type: text
 #. Description
@@ -540,7 +582,7 @@ msgstr ""
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr ""
+msgstr "DASD %s (%s)، #%s رايون"
 
 #. Type: text
 #. Description
@@ -549,7 +591,7 @@ msgstr ""
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr ""
+msgstr "مەۋھۇم دىسكا %s (%s)"
 
 #. Type: text
 #. Description
@@ -558,14 +600,14 @@ msgstr ""
 #: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr ""
+msgstr "مەۋھۇم دىسكا %s، #%s رايون (%s)"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr ""
+msgstr "بۇ تىزىملىكتىن ۋاز كەچ"
 
 #. Type: text
 #. Description
@@ -573,4 +615,4 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr ""
+msgstr "دىسكىنى رايونغا ئايرىش"
