@@ -3,6 +3,43 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# translation of debian-installer_packages_po_sublevel1_hi.po to Hindi
+# translation of debian-installer_packages_po_sublevel1_hi.po to
+# Debian Installer master translation file template
+# Don't forget to properly fill-in the header of PO files
+# Debian Installer translators, please read the D-I i18n documentation
+# in doc/i18n/i18n.txt
+#
+#
+#
+# Translations from iso-codes:
+#   Data taken from ICU-2.8; originally from:
+#   - Shehnaz Nagpurwala and Anwar Nagpurwala [first version]
+#   - IBM NLTC:  http://w3.torolab.ibm.com/gcoc/documents/india/hi-nlsgg.htm
+#   - Arundhati Bhowmick [IBM Cupertino]
+#
+#
+# Nishant Sharma <me@nishants.net>, 2005, 2006.
+# Kumar Appaiah <akumar@ee.iitm.ac.in>, 2008.
+# Kumar Appaiah <a.kumar@alumni.iitm.ac.in>, 2008, 2009, 2010.
+# Kumar Appaiah <kumar.appaiah@gmail.com>, 2009.
+#   Alastair McKinstry <mckinstry@debian.org>, 2004.
+# Kumar Appaiah <a.kumar@alumni.iitm.ac.in>, 2008.
+# Kumar Appaiah <kumar.appaiah@gmail.com>, 2008, 2011, 2012.
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer_packages_po_sublevel1_hi\n"
+"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
+"POT-Creation-Date: 2014-08-31 22:00+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: American English <kde-i18n-doc@kde.org>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: 2X-Generator: KBabel 1.11.2\n"
+
 #. Type: text
 #. Description
 #. :sl1:
@@ -10,6 +47,8 @@
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
+"फ़ाइल सिस्टम प्रकार ${TYPE} पार्टीशनः #${PARTITION} में, उपकरणः ${DEVICE} में जाँचा "
+"जा रहा है..."
 
 #. Type: text
 #. Description
@@ -17,6 +56,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
+"स्वैप जगह को पार्टीशनः #${PARTITION} में, उपकरणः ${DEVICE} में जाँचा जा रहा है..."
 
 #. Type: text
 #. Description
@@ -24,6 +64,8 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
+"फ़ाइल सिस्टम प्रकार ${TYPE} पार्टीशनः #${PARTITION} में, उपकरणः ${DEVICE} में बनाया "
+"जा रहा है..."
 
 #. Type: text
 #. Description
@@ -33,6 +75,8 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
+"फ़ाइल सिस्टम प्रकार ${TYPE} को ${MOUNT_POINT} हेतु पार्टीशनः #${PARTITION} में, "
+"उपकरणः ${DEVICE} में बनाया जा रहा है..."
 
 #. Type: text
 #. Description
@@ -40,6 +84,8 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
+"स्वैप जगह को पार्टीशनः #${PARTITION} में, उपकरणः ${DEVICE} में फॉर्मेट किया जा रहा "
+"है..."
 
 #. Type: boolean
 #. Description
@@ -50,7 +96,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr ""
+msgstr "मेन्यू में वापस जाएँ तथा त्रुटियों को सुधारें?"
 
 #. Type: boolean
 #. Description
@@ -60,6 +106,8 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
+"${DEVICE} के पार्टिशन #${PARTITION} पर ल${TYPE}फाइल सिस्टम प्रकार के परीक्षण में सही "
+"न करी गईं त्रुटियाँ पाई गईं।"
 
 #. Type: boolean
 #. Description
@@ -73,6 +121,8 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
+"यदि आप पार्टिशनिंग सूची में वापस जाकर इन त्रुटियों को नहीं सुधारते हैं, तो पार्टिशन जैसे हैं "
+"वैसे ही प्रयोग में ले लिए जाएँगे।"
 
 #. Type: boolean
 #. Description
@@ -82,6 +132,8 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
+"${DEVICE} के पार्टिशन #${PARTITION} में स्वैप स्थान के परीक्षण में सही न करी गई त्रुटियाँ "
+"पाई गईं।"
 
 #. Type: boolean
 #. Description
@@ -92,7 +144,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr ""
+msgstr "क्या आप पार्टीशनिंग मेन्यू में वापस लौटना चाहेंगे?"
 
 #. Type: boolean
 #. Description
@@ -105,6 +157,10 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
+"आपने स्वैप स्थान के लिए कोई पार्टिशन नहीं चुने हैं। स्वैप स्थान को समर्थ करने की संस्तुति इसलिए "
+"की जातीहै ताकि उपलब्ध भौतिक मैमोरी का सही प्रकार से प्रयोग हो सके और जब भौतिक मैमोरी "
+"कम हो तब भी तन्त्र भलीप्रकार चलता रहे। यदि आपके पास समुचित मात्रा में भौतिक मैमोरी नहीं "
+"होती है तो संस्थापन में समस्या आ सकती है।"
 
 #. Type: boolean
 #. Description
@@ -114,13 +170,15 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
+"यदि आप पार्टिशनिंग सूची में वापस जाकर स्वैप पार्टिशन नहीं बनाते हैं तो संस्थापन बिना स्वैप "
+"स्थान के जारी रहेगा।"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr ""
+msgstr "फ़ाइल सिस्टम बनाने में असफल"
 
 #. Type: error
 #. Description
@@ -130,13 +188,15 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
+"फ़ाइल सिस्टम प्रकार ${TYPE} को पार्टीशनः #${PARTITION} में, उपकरणः ${DEVICE} में "
+"बनाने में असफल."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr ""
+msgstr "स्वैप जगह बनाने में असफल"
 
 #. Type: error
 #. Description
@@ -144,7 +204,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:10001
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
-msgstr ""
+msgstr "स्वैप जगह को पार्टीशनः #${PARTITION} में, उपकरणः ${DEVICE} में बनाने में असफल."
 
 #. Type: boolean
 #. Description
@@ -154,6 +214,8 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
+"${DEVICE} के पार्टिशन #${PARTITION} में ${FILESYSTEM} के लिए कोई माउन्ट प्वाइंट "
+"निर्दिष्ट नहीं है."
 
 #. Type: boolean
 #. Description
@@ -163,13 +225,15 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
+"यदि आप पार्टिशनिंग सूची में वापस जाकर कोई माउन्ट प्वाइन्ट निर्देशित नहीं करते हैं तो यह "
+"पार्टिशन प्रयोग में नहीं लाया जाएगा."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr ""
+msgstr "इस माउंट प्वाइंट के लिए अवैध फाइलसिस्टम"
 
 #. Type: error
 #. Description
@@ -180,6 +244,9 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
+"फाइलसिस्टम प्रकार ${FILESYSTEM} को ${MOUNTPOINT} पर माउन्ट नहीं किया जा सका "
+"क्योंकियह एक पूर्णतया समर्थित यूनिक्स फाइलसिस्टम नहीं है। कृपया कोई अन्य फाइलसिस्टम चुनें, "
+"जैसे कि ${EXT2}"
 
 #. Type: select
 #. Choices
@@ -189,7 +256,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr ""
+msgstr "/ - रूट फ़ाइल सिस्टम"
 
 #. Type: select
 #. Choices
@@ -199,7 +266,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr ""
+msgstr "/boot - बूट लोडर की स्टैटिक फ़ाइलें"
 
 #. Type: select
 #. Choices
@@ -209,7 +276,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr ""
+msgstr "/home - उपयोक्ता का घर डिरेक्ट्रीज़"
 
 #. Type: select
 #. Choices
@@ -219,7 +286,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr ""
+msgstr "/tmp - अस्थायी फ़ाइलें"
 
 #. Type: select
 #. Choices
@@ -229,7 +296,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr ""
+msgstr "/usr - स्टैटिक डाटा"
 
 #. Type: select
 #. Choices
@@ -239,7 +306,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr ""
+msgstr "/var - चर डाटा"
 
 #. Type: select
 #. Choices
@@ -249,7 +316,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr ""
+msgstr "/srv - इस तंत्र द्वारा प्रदाय की जाने वाली सेवाओं के लिए डाटा"
 
 #. Type: select
 #. Choices
@@ -259,7 +326,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr ""
+msgstr "/opt - एड-ऑन अनुप्रयोग सॉफ़्टवेयर पैकेजेस"
 
 #. Type: select
 #. Choices
@@ -269,7 +336,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr ""
+msgstr "/usr/local - स्थानीय हियरार्की"
 
 #. Type: select
 #. Choices
@@ -283,7 +350,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr ""
+msgstr "हस्तचालित प्रविष्ट करें"
 
 #. Type: select
 #. Choices
@@ -297,7 +364,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr ""
+msgstr "इसे माउन्ट नहीं करें"
 
 #. Type: select
 #. Description
@@ -310,56 +377,56 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr ""
+msgstr "इस पार्टीशन हेतु माउन्ट प्वाइंट:"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr ""
+msgstr "/dos"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr ""
+msgstr "/windows"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr ""
+msgstr "अवैध माउन्ट प्वाइंट"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr ""
+msgstr "माउन्ट प्वाइंट जो आपने भरा है वह अवैध है."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr ""
+msgstr "माउन्ट प्वाइंट को \"/\" के साथ प्रारंभ होना चाहिए. उनमें स्पेसेस नहीं हो सकते."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr ""
+msgstr "इस पार्टीशन की फ़ाइल सिस्टम हेतु लेबल:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr ""
+msgstr "स्वैप क्षेत्र फॉर्मेट करें:"
 
 #. Type: text
 #. Description
@@ -367,7 +434,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr ""
+msgstr "हाँ"
 
 #. Type: text
 #. Description
@@ -375,7 +442,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr ""
+msgstr "नहीं"
 
 #. Type: text
 #. Description
@@ -383,7 +450,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr ""
+msgstr "लेबल:"
 
 #. Type: text
 #. Description
@@ -394,7 +461,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr ""
+msgstr "कुछ नहीं"
 
 #. Type: text
 #. Description
@@ -402,14 +469,14 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr ""
+msgstr "आरक्षित ब्लॉक्स:"
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr ""
+msgstr "सुपर-यूज़र के लिए आरक्षित फ़ाइल सिस्टम ब्लॉक्स का प्रतिशत:"
 
 #. Type: text
 #. Description
@@ -417,7 +484,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr ""
+msgstr "विशिष्ट उपयोग:"
 
 #. Type: text
 #. Description
@@ -425,13 +492,13 @@ msgstr ""
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr ""
+msgstr "मानक"
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr ""
+msgstr "इस पार्टीशन का विशिष्ट उपयोग:"
 
 #. Type: select
 #. Description
@@ -440,6 +507,8 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
+"कृपया बताएँ कि फाइल सिस्टम किस प्रकार से प्रयोग में आएगा ताकि उपयोग के अनुसार इष्टतम "
+"फाइलसिस्टम प्राचल चुने जा सकें."
 
 #. Type: select
 #. Description
@@ -448,6 +517,8 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
+"standard = मानक पैरामीटर्स, news = एक आईनोड प्रति 4KB ब्लॉक, largefile = एक "
+"आईनोड प्रति मेगाबाइट, largefile4 = एक आईनोड प्रति 4 मेगाबाइट."
 
 #. Type: text
 #. Description
@@ -455,7 +526,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr ""
+msgstr "माउन्ट प्वाइंट:"
 
 #. Type: text
 #. Description
@@ -466,14 +537,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr ""
+msgstr "कुछ नहीं."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr ""
+msgstr "ईएक्सटी2 फ़ाइल सिस्टम"
 
 #. Type: text
 #. Description
@@ -481,14 +552,14 @@ msgstr ""
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr ""
+msgstr "ईएक्सटी2"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr ""
+msgstr "एफ़एटी16 फ़ाइल सिस्टम"
 
 #. Type: text
 #. Description
@@ -496,14 +567,14 @@ msgstr ""
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr ""
+msgstr "एफ़एटी16"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr ""
+msgstr "एफ़एटी32 फ़ाइल सिस्टम"
 
 #. Type: text
 #. Description
@@ -511,14 +582,15 @@ msgstr ""
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr ""
+msgstr "एफ़एटी32"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
+#, fuzzy
 msgid "NTFS journaling file system"
-msgstr ""
+msgstr "जेएफ़एस जर्नलिंग फ़ाइल सिस्टम"
 
 #. Type: text
 #. Description
@@ -536,7 +608,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr ""
+msgstr "स्वैप क्षेत्र"
 
 #. Type: text
 #. Description
@@ -549,7 +621,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr ""
+msgstr "स्वैप"
 
 #. Type: text
 #. Description
@@ -559,14 +631,14 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr ""
+msgstr "माउन्ट विकल्प:"
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr ""
+msgstr "माउन्ट विकल्प फ़ाइल सिस्टम के व्यवहार को ट्यून कर सकता है."
 
 #. Type: text
 #. Description
@@ -575,7 +647,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr ""
+msgstr "noatime - प्रत्येक अभिगम पर ऐक्सेस समय न बदलें"
 
 #. Type: text
 #. Description
@@ -583,8 +655,9 @@ msgstr ""
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
+#, fuzzy
 msgid "nodiratime - do not update directory inode access times"
-msgstr ""
+msgstr "noatime - प्रत्येक अभिगम पर ऐक्सेस समय न बदलें"
 
 #. Type: text
 #. Description
@@ -593,7 +666,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr ""
+msgstr "realtime - प्रत्येक अभिगम पर ऐक्सेस समय न बदलें"
 
 #. Type: text
 #. Description
@@ -602,7 +675,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr ""
+msgstr "nodev - कैरेक्टर या ब्लॉक विशेष उपकरण समर्थित न करें"
 
 #. Type: text
 #. Description
@@ -611,7 +684,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr ""
+msgstr "nosuid - set-user-identifier या set-group-identifier बिट्स को न मानें"
 
 #. Type: text
 #. Description
@@ -620,7 +693,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr ""
+msgstr "noexec - बाइनरी चलाने की अनुमति न दें"
 
 #. Type: text
 #. Description
@@ -629,7 +702,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr ""
+msgstr "ro - फाइलतंत्र को केवल पढ़ने योग्य आरूढ़ करें"
 
 #. Type: text
 #. Description
@@ -638,7 +711,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr ""
+msgstr "sync - समस्त इनपुट/आउटपुट गतिविधियाँ तुल्यकालिक हों"
 
 #. Type: text
 #. Description
@@ -647,7 +720,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr ""
+msgstr "usrquota - उपयोक्ता के डिस्क कोटा का लेखा समर्थित"
 
 #. Type: text
 #. Description
@@ -656,7 +729,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr ""
+msgstr "grpquota - समूह के डिस्क कोटा का लेखा समर्थित"
 
 #. Type: text
 #. Description
@@ -665,7 +738,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr ""
+msgstr "user_xattr - उपयोक्ता के विस्तारित गुण समर्थित करें"
 
 #. Type: text
 #. Description
@@ -674,7 +747,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr ""
+msgstr "quiet - स्वामी व अनुमतियाँ बदलने पर त्रुटियाँ न दिखाएँ"
 
 #. Type: text
 #. Description
@@ -683,7 +756,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr ""
+msgstr "notail - फाइलों का फाइलतंत्र वृक्ष में संकुलन असमर्थ करें"
 
 #. Type: text
 #. Description
@@ -701,7 +774,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr ""
+msgstr "एसीएलएस - प्रवेश नियंत्रण सूची का समर्थन करें"
 
 #. Type: text
 #. Description
@@ -710,7 +783,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr ""
+msgstr "shortnames - मात्र पुराने ढंग के MS-DOS 8.3 फ़ाइल तंत्र का उपयोग करें"
 
 #. Type: boolean
 #. Description
@@ -721,17 +794,20 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr ""
+msgstr "मेन्यू में वापस जाएँ तथा त्रुटियों को सुधारें?"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
+#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
+"आपका बूट पार्टिशन ईएक्सटी२ या ईएक्सटी३ फाइलसिस्टम में नहीं बना है. आपके यंत्र को बूट करने "
+"के लिए यह आवश्यक है. कृपया वापस जा कर ईएक्सटी२ या ईएक्सटी३ फाइलसिस्टम चुनिए."
 
 #. Type: boolean
 #. Description
@@ -746,13 +822,19 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
+"यदि आप पार्टिशनिंग सूची में वापस जाकर इन त्रुटियों को नहीं सुधारते हैं, तो पार्टिशन जैसे हैं "
+"वैसे ही प्रयोग में ले लिए जाएँगे. अर्थात् शायद अपने हार्ड डिस्क से बूट नहीं कर सकेंगे."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
+#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
+"आपका बूट पार्टिशन आपके हार्ड डिस्क के प्राथमिक पार्टिशन पर स्थित नहीं है. यह आपके तंत्र को "
+"बूट करने के लिए आवश्यक है. कृपया वापस जा कर अपने प्राथमिक पार्टिशन को बूट पार्टिशन के रूप "
+"में उपयोग करें."
