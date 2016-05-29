@@ -3,12 +3,35 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Albanian messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+#
+#
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@debian.org>, 2004
+#   Elian Myftiu <elian.myftiu@gmail.com>, 2004,2006.
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
+"POT-Creation-Date: 2008-01-26 07:32+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: Albanian \n"
+"Language: sq\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n>1;\n"
+
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
 msgid "Go back to the menu?"
-msgstr ""
+msgstr "Të kthehem mbrapa në menu?"
 
 #. Type: boolean
 #. Description
@@ -16,6 +39,8 @@ msgstr ""
 #: ../partman-basicmethods.templates:1001
 msgid "No file system is specified for partition #${PARTITION} of ${DEVICE}."
 msgstr ""
+"Asnjë filesistem nuk është përcaktuar për ndarjen Nr. ${PARTITION} të "
+"${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -25,13 +50,15 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a file system to "
 "this partition, it won't be used at all."
 msgstr ""
+"Nëse nuk kthehesh mbrapa tek menuja e ndarjes për t'i caktuar një filesistem "
+"kësaj ndarjeje, kjo e fundit nuk do përdoret fare."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:2001
 msgid "do not use the partition"
-msgstr ""
+msgstr "mos përdor ndarjen"
 
 #. Type: text
 #. Description
@@ -39,28 +66,28 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicmethods.templates:3001
 msgid "Format the partition:"
-msgstr ""
+msgstr "Formato ndarjen:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:4001
 msgid "yes, format it"
-msgstr ""
+msgstr "po, formatoje"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:5001
 msgid "no, keep existing data"
-msgstr ""
+msgstr "jo, ruaj të dhënat ekzistuese"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:6001
 msgid "do not use"
-msgstr ""
+msgstr "mos e përdor"
 
 #. Type: text
 #. Description
@@ -68,14 +95,14 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:7001
 msgid "unused"
-msgstr ""
+msgstr "e papërdorur"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:8001
 msgid "format the partition"
-msgstr ""
+msgstr "formato ndarjen"
 
 #. Type: text
 #. Description
@@ -83,14 +110,14 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:9001
 msgid "format"
-msgstr ""
+msgstr "formato"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:10001
 msgid "keep and use the existing data"
-msgstr ""
+msgstr "ruaj dhe përdor të dhënat ekzistuese"
 
 #. Type: text
 #. Description
@@ -98,4 +125,4 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:11001
 msgid "keep"
-msgstr ""
+msgstr "mbaj"

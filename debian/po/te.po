@@ -3,19 +3,45 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# translation of te.po to Telugu
+# Telugu translation for debian-installer
+# This file is distributed under the same license as the debian-installer package.
+# Copyright (c) 2007 Rosetta Contributors and Canonical Ltd 2007
+#
+# Translations from iso-codes:
+# వీవెన్ (Veeven) <launchpad.net>, 2007.
+# Y Giridhar Appaji Nag <giridhar@appaji.net>, 2008.
+# Arjuna Rao Chavala <arjunaraoc@gmail.com>,2010.
+# Y Giridhar Appaji Nag <appaji@debian.org>, 2008, 2009.
+# Krishna Babu K <kkrothap@redhat.com>, 2009.
+# Arjuna Rao Chavala <arjunaraoc@googlemail.com>, 2011, 2012.
+msgid ""
+msgstr ""
+"Project-Id-Version: te\n"
+"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
+"POT-Creation-Date: 2008-01-26 07:32+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: d-i <kde-i18n-doc@kde.org>\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
 msgid "Go back to the menu?"
-msgstr ""
+msgstr "వెనక్కి జాబితాకి వెళ్ళు ?"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
 msgid "No file system is specified for partition #${PARTITION} of ${DEVICE}."
-msgstr ""
+msgstr "${DEVICE} యెక్క #${PARTITION} విభజన కి ఫైల్ సిస్టమ్  ఇవ్వబడలేదు."
 
 #. Type: boolean
 #. Description
@@ -24,14 +50,14 @@ msgstr ""
 msgid ""
 "If you do not go back to the partitioning menu and assign a file system to "
 "this partition, it won't be used at all."
-msgstr ""
+msgstr "మీరు వెనక్కి  విభజన మెనూ కి వెళ్లి  ఫైల్ సిస్టమ్ ఇవ్వకపోతే, అది అసలు ఉపయోగించబడదు ."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:2001
 msgid "do not use the partition"
-msgstr ""
+msgstr "విభజన ఉపయోగించవద్దు"
 
 #. Type: text
 #. Description
@@ -39,28 +65,28 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicmethods.templates:3001
 msgid "Format the partition:"
-msgstr ""
+msgstr "విభజనను ఫార్మాటు చెయ్యి:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:4001
 msgid "yes, format it"
-msgstr ""
+msgstr "అవును, ఫార్మాటు చెయ్యి"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:5001
 msgid "no, keep existing data"
-msgstr ""
+msgstr "లేదు, ప్రస్తుతం ఉన్న సమాచారాన్ని ఉంచు"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:6001
 msgid "do not use"
-msgstr ""
+msgstr "ఉపయోగించవద్దు"
 
 #. Type: text
 #. Description
@@ -68,14 +94,14 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:7001
 msgid "unused"
-msgstr ""
+msgstr "వాడబడని"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:8001
 msgid "format the partition"
-msgstr ""
+msgstr "విభజనను ఫార్మాటు చెయ్యి"
 
 #. Type: text
 #. Description
@@ -83,14 +109,14 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:9001
 msgid "format"
-msgstr ""
+msgstr "ఫార్మాట్"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:10001
 msgid "keep and use the existing data"
-msgstr ""
+msgstr "ప్రస్తుతమున్న సమాచారం ఉంచి ఉపయోగించు"
 
 #. Type: text
 #. Description
@@ -98,4 +124,4 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:11001
 msgid "keep"
-msgstr ""
+msgstr "వుంచు"
