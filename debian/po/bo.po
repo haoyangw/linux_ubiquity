@@ -3,6 +3,21 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Tibetan translation for Debian Installer.
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
+"PO-Revision-Date: 2012-04-14 22:12+0600\n"
+"Last-Translator: Tennom <tankola@ymail.com, tennomyathog@gmail.com>\n"
+"Language-Team: bo <translation-team-bo@lists.sourceforge.net>\n"
+"Language: bo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
 #. Type: text
 #. Description
 #. :sl3:
@@ -36,22 +51,30 @@ msgstr ""
 #. :sl3:
 #. "none" here == "No Physical Volumes"
 #: ../partman-lvm.templates:5001
+#, fuzzy
 msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
 msgstr ""
+"ཅི་ཡང་མེད[ Do not translate what's inside the brackets and just put the "
+"translation for the word \"none\" in your language without any brackets. "
+"This \"none\" relates to \"Label:\" ]"
 
 #. Type: text
 #. Description
 #. :sl3:
 #. "none" here == "No Volume Groups"
 #: ../partman-lvm.templates:6001
+#, fuzzy
 msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
 msgstr ""
+"ཅི་ཡང་མེད[ Do not translate what's inside the brackets and just put the "
+"translation for the word \"none\" in your language without any brackets. "
+"This \"none\" relates to \"Mount point:\" ]"
 
 #. Type: text
 #. Description
@@ -62,7 +85,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr ""
+msgstr "རྟོགས་བཟོས་ཀྱི་སྐད་ཤུགས་དོ་དམ་ཆས་སྒྲིག་འགོད་བྱེད་པ"
 
 #. Type: text
 #. Description
@@ -86,8 +109,9 @@ msgstr ""
 #. Menu entry
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
+#, fuzzy
 msgid "Display configuration details"
-msgstr ""
+msgstr "Apt སྒྲིག་འགོད་ཀྱི་སྐྱོན"
 
 #. Type: text
 #. Description
@@ -131,8 +155,9 @@ msgstr ""
 #. Menu entry
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
+#, fuzzy
 msgid "Create logical volume"
-msgstr ""
+msgstr "རྟོགས་བཟོས་ཀྱི་སྐད་ཤུགས་དོ་དམ་ཆས་སྒྲིག་འགོད་བྱེད་པ"
 
 #. Type: text
 #. Description
@@ -149,15 +174,17 @@ msgstr ""
 #. Menu entry
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
+#, fuzzy
 msgid "Finish"
-msgstr ""
+msgstr "ཧྥིན་ལན་སྐད"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
+#, fuzzy
 msgid "Write the changes to disks and configure LVM?"
-msgstr ""
+msgstr "གོང་གི་བཟོ་བཅོས་དེ་དག་གསོག་སྡེར་ཐོག་ཏུ་བྲིས་ནས་མུ་མཐུད་དགོས་སམ"
 
 #. Type: boolean
 #. Description
@@ -202,22 +229,25 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
+#, fuzzy
 msgid "LVM configuration failure"
-msgstr ""
+msgstr "རང་འགུལ་གྱི་དྲ་ལམ་སྒྲིག་འགོད་ལེགས་འགྲུབ་མ་ཐུབ"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
+#, fuzzy
 msgid "An error occurred while writing the changes to the disks."
-msgstr ""
+msgstr "གསོག་སྡེར་གྱི་སྒྲིག་ཆས་ཐོག་ཏུ་བཟོ་བཅོས་རྒྱག་སྐབས་ནོར་འཁྲུལ་བྱུང་བ"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
+#, fuzzy
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr ""
+msgstr "DHCP སྒྲིག་འགོད་ཀྱི་རྒྱུད་རིམ་བཅད་ཚར"
 
 #. Type: text
 #. Description
@@ -238,8 +268,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
+#, fuzzy
 msgid "LVM configuration action:"
-msgstr ""
+msgstr "དྲ་ལམ་སྒྲིག་འགོད་ཀྱི་ཐབས་ཤེས："
 
 #. Type: select
 #. Description
@@ -263,22 +294,25 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
+#, fuzzy
 msgid "Current LVM configuration:"
-msgstr ""
+msgstr "སྐུད་མེད་དྲ་བའི་སྒྲིག་འགོད"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
+#, fuzzy
 msgid "Devices for the new volume group:"
-msgstr ""
+msgstr "སྤྱོད་མཁན་གསར་པའི་མིང་ཁྱོན："
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
+#, fuzzy
 msgid "Please select the devices for the new volume group."
-msgstr ""
+msgstr "འཕྲུལ་ཆས་འདིའི་མཐེབ་གཞོང་གི་མ་དཔེ་ཞིག་འདེམས་རོགས"
 
 #. Type: multiselect
 #. Description
@@ -305,8 +339,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
+#, fuzzy
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr ""
+msgstr "གསང་གྲངས་ཀྱིས་སྲུང་ཡོད་པའི་ཚན་ཁག་${DEVICE} ལ་གསང་གྲངས་འཇུག་རོགས"
 
 #. Type: error
 #. Description
@@ -410,7 +445,7 @@ msgstr ""
 #: ../partman-lvm.templates:53001 ../partman-lvm.templates:57001
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
-msgstr ""
+msgstr "ཞིབ་ཕྲ་སྐོར་/var/log/syslog ཡང་ན་རྟོགས་བཟོས་སྐྱོན་གསོ་སའི་གནས་༤ བ་ལ་ལྟོས"
 
 #. Type: select
 #. Description
@@ -526,8 +561,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
+#, fuzzy
 msgid "Please select the devices you wish to add to the volume group."
-msgstr ""
+msgstr "འཕྲུལ་ཆས་འདིའི་མཐེབ་གཞོང་གི་མ་དཔེ་ཞིག་འདེམས་རོགས"
 
 #. Type: error
 #. Description
@@ -572,8 +608,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
+#, fuzzy
 msgid "Please select the volume group you wish to reduce."
-msgstr ""
+msgstr "འཕྲུལ་ཆས་འདིའི་མཐེབ་གཞོང་གི་མ་དཔེ་ཞིག་འདེམས་རོགས"
 
 #. Type: multiselect
 #. Description
@@ -627,15 +664,17 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
+#, fuzzy
 msgid "Logical volume name:"
-msgstr ""
+msgstr "རྟོགས་བཟོས་ཀྱི་སྐད་ཤུགས་དོ་དམ་ཆས་སྒྲིག་འགོད་བྱེད་པ"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
+#, fuzzy
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr ""
+msgstr "སྤྱོད་མཁན་གྱི་གསང་གྲངས་དེ་བསྐྱར་དུ་ཅིག་འཇུག་ནས་ཁྱོད་ཀྱིས་བྲིས་པ་དེ་དག་ཐེར་བྱེད་རོགས"
 
 #. Type: select
 #. Description
@@ -730,8 +769,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
+#, fuzzy
 msgid "Logical volume:"
-msgstr ""
+msgstr "རྟོགས་བཟོས་ཁག"
 
 #. Type: select
 #. Description
@@ -782,8 +822,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
+#, fuzzy
 msgid "Logical Volume Manager not available"
-msgstr ""
+msgstr "མཐའ་སྣེའི་ནང་འཛུགས་སྤྱོད་མི་རུང་བ"
 
 #. Type: error
 #. Description
@@ -831,8 +872,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
+#, fuzzy
 msgid "Please choose a different name."
-msgstr ""
+msgstr "དམིགས་འཛུགས་ཀྱི་དར་ཚིགས་ཞིག་གམ་ཡང་ན་གཞན་ཞིག་ལ་ལྟ་རོགས"
 
 #. Type: boolean
 #. Description
@@ -902,8 +944,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
+#, fuzzy
 msgid "Logical Volume Management"
-msgstr ""
+msgstr "རྟོགས་བཟོས་ཀྱི་སྐད་ཤུགས་དོ་དམ་ཆས་སྒྲིག་འགོད་བྱེད་པ"
 
 #. Type: note
 #. Description

@@ -3,33 +3,57 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Amharic translation for debian-installer
+# This file is distributed under the same license as the debian-installer package.
+# tegegne tefera <tefera@mekuria.com>, 2006.
+#
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@debian.org>, 2004.
+#   Data taken from ICU-2.8; contributed by:
+#   - Daniel Yacob <yacob@geez.org>, Ge'ez Frontier Foundation
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
+"PO-Revision-Date: 2014-04-04 22:07+0100\n"
+"Last-Translator: Tegegne Tefera <tefera@mekuria.com>\n"
+"Language-Team: Amharic <linux-ethiopia@googlegroups.com>\n"
+"Language: am\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: n>1;\n"
+
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr ""
+msgstr "ያልተደለደለ ይዘት፦"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr ""
+msgstr "የይዘት ግሩፕ፦"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr ""
+msgstr "ሎጂካል ይዘት ይጠቀማል፦"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr ""
+msgstr "ሎጂካል ይዘት ስጥ፦"
 
 #. Type: text
 #. Description
@@ -40,7 +64,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr ""
+msgstr "ምንም"
 
 #. Type: text
 #. Description
@@ -51,7 +75,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr ""
+msgstr "ምንም"
 
 #. Type: text
 #. Description
@@ -62,7 +86,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr ""
+msgstr "ሎጂካዊ ይዘት አስተዳዳሪውን አስተካክል"
 
 #. Type: text
 #. Description
@@ -70,7 +94,7 @@ msgstr ""
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr ""
+msgstr "PV"
 
 #. Type: text
 #. Description
@@ -78,7 +102,7 @@ msgstr ""
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr ""
+msgstr "በLVM ይዘት ግሩፕ ${VG} ትይዟል"
 
 #. Type: text
 #. Description
@@ -87,7 +111,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr ""
+msgstr "የቅንብር ዝርዝሩን ተመልከት"
 
 #. Type: text
 #. Description
@@ -96,7 +120,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr ""
+msgstr "የይዘት ግሩፑን ፍጠር"
 
 #. Type: text
 #. Description
@@ -105,7 +129,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr ""
+msgstr "የይዘት ግሩፑን አጥፋ"
 
 #. Type: text
 #. Description
@@ -114,7 +138,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr ""
+msgstr "የይዘት ግሩፑን ቀጥል"
 
 #. Type: text
 #. Description
@@ -123,7 +147,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr ""
+msgstr "የይዘት ግሩፑን አሳንስ"
 
 #. Type: text
 #. Description
@@ -132,7 +156,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr ""
+msgstr "ሎጂካል ይዘት ፍጥር"
 
 #. Type: text
 #. Description
@@ -141,7 +165,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr ""
+msgstr "ሎጂካል ይዘቱን ሰርዝ"
 
 #. Type: text
 #. Description
@@ -150,14 +174,14 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr ""
+msgstr "ጨርሽ"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr ""
+msgstr "ለውጡን ዲስኩ ላይ ይጻፍና LVM ይስተካከል?"
 
 #. Type: boolean
 #. Description
@@ -179,13 +203,15 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
+"ሎጂካዊ ይዘት አስተዳዳሪው ከተዘጋጀ በኋላ አካላዊ ይዘት በያዙ ክፋዮች ላይ ምንም ተጨማሪ ለውጥ አይፈቀድም፡፡ እባክዎ "
+"ከመቀጠልዎ በፊት ባለው የክፋይ መርሃግብር መርካትዎን ያረጋግጡ፡፡"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr ""
+msgstr "ያለው የከፈላ አመዳደብ እንዳለ ሆኖ LVM ይስተካከል?"
 
 #. Type: boolean
 #. Description
@@ -197,34 +223,36 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
+"ሎጂካዊ ይዘት አስተዳዳሪው ከተዘጋጀ በኋላ በክፋዮች ላይ ምንም ተጨማሪ ለውጥ አይፈቀድም፡፡ እባክዎ ከመቀጠልዎ በፊት "
+"ባለው የክፋይ መርሃግብር መርካትዎን ያረጋግጡ፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr ""
+msgstr "LVMን ማቀናበር አልተቻለም"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
-msgstr ""
+msgstr "ለውጦቹን በመጻፍ ሂደት ላይ ስህተት ተፈጥሯል"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr ""
+msgstr "ሎጂካዊ የይዘት ማስተዳደሪያውን የማስተካከል ሂደት ተሰናክሏል።"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr ""
+msgstr "የLVM አካላዊ ይዘት"
 
 #. Type: text
 #. Description
@@ -232,21 +260,21 @@ msgstr ""
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr ""
+msgstr "lvm"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr ""
+msgstr "የLVM ግሩፖች ማስተካከል፦"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr ""
+msgstr "የወቅታዊው የLVM ዝግጅት መረጃ ማጠቅላያ:-"
 
 #. Type: select
 #. Description
@@ -258,27 +286,31 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
+" ነጻ አካላዊ ይዘት:  ${FREE_PVS}\n"
+"በጥቅም ላይ ያለ አካላዊ ይዘት:  ${USED_PVS}\n"
+" አካላዊ ይዘቶች:          ${VGS}\n"
+" ሎጂካዊ ይዘቶች:        ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr ""
+msgstr "ውቅታዊው የLVM ቅንብር:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr ""
+msgstr "የአዲሱ ይዘት ግሩፕ አካል፦"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr ""
+msgstr "እባክዎ አዲሱ ይዘት ግሩፕ ውስጥ ማስገባት የሚፈልጉዋቸውን አካላት ይምረጡ፡፡"
 
 #. Type: multiselect
 #. Description
@@ -292,21 +324,21 @@ msgstr ""
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr ""
+msgstr "አንድ ወይም ብዙ ቁስን መምረጥ ይችላሉ፡፡"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr ""
+msgstr "የይዘት ግሩፑ ስም፦"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr ""
+msgstr "እባክዎ ለአዲሱ የይዘት ግሩፕ መጠቀም የሚፈልጉትን ስም ያስገቡ፡፡"
 
 #. Type: error
 #. Description
@@ -320,7 +352,7 @@ msgstr ""
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr ""
+msgstr "ካዝና አልተመረጠም"
 
 #. Type: error
 #. Description
@@ -329,28 +361,28 @@ msgstr ""
 msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
-msgstr ""
+msgstr "ምንም አካላዊ ይዘት አልተመረጠም። አዲስ የይዘት ግሩፑን መፍጠሩ ተሰረዟል።"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr ""
+msgstr "ምንም የይዘት ግሩፕ ስም አልተሰጠም"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr ""
+msgstr "ለይዘት ግሩፑ ስም ኣልተሰጠም፡፡ እባክዎ ስም ይስጡ፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr ""
+msgstr "የይዘት ግሩፑ ስም ቀድሞ በጥቅም ላይ ውሏል።"
 
 #. Type: error
 #. Description
@@ -359,14 +391,14 @@ msgstr ""
 msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
-msgstr ""
+msgstr "የተመረጠው የይዘት ግሩፕ ስም በጥቅም ላይ ነው፡፡ እባክዎ ሌላ ስም ይምረጡ፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr ""
+msgstr "የይዘት ግሩፑ ስም ከአካል ስም ይመሳሰላል፡፡"
 
 #. Type: error
 #. Description
@@ -375,21 +407,22 @@ msgstr ""
 msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
-msgstr ""
+msgstr "የተመረጠው የይዘት ግሩፕ ስም በፊት ከነበር ጋር ተመሳሳይ ነው፡፡ እባክዎ ሌላ ስም ይምረጡ፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
+#, fuzzy
 msgid "Error while creating volume group"
-msgstr ""
+msgstr "የይዘት ግሩፑ ሲሰረዝ ችግር አጋጥሟል"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr ""
+msgstr "የይዘት ግሩፕ ${VG}ን መፍጠር አልተቻለም።"
 
 #. Type: error
 #. Description
@@ -410,21 +443,21 @@ msgstr ""
 #: ../partman-lvm.templates:53001 ../partman-lvm.templates:57001
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
-msgstr ""
+msgstr "ለዝርዝሩ /var/log/syslog ወይም virtual console 4ን ይመልከቱ።"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr ""
+msgstr "የሚሰረዘው የይዘት ግሩፕ፦"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr ""
+msgstr "እባክዎ መሰረዝ የሚፈልጉትን ይዘት ግሩፕ ይምረጡ፡፡"
 
 #. Type: error
 #. Description
@@ -441,7 +474,7 @@ msgstr ""
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr ""
+msgstr "ምንም የይዘት ግሩፕ አልተገኘም፡፡"
 
 #. Type: error
 #. Description
@@ -455,35 +488,35 @@ msgstr ""
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr ""
+msgstr "ምንም የይዘት ግሩፕ አልተገኘም፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr ""
+msgstr "የይዘት ግሩፑ ምናልባት ተሰርዞ ይሆናል።"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr ""
+msgstr "በርግጥ ይዘት ግሩፑ ይሰረዝ?"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr ""
+msgstr "እባክዎ ${VG} የይዘት ግሩፕ ስረዛን ያረጋግጡ፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr ""
+msgstr "የይዘት ግሩፑ ሲሰረዝ ችግር አጋጥሟል"
 
 #. Type: error
 #. Description
@@ -492,42 +525,42 @@ msgstr ""
 msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
-msgstr ""
+msgstr "የተመረጠውን የይዘት ግሩፕ መሰረዝ አልተቻለም፡፡ አንድ ወይም የበለጠ ሎጂካዊ ይዘት በስራ ላይ ይሆናል፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr ""
+msgstr "ምንም የይዘት ግሩፕ መሰረዝ አይቻልም"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr ""
+msgstr "የሚያድገው የይዘት ግሩፕ፦"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr ""
+msgstr "እባክዎ ማሳደግ የሚፈልጉትን ይዘት ግሩፕ ይምረጡ፡፡"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr ""
+msgstr "የይዘት ግሩፕ ውስጥ የሚገባ አካል፦"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
-msgstr ""
+msgstr "ከይዘት ግሩፕ ውስጥ ማስገባት የሚፈልጉትን ቁስ ይምረጡ፡፡"
 
 #. Type: error
 #. Description
@@ -536,14 +569,14 @@ msgstr ""
 msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
-msgstr ""
+msgstr "ምንም አካላዊ ይዘት አልተመረጠም። የይዘት ግሩፑን መቀጠሉ ተሰረዟል።"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr ""
+msgstr "የይዘት ግሩፑ ሲጨመር ችግር አጋጥሟል"
 
 #. Type: error
 #. Description
@@ -552,42 +585,42 @@ msgstr ""
 msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
-msgstr ""
+msgstr "አካላዊ ይዘት ${PARTITION} በተመረጠው የይዘት ግሩፕ ላይ ሊጨመር አልቻለም፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr ""
+msgstr "ምንም የይዘት ግሩፕ ሊቀነስ አይችልም፡፡"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr ""
+msgstr "የሚያንሰው የይዘት ግሩፕ፦"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr ""
+msgstr "እባክዎ ማሳነስ የሚፈልጉትን ይዘት ግሩፕ ይምረጡ፡፡"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr ""
+msgstr "እባክዎ መሰረዝ የሚፈልጉትን ይዘት ግሩፕ ይምረጡ፡፡"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr ""
+msgstr "እባክዎ ከይዘት ግሩፑ ለማውጣት የሚፈልጉትን አካል ይምረጡ"
 
 #. Type: error
 #. Description
@@ -595,14 +628,14 @@ msgstr ""
 #: ../partman-lvm.templates:45001
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
-msgstr ""
+msgstr "ምንም አካላዊ ይዘት አልተመረጠም። የይዘት ግሩፑን ማሳነሱ ተሰረዟል።"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr ""
+msgstr "የይዘት ግሩፑ በማሳነስ ላይ ስህተት ተፈጥሯል"
 
 #. Type: error
 #. Description
@@ -611,7 +644,7 @@ msgstr ""
 msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
-msgstr ""
+msgstr "አካላዊ ይዘት ${PARTITION} ከተመረጠው የይዘት ግሩፕ ሊሰረዝ አልቻለም፡፡"
 
 #. Type: error
 #. Description
@@ -622,27 +655,29 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
+"አዲስ ሎጂካዊ ይዘት ለመፍጠር ምንም ባዶ የይዘት ግሩፕ አልተገኘም፡፡ እባክዎ ተጨማሪ አካላዊ ይዘቶችና የይዘት ግሩፖችን "
+"ይፍጠሩ ወይም ያለውን የይዘት ግሩፕ ያሳንሱ፡፡"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr ""
+msgstr "የሎጂካል ይዘት ስም፦"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr ""
+msgstr "እባክዎ ለአዲሱ የይዘት ግሩፕ መጠቀም የሚፈልጉትን ስም ያስገቡ፡፡"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr ""
+msgstr "የይዘት ግሩፕ፦"
 
 #. Type: select
 #. Description
@@ -651,21 +686,22 @@ msgstr ""
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr ""
+msgstr "እባክዎ አዲስ ሎጂካዊ ይዘት የሚፈጠርበትን የይዘት ግሩፕ ይምረጡ፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr ""
+msgstr "ምንም የሎጂካዊ ይዘት ስም አልተሰጠም"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
+#, fuzzy
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr ""
+msgstr "ለሎጂካዊ ይዘት ስም አልተመረጠለትም። እባክዎ ስም ያስገቡ፡፡"
 
 #. Type: error
 #. Description
@@ -675,7 +711,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr ""
+msgstr "አዲስ ሎጂካው ይዘት ሲፈጠር ስህተት ተከስቷል"
 
 #. Type: error
 #. Description
@@ -684,14 +720,14 @@ msgstr ""
 msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
-msgstr ""
+msgstr "${LV} የተባለው ስም በተመሳሳይ ይዘት ግሩፕ (${VG}) ውስጥ በሚገኝ ሎጂካዊ ይዘት በጥቅም ላይ ነው፡፡"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr ""
+msgstr "የሎጂካል ይዘት መጠን|፦"
 
 #. Type: string
 #. Description
@@ -710,63 +746,65 @@ msgstr ""
 msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
-msgstr ""
+msgstr "በ${VG} ላይ፣ መጠኑ ${SIZE} የሆነ አዲስ ሎጂካዊ ይዘት (${LV}) መፍጠር አልተቻለም፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr ""
+msgstr "ምንም ሎጂካል ይዘት አልተገኘም"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
+#, fuzzy
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr ""
+msgstr "ምንም ሎጂካዊ ይዘት አልተገኘም። እባክዎ በቅድሚያ ሎጂካዊ ይዘትን ይፍጠሩ።"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr ""
+msgstr "ሎጂካል ይዘት፦"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr ""
+msgstr "እባክዎ መሰረዝ የሚፈልጉትን ሎጂካዊ ይዘት ይምረጡ፡፡"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr ""
+msgstr "በ VG ${VG}"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr ""
+msgstr "የይዘት ግሩፑ ሲሰረዝ ችግር አጋጥሟል"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
+#, fuzzy
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr ""
+msgstr "በ ${VG} ላይ ያለው የይዘት ግሩፕ(${LV})ን መሰረዝ አልተቻለም"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr ""
+msgstr "በጥቅም ላይ የሚውሉ አካላዊ ይዘቶች አልተገኙም።"
 
 #. Type: error
 #. Description
@@ -783,7 +821,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr ""
+msgstr "ሎጂካዊ ይዘት አስተዳዳሪ አልተገኘም"
 
 #. Type: error
 #. Description
@@ -793,27 +831,28 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
+"ያለው ከርነል የሎጂካዊ ይዘት አስተዳዳሪን አይደግፍም፡፡ ምን አልባት የlvm-mod ጥቅልን መጫን ያስፈልግዎታል፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr ""
+msgstr "አካላዊ ይዘቱ ሲነሳ ስህተት ተከስቷል"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr ""
+msgstr "አካላዊ ይዘት ${PV} ሊነሳ አልቻለም፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr ""
+msgstr "የማይሰራ ሎጂካዊ ይዘት ወይም የይዘት ግሩፕ"
 
 #. Type: error
 #. Description
@@ -832,14 +871,14 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr ""
+msgstr "እባክዎ ሌላ ስም ይምረጡ።"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr ""
+msgstr "ያለውን የሎጂካዊ ይዘት መረጃ ይሰረዝ?"
 
 #. Type: boolean
 #. Description
@@ -848,28 +887,28 @@ msgstr ""
 msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
-msgstr ""
+msgstr "ሊሰረዝ የተመረጠው አካል የሚከተሉትን የ LVM ሎጂካዊ ይዘቶች፣ የይዘት ግሩፖችንና አካላዊ ይዘቶችን ይዟል፦"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr ""
+msgstr "የሚሰረዝ የይዘት ግሩፕ(ፖች)፦ ${LVTARGETS}"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr ""
+msgstr "የሚሰረዝ የይዘት ግሩፕ(ፖች)፦ ${VGTARGETS}"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr ""
+msgstr "የሚሰረዝ የይዘት ግሩፕ(ፖች)፦ ${PVTARGETS}"
 
 #. Type: boolean
 #. Description
@@ -878,14 +917,14 @@ msgstr ""
 msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
-msgstr ""
+msgstr "ይህ አሁን በሎጂካዊ ይዘት ላይ ያለውን ማንኛውንም መረጃም እንዳይመለስ አድርጎ እንደሚያጠፋው ይገንዘቡ፡፡"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr ""
+msgstr "በራስ ገዝ የLVM ዴታን ማጥፋት አልተቻለም።"
 
 #. Type: error
 #. Description
@@ -902,8 +941,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
+#, fuzzy
 msgid "Logical Volume Management"
-msgstr ""
+msgstr "የሎጂካል ይዘት ስም፦"
 
 #. Type: note
 #. Description

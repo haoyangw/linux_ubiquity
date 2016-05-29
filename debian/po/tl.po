@@ -3,33 +3,63 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Tagalog messages for debian-installer.
+# Copyright (C) 2004-2010 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+# Ipinamamahagi ang talaksang ito alinsunod sa lisensiya ng debian-installer.
+# Eric Pareja <xenos@upm.edu.ph>, 2004-200
+# Rick Bahague, Jr. <rbahaguejr@gmail.com>, 2004
+# Reviewed by Roel Cantada on Feb-Mar 2005.
+# Sinuri ni Roel Cantada noong Peb-Mar 2005.
+# This file is maintained by Eric Pareja <eric.pareja@gmail.com>
+# Inaalagaan ang talaksang ito ni Eric Pareja <eric.pareja@gmail.com>
+#
+# ituloy angsulong mga kapatid http://www.upm.edu.ph/~xenos
+#
+#
+# Translations from iso-codes:
+#   Eric Pareja <xenos@upm.edu.ph> 2005,2006
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: Tagalog <debian-tl@banwa.upm.edu.ph>\n"
+"Language: tl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr ""
+msgstr "Hindi nakalaan na pisikal na volume:"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr ""
+msgstr "Mga volume group:"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr ""
+msgstr "Ginagamit ang pisikal na volume:"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr ""
+msgstr "Nagdudulot ng lohikal na volume:"
 
 #. Type: text
 #. Description
@@ -40,7 +70,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr ""
+msgstr "wala"
 
 #. Type: text
 #. Description
@@ -51,7 +81,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr ""
+msgstr "wala"
 
 #. Type: text
 #. Description
@@ -62,7 +92,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr ""
+msgstr "Isaayos ang Logical Volume Manager"
 
 #. Type: text
 #. Description
@@ -70,7 +100,7 @@ msgstr ""
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr ""
+msgstr "PnV"
 
 #. Type: text
 #. Description
@@ -78,7 +108,7 @@ msgstr ""
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr ""
+msgstr "Gamit ng LVM volume group ${VG}"
 
 #. Type: text
 #. Description
@@ -87,7 +117,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr ""
+msgstr "Ipakita ang detalye ng pagkakaayos"
 
 #. Type: text
 #. Description
@@ -96,7 +126,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr ""
+msgstr "Bumuo ng mga volume group"
 
 #. Type: text
 #. Description
@@ -105,7 +135,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr ""
+msgstr "Magtanggal ng mga volume group"
 
 #. Type: text
 #. Description
@@ -114,7 +144,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr ""
+msgstr "Palakihin ang mga volume group"
 
 #. Type: text
 #. Description
@@ -123,7 +153,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr ""
+msgstr "Paliitin ang mga volume group"
 
 #. Type: text
 #. Description
@@ -132,7 +162,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr ""
+msgstr "Bumuo ng mga lohikal na volume"
 
 #. Type: text
 #. Description
@@ -141,7 +171,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr ""
+msgstr "Magtanggal ng mga lohikal na volume"
 
 #. Type: text
 #. Description
@@ -150,24 +180,28 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr ""
+msgstr "Wakas"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr ""
+msgstr "Isulat ang mga pagbabago sa mga disk at magsaayos ng LVM?"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
+#, fuzzy
 msgid ""
 "Before the Logical Volume Manager can be configured, the current "
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
+"Bago maisaayos ang Logical Volume Manager, kailangan maisulat sa disk ang "
+"kasalukuyang pagkaayos ng mga partisyon.  Hindi maaaring ibawi ang mga "
+"pagbabagong ito."
 
 #. Type: boolean
 #. Description
@@ -179,13 +213,17 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
+"Matapos masaayos ang Logical Volume Manager, walang karagdagang pagbabago sa "
+"mga partisyon sa mga disk na naglalaman ng mga pisikal na volume ay "
+"pahihintulutan. Magpasiya kayo kung kuntento na kayo sa kasalukuyang "
+"nakatakdang pag-partisyon sa mga disk na ito bago kayo magpatuloy."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr ""
+msgstr "Ipanatili ang kasalukuyang layout ng partisyon at magsaayos ng LVM?"
 
 #. Type: boolean
 #. Description
@@ -197,20 +235,22 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
+"Matapos masaayos ang Logical Volume Manager, walang karagdagang pagbabago "
+"ssa mga partisyon sa mga disk na naglalaman ng mga pisikal na volume ay "
+"pahihintulutan. Magpasiya kayo kung kuntento na kayo sa kasalukuyang "
+"nakatakdang pag-partisyon sa mga disk na ito bago kayo magpatuloy."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
-#, fuzzy
 msgid "LVM configuration failure"
-msgstr "Bigo ang pangongopya"
+msgstr "Bigo ang pagsasaayos ng LVM"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
-#, fuzzy
 msgid "An error occurred while writing the changes to the disks."
 msgstr "May naganap na error habang nagsusulat ng mga pagbabago sa mga disk."
 
@@ -218,16 +258,15 @@ msgstr "May naganap na error habang nagsusulat ng mga pagbabago sa mga disk."
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
-#, fuzzy
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Hininto ang pagsasaayos ng mga partisiyon."
+msgstr "Ang pagsasaayos ng Logical Volume Manager ay hininto."
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr ""
+msgstr "pisikal na volume ng LVM"
 
 #. Type: text
 #. Description
@@ -235,22 +274,21 @@ msgstr ""
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr ""
+msgstr "lvm"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr ""
+msgstr "Ginagawang pagsasaayos ng LVM:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
-#, fuzzy
 msgid "Summary of current LVM configuration:"
-msgstr "Bigo sa pagbuo ng pagkaayos ng vmelilo"
+msgstr "Paglalahat ng kasalukuyang pagkaayos ng LVM:"
 
 #. Type: select
 #. Description
@@ -262,29 +300,31 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
+" Hindi gamit na Pisikal na Volume:  ${FREE_PVS}\n"
+" Ginagamit na Pisikal na Volume:    ${USED_PVS}\n"
+" Mga Volume Group:                  ${VGS}\n"
+" Mga Lohikal na Volume:             ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
-#, fuzzy
 msgid "Current LVM configuration:"
-msgstr "Binubuo ng pagkaayos ng CoLo"
+msgstr "Kasalukuyang pagkaayos ng LVM:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr ""
+msgstr "Mga device para sa bagong volume group:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
-#, fuzzy
 msgid "Please select the devices for the new volume group."
-msgstr "Piliin ang modo ng pagluklok na gagamitin."
+msgstr "Piliin ang mga device para sa bagong volume group."
 
 #. Type: multiselect
 #. Description
@@ -298,14 +338,14 @@ msgstr "Piliin ang modo ng pagluklok na gagamitin."
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr ""
+msgstr "Maaari kayong pumili ng isa o ilang mga device."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr ""
+msgstr "Pangalan ng volume group:"
 
 #. Type: string
 #. Description
@@ -313,6 +353,7 @@ msgstr ""
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
 msgstr ""
+"Ibigay ang pangalan na nais niyong gamitin para sa bagong volume group."
 
 #. Type: error
 #. Description
@@ -326,7 +367,7 @@ msgstr ""
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr ""
+msgstr "Walang piniling mga pisikal na volume"
 
 #. Type: error
 #. Description
@@ -336,27 +377,29 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
+"Walang napiling mga physical volume. Hininto ang pagbuo ng bagong volume "
+"group."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr ""
+msgstr "Walang pangalan ng volume group na ibinigay"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr ""
+msgstr "Walang pangalan ng volume group na naibigay.  Magbigay ng pangalan."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr ""
+msgstr "Gamit na ang pangalan ng volume group"
 
 #. Type: error
 #. Description
@@ -366,13 +409,15 @@ msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
 msgstr ""
+"Ang napiling pangalan ng volume group ay ginagamit na. Magbigay ng ibang "
+"pangalan."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr ""
+msgstr "Magkasapawan ang pangalan ng volume group at pangalan ng device"
 
 #. Type: error
 #. Description
@@ -382,20 +427,23 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
+"Nagsasapawan ang napiling pangalan ng volume group sa pangalan ng device. "
+"Pumili ng ibang pangalan."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
+#, fuzzy
 msgid "Error while creating volume group"
-msgstr ""
+msgstr "Error sa pagtanggal ng volume group"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr ""
+msgstr "Hindi mabuo ang volume group na ${VG}."
 
 #. Type: error
 #. Description
@@ -417,20 +465,22 @@ msgstr ""
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
+"Basahin ang /var/log/syslog o tignan ang virtuwal na konsol 4 para sa mga "
+"detalye."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr ""
+msgstr "Volume group na tatanggalin:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr ""
+msgstr "Piliin ang volume group na nais niyong tanggalin."
 
 #. Type: error
 #. Description
@@ -447,7 +497,7 @@ msgstr ""
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr ""
+msgstr "Walang nahanap na volume group"
 
 #. Type: error
 #. Description
@@ -461,35 +511,35 @@ msgstr ""
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr ""
+msgstr "Walang nahanap na volume group."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr ""
+msgstr "Maaaring natanggal na ang volume group."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr ""
+msgstr "Talagang tanggalin ang volume group?"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr ""
+msgstr "Ipagtibay ang pagtanggal ng ${VG} volume group."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr ""
+msgstr "Error sa pagtanggal ng volume group"
 
 #. Type: error
 #. Description
@@ -499,43 +549,43 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
+"Ang napiling volume group ay hindi matanggal. May isa o ilang mga logical "
+"volume na kasalukuyang ginagamit."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr ""
+msgstr "Walang volume group na maaaring tanggalin."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr ""
+msgstr "Volume group na palalakihin:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
-#, fuzzy
 msgid "Please select the volume group you wish to extend."
-msgstr "Piliin ang modo ng pagluklok na gagamitin."
+msgstr "Piliin ang volume group na nais niyong palakihin."
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr ""
+msgstr "Mga device na idagdag sa volume group:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
-#, fuzzy
 msgid "Please select the devices you wish to add to the volume group."
-msgstr "Piliin ang modo ng pagluklok na gagamitin."
+msgstr "Piliin ang mga device na nais niyong idagdag sa volume group."
 
 #. Type: error
 #. Description
@@ -545,13 +595,14 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
+"Walang napiling mga physical volume. Hininto ang pagpalaki ng volume group."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr ""
+msgstr "Error sa pagpalaki ng volume group"
 
 #. Type: error
 #. Description
@@ -561,42 +612,42 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
+"Hindi madagdag ang physical volume ${PARTITION} sa napiling volume group."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr ""
+msgstr "Walang volume group na maaaring paliitin."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr ""
+msgstr "Volume group na paliliitin:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
-#, fuzzy
 msgid "Please select the volume group you wish to reduce."
-msgstr "Piliin ang modo ng pagluklok na gagamitin."
+msgstr "Piliin ang volume group na nais niyong paliitin."
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr ""
+msgstr "Device na tatanggalin mula sa volume group:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr ""
+msgstr "Piliin ang device na nais niyong tanggalin mula sa volume group."
 
 #. Type: error
 #. Description
@@ -605,13 +656,14 @@ msgstr ""
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
+"Walang napiling mga pisikal na volume. Hininto ang pagpaliit ng volume group."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr ""
+msgstr "Error sa pagliit ng volume group"
 
 #. Type: error
 #. Description
@@ -621,6 +673,7 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
+"Hindi madagdag ang physical volume ${PARTITION} sa napiling volume group."
 
 #. Type: error
 #. Description
@@ -631,13 +684,16 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
+"Walang libreng volume group na nahanap upang makabuo ng bagong logical "
+"volume. Bumuo ng ilan pang mga physical volume at volume group, o paliitin "
+"ang isang volume group."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr ""
+msgstr "Pangalan ng logical volume:"
 
 #. Type: string
 #. Description
@@ -645,37 +701,39 @@ msgstr ""
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
 msgstr ""
+"Ibigay ang pangalan na nais niyong gamitin para sa bagong logical volume"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr ""
+msgstr "Volume group:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
-#, fuzzy
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "Pakituro kung saan i-mount ang partisyon."
+msgstr "Piliin ang volume group kung saan bubuuin ang bagong logical volume."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr ""
+msgstr "Walang pangalan para sa lohikal na volume na naibigay"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
+#, fuzzy
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr ""
+"Walang pangalan para sa lohikal na volume na naibigay.  Magbigay ng pangalan."
 
 #. Type: error
 #. Description
@@ -685,7 +743,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr ""
+msgstr "Error sa pagbuo ng bagong logical volume"
 
 #. Type: error
 #. Description
@@ -695,13 +753,15 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
+"Ang pangalang ${LV} ay ginagamit na ng ibang logical volume sa kaparehong "
+"volume group (${VG})."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr ""
+msgstr "Laki ng logical volume:"
 
 #. Type: string
 #. Description
@@ -712,6 +772,9 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
+"Ibigay ang laki ng bagong logical volume. Ang laki ay maaaring ipasok sa mga "
+"sumusunod ng mga anyo: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
+"10T (Terabytes).  Ang default na unit ay Megabytes."
 
 #. Type: error
 #. Description
@@ -721,64 +784,66 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
+"Hindi nakabuo ng bagong logical volume (${LV}) sa ${VG} na may laking "
+"${SIZE}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr ""
+msgstr "Walang lohikal na volume na nahanap"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
+#, fuzzy
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr ""
+msgstr "Walang nahanap na logical volume.  Bumuo ng logical volume muna."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr ""
+msgstr "Logical volume:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
-#, fuzzy
 msgid "Please select the logical volume to delete."
-msgstr "Piliin ang modo ng pagluklok na gagamitin."
+msgstr "Piliin ang lohikal na volume na tatanggalin."
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr ""
+msgstr "sa VG ${VG}"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr ""
+msgstr "Error sa pagtanggal ng logical volume"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
+#, fuzzy
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr ""
+msgstr "Hindi matanggal ang logical volume (${LV}) sa ${VG}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
-#, fuzzy
 msgid "No usable physical volumes found"
-msgstr "Walang file system na nakita"
+msgstr "Walang magamit na pisikal na volume na nahanap"
 
 #. Type: error
 #. Description
@@ -789,13 +854,17 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
+"Walang nahanap na mga physical volume (s.s. partisyon) na nahanap sa inyong "
+"sistema. Lahat ng mga physical volume ay maaaring ginagamit na. Maari din na "
+"kinakailangan niyong maglulong ng ilang mga kernel module o mag-ulit ng pag-"
+"partisyon ng mga hard drive."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr ""
+msgstr "Hindi magamit ang Logical Volume Manager"
 
 #. Type: error
 #. Description
@@ -805,32 +874,35 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
+"Hindi suportado ng kasalukuyang kernel ang Logical Volume Manager. Maaaring "
+"kailangan niyo na ipasok ang lvm-mod module."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr ""
+msgstr "Error sa paghanda ng pisikal na volume"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr ""
+msgstr "Hindi maihanda ang pisikal na volume ${PV}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr ""
+msgstr "Hindi balidong pangalan ng lohikal na volume o grupong volume"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
+#, fuzzy
 msgid ""
 "Logical volume or volume group names may only contain alphanumeric "
 "characters, hyphen, plus, period, and underscore. They must be 128 "
@@ -838,20 +910,25 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
+"Ang pangalan ng lohikal na volume o volume group ay maaari lamang maglaman "
+"ng mga titik, numero, gitling, plus, tuldok at salungguhit. Hindi dapat "
+"lumabis sa 128 na karakter at hindi naguumpisa ng gitling. Hindi maaaring "
+"gamitin ang mga pangalang \".\" at \"..\".  Bukod dito, ang mga lohikal na "
+"volume ay hindi maaaring mag-umpisa ang pangalan na  \"snapshot\"."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr ""
+msgstr "Pumili ng ibang pangalan."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr ""
+msgstr "Tanggalin ang kasalukuyang datos tungkol sa lohikal na volume?"
 
 #. Type: boolean
 #. Description
@@ -861,27 +938,29 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
+"Naglalaman na ang napiling device ng mga sumusunod na lohikal na volume ng "
+"LVM, volume group at pisikal na volume na tatanggalin:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr ""
+msgstr "Lohikal na volume na tatanggalin: ${LVTARGETS}"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr ""
+msgstr "Volume group na tatanggalin: ${VGTARGETS}"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr ""
+msgstr "Pisikal na volume na tatanggalin: ${PVTARGETS}"
 
 #. Type: boolean
 #. Description
@@ -891,13 +970,15 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
+"Unawaain na mabubura din ng tuluyan ang anumang datos na kasalukuyang nasa "
+"lohikal na mga volume."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr ""
+msgstr "Hindi matanggal ng awtomatiko ang datos na LVM"
 
 #. Type: error
 #. Description
@@ -909,13 +990,18 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
+"Dahil ang (mga) volume group sa napiling device ay binubuo ng mga pisikal na "
+"volume sa ibang mga device, hindi tinuturing na ligtas ang pagtanggal ng "
+"datos na LVM na awtomatiko. Kung nais ninyong gamitin ang device na ito para "
+"sa pagpartisyon, pakitanggal muna ng datos na LVM nito."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
+#, fuzzy
 msgid "Logical Volume Management"
-msgstr ""
+msgstr "Pangalan ng logical volume:"
 
 #. Type: note
 #. Description
