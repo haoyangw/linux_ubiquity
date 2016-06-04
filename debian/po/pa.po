@@ -3,12 +3,44 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# translation of pa.po to Punjabi
+#
+# Debian Installer master translation file template
+# Don't forget to properly fill-in the header of PO files#
+# Debian Installer translators, please read the D-I i18n documentation
+# in doc/i18n/i18n.txt#
+#
+#
+# Translations from iso-codes:
+# Amanpreet Singh Alam <amanpreetalam@yahoo.com>, 2005.
+# Amanpreet Singh Alam <apreet.alam@gmail.com>, 2006.
+# A S Alam <aalam@users.sf.net>, 2006, 2007.
+# A S Alam <aalam@users.sf.net>, 2007, 2010.
+# Amanpreet Singh Alam <apreet.alam@gmail.com>, 2008.
+# Amanpreet Singh Brar <aalam@users.sf.net>, 2008.
+# Amanpreet Singh Alam <aalam@users.sf.net>, 2008, 2009.
+# Amanpreet Singh Alam[ਆਲਮ] <amanpreetalam@yahoo.com>, 2005.
+# A S Alam <aalam@users.sf.net>, 2009, 2012.
+msgid ""
+msgstr ""
+"Project-Id-Version: pa\n"
+"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
+"POT-Creation-Date: 2011-07-27 22:47+0000\n"
+"PO-Revision-Date: 2012-05-06 12:14+0530\n"
+"Last-Translator: A S Alam <aalam@users.sf.net>\n"
+"Language-Team: Punjabi/Panjabi <punjabi-users@lists.sf.net>\n"
+"Language: pa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr ""
+msgstr "ਪਾਰਟੀਸ਼ਨਰ ਸਟਾਰਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ"
 
 #. Type: text
 #. Description
@@ -18,28 +50,28 @@ msgstr ""
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr ""
+msgstr "ਉਡੀਕੋ ਜੀ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr ""
+msgstr "ਡਿਸਕਾਂ ਦੀ ਜਾਂਚ ਜਾਰੀ ਹੈ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr ""
+msgstr "ਫਾਇਲ ਸਿਸਟਮਾਂ ਦੀ ਖੋਜ ਜਾਰੀ ਹੈ..."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr ""
+msgstr "ਵਰਤੋਂ ਅਧੀਨ ਜੰਤਰ"
 
 #. Type: error
 #. Description
@@ -48,14 +80,14 @@ msgstr ""
 msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
-msgstr ""
+msgstr "ਹੇਠ ਦਿੱਤੇ ਕਾਰਨਾਂ ਕਰਕੇ ਜੰਤਰ ${DEVICE} ਕੋਈ ਸੋਧ ਨਹੀਂ ਕੀਤੀ ਗਈ ਹੈ:"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr ""
+msgstr "ਵਰਤੋਂ ਵਿੱਚ ਪਾਰਟੀਸ਼ਨ"
 
 #. Type: error
 #. Description
@@ -68,6 +100,7 @@ msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
 msgstr ""
+"${DEVICE} ਜੰਤਰ ਦੇ ਪਾਰਟੀਸ਼ਨ #${PARTITION} ਵਿੱਚ ਕੋਈ ਵੀ ਸੋਧ ਨਾ ਕਰਨ ਦੇ ਹੇਠ ਦਿੱਤੇ ਕਾਰਨ ਹਨ:"
 
 #. Type: select
 #. Description
@@ -79,13 +112,16 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
+"ਇਹ ਤੁਹਾਡੇ ਮੌਜੂਦਾ ਸੰਰਚਿਤ ਭਾਗ ਅਤੇ ਮਾਊਂਟ ਪੁਆਂਇਟ ਦੀ ਜਾਣਕਾਰੀ ਹੈ। ਸੈਟਿੰਗ (ਫਾਇਲ ਸਿਸਟਮ, ਮਾਊਂਟ "
+"ਪੁਆਂਇਟ, ਆਦਿ) ਤਬਦੀਲ ਕਰਨ ਲਈ ਭਾਗ, ਭਾਗ ਬਣਾਉਣ ਲਈ ਖਾਲੀ ਥਾਂ, ਜਾਂ ਪਾਰਟੀਸ਼ਨ ਟੇਬਲ ਸ਼ੁਰੂ ਕਰਨ ਲਈ "
+"ਜੰਤਰ ਚੁਣੋ।"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr ""
+msgstr "ਇੰਸਟਾਲੇਸ਼ਨ ਨਾਲ ਜਾਰੀ ਰੱਖਣਾ?"
 
 #. Type: boolean
 #. Description
@@ -93,7 +129,7 @@ msgstr ""
 #: ../partman-base.templates:10001
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
-msgstr ""
+msgstr "ਕੋਈ ਪਾਰਟੀਸ਼ਨ ਟੇਬਲ ਤਬਦੀਲ ਨਹੀਂ ਹੋਇਆ ਅਤੇ ਫਾਇਲ ਸਿਸਟਮ ਬਣਾਉਣ ਦੀ ਕੋਈ ਸਕੀਮ ਨਹੀਂ ਹੈ।"
 
 #. Type: boolean
 #. Description
@@ -103,6 +139,8 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
+"ਜੇ ਤੁਸੀਂ ਮੌਜੂਦਾ ਬਣੇ ਫਾਇਲ ਸਿਸਟਮ ਨੂੰ ਵਰਤਣ ਬਾਰੇ ਸੋਚਿਆ ਹੈ, ਧਿਆਨ ਰੱਖੋ ਕਿ ਮੌਜੂਦਾ ਫਾਇਲਾਂ ਮੁਢਲੇ ਸਿਸਟਮ "
+"ਦੀ ਸਫਲ ਇੰਸਟਾਲੇਸ਼ਨ ਨੂੰ ਬਚਾ ਸਕਦੇ ਹਨ।"
 
 #. Type: boolean
 #. Description
@@ -112,7 +150,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr ""
+msgstr "ਕੀ ਬਦਲਾਅ ਡਿਸਕ ਉੱਤੇ ਲਿਖਣੇ ਹਨ?"
 
 #. Type: boolean
 #. Description
@@ -125,6 +163,8 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
+"ਜੇ ਤੁਸੀਂ ਜਾਰੀ ਰਹੇ, ਹੇਠਾਂ ਵਿਖਾਈ ਤਬਦੀਲੀ ਡਿਸਕਾਂ ਤੇ ਲਿਖੀ ਜਾਵੇਗੀ। ਨਹੀਂ ਤਾਂ ਤੁਸੀਂ ਹੋਰ ਵੀ ਤਬਦੀਲੀ "
+"ਕਰ ਸਕਦੇ ਹੋ।"
 
 #. Type: boolean
 #. Description
@@ -134,13 +174,15 @@ msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
 msgstr ""
+"ਚੇਤਾਵਨੀ: ਇਹ ਕਿਸੇ ਪਾਰਟੀਸ਼ਨ ਤੇ ਸਾਰਾ ਡਾਟਾ ਜੋ ਤੁਸੀਂ ਹਟਾਇਆ ਹੈ ਨਸ਼ਟ ਕਰੇਗਾ ਨਾਲ ਹੀ ਫਾਰਮੈਟ ਕਰਨ "
+"ਵਾਲੇ ਪਾਰਟੀਸ਼ਨ ਦਾ ਡਾਟਾ।"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr ""
+msgstr "ਹੇਠਲੇ ਪਾਰਟੀਸ਼ਨਾਂ ਦਾ ਫਾਰਮੈਟ ਹੋਣਾ ਹੈ:"
 
 #. Type: text
 #. Description
@@ -148,7 +190,7 @@ msgstr ""
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr ""
+msgstr "${DEVICE} ਦੇ ਪਾਰਟੀਸ਼ਨ #${PARTITION} ${TYPE} ਤੌਰ ਉੱਤੇ "
 
 #. Type: text
 #. Description
@@ -157,35 +199,35 @@ msgstr ""
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr ""
+msgstr "${DEVICE} ${TYPE} ਵਾਂਗ"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr ""
+msgstr "ਹੇਠਲੇ ਜੰਤਰਾਂ ਦੀ ਪਾਰਟੀਸ਼ਨ ਟੇਬਲ ਤਬਦੀਲ ਹੋ ਗਏ:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr ""
+msgstr "ਇਸ ਜੰਤਰ ਨਾਲ ਕੀ ਕਰਨਾ ਹੈ:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr ""
+msgstr "ਇਸ ਖਾਲੀ ਥਾਂ ਨੂੰ ਕਿਵੇਂ ਵਰਤਣਾ ਹੈ:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr ""
+msgstr "ਪਾਰਟੀਸ਼ਨ ਸੈਟਿੰਗ:"
 
 #. Type: select
 #. Description
@@ -195,55 +237,56 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
+"ਤੁਸੀਂ ${DEVICE} ਦਾ ਪਾਰਟੀਸ਼ਨ #${PARTITION} ਸੋਧ ਰਹੇ ਹੋ। ${OTHERINFO} ${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr ""
+msgstr "ਇਹ ਪਾਰਟੀਸ਼ਨ ${FILESYSTEM} ਨਾਲ ਫਾਰਮੈਟ ਹੋਵੇਗਾ।"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr ""
+msgstr "ਇਸ ਪਾਰਟੀਸ਼ਨ ਵਿੱਚ ਕੋਈ ਮੌਜੂਦਾ ਫਾਇਲ ਸਿਸਟਮ ਨਹੀਂ ਲੱਭਿਆ।"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr ""
+msgstr "ਇਸ ਵਿਚਲਾ ਸਾਰਾ ਡਾਟਾ ਨਸ਼ਟ ਹੋ ਜਾਵੇਗਾ!"
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr ""
+msgstr "ਪਾਰਟੀਸ਼ਨ ${FROMCHS} ਤੋਂ ਸ਼ੁਰੂ ਅਤੇ ${TOCHS} ਤੇ ਖਤਮ ਹੁੰਦਾ ਹੈ।"
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr ""
+msgstr "ਖਾਲੀ ਥਾਂ ${FROMCHS} ਤੋਂ ਸ਼ੁਰੂ ਅਤੇ ${TOCHS} ਤੇ ਖਤਮ ਹੁੰਦੀ ਹੈ।"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr ""
+msgstr "ਪਾਰਟੀਸ਼ਨ ਫਾਰਮੈਟ ਹੋ ਰਹੇ ਹਨ"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr ""
+msgstr "ਕਾਰਵਾਈ ਜਾਰੀ ਹੈ..."
 
 #. Type: text
 #. Description
@@ -253,28 +296,28 @@ msgstr ""
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr ""
+msgstr "ਸਿਲੰਡਰ/ਹੈੱਡ/ਸੈਕਟਰ ਜਾਣਕਾਰੀ ਵੇਖੋ"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
 msgid "Done setting up the partition"
-msgstr ""
+msgstr "ਪਾਰਟੀਸ਼ਨ ਸੈਟਅੱਪ ਪੂਰਾ ਹੋਇਆ"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr ""
+msgstr "ਪਾਰਟੀਸ਼ਨਿੰਗ ਸਮਾਪਤ ਹੋਇਆ ਅਤੇ ਡਿਸਕ ਤੇ ਤਬਦੀਲੀਆਂ ਲਿਖੀਆਂ ਹਨ"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr ""
+msgstr "ਪਾਰਟੀਸ਼ਨਾਂ ਲਈ ਤਬਦੀਲੀਆਂ ਰੱਦ ਕਰੋ"
 
 #. Type: text
 #. Description
@@ -282,7 +325,7 @@ msgstr ""
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr ""
+msgstr "ਪਾਰਟੀਸ਼ਨ ਜਾਣਕਾਰੀ %s ਵਿੱਚ ਰੱਖੋ"
 
 #. Type: text
 #. Description
@@ -290,7 +333,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr ""
+msgstr "ਖਾਲੀ ਥਾਂ"
 
 #. Type: text
 #. Description
@@ -298,7 +341,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr ""
+msgstr "ਗ਼ੈਰ-ਵਰਤਣ-ਯੋਗ"
 
 #. Type: text
 #. Description
@@ -306,7 +349,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr ""
+msgstr "ਪ੍ਰਾਇਮਰੀ"
 
 #. Type: text
 #. Description
@@ -314,7 +357,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr ""
+msgstr "ਲਾਜ਼ੀਕਲ"
 
 #. Type: text
 #. Description
@@ -322,7 +365,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr ""
+msgstr "ਪ੍ਰਾਇ/ਲਾਜ਼ੀ"
 
 #. Type: text
 #. Description
@@ -335,7 +378,7 @@ msgstr ""
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr ""
+msgstr "#%s"
 
 #. Type: text
 #. Description
@@ -344,7 +387,7 @@ msgstr ""
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr ""
+msgstr "ATA%s (%s)"
 
 #. Type: text
 #. Description
@@ -353,7 +396,7 @@ msgstr ""
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr ""
+msgstr "ATA%s, ਪਾਰਟੀਸ਼ਨ #%s (%s)"
 
 #. Type: text
 #. Description
@@ -362,7 +405,7 @@ msgstr ""
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr ""
+msgstr "IDE%s ਮਾਸਟਰ (%s)"
 
 #. Type: text
 #. Description
@@ -371,7 +414,7 @@ msgstr ""
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr ""
+msgstr "IDE%s ਸਲੇਵ (%s)"
 
 #. Type: text
 #. Description
@@ -380,7 +423,7 @@ msgstr ""
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr ""
+msgstr "IDE%s ਮਾਸਟਰ, ਪਾਰਟੀਸ਼ਨ #%s (%s)"
 
 #. Type: text
 #. Description
@@ -389,7 +432,7 @@ msgstr ""
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr ""
+msgstr "IDE%s ਸਲੇਵ, ਪਾਰਟੀਸ਼ਨ #%s (%s)"
 
 #. Type: text
 #. Description
@@ -397,7 +440,7 @@ msgstr ""
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr ""
+msgstr "SCSI%s (%s,%s,%s) (%s)"
 
 #. Type: text
 #. Description
@@ -405,7 +448,7 @@ msgstr ""
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr ""
+msgstr "SCSI%s (%s,%s,%s), ਪਾਰਟੀਸ਼ਨ #%s (%s)"
 
 #. Type: text
 #. Description
@@ -413,7 +456,7 @@ msgstr ""
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr ""
+msgstr "SCSI%s (%s)"
 
 #. Type: text
 #. Description
@@ -421,7 +464,7 @@ msgstr ""
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr ""
+msgstr "SCSI%s, ਪਾਰਟੀਸ਼ਨ #%s (%s)"
 
 #. Type: text
 #. Description
@@ -430,7 +473,7 @@ msgstr ""
 #: ../partman-base.templates:51001
 #, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr ""
+msgstr "MMC/SD ਕਾਰਡ #%s (%s)"
 
 #. Type: text
 #. Description
@@ -439,7 +482,7 @@ msgstr ""
 #: ../partman-base.templates:52001
 #, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr ""
+msgstr "MMC/SD ਕਾਰਡ #%s, ਪਾਰਟੀਸ਼ਨ #%s (%s)"
 
 #. Type: text
 #. Description
@@ -447,7 +490,7 @@ msgstr ""
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr ""
+msgstr "RAID%s ਜੰਤਰ #%s"
 
 #. Type: text
 #. Description
@@ -455,7 +498,7 @@ msgstr ""
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr ""
+msgstr "ਇੰਕ੍ਰਿਪਟਡ ਵਾਲੀਅਮ (%s)"
 
 #. Type: text
 #. Description
@@ -464,7 +507,7 @@ msgstr ""
 #: ../partman-base.templates:55001
 #, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr ""
+msgstr "ਸੀਰੀਅਲ ATA RAID %s (%s)"
 
 #. Type: text
 #. Description
@@ -473,7 +516,7 @@ msgstr ""
 #: ../partman-base.templates:56001
 #, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr ""
+msgstr "ਸੀਰੀਅਲ ATA RAID %s (ਭਾਗ #%s)"
 
 #. Type: text
 #. Description
@@ -492,7 +535,7 @@ msgstr ""
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr ""
+msgstr "ਮਲਟੀਪਾਥ %s (WWID %s)"
 
 #. Type: text
 #. Description
@@ -500,7 +543,7 @@ msgstr ""
 #: ../partman-base.templates:58001
 #, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr ""
+msgstr "ਮਲਟੀਪਾਥ %s (ਪਾਰਟੀਸ਼ਨ #%s)"
 
 #. Type: text
 #. Description
@@ -508,7 +551,7 @@ msgstr ""
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr ""
+msgstr "LVM VG %s, LV %s"
 
 #. Type: text
 #. Description
@@ -516,7 +559,7 @@ msgstr ""
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr ""
+msgstr "ZFS ਪੂਲ %s, ਵਾਲੀਅਮ %s"
 
 #. Type: text
 #. Description
@@ -524,7 +567,7 @@ msgstr ""
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr ""
+msgstr "ਲੂਪਬੈਕ (loop%s)"
 
 #. Type: text
 #. Description
@@ -532,7 +575,7 @@ msgstr ""
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr ""
+msgstr "DASD %s (%s)"
 
 #. Type: text
 #. Description
@@ -540,7 +583,7 @@ msgstr ""
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr ""
+msgstr "DASD %s (%s), ਪਾਰਟੀਸ਼ਨ #%s"
 
 #. Type: text
 #. Description
@@ -549,7 +592,7 @@ msgstr ""
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr ""
+msgstr "ਵੁਰਚੁਅਲ ਡਿਸਕ %s (%s)"
 
 #. Type: text
 #. Description
@@ -558,14 +601,14 @@ msgstr ""
 #: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr ""
+msgstr "ਵੁਰਚੁਅਲ ਡਿਸਕ %s, ਪਾਰਟੀਸ਼ਨ #%s (%s)"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr ""
+msgstr "ਇਹ ਮੇਨੂ ਰੱਦ ਕਰੋ"
 
 #. Type: text
 #. Description
@@ -573,4 +616,4 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr ""
+msgstr "ਪਾਰਟੀਸ਼ਨ ਡਿਸਕ"
