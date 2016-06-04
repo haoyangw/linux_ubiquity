@@ -3,58 +3,33 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Debian Installer master translation file template
-# Don't forget to properly fill-in the header of PO files
-# Debian Installer translators, please read the D-I i18n documentation
-# in doc/i18n/i18n.txt
-# astur <malditoastur@gmail.com>, 2010
-# Marquinos <maacub@gmail.com>, 2010.
-# Translations from iso-codes:
-# Marcos Alvarez Costales <marcoscostales@gmail.com>, 2009, 2010.
-# Copyright (c) 2008 Rosetta Contributors and Canonical Ltd 2008
-# Marquinos <maacub@gmail.com>, 2008.
-# Mikel González <mikelglez@softastur.org>, 2012.
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Softastur\n"
-"Language: ast\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr "Volumenes físicos ensin llocalizar:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr "Grupos volume:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr "Usar volume físicu:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr "Provee el volume lóxicu:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -66,9 +41,6 @@ msgid ""
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
 msgstr ""
-"none[ Nun tornes lo que ta ente comilles y pon la torna pa la pallabra \"none"
-"\" na to llingua ensin corchetes. Esti \"none\" refierse a \"Volúmenes "
-"Físicos:\" ]"
 
 #. Type: text
 #. Description
@@ -80,9 +52,6 @@ msgid ""
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
 msgstr ""
-"none[ Nun tornes lo que ta ente comilles y pon la torna pa la pallabra \"none"
-"\" na to llingua ensin corchetes. Esti \"none\" refierse a \"Grupos de "
-"Volume:\" ]"
 
 #. Type: text
 #. Description
@@ -93,7 +62,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr "Configurar el Xestor de Volúmenes Lóxicos"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -101,7 +70,7 @@ msgstr "Configurar el Xestor de Volúmenes Lóxicos"
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr "PV"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -109,7 +78,7 @@ msgstr "PV"
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr "N'usu por grupu de volume LVM ${VG}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -118,7 +87,7 @@ msgstr "N'usu por grupu de volume LVM ${VG}"
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr "Visualizar detalles de configuración"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -127,7 +96,7 @@ msgstr "Visualizar detalles de configuración"
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr "Crear grupu de volume"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -136,7 +105,7 @@ msgstr "Crear grupu de volume"
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr "Desaniciar grupu de volume"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -145,7 +114,7 @@ msgstr "Desaniciar grupu de volume"
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr "Estender grupu de volume"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -154,7 +123,7 @@ msgstr "Estender grupu de volume"
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr "Reducir grupu de volume"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -163,7 +132,7 @@ msgstr "Reducir grupu de volume"
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr "Crear volume llóxicu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -172,7 +141,7 @@ msgstr "Crear volume llóxicu"
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr "Desaniciar volume llóxicu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -181,14 +150,14 @@ msgstr "Desaniciar volume llóxicu"
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr "Finar"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr "¿Escribir cambios a los discos y configurar LVM?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -199,9 +168,6 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"Enantes de poder configurar el Xestor de Volume Llóxicu, l'esquema de "
-"particionáu d'aguaño tien qu'escribise nel discu. Estos cambeos nun podrás "
-"desfacelos."
 
 #. Type: boolean
 #. Description
@@ -213,17 +179,13 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"Dempués de que te configuráu'l Xestor de Volume Llóxicu, nun tan permitíos "
-"cambios adicionales durante la instalación a les particiones nos discos que "
-"caltienen volúmenes físicos. Por favor, decide si l'esquema actual de "
-"particionáu en esos discos ye'l que quies anantes de siguir."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr "¿Mantener disposición de partición actual y configurar LVM?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -235,38 +197,34 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"Dempués de que te configuráu'l Xestor de Volume Llóxicu, nun tan permitíos "
-"cambios adicionales a les particiones nos discos que caltienen volúmenes "
-"físicos. Por favor, decide si l'esquema actual de particionáu en esos discos "
-"ye'l que quies anantes de siguir."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr "Falló configuración LVM"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
-msgstr "Ocurrió un fallu mientres s'escribíen los cambios a los discos."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Encaboxada la configuración del Xestor de Volume Llóxicu."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr "volume físicu pa LVM"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -274,21 +232,21 @@ msgstr "volume físicu pa LVM"
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr "lvm"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr "Acción configuración LVM:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr "Sumariu de la configuración LVM actual:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -300,31 +258,27 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
-" Volúmenes Físicos Llibres:  ${FREE_PVS}\n"
-" Volúmenes Físicos Usaos:  ${USED_PVS}\n"
-" Grupos de Volume:          ${VGS}\n"
-" Volumenes Llóxicos:        ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr "Configuración actual LVM:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr "Preseos pal nuevu grupu de volume:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr "Por favor, seleiciona los preseos pal nuevu grupu de volume."
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -338,21 +292,21 @@ msgstr "Por favor, seleiciona los preseos pal nuevu grupu de volume."
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr "Pues seleicionar ún o más preseos."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr "Nome grupu volume:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr "Por favor, introduz el nome que quies usar pal nuevu grupu de volume."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -366,7 +320,7 @@ msgstr "Por favor, introduz el nome que quies usar pal nuevu grupu de volume."
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr "Ensin volumenes físicos seleicionaos"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -376,15 +330,13 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
-"Ensin volumenes físicos seleicionaos. Encaboxóse la criación d'un nuevu "
-"grupu de volume."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr "Non introducíu nome grupu volume"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -392,14 +344,13 @@ msgstr "Non introducíu nome grupu volume"
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
 msgstr ""
-"Ensin nome pal grupu de volume qu'introduciste. Por favor, introduz un nome."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr "Nome grupu volume ya ta n'usu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -409,15 +360,13 @@ msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
 msgstr ""
-"El nome del grupu de volume seleicionáu ya ta n'usu. Por favor, escueye un "
-"nome distintu."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr "Nome del grupu de volume concasa con otru nome de preséu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -427,23 +376,20 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
-"El nome grupu de volume seleicionáu concasa con otru nome de preséu "
-"existente. Por favor, escueye un nome distintu."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
-#, fuzzy
 msgid "Error while creating volume group"
-msgstr "Fallu mientres s'esborraba grupu de volume"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr "Nun pudo criase grupu de volumen ${VG}."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -464,21 +410,21 @@ msgstr "Nun pudo criase grupu de volumen ${VG}."
 #: ../partman-lvm.templates:53001 ../partman-lvm.templates:57001
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
-msgstr "Comprobar /var/log/syslog o ver consola virtual 4 pa los detalles."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr "Grupu de volume a esborrar:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr "Por favor, seleiciona'l grupu de volume que quies esborrar."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -495,7 +441,7 @@ msgstr "Por favor, seleiciona'l grupu de volume que quies esborrar."
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr "Non atopáu grupu de volume"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -509,35 +455,35 @@ msgstr "Non atopáu grupu de volume"
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr "Nun atopáu grupu de volume."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr "El grupu de volume puede ya tar esborráu."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr "¿De xuru que quies esborrar el grupu de volume?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr "Por favor, confirma'l desaniciáu del grupu de volume ${VG}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr "Fallu mientres s'esborraba grupu de volume"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -547,36 +493,34 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
-"El grupu de volume seleicionáu nun puede esborrase. Un o más volúmenes "
-"llóxicos pues tar actualmente n'usu."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr "Nun puedo esborrase grupu de volume."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr "Grupu de volume a extender:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr "Por favor, seleiciona'l grupu de volume que quies extender."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr "Preseos p'amestar al grupu de volume:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -584,7 +528,6 @@ msgstr "Preseos p'amestar al grupu de volume:"
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
 msgstr ""
-"Por favor, seleiciona los preseos que quies amestar al grupu de volume."
 
 #. Type: error
 #. Description
@@ -594,15 +537,13 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
-"Ensin volumenes físicos seleicionaos. Encaboxada la extensión del grupu de "
-"volume."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr "Fallu mientres s'extendía grupu de volume"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -612,36 +553,34 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
-"El volume físicu ${PARTITION} nun puede amestase al grupu de volume "
-"seleicionáu."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr "Nun puede amenorgase grupu de volume."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr "Grupu de volume a amenorgar:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr "Por favor, seleciona'l grupu de volume que quies amenorgar."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr "Preseos a desaniciar dende'l grupu de volume:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -649,7 +588,6 @@ msgstr "Preseos a desaniciar dende'l grupu de volume:"
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
 msgstr ""
-"Por favor, seleiciona los peseos que quies desaniciar del grupu de volume."
 
 #. Type: error
 #. Description
@@ -658,15 +596,13 @@ msgstr ""
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
-"Ensin volúmenes físicos seleicionaos. Encaboxao l'amenorgar el grupu de "
-"volume."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr "Fallu mientres s'amenorgaba'l grupu de volume"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -676,8 +612,6 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
-"El volume físicu ${PARTITION} nun puede desaniciase del grupu de volume "
-"seleicionáu."
 
 #. Type: error
 #. Description
@@ -688,30 +622,27 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
-"Nun atopaos grupos de volume llibres pa la criación del volume llóxicu "
-"nuevu. Por favor, cria más volúmenes físicos y grupos de volume, o amenorga "
-"un grupu de volume existente."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr "Nome volume llóxicu:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr "Por favor, introduz el nome que quies usar pal nuevu volume llóxicu."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr "Grupu volume:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -721,22 +652,20 @@ msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
 msgstr ""
-"Por favor, introduz el grupu de volume onde'l nuevu volume llóxicu será "
-"criáu."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr "Nun introducíu nome volume llóxicu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Nun punxisti un nome pal volume llóxicu. Por favor, introduz un nome."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -746,7 +675,7 @@ msgstr "Nun punxisti un nome pal volume llóxicu. Por favor, introduz un nome."
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr "Fallu mientres se críaba un volume llóxicu nuevu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -756,15 +685,13 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
-"El nome ${LV} ya ta n'usu por otru volume llóxicu nel mesmu grupu de volume "
-"(${VG})."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr "Tamañu volume llóxicu:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -775,9 +702,6 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
-"Por favor, introduz el tamañu del nuevu volume llóxicu. El tamañu puede ser "
-"introducíu nos siguientes formatos: 10K (Kilobytes), 10M (Megabytes), 10G "
-"(Gigabytes), 10T (Terabytes). La unidá por defeuto ye Megabytes."
 
 #. Type: error
 #. Description
@@ -787,15 +711,13 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
-"Nun puede criase un nuevu volume llóxicu (${LV}) en ${VG} col nuevu tamañu "
-"${SIZE}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr "Nun atopáu volume llóxicu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -803,50 +725,48 @@ msgstr "Nun atopáu volume llóxicu"
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
 msgstr ""
-"Nun s'alcuentra nengún volume llóxicu. Por favor fai un volume llóxicu "
-"enantes."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr "Volume llóxicu:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr "Por favor, seleiciona'l volume llóxicu a desaniciar."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr "en VG ${VG}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr "Fallu mientres s'esborraba'l volume llóxicu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "El volume llóxicu (${LV}) en ${VG} nun se desanció."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr "Nun atopaos volumenes físicos usables"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -857,16 +777,13 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"Nun atopaos volúmenes físicos (p. e. particiones) nel to sistema. Tolos "
-"volúmenes físicos ya tan n'usu. Pues necesitar cargar dalgún módulu de "
-"kernel requeríu o reparticionar los discos duros."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr "Xestor Volume Llóxicu nun disponible"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -876,29 +793,27 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
-"El kernel actual nun sofita'l Xestor de Volume Llóxicu. Pues necesitar "
-"cargar el módulu lvm-mod."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr "Fallu mientres s'aniciaba'l volume físicu"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr "Nun puede aniciase el volume físicu ${PV}."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr "Volume llóxicu o nome de grupu de volume nun válidu"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -911,25 +826,20 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"Los nomes de los volúmenes llóxicos o los grupos de volúmenes namás que "
-"pueden contener caráuteres alfanumbéricos, el guión, el signu suma, puntu y "
-"el sorrayáu. Tienen de tener 128 caráuteres o menos y nun pueden entamar con "
-"un guión. Los nomes \".\" y \"..\" nun tan permitíos. Pa finar, los nomes de "
-"los volúmenes llóxicos nun pueden entamar con \"snapshot\"."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr "Por favor, escueye un nome distintu."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr "¿Desaniciar datos del volume llóxicu existente?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -939,29 +849,27 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
-"El preséu seleicionáu caltien los siguientes volúmenes llóxicos LVM, grupos "
-"de volume y volúmenes físicos los cuales van ser desaniciados:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr "Volume(s) llóxicu(os) a desaniciar: ${LVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr "Grupu(os) volume(s) a desaniciar: ${VGTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr "Volume(s) físicu(os) a desaniciar: ${PVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -971,15 +879,13 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
-"Ten en cuenta que esto desaniciará permanentemente cualisquier datu actual "
-"nel volume llóxicu."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr "Nun pueden desaniciase automáticamente los datos LVM"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -991,17 +897,13 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
-"Porque'l grupu(os) de volume(s) nel preséu seleicionáu tamién consiste en "
-"volumenes físicos n'otros preseos, nun ye seguro desaniciar los datos del "
-"LVM automáticamente. Si quies usar esti preséu pal particionar, por favor "
-"desancia los datos del LVM primero."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
 msgid "Logical Volume Management"
-msgstr "Xestor de volume llóxicu:"
+msgstr ""
 
 #. Type: note
 #. Description
@@ -1013,10 +915,6 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
-"Una situación común pa los alministradores de sistemes ye alcontrar que "
-"dalgunes particiones de discu (normalmente la más importante) ye curtia "
-"n'espaciu, mientres qu'otres particiones tan infrautilizaes. El xestor de "
-"volúmenes llóxicos (LVM) puede ayudar con esto."
 
 #. Type: note
 #. Description
@@ -1030,13 +928,6 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"LVM permite amestar preseos de discu o partición (\"volúmenes físicos\") pa "
-"formar un discu virtual (\"grupu de volume\"), que puede dixebrase en "
-"particiones virtuales (\"volúmenes llóxicos\"). Grupos de volúmenes y los "
-"volúmenes llóxicos pueden abarcar varios discos. Nuevos volúmenes físicos "
-"pueden ser amestaos a un grupu de volume, en cualisquier momenty, y los "
-"volúmenes llóxicos pueden camudase de tamañu fasta pola cantidá d'espaciu "
-"nun asignáu nel grupu de volume."
 
 #. Type: note
 #. Description
@@ -1048,7 +939,3 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"Los puntos de menú de configuración de LVM pueden ser usaos pa editar los "
-"grupos de volume y volúmenes llóxicos. Dempués de volver a la partición "
-"principal xestor de pantalla, los volúmenes llóxicos amosaránse na mesma "
-"manera que les particiones ordinaries, y debe tratase como tal."

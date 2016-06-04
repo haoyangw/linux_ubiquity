@@ -3,28 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of se.po to Northern Saami
-#
-# Debian Installer master translation file template
-# Don't forget to properly fill-in the header of PO files#
-# Debian Installer translators, please read the D-I i18n documentation
-# in doc/i18n/i18n.txt#
-#
-# Børre Gaup <boerre@skolelinux.no>, 2006, 2010.
-msgid ""
-msgstr ""
-"Project-Id-Version: se\n"
-"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: 2010-12-31 02:09+0100\n"
-"Last-Translator: Børre Gaup <boerre@skolelinux.no>\n"
-"Language-Team: Northern Sami <i18n-sme@lister.ping.uio.no>\n"
-"Language: se\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: text
 #. Description
 #. :sl3:
@@ -58,24 +36,22 @@ msgstr ""
 #. :sl3:
 #. "none" here == "No Physical Volumes"
 #: ../partman-lvm.templates:5001
-#, fuzzy
 msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr "ii oktage"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #. "none" here == "No Volume Groups"
 #: ../partman-lvm.templates:6001
-#, fuzzy
 msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr "ii oktage"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -86,7 +62,7 @@ msgstr "ii oktage"
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr "Heivet Logalaš volumaid gieđahalli (LVM)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -137,9 +113,8 @@ msgstr ""
 #. Menu entry
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
-#, fuzzy
 msgid "Extend volume group"
-msgstr "Krypterejuvvon voluma (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -181,9 +156,8 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
-#, fuzzy
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Čále ovddeš rievdadusaid skearruide ja joatkke?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -228,25 +202,22 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
-#, fuzzy
 msgid "LVM configuration failure"
-msgstr "Automáhtalaš fierpmádatheivehus filtii"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
-#, fuzzy
 msgid "An error occurred while writing the changes to the disks."
-msgstr "Meattáhus čuožžilii čálidettiin rievdadusaid vurkenovttadahkii."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
-#, fuzzy
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Gaskkalduhtá DHCP-heivehusa."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -267,9 +238,8 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
-#, fuzzy
 msgid "LVM configuration action:"
-msgstr "Fierpmádatheivehanvuohki:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -293,17 +263,15 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
-#, fuzzy
 msgid "Current LVM configuration:"
-msgstr "Heivet jođaskeahtes fierpmádaga"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
-#, fuzzy
 msgid "Devices for the new volume group:"
-msgstr "Ođđa geavaheaddji olles namma:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -413,9 +381,8 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
-#, fuzzy
 msgid "Error while creating volume group"
-msgstr "Krypterejuvvon voluma (%s)"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -667,10 +634,8 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
-#, fuzzy
 msgid "Please enter the name you would like to use for the new logical volume."
 msgstr ""
-"Čális seamma beassansáni ođđasit nannen dihte ahte lea rievttes beassansátni."
 
 #. Type: select
 #. Description
@@ -765,9 +730,8 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
-#, fuzzy
 msgid "Logical volume:"
-msgstr "Logalaš"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -938,9 +902,8 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
-#, fuzzy
 msgid "Logical Volume Management"
-msgstr "Heivet diimmu"
+msgstr ""
 
 #. Type: note
 #. Description

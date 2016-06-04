@@ -3,69 +3,33 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Hungarian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# coor: SZERVÁC Attila - sas 321hu -- 2006-2008
-#
-#
-# Translations from iso-codes:
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#
-#   Arpad Biro <biro_arpad@yahoo.com>, 2001.
-#   VERÓK István <vi@fsf.hu>, 2004.
-#   SZERVÁC Attila <sas@321.hu>, 2006.
-#   Kálmán Kéménczy <kkemenczy@novell.com>, 2007, 2008.
-#   Gabor Kelemen <kelemeng@gnome.hu>, 2006, 2007.
-#   Kalman Kemenczy <kkemenczy@gmail.com>, 2010.
-#   Andras TIMAR <timar@gnome.hu>, 2000-2001.
-# SZERVÁC Attila <sas@321.hu>, 2012.
-# Dr. Nagy Elemér Károly <eknagy@omikk.bme.hu>, 2012.
-# Judit Gyimesi <judit.gyimesi.x@gmail.com>, 2013.
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
-"org>\n"
-"Language: hu\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n>1;\n"
-
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr "Lefoglalatlan fizikai kötetek:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr "Kötetcsoportok:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr "Használt fizikai kötet:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr "Nyújtott logikai kötet:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -76,7 +40,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr "semmi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -87,7 +51,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr "semmi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -98,7 +62,7 @@ msgstr "semmi"
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr "Logikaikötet-kezelő konfigurálása"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -106,7 +70,7 @@ msgstr "Logikaikötet-kezelő konfigurálása"
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr "FK"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -114,7 +78,7 @@ msgstr "FK"
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr "LVM kötet csoport  ${VG} használja"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -123,7 +87,7 @@ msgstr "LVM kötet csoport  ${VG} használja"
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr "Beállítási részletek mutatása"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -132,7 +96,7 @@ msgstr "Beállítási részletek mutatása"
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr "Kötetcsoport létrehozása"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -141,7 +105,7 @@ msgstr "Kötetcsoport létrehozása"
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr "Kötetcsoport törlése"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -150,7 +114,7 @@ msgstr "Kötetcsoport törlése"
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr "Kötetcsoport kiterjesztése"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -159,7 +123,7 @@ msgstr "Kötetcsoport kiterjesztése"
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr "Kötetcsoport csökkentése"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -168,7 +132,7 @@ msgstr "Kötetcsoport csökkentése"
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr "Logikai kötet létrehozása"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -177,7 +141,7 @@ msgstr "Logikai kötet létrehozása"
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr "Logikai kötet törlése"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -186,14 +150,14 @@ msgstr "Logikai kötet törlése"
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr "Kész"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr "Változások lemezre írása és LVM konfigurálása?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -204,8 +168,6 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
-"A Logikai kötet kezelő beállítása előtt, e particionálást lemezre kell írni. "
-"E módosításokat nem lehet visszavonni."
 
 #. Type: boolean
 #. Description
@@ -217,17 +179,13 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
-"A Logikai kötet kezelő konfigurálása után a fizikai köteteket tartalmazó "
-"lemezek partíciói már nem módosíthatók a telepítéskor. Most kell végleg "
-"eldönteni, hogy e lemezek jelenlegi particionálása mindenben megfelel az "
-"igényeknek."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr "E particionálás megtartása és LVM konfigurálása?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -239,37 +197,34 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
-"A logikaikötet-kezelő konfigurálása után a fizikai köteteket tartalmazó "
-"lemezek particionálása már nem változtatható. Most kell végleg eldönteni, "
-"hogy e lemezek jelenlegi particionálása mindenben megfelel az igényeknek."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr "LVM-konfigurációs hiba"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
-msgstr "A változások lemezekre írása során hiba lépett fel."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr "Logikai kötetkezelő beállítás megszakítva."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr "LVM fizikai kötet"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -277,21 +232,21 @@ msgstr "LVM fizikai kötet"
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr "lvm"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr "LVM konfiguráló művelet:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr "Jelenlegi LVM konfiguráció összefoglalója:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -303,31 +258,27 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
-" Szabad fizikai kötetek:      ${FREE_PVS}\n"
-" Használt fizikai kötetek:  ${USED_PVS}\n"
-" Kötetcsoportok:             ${VGS}\n"
-" Logikai kötetek:            ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr "Jelenlegi LVM beállítás:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr "Új kötetcsoport eszközei:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr "Jelöld ki az új kötetcsoportot alkotó eszközöket."
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -341,21 +292,21 @@ msgstr "Jelöld ki az új kötetcsoportot alkotó eszközöket."
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr "Válassz ki egy vagy több eszközt."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr "Kötetcsoport neve:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr "Add meg az új kötetcsoport nevét."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -369,7 +320,7 @@ msgstr "Add meg az új kötetcsoport nevét."
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr "Nincs kiválasztott fizikai kötet"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -379,29 +330,27 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
-"Nincs kiválasztott fizikai kötet. Az új kötetcsoport létrehozása "
-"félbeszakadt."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr "Nincs kötetcsoportnév"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr "Nincs kötetcsoportnév. Adj meg egyet."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr "A kötetcsoportnév már foglalt"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -410,14 +359,14 @@ msgstr "A kötetcsoportnév már foglalt"
 msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
-msgstr "Az adott kötetcsoportnév már foglalt. Válassz más nevet."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr "Kötetcsoportnév eszköznévvel ütközik"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -427,127 +376,21 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
-"A kiválasztott kötetcsoportnév ütközik egy meglévő eszköz nevével. Válassz "
-"másik nevet."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
-#, fuzzy
 msgid "Error while creating volume group"
-msgstr "Hiba a kötetcsoport törlésekor"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr "A kötetcsoport ${VG} nem hozható létre."
+msgstr ""
 
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: boolean
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl2:
-# Type: error
-# Description
-# :sl2:
-# Type: error
-# Description
-# :sl2:
-# Type: error
-# Description
-# :sl2:
-# Type: error
-# Description
-# :sl2:
-# Type: error
-# Description
-# :sl2:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl4:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl4:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl4:
-# Type: error
-# Description
-# :sl4:
-# Type: error
-# Description
-# :sl4:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl4:
-# Type: error
-# Description
-# :sl4:
-# Type: error
-# Description
-# :sl4:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl3:
-# #-#-#-#-#  templates.pot (partman-zfs)  #-#-#-#-#
-# Type: error
-# Description
-# :sl4:
-# Type: error
-# Description
-# :sl4:
-# Type: error
-# Description
-# :sl4:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl3:
-# Type: error
-# Description
-# :sl3:
-# Type: error
-# Description
-# :sl3:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl3:
-# Type: error
-# Description
-# :sl3:
-# Type: error
-# Description
-# :sl3:
-# Type: error
-# Description
-# :sl3:
-# Type: error
-# Description
-# :sl3:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl3:
-# #-#-#-#-#  templates.pot (PACKAGE VERSION)  #-#-#-#-#
-# Type: error
-# Description
-# :sl3:
 #. Type: error
 #. Description
 #. :sl3:
@@ -568,21 +411,20 @@ msgstr "A kötetcsoport ${VG} nem hozható létre."
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
-"Részletek a /var/log/syslog-ban vagy a 4. virtuális konzolon találhatók."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr "Törlendő kötetcsoport:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr "Törlendő kötetcsoportot kiválasztása"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -599,7 +441,7 @@ msgstr "Törlendő kötetcsoportot kiválasztása"
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr "Nincs kötetcsoport"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -613,35 +455,35 @@ msgstr "Nincs kötetcsoport"
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr "Nem találtam kötetcsoportot."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr "A kötetcsoport törlése már megtörténhetett."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr "Kötetcsoport törlése?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr "Erősítsd meg a ${VG} kötetcsoport törlését."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr "Hiba a kötetcsoport törlésekor"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -651,43 +493,41 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
-"A kiválasztott kötetcsoport törlése meghiúsult. Egy vagy több logikai kötet "
-"még talán használat alatt állhat."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr "Nincs törölhető kötetcsoport."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr "Kiterjesztendő kötetcsoport:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr "Válaszd ki a kiterjesztendő kötetcsoportot."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr "Kötetcsoporthoz adandó eszközök:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
-msgstr "Válaszd ki a kötetcsoporthoz adandó eszközöket."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -697,14 +537,13 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
-"Nincs kijelölt fizikai kötet. A kötetcsoport kiterjesztése félbeszakadt."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr "Hiba a kötetcsoport kiterjesztésekor"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -714,43 +553,41 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
-"A fizikai kötet (${PARTITION}) kiválasztott kötetcsoportba felvétele "
-"meghiúsult."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr "Nincs csökkenthető kötetcsoport."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr "Csökkentendő kötetcsoport:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr "Válaszd ki a csökkentendő kötetcsoportot."
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr "Kötetcsoportból törlendő eszközök:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr "Válaszd ki a kötetcsoportból törlendő eszközöket."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -759,14 +596,13 @@ msgstr "Válaszd ki a kötetcsoportból törlendő eszközöket."
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
-"Nincs fizikai kötet kiválasztva. A kötetcsoport csökkentése félbeszakadt."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr "Hiba a kötetcsoport csökkentésekor"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -776,8 +612,6 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
-"A fizikai kötet (${PARTITION}) kiválasztott kötetcsoportba felvétele "
-"meghiúsult."
 
 #. Type: error
 #. Description
@@ -788,30 +622,27 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
-"Nincs szabad kötetcsoport új logikai kötet létrehozásához. Készíts újabb "
-"fizikai köteteket és kötetcsoportokat, vagy csökkents egy létező "
-"kötetcsoportot."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr "Logikai kötet neve:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr "Add meg az új logikai kötet nevét."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr "Kötetcsoport:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -820,21 +651,21 @@ msgstr "Kötetcsoport:"
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr "Válaszd ki az új logikai kötetet befogadó kötetcsoportot."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr "Nincs logikai kötet név"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr "Nincs még neve a logikai kötetnek. Kérlek, adj meg egyet."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -844,7 +675,7 @@ msgstr "Nincs még neve a logikai kötetnek. Kérlek, adj meg egyet."
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr "Hiba új logikai kötet létrehozása közben"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -854,15 +685,13 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
-"Az adott kötetcsoport (${VG}) egy másik logikai kötete már lefoglalta az "
-"adott nevet (${LV})."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr "Logikai kötet mérete:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -873,9 +702,6 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
-"Add meg az új logikai kötet méretét. A méret megadása az alábbi "
-"formátumokban történhet: 10K (kilobájt), 10M (megabájt), 10G (gigabájt), 10T "
-"(terabájt). Az alapegység a megabájt."
 
 #. Type: error
 #. Description
@@ -885,63 +711,62 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
-"Meghiúsult a ${SIZE} méretű új ${LV} logikai kötet létrehozása ${VG}-n."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr "Nincs logikai kötet"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr "Nem találtam logikai kötetet. Előbb létre kell hozni egyet."
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr "Logikai kötet:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr "Válaszd ki a törlendő logikai kötetet."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr "e KCs-ban: ${VG}"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr "Hiba a logikai kötet törlése közben"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr "E logikai kötetet: ${LV} itt: ${VG} nem tudtam törölni."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr "Nincs használható fizikai kötet"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -952,16 +777,13 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
-"Nem találtam fizikai kötetet (partíciót) a rendszeren. Talán már fizikai "
-"kötet használatban van. Vagy más rendszermag modulok betöltése vagy a "
-"merevlemezek újraparticionálása szükséges."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr "Logikaikötet-kezelő nem elérhető"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -971,29 +793,27 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
-"E rendszermag nem támogatja a Logikai kötetkezelőt. Az lvm-mod modul "
-"betöltése segíthet ebben."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr "Hiba a fizikai kötet inicializálásakor"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr "${PV} fizikai kötet nem inicializálható"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr "Érvénytelen logikai kötet vagy kötetcsoport név"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -1006,24 +826,20 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
-"A logikai kötet vagy kötetcsoport nevekben csak alfanumerikus karakterek, "
-"kötőjel, plusz, pont és aláhúzás lehetnek. Legfeljebb 128 karakteresek "
-"lehetnek és nem kezdődhetnek kötőjellel. A \".\" és \"..\" nevek tilosak. A "
-"logikai kötet nevek nem kezdődhetnek így: \"snapshot\"."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr "Kérlek, válassz más nevet."
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr "Törlöd a létező logikai kötet adatokat?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -1033,29 +849,27 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
-"A kijelölt eszköz már tartalmazza az alábbi LVM logikai köteteket, "
-"kötetcsoportokat és fizikai köteteket melyek törölésre kerülnek:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr "Eltávolítandó logikai kötet(ek): ${LVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr "Törlendő kötetcsoportok: ${VGTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr "Eltávolítandó fizikai kötet(ek): ${PVTARGETS}"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -1065,15 +879,13 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
-"Ne feledd, hogy ez is véglegesen törli a logikai köteteken most lévő "
-"adatokat."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr "Nem tudom automatikusan eltávolítani az LVM adatokat"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -1085,17 +897,13 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
-"Mivel a kijelölt eszköz kötet-csoportjai más eszközök fizikai köteteit is "
-"tartalmazzák, nem tekintjük biztonságosnak LVM adatainak automatikus "
-"eltávolítását. HA particionálnád ezt az eszközt, kérjük, előbb távolítsd el "
-"LVM adatait."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
 msgid "Logical Volume Management"
-msgstr "Logikai kötetkezelés (LVM)"
+msgstr ""
 
 #. Type: note
 #. Description
@@ -1107,9 +915,6 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
-"A rendszergazdák gyakori esete, hogy egy lemez-partíción (persze, mindig a "
-"legfontosabbon) túl kevés hely marad, míg mások kihasználatlanok. A Logikai "
-"kötetkezelő (LVM) megkönnyítheti ezt a helyzetet."
 
 #. Type: note
 #. Description
@@ -1123,12 +928,6 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
-"Az LVM segítségével lemez vagy partíció eszközökből (\"fizikai kötetek\") "
-"virtuális lemezek (\"kötetcsoportok\") képezhetők, melyek virtuális "
-"partíciókká oszthatók (\"logikai kötetek\"). A kötetcsoportok és logikai "
-"kötetek több fizikai lemezt átfoghatnak. Új fizikai kötetek is bármikor "
-"adhatók egy kötetcsoporthoz, a logikai kötetek pedig bármikor megnövelhetők "
-"a kötetcsoport kihasználatlan helye erejéig."
 
 #. Type: note
 #. Description
@@ -1140,6 +939,3 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
-"Az LVM beállító menü elemeivel szerkeszthetők a kötetcsoportok és logikai "
-"kötetek. A fő partíció kezelő menübe visszatérve a logikai kötetek a normál "
-"partíciókhoz hasonlóan jelennek meg és kezelhetők."
