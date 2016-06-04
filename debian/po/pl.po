@@ -3,52 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Polish messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# Copyright (C) 2004-2010 Bartosz Feński <fenio@debian.org>
-#
-#
-# Translations from iso-codes:
-#     Translations taken from ICU SVN on 2007-09-09
-#
-#      Translations from KDE:
-#      - Jacek Stolarczyk <jacek@mer.chemia.polsl.gliwice.pl>
-#
-#   Tobias Toedter <t.toedter@gmx.net>, 2007.
-#   Jakub Bogusz <qboosh@pld-linux.org>, 2009-2011.
-#      Alastair McKinstry <mckinstry@computer.org>, 2001.
-#      Alastair McKinstry, <mckinstry@debian.org>, 2004.
-#      Andrzej M. Krzysztofowicz <ankry@mif.pg.gda.pl>, 2007.
-#      Cezary Jackiewicz <cjackiewicz@poczta.onet.pl>, 2000-2001.
-#      Free Software Foundation, Inc., 2000-2010.
-#      Free Software Foundation, Inc., 2004-2009.
-#      GNOME PL Team <translators@gnome.pl>, 2001.
-#      Jakub Bogusz <qboosh@pld-linux.org>, 2007-2011.
-#      Tomasz Z. Napierala <zen@debian.linux.org.pl>, 2004, 2006.
-# Marcin Owsiany <porridge@debian.org>, 2011.
-# Michał Kułach <michal.kulach@gmail.com>, 2012, 2013, 2014, 2015.
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Polish <debian-l10n-polish@lists.debian.org>\n"
-"Language: pl\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
-"|| n%100>=20) ? 1 : 2);\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr "Uruchamianie programu partycjonującego"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -58,28 +18,28 @@ msgstr "Uruchamianie programu partycjonującego"
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr "Proszę czekać..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr "Przeszukiwanie dysków..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr "Wykrywanie systemów plików..."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr "Urządzenie zajęte"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -89,15 +49,13 @@ msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
 msgstr ""
-"Nie można dokonać żadnych modyfikacji na urządzeniu ${DEVICE} z "
-"następujących powodów:"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr "Partycja zajęta"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -110,8 +68,6 @@ msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
 msgstr ""
-"Nie można dokonać żadnych modyfikacji na partycji #${PARTITION} urządzenia "
-"${DEVICE} z następujących powodów:"
 
 #. Type: select
 #. Description
@@ -123,17 +79,13 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
-"To jest podgląd aktualnie skonfigurowanych partycji i punktów montowania. "
-"Wybierz partycję by zmodyfikować jej ustawienia (system plików, punkt "
-"montowania itd.), wolną przestrzeń by dodać nową partycję lub urządzenie by "
-"zainicjalizować jego tablicę partycji."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr "Kontynuować instalację?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -141,7 +93,7 @@ msgstr "Kontynuować instalację?"
 #: ../partman-base.templates:10001
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
-msgstr "Brak zmian w tablicy partycji i brak systemów plików do utworzenia."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -151,9 +103,6 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
-"Jeśli zamierzasz użyć aktualnie utworzonych systemów plików, miej na "
-"względzie, że istniejące pliki mogą sprawić, że instalacja systemu "
-"podstawowego się nie powiedzie."
 
 #. Type: boolean
 #. Description
@@ -163,7 +112,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr "Zapisać zmiany na dyskach?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -176,8 +125,6 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
-"Jeśli kontynuujesz, zmiany wyświetlone poniżej zostaną zapisane na dyskach. "
-"W przeciwnym razie możliwe będzie dokonanie kolejnych zmian ręcznie."
 
 #. Type: boolean
 #. Description
@@ -187,16 +134,13 @@ msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
 msgstr ""
-"UWAGA: Ta operacja zniszczy wszelkie dane na partycjach wybranych do "
-"usunięcia jak i na wszystkich partycjach na których będzie założony nowy "
-"system plików."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr "Następujące partycje zostaną sformatowane:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -204,7 +148,7 @@ msgstr "Następujące partycje zostaną sformatowane:"
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr "partycja #${PARTITION} urządzenia ${DEVICE} jako ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -213,35 +157,35 @@ msgstr "partycja #${PARTITION} urządzenia ${DEVICE} jako ${TYPE}"
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr "${DEVICE} jako ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr "Tablice partycji następujących urządzeń zostały zmienione:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr "Co chcesz zrobić z tym urządzeniem:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr "Jak wykorzystać tę wolną przestrzeń:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr "Ustawienia partycji:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -251,57 +195,55 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"Modyfikujesz partycję #${PARTITION} urządzenia ${DEVICE}. ${OTHERINFO} "
-"${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr "Ta partycja jest sformatowana z wykorzystaniem ${FILESYSTEM}."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr "Nie znaleziono istniejącego systemu plików na tej partycji."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr "Wszelkie dane na nim ZOSTANĄ ZNISZCZONE!"
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Partycja zaczyna się od ${FROMCHS}, a kończy na ${TOCHS}."
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Wolna przestrzeń zaczyna się od ${FROMCHS}, a kończy na ${TOCHS}."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr "Formatowanie partycji"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr "Przetwarzanie..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -311,28 +253,28 @@ msgstr "Przetwarzanie..."
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr "Pokaż informacje o Cylindrach/Głowicach/Sektorach"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
 msgid "Done setting up the partition"
-msgstr "Zakończono ustawianie partycji"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr "Zakończ partycjonowanie i zapisz zmiany na dysku"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr "Cofnij zmiany w partycjach"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -340,7 +282,7 @@ msgstr "Cofnij zmiany w partycjach"
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr "Zrzuć informacje o partycji do %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -348,7 +290,7 @@ msgstr "Zrzuć informacje o partycji do %s"
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr "WOLNA PRZESTRZEŃ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -356,7 +298,7 @@ msgstr "WOLNA PRZESTRZEŃ"
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr "bezużyt."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -364,7 +306,7 @@ msgstr "bezużyt."
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr "główna"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -372,7 +314,7 @@ msgstr "główna"
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr "logiczna"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -380,7 +322,7 @@ msgstr "logiczna"
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr "gł/log"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -393,7 +335,7 @@ msgstr "gł/log"
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr "nr %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -402,7 +344,7 @@ msgstr "nr %s"
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr "ATA%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -411,7 +353,7 @@ msgstr "ATA%s (%s)"
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr "ATA%s, partycja #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -420,7 +362,7 @@ msgstr "ATA%s, partycja #%s (%s)"
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr "IDE%s master (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -429,7 +371,7 @@ msgstr "IDE%s master (%s)"
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr "IDE%s slave (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -438,7 +380,7 @@ msgstr "IDE%s slave (%s)"
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr "IDE%s master, partycja #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -447,7 +389,7 @@ msgstr "IDE%s master, partycja #%s (%s)"
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr "IDE%s slave, partycja #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -455,7 +397,7 @@ msgstr "IDE%s slave, partycja #%s (%s)"
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr "SCSI%s (%s,%s,%s) (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -463,7 +405,7 @@ msgstr "SCSI%s (%s,%s,%s) (%s)"
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr "SCSI%s (%s,%s,%s), partycja #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -471,7 +413,7 @@ msgstr "SCSI%s (%s,%s,%s), partycja #%s (%s)"
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr "SCSI%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -479,7 +421,7 @@ msgstr "SCSI%s (%s)"
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr "SCSI%s, partycja #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -488,7 +430,7 @@ msgstr "SCSI%s, partycja #%s (%s)"
 #: ../partman-base.templates:51001
 #, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "Karta MMC/SD nr %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -497,7 +439,7 @@ msgstr "Karta MMC/SD nr %s (%s)"
 #: ../partman-base.templates:52001
 #, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "Karta MMC/SD nr %s, partycja nr %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -505,7 +447,7 @@ msgstr "Karta MMC/SD nr %s, partycja nr %s (%s)"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr "RAID%s urządzenie nr %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -513,7 +455,7 @@ msgstr "RAID%s urządzenie nr %s"
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr "Szyfrowany wolumin (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -522,7 +464,7 @@ msgstr "Szyfrowany wolumin (%s)"
 #: ../partman-base.templates:55001
 #, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr "Szeregowy ATA RAID %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -531,7 +473,7 @@ msgstr "Szeregowy ATA RAID %s (%s)"
 #: ../partman-base.templates:56001
 #, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "Szeregowy ATA RAID %s (partycja nr %s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -550,7 +492,7 @@ msgstr "Szeregowy ATA RAID %s (partycja nr %s)"
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr "Multipath %s (WWID %s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -558,7 +500,7 @@ msgstr "Multipath %s (WWID %s)"
 #: ../partman-base.templates:58001
 #, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "Multipath %s (partycja nr %s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -566,7 +508,7 @@ msgstr "Multipath %s (partycja nr %s)"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr "LVM VG %s, LV %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -574,7 +516,7 @@ msgstr "LVM VG %s, LV %s"
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr "Pula ZFS %s, wolumin %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -582,7 +524,7 @@ msgstr "Pula ZFS %s, wolumin %s"
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr "Loopback (loop%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -590,7 +532,7 @@ msgstr "Loopback (loop%s)"
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -598,7 +540,7 @@ msgstr "DASD %s (%s)"
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "DASD %s (%s), partycja #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -607,7 +549,7 @@ msgstr "DASD %s (%s), partycja #%s"
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr "Wirtualny dysk %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -616,14 +558,14 @@ msgstr "Wirtualny dysk %s (%s)"
 #: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "Wirtualny dysk %s, partycja #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr "Anuluj to menu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -631,4 +573,4 @@ msgstr "Anuluj to menu"
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr "Partycjonuj dyski"
+msgstr ""

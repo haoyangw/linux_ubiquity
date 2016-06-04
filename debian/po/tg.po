@@ -3,34 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-#
-# Debian Installer master translation file template
-# Don't forget to properly fill-in the header of PO files
-#
-# Debian Installer translators, please read the D-I i18n documentation
-# in doc/i18n/i18n.txt
-# Victor Ibragimov <victor.ibragimov@gmail.com>, 2013
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
-"Language: Tajik\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr "Оғозкунии абзори қисмбандӣ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -40,28 +18,28 @@ msgstr "Оғозкунии абзори қисмбандӣ"
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr "Лутфан, интизор шавед..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr "Сканкунии дискҳо..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr "Муайянкунии системаҳои файлӣ..."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr "Дастгоҳи истифодашуда"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -71,15 +49,13 @@ msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
 msgstr ""
-"Ба сабабҳои зерин, ягон тағйирот ба дастгоҳи ${DEVICE} татбиқ карда "
-"намешавад:"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr "Қисми диски истифодашуда"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -92,8 +68,6 @@ msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
 msgstr ""
-"Ба сабабҳои зерин, ягон тағйирот ба қисми диски #${PARTITION} дар дастгоҳи "
-"${DEVICE} татбиқ карда намешавад:"
 
 #. Type: select
 #. Description
@@ -105,17 +79,13 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
-"Ин хулосаи қисмҳои диск ва нуқтаҳои васлкунии дар айни ҳол конфигуратсия "
-"шудаи шумо мебошад. Қисми дискеро барои тағйир додани танзимоти он (системаи "
-"файлӣ, нуқтаи васлкунӣ ва ғайра), фазои озод барои эҷод кардани қисмҳо, ё ки "
-"дастгоҳ барои оғоз додани ҷадвали қисмбандии он интихоб кунед."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr "Насбро идома медиҳед?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -124,8 +94,6 @@ msgstr "Насбро идома медиҳед?"
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
 msgstr ""
-"Ягон ҷадвали қисмбандӣ тағйир дода намешавад ва эҷоди системаи файлӣ ба "
-"нақша гирифта намешавад."
 
 #. Type: boolean
 #. Description
@@ -135,9 +103,6 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
-"Агар шумо хоҳед, ки системаи файлии аллакай эҷодшударо истифода баред, "
-"эҳтиёт бошед, ки файлҳои мавҷудбуда метавонанд насби бомуваффақияти системаи "
-"асосиро қатъ кунанд."
 
 #. Type: boolean
 #. Description
@@ -147,7 +112,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr "Тағйиротро ба дискҳо захира мекунед?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -160,9 +125,6 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
-"Агар шумо идома диҳед, тағйироти дар поён номбаршуда ба дискҳо навишта "
-"мешавад. Агар шумо идома надиҳед, шумо метавонед тағйироти ояндаро ба таври "
-"дастӣ ворид кунед."
 
 #. Type: boolean
 #. Description
@@ -172,15 +134,13 @@ msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
 msgstr ""
-"ОГОҲӢ: Ин тамоми иттилоотро дар қисмҳои диски тозашуда, ва инчунин дар "
-"қисмҳои диске, ки бояд формат карда шаванд, вайрон мекунад."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr "Қисмҳои диски зерин формат карда мешаванд:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -188,7 +148,7 @@ msgstr "Қисмҳои диски зерин формат карда мешав�
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr "қисми диски #${PARTITION} дар ${DEVICE} ҳамчун ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -197,35 +157,35 @@ msgstr "қисми диски #${PARTITION} дар ${DEVICE} ҳамчун ${TYPE
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr "${DEVICE} ҳамчун ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr "Ҷадвалҳои қисмбандӣ дар дастгоҳҳои зерин тағйир дода шудаанд:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr "Амалҳои имконпазир барои ин дастгоҳ:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr "Тариқи истифодаи ин фазои холӣ:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr "Танзимоти қисмбандӣ:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -235,57 +195,55 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"Шумо қисми диски #${PARTITION}-ро дар ${DEVICE} таҳрир карда истодаед. "
-"${OTHERINFO} ${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr "Ин қисми диск бо ${FILESYSTEM} формат карда шудааст."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr "Системаи файлии мавҷудбуда дар ин қисми диск муайян карда шуд."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr "Ҳамаи иттилоот дар он НЕСТ КАРДА МЕШАВАД!"
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Қисми диск дар ${FROMCHS} оғоз ва дар ${TOCHS} хотима меёбад."
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Фазои озод дар ${FROMCHS} оғоз ва дар ${TOCHS} хотима меёбад."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr "Форматкунии қисмҳои диск"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr "Иҷро шуда истодааст..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -295,28 +253,28 @@ msgstr "Иҷро шуда истодааст..."
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr "Намоиш додани иттилооти Силиндр/Сарварақ/Қитъа"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
 msgid "Done setting up the partition"
-msgstr "Танзими қисмбандӣ ба анҷом расид"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr "Ба анҷом расонидани қисмбандӣ ва навиштани тағйирот ба диск"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr "Ботил сохтани тағйироти қисмҳои диск"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -324,7 +282,7 @@ msgstr "Ботил сохтани тағйироти қисмҳои диск"
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr "Нигоҳ доштани иттилооти қисми диск дар %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -332,7 +290,7 @@ msgstr "Нигоҳ доштани иттилооти қисми диск дар 
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr "ФАЗОИ ХОЛӢ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -340,7 +298,7 @@ msgstr "ФАЗОИ ХОЛӢ"
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr "ноустувор"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -348,7 +306,7 @@ msgstr "ноустувор"
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr "асосӣ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -356,7 +314,7 @@ msgstr "асосӣ"
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr "мантиқӣ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -364,7 +322,7 @@ msgstr "мантиқӣ"
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr "pri/log"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -377,7 +335,7 @@ msgstr "pri/log"
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr "#"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -386,7 +344,7 @@ msgstr "#"
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr "ATA ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -395,7 +353,7 @@ msgstr "ATA ()"
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr "ATA, қисми диск # ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -404,7 +362,7 @@ msgstr "ATA, қисми диск # ()"
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr "IDE master ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -413,7 +371,7 @@ msgstr "IDE master ()"
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr "IDE slave ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -422,7 +380,7 @@ msgstr "IDE slave ()"
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr "IDE master, қисми диск # ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -431,7 +389,7 @@ msgstr "IDE master, қисми диск # ()"
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr "IDE slave, қисми диск # ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -439,7 +397,7 @@ msgstr "IDE slave, қисми диск # ()"
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr "SCSI (,,) ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -447,7 +405,7 @@ msgstr "SCSI (,,) ()"
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr "SCSI (,,), қисми диск # ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -455,7 +413,7 @@ msgstr "SCSI (,,), қисми диск # ()"
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr "SCSI ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -463,7 +421,7 @@ msgstr "SCSI ()"
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr "SCSI, қисми диск # ()"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -472,7 +430,7 @@ msgstr "SCSI, қисми диск # ()"
 #: ../partman-base.templates:51001
 #, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "Корти MMC/SD #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -481,7 +439,7 @@ msgstr "Корти MMC/SD #%s (%s)"
 #: ../partman-base.templates:52001
 #, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "Корти MMC/SD #%s, қисми диски #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -489,7 +447,7 @@ msgstr "Корти MMC/SD #%s, қисми диски #%s (%s)"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr "Дастгоҳи RAID%s #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -497,7 +455,7 @@ msgstr "Дастгоҳи RAID%s #%s"
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr "Ҳаҷми рамздор (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -506,7 +464,7 @@ msgstr "Ҳаҷми рамздор (%s)"
 #: ../partman-base.templates:55001
 #, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr "ATA RAID сериягӣ: %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -515,7 +473,7 @@ msgstr "ATA RAID сериягӣ: %s (%s)"
 #: ../partman-base.templates:56001
 #, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "ATA RAID сериягӣ: %s (қисми диски #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -534,7 +492,7 @@ msgstr "ATA RAID сериягӣ: %s (қисми диски #%s)"
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr "Бисёрмасир %s (WWID %s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -542,7 +500,7 @@ msgstr "Бисёрмасир %s (WWID %s)"
 #: ../partman-base.templates:58001
 #, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "Бисёрмасир %s (қисми диски #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -550,7 +508,7 @@ msgstr "Бисёрмасир %s (қисми диски #%s)"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr "LVM VG %s, LV %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -558,7 +516,7 @@ msgstr "LVM VG %s, LV %s"
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr "Ҳавзаи ZFS %s, ҳаҷми %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -566,7 +524,7 @@ msgstr "Ҳавзаи ZFS %s, ҳаҷми %s"
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr "Ҳалқа (loop%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -574,7 +532,7 @@ msgstr "Ҳалқа (loop%s)"
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -582,7 +540,7 @@ msgstr "DASD %s (%s)"
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "DASD %s (%s), қисми диски #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -591,7 +549,7 @@ msgstr "DASD %s (%s), қисми диски #%s"
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr "Диски виртуалии %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -600,14 +558,14 @@ msgstr "Диски виртуалии %s (%s)"
 #: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "Диски виртуалии %s, қисми диски #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr "Бекор кардани ин меню"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -615,4 +573,4 @@ msgstr "Бекор кардани ин меню"
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr "Дискҳои қисмбандӣ"
+msgstr ""

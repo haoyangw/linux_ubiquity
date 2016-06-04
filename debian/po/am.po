@@ -3,36 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Amharic translation for debian-installer
-# This file is distributed under the same license as the debian-installer package.
-# tegegne tefera <tefera@mekuria.com>, 2006.
-#
-#
-# Translations from iso-codes:
-#   Alastair McKinstry <mckinstry@debian.org>, 2004.
-#   Data taken from ICU-2.8; contributed by:
-#   - Daniel Yacob <yacob@geez.org>, Ge'ez Frontier Foundation
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: 2014-04-04 22:07+0100\n"
-"Last-Translator: Tegegne Tefera <tefera@mekuria.com>\n"
-"Language-Team: Amharic <linux-ethiopia@googlegroups.com>\n"
-"Language: am\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: n>1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr "ከፋይ ስልትን በማስነሳት ላይ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -42,28 +18,28 @@ msgstr "ከፋይ ስልትን በማስነሳት ላይ"
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr "እባክዎን ይጠብቁ..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr "ዲስኮችን በማግኘት ላይ"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr "የፋይል ስርዓቶች በመፈለግ ላይ..."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr "ቁስ በስራ ላይ"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -72,14 +48,14 @@ msgstr "ቁስ በስራ ላይ"
 msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
-msgstr "በሚቀጥሉት ምክንያቶች በአካል ${DEVICE} ላይ ምንም ለውጥ ማድረግ አይቻልም።"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr "ክፋዩ በስራ ላይ"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -91,7 +67,7 @@ msgstr "ክፋዩ በስራ ላይ"
 msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
-msgstr "በሚቀጥሉት ምክንያቶች በአካል ${DEVICE} ክፋይ #${PARTITION} ላይ ምንም ለውጥ ማድረግ አይቻልም።"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -103,15 +79,13 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
-"ይህ አሁን ያለው የክፋዮችና የመጫኛ ጣቢያቸው አዘገጃጀት ነው። (የፋይል ስርዓቱን፣ የመጫኛ ጣቢያውን...ወዘተ) ለመቀየር "
-"ክፋይ፤ አዲስ ክፋይ ለመፍጠር ባዶ ቦታ፤ የክፋይ ሰንጠረዡን ለማስነሳት አካሉን ይምረጡ። "
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr "ተከላው ይቀጥል?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -119,7 +93,7 @@ msgstr "ተከላው ይቀጥል?"
 #: ../partman-base.templates:10001
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
-msgstr "ምንም የክፋይ ሰንጠረዥ ለውጥ ወይም የፋይል ስርዓት ፈጠራ መርሃግብር አልተቀየሰም።"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -129,8 +103,6 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
-"ያለ የፋይል ስርዓትን ለመጠቀም ከፈለጉ ከቀድሞው የነበሩ ፋይሎች ስርዓቱ በተሳካ ሁኔታ እንዳይተከል እንቅፋት ሊሆኑ "
-"እንደሚችሉ ይወቁ።"
 
 #. Type: boolean
 #. Description
@@ -140,7 +112,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr "ለውጡን ዲስኩ ውስጥ ይጻፍ?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -152,7 +124,7 @@ msgstr "ለውጡን ዲስኩ ውስጥ ይጻፍ?"
 msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
-msgstr "ከቀጠሉበት ከታች የተዘረዘሩት ለውጦች ዲስኩ ላይ ይጻፋሉ። ያለዚያ በእጅ ተጨማሪ ለውጦችን ማድረግ ይችላሉ።"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -161,14 +133,14 @@ msgstr "ከቀጠሉበት ከታች የተዘረዘሩት ለውጦች ዲስ�
 msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
-msgstr "ማስጥተንቀቂያ፦ ይህ በተሰረዙና በሚሟሹ ክፋዮች ላይ ያለውን ሁሉንም ዴታ ያጠፋል።"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr "የሚቀጥሉት ክፋዮች ለሟሹ ነው፤"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -176,7 +148,7 @@ msgstr "የሚቀጥሉት ክፋዮች ለሟሹ ነው፤"
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr "የ${DEVICE} ክፋይ #${PARTITION} አይነት ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -185,35 +157,35 @@ msgstr "የ${DEVICE} ክፋይ #${PARTITION} አይነት ${TYPE}"
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr "${DEVICE} እንደ ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr "የሚቀጥለው አካል የክፋይ ሠንጠሬዥ ተቀይሯል፦"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr "በዚህ አካል ምን ይደረግ፦"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr "ይህ ባዶ ቦታ ለምን ጥቅም ይዋል፦"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr "ክፋይ ስየማዎች፦"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -223,56 +195,55 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"በ${DEVICE} ላይ የሚገኘውን ክፋይ #${PARTITION} በማረም ላይ ነዎት። ${OTHERINFO} ${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr "ክፍዩ በ${FILESYSTEM} ፋይል ስርዓት ተሟሿል."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr "እዚህ ክፋይ ላይ ምንም የፋይል ስርዓት አልተገኘም፡፡"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr "በውስጡ ያለ መረጃ በሙሉ ይደመሰሳል!"
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "ክፋዩ ከ ${FROMCHS} ላይ ተነስቶ ${TOCHS} ላይ ያልቃል."
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "ባዶ ቦታው ከ${FROMCHS} ጀምሮ  ከ${TOCHS}ላይ ያልቃል."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr "ክፋዮች በማሟሸት ላይ"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr "በማስኬድ ላይ..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -282,28 +253,28 @@ msgstr "በማስኬድ ላይ..."
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr "የCylinder/Head/Sector መረጃ አሳይ"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
 msgid "Done setting up the partition"
-msgstr "መከፋፈሉን ጨርሷል"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr "ለውጡን ዲስኩ ውስጥ ይጻፍና ዲስክ ማካፈሉ ይለቅ"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr "ክፋዮች ላይ የተደረገው ለውጥ ይቅር"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -311,7 +282,7 @@ msgstr "ክፋዮች ላይ የተደረገው ለውጥ ይቅር"
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr "የክፋይ መረጃውን %s ውስጥ ክተት"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -319,7 +290,7 @@ msgstr "የክፋይ መረጃውን %s ውስጥ ክተት"
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr "ባዶ ቦታ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -327,7 +298,7 @@ msgstr "ባዶ ቦታ"
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr "ጥቅም ላይ የማይውል"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -335,7 +306,7 @@ msgstr "ጥቅም ላይ የማይውል"
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr "ዋና ክፋይ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -343,7 +314,7 @@ msgstr "ዋና ክፋይ"
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr "ንዑስ ክፋይ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -351,7 +322,7 @@ msgstr "ንዑስ ክፋይ"
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr "pri/log"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -364,7 +335,7 @@ msgstr "pri/log"
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr "#%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -373,7 +344,7 @@ msgstr "#%s"
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr "ATA%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -382,7 +353,7 @@ msgstr "ATA%s (%s)"
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr "ATA%s, ክፋይ #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -391,7 +362,7 @@ msgstr "ATA%s, ክፋይ #%s (%s)"
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr "IDE%s ቀዳሚ (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -400,7 +371,7 @@ msgstr "IDE%s ቀዳሚ (%s)"
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr "IDE%s ተከታይ (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -409,7 +380,7 @@ msgstr "IDE%s ተከታይ (%s)"
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr "IDE%s ቀዳሚ, ክፋይ #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -418,7 +389,7 @@ msgstr "IDE%s ቀዳሚ, ክፋይ #%s (%s)"
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr "IDE%s ተከታይ, ክፋይ #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -426,7 +397,7 @@ msgstr "IDE%s ተከታይ, ክፋይ #%s (%s)"
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr "SCSI%s (%s,%s,%s) (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -434,7 +405,7 @@ msgstr "SCSI%s (%s,%s,%s) (%s)"
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr "SCSI%s (%s,%s,%s), ክፋይ #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -442,7 +413,7 @@ msgstr "SCSI%s (%s,%s,%s), ክፋይ #%s (%s)"
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr "SCSI%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -450,25 +421,25 @@ msgstr "SCSI%s (%s)"
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr "SCSI%s (%s,%s,%s), ክፋይ #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. For example MMC/SD card #1 (mmcblk0)
 #. :sl3:
 #: ../partman-base.templates:51001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. For example MMC/SD card #1, partition #2 (mmcblk0p2)
 #. :sl3:
 #: ../partman-base.templates:52001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "SCSI%s (%s,%s,%s), ክፋይ #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -476,7 +447,7 @@ msgstr "SCSI%s (%s,%s,%s), ክፋይ #%s (%s)"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr "RAID%s አካል #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -484,7 +455,7 @@ msgstr "RAID%s አካል #%s"
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr "የተመሰጠረ ይዘት (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -493,7 +464,7 @@ msgstr "የተመሰጠረ ይዘት (%s)"
 #: ../partman-base.templates:55001
 #, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr "Serial ATA RAID %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -502,7 +473,7 @@ msgstr "Serial ATA RAID %s (%s)"
 #: ../partman-base.templates:56001
 #, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "Serial ATA RAID %s (partition #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -521,7 +492,7 @@ msgstr "Serial ATA RAID %s (partition #%s)"
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr "ባለብዙዱካ %s (WWID %s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -529,7 +500,7 @@ msgstr "ባለብዙዱካ %s (WWID %s)"
 #: ../partman-base.templates:58001
 #, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "ባለብዙዱካ አካል %s (partition #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -537,7 +508,7 @@ msgstr "ባለብዙዱካ አካል %s (partition #%s)"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr "LVM VG %s, LV %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -553,7 +524,7 @@ msgstr ""
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr "Loopback (loop%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -561,7 +532,7 @@ msgstr "Loopback (loop%s)"
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -569,7 +540,7 @@ msgstr "DASD %s (%s)"
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "DASD %s (%s), ክፋይ #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -585,16 +556,16 @@ msgstr ""
 #. eg. Virtual disk 1, partition #1 (xvda1)
 #. :sl4:
 #: ../partman-base.templates:65001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "IDE%s ተከታይ, ክፋይ #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr "ይህንን ምናሌ አጥፋ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -602,4 +573,4 @@ msgstr "ይህንን ምናሌ አጥፋ"
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr "ተሟሽ ዲስክ"
+msgstr ""

@@ -3,34 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of se.po to Northern Saami
-#
-# Debian Installer master translation file template
-# Don't forget to properly fill-in the header of PO files#
-# Debian Installer translators, please read the D-I i18n documentation
-# in doc/i18n/i18n.txt#
-#
-# Børre Gaup <boerre@skolelinux.no>, 2006, 2010.
-msgid ""
-msgstr ""
-"Project-Id-Version: se\n"
-"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: 2010-12-31 02:09+0100\n"
-"Last-Translator: Børre Gaup <boerre@skolelinux.no>\n"
-"Language-Team: Northern Sami <i18n-sme@lister.ping.uio.no>\n"
-"Language: se\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr "Álggaheamen partišuvdnaprográmma"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -40,28 +18,28 @@ msgstr "Álggaheamen partišuvdnaprográmma"
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr "Vuorddes …"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr "Ohcamin garraskearruid čađa …"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr "Áicamin fiilavuogádagaid …"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr "Ovttadat mii geavahuvvo"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -77,7 +55,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr "Partišuvdna mii geavahuvvo"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -101,17 +79,13 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
-"Dás oainnát dálá heivehuvvon partišuvnnaid ja čatnanbáikkiid. Vállje "
-"partišuvnna jus háliidat rievdadit dan heivehusaid( fiilavuogádaga, "
-"čoahkkananbáikki, jna), dahje guorus báikki ráhkadan dihte partišuvnnaid "
-"dahje ovttadaga jus háliidat ráhkadit dan partišuvdnatabealla."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr "Háliidatgo joatkit sajáiduhttimis?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -138,7 +112,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr "Čále rievdadusat skerrui?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -151,8 +125,6 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
-"Jus joatkkát, de rievdadusat maid oainnát listtus čálihuvvojit skearruide. "
-"Muđuid don sáhtát ieš dahkat eanet rievdadusaid maŋileabbut."
 
 #. Type: boolean
 #. Description
@@ -162,8 +134,6 @@ msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
 msgstr ""
-"VÁRUHUS: Dát bilida visot dataid buot partišuvnnain maid leat váldán eret ja "
-"buot dain maid formaterejuvvot."
 
 #. Type: text
 #. Description
@@ -177,11 +147,8 @@ msgstr ""
 #. :sl2:
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
-#, fuzzy
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
 msgstr ""
-"Ráhkadeamen ${TYPE}-fiilavuogádaga partišuvdnanr. ${PARTITION}:s ${DEVICE}:s "
-"…"
 
 #. Type: text
 #. Description
@@ -204,32 +171,30 @@ msgstr ""
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr "Man láhkai áiggut geavahit dán ovttadaga:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr "Man láhkái áiggut geavahit guorus saji:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr "Partišuvdnaheivehusat:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
-#, fuzzy
 msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"Dárkkisteamen ext3 fiilavuogádaga partišuvdnanr. ${PARTITION}:s ${DEVICE}:s …"
 
 #. Type: text
 #. Description
@@ -242,9 +207,8 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
-#, fuzzy
 msgid "No existing file system was detected in this partition."
-msgstr "Dán partišuvnna fiilavuogádaga namahus."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -272,14 +236,14 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr "Formateremin partišuvnnaid"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr "Gieđahallamin …"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -295,31 +259,30 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
-#, fuzzy
 msgid "Done setting up the partition"
-msgstr "Álggaheamen partišuvdnaprográmma"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr "Gearggat partišunerema ja čále rievdadusaid garraskerrui"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr "Gáđa rievdadusat mat leat dáhkon partišuvnnaide"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:34001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Dump partition info in %s"
-msgstr "Eai gávdnon partišunerehahtti media"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -327,7 +290,7 @@ msgstr "Eai gávdnon partišunerehahtti media"
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr "GUORUS SADJI"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -335,7 +298,7 @@ msgstr "GUORUS SADJI"
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr "ii geavahahtti"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -343,7 +306,7 @@ msgstr "ii geavahahtti"
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr "primára"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -351,7 +314,7 @@ msgstr "primára"
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr "logalaš"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -359,7 +322,7 @@ msgstr "logalaš"
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr "pri/log"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -372,7 +335,7 @@ msgstr "pri/log"
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr "#%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -381,7 +344,7 @@ msgstr "#%s"
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr "ATA %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -390,7 +353,7 @@ msgstr "ATA %s (%s)"
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr "ATA %s, partišuvdna nr. %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -399,7 +362,7 @@ msgstr "ATA %s, partišuvdna nr. %s (%s)"
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr "IDE%s master (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -408,7 +371,7 @@ msgstr "IDE%s master (%s)"
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr "IDE%s slave (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -417,7 +380,7 @@ msgstr "IDE%s slave (%s)"
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr "IDE%s master, partišuvdna%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -426,7 +389,7 @@ msgstr "IDE%s master, partišuvdna%s (%s)"
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr "IDE%s šláva, partišuvdna nr.%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -434,7 +397,7 @@ msgstr "IDE%s šláva, partišuvdna nr.%s (%s)"
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr "SCSI%s (%s,%s,%s) (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -442,7 +405,7 @@ msgstr "SCSI%s (%s,%s,%s) (%s)"
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr "SCSI%s (%s,%s,%s), partišuvdna nr.%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -450,7 +413,7 @@ msgstr "SCSI%s (%s,%s,%s), partišuvdna nr.%s (%s)"
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr "SCSI %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -458,25 +421,25 @@ msgstr "SCSI %s (%s)"
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr "SCSI %s, partišuvdna nr. %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. For example MMC/SD card #1 (mmcblk0)
 #. :sl3:
 #: ../partman-base.templates:51001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. For example MMC/SD card #1, partition #2 (mmcblk0p2)
 #. :sl3:
 #: ../partman-base.templates:52001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "SCSI %s, partišuvdna nr. %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -484,7 +447,7 @@ msgstr "SCSI %s, partišuvdna nr. %s (%s)"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr "RAID%s-ovttadatnr.%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -492,7 +455,7 @@ msgstr "RAID%s-ovttadatnr.%s"
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr "Krypterejuvvon voluma (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -508,9 +471,9 @@ msgstr ""
 #. For example: Serial ATA RAID isw_dhiiedgihc_Volume01 (partition #1)
 #. :sl3:
 #: ../partman-base.templates:56001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "DASD %s (%s), partišuvdnanr.%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -535,9 +498,9 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../partman-base.templates:58001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "DASD %s (%s), partišuvdnanr.%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -545,7 +508,7 @@ msgstr "DASD %s (%s), partišuvdnanr.%s"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr "LVM-VG %s, LV %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -561,7 +524,7 @@ msgstr ""
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr "Loopback (loop%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -569,7 +532,7 @@ msgstr "Loopback (loop%s)"
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -577,7 +540,7 @@ msgstr "DASD %s (%s)"
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "DASD %s (%s), partišuvdnanr.%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -593,16 +556,16 @@ msgstr ""
 #. eg. Virtual disk 1, partition #1 (xvda1)
 #. :sl4:
 #: ../partman-base.templates:65001
-#, fuzzy, no-c-format
+#, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "IDE%s šláva, partišuvdna nr.%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr "Guođe dán fálu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -610,4 +573,4 @@ msgstr "Guođe dán fálu"
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr "Partišunere garraskearruid"
+msgstr ""

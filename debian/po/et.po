@@ -3,49 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Estonian translation of Debian-installer
-#
-# This translation is released under the same licence as the debian-installer.
-#
-# Siim Põder <siim@p6drad-teel.net>, 2007.
-#
-# Thanks to following Ubuntu Translators for review and fixes:
-#     Laur Mõtus
-#     Heiki Nooremäe
-#     tabbernuk
-#
-#
-# Translations from iso-codes:
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#   Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
-#   Free Software Foundation, Inc., 2000, 2004, 2006
-#   Hasso Tepper <hasso@estpak.ee>, 2006.
-#   Margus Väli <mvali@hot.ee>, 2000.
-#   Siim Põder <windo@p6drad-teel.net>, 2006.
-#   Tõivo Leedjärv <leedjarv@interest.ee>, 2000, 2001, 2008.
-#   Mattias Põldaru <mahfiaz@gmail.com>, 2009-2012, 2014.
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
-"POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Estonian <>\n"
-"Language: et\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n!=1);\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr "Partitsioneerija käivitumine"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -55,28 +18,28 @@ msgstr "Partitsioneerija käivitumine"
 #. :sl2:
 #: ../partman-base.templates:2001 ../partman-base.templates:25001
 msgid "Please wait..."
-msgstr "Palun oota..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:3001
 msgid "Scanning disks..."
-msgstr "Ketaste skannimine..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:4001
 msgid "Detecting file systems..."
-msgstr "Failisüsteemide tuvastamine..."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:5001
 msgid "Device in use"
-msgstr "Kasutatav seade"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -86,15 +49,13 @@ msgid ""
 "No modifications can be made to the device ${DEVICE} for the following "
 "reasons:"
 msgstr ""
-"Järgnevatel põhjustel ei ole võimalik seadmega ${DEVICE} mingeid muudatusi "
-"läbi viia:"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-base.templates:6001
 msgid "Partition in use"
-msgstr "Kasutatav partitsioon"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -107,8 +68,6 @@ msgid ""
 "No modifications can be made to the partition #${PARTITION} of device "
 "${DEVICE} for the following reasons:"
 msgstr ""
-"Järgnevatel põhjustel pole võimalik seadme ${DEVICE} partitsioonile #"
-"${PARTITION} ühtki muudatust sisse viia:"
 
 #. Type: select
 #. Description
@@ -120,16 +79,13 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
-"See on ülevaade hetkel seadistatud partitsioonidest ja haakepunktidest. Vali "
-"partitsioon, mille sätteid muuta (failisüsteem, haakepunkt, jm); vaba ruum, "
-"et luua partitsioone; või seade, et luua partitsioonitabel."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-base.templates:10001
 msgid "Continue with the installation?"
-msgstr "Kas jätkata paigaldamist?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -138,8 +94,6 @@ msgstr "Kas jätkata paigaldamist?"
 msgid ""
 "No partition table changes and no creation of file systems have been planned."
 msgstr ""
-"Ühtki partitsioonitabeli muudatust ega uute failisüsteemide loomist pole "
-"planeeritud."
 
 #. Type: boolean
 #. Description
@@ -149,8 +103,6 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
-"Kui plaanid kasutada juba loodud failisüsteeme, võta teadmiseks, et "
-"olemasolevad failid võivad takistada edukat alussüsteemi paigaldamist."
 
 #. Type: boolean
 #. Description
@@ -160,7 +112,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr "Kas kirjutada muudatused ketastele?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -173,8 +125,6 @@ msgid ""
 "If you continue, the changes listed below will be written to the disks. "
 "Otherwise, you will be able to make further changes manually."
 msgstr ""
-"Kui sa jätkad, kirjutatakse loetletud muudatused ketastele. Vastasel juhul "
-"võid veel käsitsi muudatusi teha."
 
 #. Type: boolean
 #. Description
@@ -184,15 +134,13 @@ msgid ""
 "WARNING: This will destroy all data on any partitions you have removed as "
 "well as on the partitions that are going to be formatted."
 msgstr ""
-"ETTEVAATUST: See hävitab kõik andmed igal eemaldataval partitsioonil ning ka "
-"partitsioonidel, mida formaaditakse."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:13001
 msgid "The following partitions are going to be formatted:"
-msgstr "Järgnevad partitsioonid formaaditakse:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -200,7 +148,7 @@ msgstr "Järgnevad partitsioonid formaaditakse:"
 #. for example: "partition #6 of IDE0 master as ext3 journaling file system"
 #: ../partman-base.templates:14001
 msgid "partition #${PARTITION} of ${DEVICE} as ${TYPE}"
-msgstr "seadme ${DEVICE} partitsioon #${PARTITION} tüübina ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -209,35 +157,35 @@ msgstr "seadme ${DEVICE} partitsioon #${PARTITION} tüübina ${TYPE}"
 #. for example: "LVM VG Debian, LV Root as ext3 journaling file system"
 #: ../partman-base.templates:15001
 msgid "${DEVICE} as ${TYPE}"
-msgstr "${DEVICE} kui ${TYPE}"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr "Järgnevate seadmete partitsioonitabelid on muudetud:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:17001
 msgid "What to do with this device:"
-msgstr "Mida selle seadmega teha:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:18001
 msgid "How to use this free space:"
-msgstr "Kuidas seda vaba ruumi kasutada:"
+msgstr ""
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../partman-base.templates:19001
 msgid "Partition settings:"
-msgstr "Partitsiooni sätted:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -247,57 +195,55 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"Sa muudad ketta ${DEVICE} partitsiooni #${PARTITION}. ${OTHERINFO} "
-"${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr "See partitsioon on formaaditud kui ${FILESYSTEM}."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:21001
 msgid "No existing file system was detected in this partition."
-msgstr "Sellelt partitsioonilt ei tuvastatud ühtki failisüsteemi."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr "Kõik andmed sellel HÄVINEVAD!"
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:23001
 msgid "The partition starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Partitsioon algab ${FROMCHS} ja lõppeb ${TOCHS}."
+msgstr ""
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../partman-base.templates:24001
 msgid "The free space starts from ${FROMCHS} and ends at ${TOCHS}."
-msgstr "Vaba ruum algab ${FROMCHS} ja lõppeb ${TOCHS}."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:26001
 msgid "Partitions formatting"
-msgstr "Partitsioonide vormindamine"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:27001
 msgid "Processing..."
-msgstr "Töötlemine..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -307,28 +253,28 @@ msgstr "Töötlemine..."
 #. :sl2:
 #: ../partman-base.templates:29001 ../partman-base.templates:33001
 msgid "Show Cylinder/Head/Sector information"
-msgstr "Näita Silinder/Pea/Sektor informatsiooni"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:30001
 msgid "Done setting up the partition"
-msgstr "Partitsioon üles seatud"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:31001
 msgid "Finish partitioning and write changes to disk"
-msgstr "Partitsioneerimise lõpetamine ja muudatuste salvestamine kettale"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:32001
 msgid "Undo changes to partitions"
-msgstr "Tehtud muudatuste tagasivõtmine"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -336,7 +282,7 @@ msgstr "Tehtud muudatuste tagasivõtmine"
 #: ../partman-base.templates:34001
 #, no-c-format
 msgid "Dump partition info in %s"
-msgstr "Väljasta partitsiooni info faili %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -344,7 +290,7 @@ msgstr "Väljasta partitsiooni info faili %s"
 #. :sl1:
 #: ../partman-base.templates:35001
 msgid "FREE SPACE"
-msgstr "VABA RUUM"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -352,7 +298,7 @@ msgstr "VABA RUUM"
 #. :sl1:
 #: ../partman-base.templates:36001
 msgid "unusable"
-msgstr "kõlbmatu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -360,7 +306,7 @@ msgstr "kõlbmatu"
 #. :sl1:
 #: ../partman-base.templates:37001
 msgid "primary"
-msgstr "peamine"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -368,7 +314,7 @@ msgstr "peamine"
 #. :sl1:
 #: ../partman-base.templates:38001
 msgid "logical"
-msgstr "loog."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -376,7 +322,7 @@ msgstr "loog."
 #. :sl1:
 #: ../partman-base.templates:39001
 msgid "pri/log"
-msgstr "pea/loog"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -389,7 +335,7 @@ msgstr "pea/loog"
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr "#%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -398,7 +344,7 @@ msgstr "#%s"
 #: ../partman-base.templates:41001
 #, no-c-format
 msgid "ATA%s (%s)"
-msgstr "ATA%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -407,7 +353,7 @@ msgstr "ATA%s (%s)"
 #: ../partman-base.templates:42001
 #, no-c-format
 msgid "ATA%s, partition #%s (%s)"
-msgstr "ATA%s, partitsioon %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -416,7 +362,7 @@ msgstr "ATA%s, partitsioon %s (%s)"
 #: ../partman-base.templates:43001
 #, no-c-format
 msgid "IDE%s master (%s)"
-msgstr "IDE%s meister (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -425,7 +371,7 @@ msgstr "IDE%s meister (%s)"
 #: ../partman-base.templates:44001
 #, no-c-format
 msgid "IDE%s slave (%s)"
-msgstr "IDE%s sulane (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -434,7 +380,7 @@ msgstr "IDE%s sulane (%s)"
 #: ../partman-base.templates:45001
 #, no-c-format
 msgid "IDE%s master, partition #%s (%s)"
-msgstr "IDE%s meister, partitsioon #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -443,7 +389,7 @@ msgstr "IDE%s meister, partitsioon #%s (%s)"
 #: ../partman-base.templates:46001
 #, no-c-format
 msgid "IDE%s slave, partition #%s (%s)"
-msgstr "IDE%s sulane, partitsioon #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -451,7 +397,7 @@ msgstr "IDE%s sulane, partitsioon #%s (%s)"
 #: ../partman-base.templates:47001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s) (%s)"
-msgstr "SCSI%s (%s,%s,%s) (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -459,7 +405,7 @@ msgstr "SCSI%s (%s,%s,%s) (%s)"
 #: ../partman-base.templates:48001
 #, no-c-format
 msgid "SCSI%s (%s,%s,%s), partition #%s (%s)"
-msgstr "SCSI%s (%s,%s,%s), partitsioon #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -467,7 +413,7 @@ msgstr "SCSI%s (%s,%s,%s), partitsioon #%s (%s)"
 #: ../partman-base.templates:49001
 #, no-c-format
 msgid "SCSI%s (%s)"
-msgstr "SCSI%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -475,7 +421,7 @@ msgstr "SCSI%s (%s)"
 #: ../partman-base.templates:50001
 #, no-c-format
 msgid "SCSI%s, partition #%s (%s)"
-msgstr "SCSI%s, partitsioon %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -484,7 +430,7 @@ msgstr "SCSI%s, partitsioon %s (%s)"
 #: ../partman-base.templates:51001
 #, no-c-format
 msgid "MMC/SD card #%s (%s)"
-msgstr "MMC/SD kaart #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -493,7 +439,7 @@ msgstr "MMC/SD kaart #%s (%s)"
 #: ../partman-base.templates:52001
 #, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "MMC/SD kaart #%s, partitsioon #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -501,7 +447,7 @@ msgstr "MMC/SD kaart #%s, partitsioon #%s (%s)"
 #: ../partman-base.templates:53001
 #, no-c-format
 msgid "RAID%s device #%s"
-msgstr "RAID%s seade #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -509,7 +455,7 @@ msgstr "RAID%s seade #%s"
 #: ../partman-base.templates:54001
 #, no-c-format
 msgid "Encrypted volume (%s)"
-msgstr "Krüpteeritud köide (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -518,7 +464,7 @@ msgstr "Krüpteeritud köide (%s)"
 #: ../partman-base.templates:55001
 #, no-c-format
 msgid "Serial ATA RAID %s (%s)"
-msgstr "Serial ATA RAID %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -527,7 +473,7 @@ msgstr "Serial ATA RAID %s (%s)"
 #: ../partman-base.templates:56001
 #, no-c-format
 msgid "Serial ATA RAID %s (partition #%s)"
-msgstr "Serial ATA RAID %s (partitsioon #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -546,7 +492,7 @@ msgstr "Serial ATA RAID %s (partitsioon #%s)"
 #: ../partman-base.templates:57001
 #, no-c-format
 msgid "Multipath %s (WWID %s)"
-msgstr "Multipath %s (WWID %s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -554,7 +500,7 @@ msgstr "Multipath %s (WWID %s)"
 #: ../partman-base.templates:58001
 #, no-c-format
 msgid "Multipath %s (partition #%s)"
-msgstr "Multipath %s (partitsioon #%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -562,7 +508,7 @@ msgstr "Multipath %s (partitsioon #%s)"
 #: ../partman-base.templates:59001
 #, no-c-format
 msgid "LVM VG %s, LV %s"
-msgstr "LVM VG %s, LV %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -570,7 +516,7 @@ msgstr "LVM VG %s, LV %s"
 #: ../partman-base.templates:60001
 #, no-c-format
 msgid "ZFS pool %s, volume %s"
-msgstr "ZFS kogum %s, köide %s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -578,7 +524,7 @@ msgstr "ZFS kogum %s, köide %s"
 #: ../partman-base.templates:61001
 #, no-c-format
 msgid "Loopback (loop%s)"
-msgstr "Omapöörde (loop%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -586,7 +532,7 @@ msgstr "Omapöörde (loop%s)"
 #: ../partman-base.templates:62001
 #, no-c-format
 msgid "DASD %s (%s)"
-msgstr "DASD %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -594,7 +540,7 @@ msgstr "DASD %s (%s)"
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "DASD %s (%s), partitsioon #%s"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -603,7 +549,7 @@ msgstr "DASD %s (%s), partitsioon #%s"
 #: ../partman-base.templates:64001
 #, no-c-format
 msgid "Virtual disk %s (%s)"
-msgstr "Virtuaalketas %s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -612,14 +558,14 @@ msgstr "Virtuaalketas %s (%s)"
 #: ../partman-base.templates:65001
 #, no-c-format
 msgid "Virtual disk %s, partition #%s (%s)"
-msgstr "Virtuaalketas %s, partitsioon #%s (%s)"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-base.templates:66001
 msgid "Cancel this menu"
-msgstr "Loobu sellest menüüst"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -627,4 +573,4 @@ msgstr "Loobu sellest menüüst"
 #. :sl1:
 #: ../partman-base.templates:67001
 msgid "Partition disks"
-msgstr "Ketaste partitsioneerimine"
+msgstr ""
