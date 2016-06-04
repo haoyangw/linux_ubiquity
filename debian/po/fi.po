@@ -3,33 +3,64 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Finnish messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+# Thanks to laatu@lokalisointi.org.
+#
+#
+# Tommi Vainikainen <thv+debian@iki.fi>, 2003 - 2004.
+# Tapio Lehtonen <tale@debian.org>, 2004 - 2006.
+# Esko Arajärvi <edu@iki.fi>, 2007 - 2008, 2009, 2010.
+# Timo Jyrinki <timo.jyrinki@iki.fi>, 2012.
+#
+# Translations from iso-codes:
+# Copyright (C) 2007 Tobias Toedter <t.toedter@gmx.net>.
+#     Translations taken from ICU SVN on 2007-09-09
+# Tommi Vainikainen <Tommi.Vainikainen@iki.fi>, 2005-2010.
+# Copyright (C) 2005-2006, 2008-2010 Free Software Foundation, Inc.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
+"POT-Creation-Date: 2014-09-15 22:01+0000\n"
+"PO-Revision-Date: 2012-03-20 16:35+0200\n"
+"Last-Translator: Timo Jyrinki <timo.jyrinki@iki.fi>\n"
+"Language-Team: Finnish <debian-l10n-finnish@lists.debian.org>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr ""
+msgstr "Käyttämättömät fyysiset taltiot:"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr ""
+msgstr "Taltioryhmät:"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr ""
+msgstr "Käyttää fyysistä taltiota:"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr ""
+msgstr "Tarjoaa loogisen taltion:"
 
 #. Type: text
 #. Description
@@ -40,7 +71,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr ""
+msgstr "ei mikään"
 
 #. Type: text
 #. Description
@@ -51,7 +82,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr ""
+msgstr "ei mikään"
 
 #. Type: text
 #. Description
@@ -62,7 +93,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr ""
+msgstr "Tee loogisen taltiohallinnan (LVM) asetukset."
 
 #. Type: text
 #. Description
@@ -70,7 +101,7 @@ msgstr ""
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr ""
+msgstr "FLN"
 
 #. Type: text
 #. Description
@@ -78,7 +109,7 @@ msgstr ""
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr ""
+msgstr "Osio käytössä LVM:n taltioryhmässä ${VG}"
 
 #. Type: text
 #. Description
@@ -87,7 +118,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr ""
+msgstr "Näytä asetukset yksityiskohtaisesti"
 
 #. Type: text
 #. Description
@@ -96,7 +127,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr ""
+msgstr "Luo taltioryhmä"
 
 #. Type: text
 #. Description
@@ -105,7 +136,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr ""
+msgstr "Poista taltioryhmä"
 
 #. Type: text
 #. Description
@@ -114,7 +145,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr ""
+msgstr "Laajenna taltioryhmää"
 
 #. Type: text
 #. Description
@@ -123,7 +154,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr ""
+msgstr "Supista taltioryhmää"
 
 #. Type: text
 #. Description
@@ -132,7 +163,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr ""
+msgstr "Luo looginen taltio"
 
 #. Type: text
 #. Description
@@ -141,7 +172,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr ""
+msgstr "Poista looginen taltio"
 
 #. Type: text
 #. Description
@@ -150,14 +181,14 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr ""
+msgstr "Lopeta"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
-msgstr ""
+msgstr "Tallenna muutokset levyille ja tee LVM:n asetukset?"
 
 #. Type: boolean
 #. Description
@@ -168,6 +199,8 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
+"Ennen kuin loogisen taltiohallinnan asetukset voidaan tehdä, on muutokset "
+"osiointiin tallennettava levyille. Näitä muutoksia ei voi perua."
 
 #. Type: boolean
 #. Description
@@ -179,13 +212,17 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
+"Kun loogisen taltiohallinnan asetukset on tehty, asennuksen aikana ei ole "
+"enää mahdollista tehdä lisämuutoksia niiden levyjen osioille, joissa "
+"fyysiset taltiota sijaitsevat. Varmista, että nyt tehdyt osiot ovat "
+"sellaiset kuin haluat."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr ""
+msgstr "Säilytä nykyiset levyosiot ja tee LVM:n asetukset?"
 
 #. Type: boolean
 #. Description
@@ -197,34 +234,38 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
+"Kun loogisen taltiohallinnan asetukset on tehty, asennuksen aikana ei ole "
+"enää mahdollista tehdä lisämuutoksia niiden levyjen osioille, joissa "
+"fyysiset taltiota sijaitsevat. Varmista, että nyt tehdyt osiot ovat "
+"sellaiset kuin haluat."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr ""
+msgstr "Virhe loogisen taltiohallinnan asetuksissa"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
-msgstr ""
+msgstr "Tallennettaessa muutoksia levyille tapahtui virhe."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
-msgstr ""
+msgstr "Loogisen taltiohallinnan (LVM) asetusten teko on keskeytetty."
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr ""
+msgstr "fyysinen taltio LVM:lle"
 
 #. Type: text
 #. Description
@@ -232,21 +273,21 @@ msgstr ""
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr ""
+msgstr "LVM"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr ""
+msgstr "LVM:n asetustoiminto:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr ""
+msgstr "Yhteenveto käytössä olevista LVM:n asetuksista:"
 
 #. Type: select
 #. Description
@@ -258,27 +299,31 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
+" Vapaat fyysiset taltiot:  ${FREE_PVS}\n"
+" Käyt.  fyysiset taltiot:  ${USED_PVS}\n"
+" Taltioryhmät:             ${VGS}\n"
+" Loogiset taltiot:         ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr ""
+msgstr "Käytössä olevat LVM:n asetukset:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr ""
+msgstr "Uuden taltioryhmän laitteet:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr ""
+msgstr "Valitse uuden taltioryhmän laitteet."
 
 #. Type: multiselect
 #. Description
@@ -292,21 +337,21 @@ msgstr ""
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr ""
+msgstr "Voit valita yhden tai useamman laitteen."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr ""
+msgstr "Taltioryhmän nimi:"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr ""
+msgstr "Anna haluamasi nimi uudelle taltioryhmälle."
 
 #. Type: error
 #. Description
@@ -320,7 +365,7 @@ msgstr ""
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr ""
+msgstr "Fyysisiä taltioita ei ole valittu"
 
 #. Type: error
 #. Description
@@ -330,27 +375,28 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
+"Yhtään fyysistä taltiota ei valittu. Uuden taltioryhmän luonti keskeytettiin."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr ""
+msgstr "Taltioryhmän nimeä ei annettu"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
-msgstr ""
+msgstr "Taltioryhmälle ei ole annettu nimeä. Anna jokin nimi."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr ""
+msgstr "Taltioryhmän nimi on jo käytössä"
 
 #. Type: error
 #. Description
@@ -359,14 +405,14 @@ msgstr ""
 msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
-msgstr ""
+msgstr "Valittu taltioryhmän nimi on jo käytössä. Valitse jokin muu nimi."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr ""
+msgstr "Taltioryhmän nimi on jo laitenimenä"
 
 #. Type: error
 #. Description
@@ -376,20 +422,23 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
+"Valittu taltioryhmän nimi on jo käytössä laitenimenä. Valitse jokin muu nimi."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
+#, fuzzy
+#| msgid "Error while deleting volume group"
 msgid "Error while creating volume group"
-msgstr ""
+msgstr "Virhe poistettaessa taltioryhmää"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr ""
+msgstr "Taltioryhmää ${VG} ei voitu luoda."
 
 #. Type: error
 #. Description
@@ -411,20 +460,22 @@ msgstr ""
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
 msgstr ""
+"Tarkista tiedosto /var/log/syslog tai katso tarkempaa tietoa "
+"virtuaalikonsolista 4."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr ""
+msgstr "Poistettava taltioryhmä:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr ""
+msgstr "Valitse poistettava taltioryhmä."
 
 #. Type: error
 #. Description
@@ -441,7 +492,7 @@ msgstr ""
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr ""
+msgstr "Yhtään taltioryhmää ei löytynyt"
 
 #. Type: error
 #. Description
@@ -455,35 +506,35 @@ msgstr ""
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr ""
+msgstr "Yhtään taltioryhmää ei löytynyt."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr ""
+msgstr "Taltioryhmä saattaa olla jo poistettu."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr ""
+msgstr "Haluatko varmasti poistaa taltioryhmän?"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr ""
+msgstr "Vahvista taltioryhmän ${VG} poisto."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr ""
+msgstr "Virhe poistettaessa taltioryhmää"
 
 #. Type: error
 #. Description
@@ -493,41 +544,43 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
+"Valittua taltioryhmää ei voitu poistaa. Jotkin loogisista taltiosta "
+"saattavat olla parhaillaan käytössä."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr ""
+msgstr "Mitään taltioryhmää ei voida poistaa."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr ""
+msgstr "Laajennettava taltioryhmä:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr ""
+msgstr "Valitse laajennettava taltioryhmä."
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr ""
+msgstr "Taltioryhmään lisättävät laitteet:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
-msgstr ""
+msgstr "Valitse taltioryhmään lisättävät laitteet."
 
 #. Type: error
 #. Description
@@ -537,13 +590,15 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
+"Yhtään fyysistä taltiota ei valittu. Taltioryhmän laajentaminen "
+"keskeytettiin."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr ""
+msgstr "Virhe laajennettaessa taltioryhmää"
 
 #. Type: error
 #. Description
@@ -553,41 +608,42 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
+"Fyysistä taltiota ${PARTITION} ei voitu lisätä valittuun taltioryhmään."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr ""
+msgstr "Mitään taltioryhmää ei voida supistaa."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr ""
+msgstr "Supistettava taltioryhmä:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr ""
+msgstr "Valitse supistettava taltioryhmä."
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr ""
+msgstr "Taltioryhmästä poistettavat laitteet:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr ""
+msgstr "Valitse taltioryhmästä poistettavat laitteet."
 
 #. Type: error
 #. Description
@@ -596,13 +652,14 @@ msgstr ""
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
+"Yhtään fyysistä taltiota ei valittu. Taltioryhmän supistaminen keskeytettiin."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr ""
+msgstr "Virhe supistettaessa taltioryhmää"
 
 #. Type: error
 #. Description
@@ -612,6 +669,7 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
+"Fyysistä taltiota ${PARTITION} ei voitu poistaa valitusta taltioryhmästä."
 
 #. Type: error
 #. Description
@@ -622,27 +680,29 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
+"Uuden loogisen taltion luomiseen ei löytynyt vapaata taltioryhmää. Luo lisää "
+"fyysisiä taltioita ja taltioryhmiä tai supista jotain nykyistä taltioryhmää."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr ""
+msgstr "Loogisen taltion nimi:"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr ""
+msgstr "Anna haluamasi nimi uudelle loogiselle taltiolle."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr ""
+msgstr "Taltioryhmä:"
 
 #. Type: select
 #. Description
@@ -651,21 +711,21 @@ msgstr ""
 msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
-msgstr ""
+msgstr "Valitse mihin taltioryhmään uusi looginen taltio luodaan."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr ""
+msgstr "Loogisen taltion nimeä ei annettu"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
-msgstr ""
+msgstr "Loogiselle taltiolle ei ole annettu nimeä. Anna jokin nimi."
 
 #. Type: error
 #. Description
@@ -675,7 +735,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr ""
+msgstr "Virhe luotaessa uutta loogista taltiota"
 
 #. Type: error
 #. Description
@@ -685,13 +745,15 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
+"Nimi ${LV} on jo toisen loogisen taltion käytössä samassa taltioryhmässä "
+"(${VG})."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr ""
+msgstr "Loogisen taltion koko:"
 
 #. Type: string
 #. Description
@@ -702,6 +764,9 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
+"Anna uuden loogisen taltion koko. Koko voidaan ilmoittaa jossakin "
+"seuraavista muodoista: 10K (kilotavua), 10M (megatavua), 10G (gigatavua), "
+"10T (teratavua). Oletusyksikkö on megatavu."
 
 #. Type: error
 #. Description
@@ -711,62 +776,63 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
+"Ryhmään ${VG} ei voitu luoda uutta ${SIZE} kokoista loogista taltiota ${LV}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr ""
+msgstr "Yhtään loogista taltiota ei löytynyt"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr ""
+msgstr "Yhtään loogista taltiota ei löytynyt. Luo ensin looginen taltio."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr ""
+msgstr "Looginen taltio:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr ""
+msgstr "Valitse poistettava looginen taltio."
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr ""
+msgstr "taltioryhmässä ${VG}"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr ""
+msgstr "Virhe poistettaessa loogista taltiota"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr ""
+msgstr "Loogista taltiota ${LV} ei voitu poistaa taltioryhmästä ${VG}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr ""
+msgstr "Yhtään käytettävissä olevaa fyysistä taltiota ei löytynyt"
 
 #. Type: error
 #. Description
@@ -777,13 +843,16 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
+"Järjestelmästä ei löytynyt yhtään fyysistä taltiota (t.s. osiota). Kaikki "
+"fyysiset taltiot ovat ehkä jo käytössä. Mahdollisesti on myös ladattava "
+"tarvittavia ytimen moduuleita tai osioitava kiintolevyt uudestaan."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr ""
+msgstr "Looginen taltiohallinta ei ole käytettävissä"
 
 #. Type: error
 #. Description
@@ -793,27 +862,29 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
+"Nykyinen ydin ei tue loogista taltiohallintaa (LVM). Mahdollisesti on "
+"ladattava lvm-mod-moduuli."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr ""
+msgstr "Virhe alustettaessa fyysistä taltiota"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr ""
+msgstr "Fyysistä taltiota ${PV} ei voitu alustaa."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr ""
+msgstr "Virheellinen loogisen taltion tai taltioryhmän nimi"
 
 #. Type: error
 #. Description
@@ -826,20 +897,24 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
+"Loogisten taltioiden tai taltioryhmien nimissä saa olla vain kirjaimia, "
+"numeroita, tavuviiva, plusmerkki, piste ja alaviiva. Nimen enimmäispituus on "
+"128 merkkiä. Nimi ei saa alkaa tavuviivalla. Nimet ”.” ja ”..” eivät kelpaa. "
+"Lisäksi loogisten taltioiden nimen alku ei saa olla ”snapshot”."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr ""
+msgstr "Valitse jokin muu nimi."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr ""
+msgstr "Poistetaanko nykyisen loogisen taltion tiedot?"
 
 #. Type: boolean
 #. Description
@@ -849,27 +924,29 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
+"Valitulla laitteella on jo seuraavat loogiset taltiot, taltioryhmät ja "
+"fyysiset taltiot, joita ollaan poistamassa:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr ""
+msgstr "Poistettavat loogiset taltiot: ${LVTARGETS}"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr ""
+msgstr "Poistettavat taltioryhmät:     ${VGTARGETS} "
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr ""
+msgstr "Poistettavat fyysiset taltiot: ${PVTARGETS}"
 
 #. Type: boolean
 #. Description
@@ -879,13 +956,14 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
+"Tämä poistaa myös peruuttamattomasti kaiken tiedon loogisilta taltioilta."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr ""
+msgstr "LVM-tietojen automaattinen poisto ei onnistu"
 
 #. Type: error
 #. Description
@@ -897,13 +975,17 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
+"Koska valitulla laitteella oleviin taltioryhmiin kuuluu toisissa laitteissa "
+"olevia fyysisiä taltioita, sen LVM-tietojen automaattista poistamista ei "
+"pidetä turvallisena. Jos haluat käyttää tätä laitetta osioinnissa, poista "
+"sen LVM-tiedot ensin."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
 msgid "Logical Volume Management"
-msgstr ""
+msgstr "Looginen taltiohallinta (LVM)"
 
 #. Type: note
 #. Description
@@ -915,6 +997,9 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
+"Usein toistuu tilanne, jossa jollain (yleensä tärkeällä) levyosiolla on "
+"liian vähän tilaa ja jollain toisella osiolla on ylimääräistä tilaa. "
+"Looginen taltiohallinta (LVM) voi auttaa tässä tilanteessa."
 
 #. Type: note
 #. Description
@@ -928,6 +1013,12 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
+"LVM mahdollistaa levyjen ja osiolaitteiden (”fyysisten taltioiden”) "
+"yhdistämisen virtuaaliseksi levyksi (”taltioryhmäksi”), joka voidaan sitten "
+"jakaa virtuaalisiin osioihin (”loogisiin taltioihin”). Taltioryhmät ja "
+"loogiset taltiot voivat koostua useammasta fyysisestä levystä. Uusia levyjä "
+"voidaan lisätä taltioryhmään koska vain ja loogisten taltioiden kokoja "
+"voidaan muuttaa taltioryhmän jakamattoman tilan rajoissa."
 
 #. Type: note
 #. Description
@@ -939,3 +1030,7 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
+"LVM:n asetusvalikon kohtia voidaan käyttää taltioryhmien ja loogisten "
+"taltioiden muokkaamiseen. Palattuasi takaisin osiointisovelluksen "
+"päävalikkoon, loogiset taltiot näytetään samanlaisina kuin normaalit osiot "
+"ja niitä tulisi käsitellä normaaleina osioina."
