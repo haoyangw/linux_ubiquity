@@ -3,30 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-#
-#
-# Debian Installer master translation file template
-# Don't forget to properly fill-in the header of PO files
-#
-# Debian Installer translators, please read the D-I i18n documentation
-# in doc/i18n/i18n.txt
-#
-#
-# Danishka Navin <danishka@gmail.com>, 2009, 2011, 2012.
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2014-11-13 22:01+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Sinhala <info@hanthana.org>\n"
-"Language: si\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: text
 #. Description
 #. :sl5:
@@ -39,10 +15,6 @@ msgid ""
 "Most installations place the EFI partition on the first primary partition of "
 "the same hard disk that holds the root file system."
 msgstr ""
-"ඔබේ නව පද්ධතිය ආරම්භ කිරීමට, ස්ථිරාංග ඔබේ Itanium පද්ධතිය විසින් දෘඩ තැටිය මත සාදන පුද්ගලික "
-"EFI කොටසක ඇති ආරම්භක පූරකයක් පූර්ණය කරයි. ආරම්භක පූරකය එම කොටසේම ඇති මෙහෙයුම් පද්ධතිය පූර්ණය "
-"කරයි. EFI කොටසක් සතුව FAT16 මගින් හැඩසවි කල හා ආරම්භක ධජය ඇති ගොනු පද්ධතියක් ඇත. බොහෝ "
-"ස්ථාපනයන්ගේ EFI කොටස root ගොනු පද්ධතිය පවතින තැටියේම ප්‍රථම ප්‍රාථමික කොටසේ පවතී."
 
 #. Type: text
 #. Description
@@ -51,23 +23,22 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "EFI ආරම්භක කොටස"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "Go back to the menu and resume partitioning?"
-msgstr "මෙනුවට ආපසු ගොස් කොටස්කිරීම සිදුකරගෙන යන්නද?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
-msgstr "කිසිඳු EFI කොටක් හමුනොවිනි."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -83,34 +54,30 @@ msgstr ""
 #. :sl5:
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
-msgstr "EFI-fat16"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
 msgid "EFI partition too small"
-msgstr "EFI කොටස ඉතා කුඩායි"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"35 MB ට වඩා අඩු ප්‍රමාණයක් සහිතව මෙම සැලසුම මත EFI ආරම්භක කොටස් නිර්මාණය කළ නොහැක. "
-"කරුණාකර EFI ආරම්භක කොටස විශාල කරන්න."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:9001
-#, fuzzy
 msgid "Force UEFI installation?"
-msgstr "ස්ථාපනය නවත්වන්න"
+msgstr ""
 
 #. Type: boolean
 #. Description
