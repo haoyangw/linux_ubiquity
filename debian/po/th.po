@@ -3,55 +3,27 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Thai translation of debian-installer.
-# Copyright (C) 2006-2016 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# Theppitak Karoonboonyanan <theppitak@gmail.com>, 2006-2015.
-#
-#
-# Translations from iso-codes:
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#   Free Software Foundation, Inc., 2002,2003,2004
-#   Alastair McKinstry <mckinstry@computer.org>, 2002, 2004
-# Translations from KDE:
-#   Thanomsub Noppaburana <donga@midaassets.com>
-# Theppitak Karoonboonyanan <theppitak@gmail.com>, 2005-2016
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Thai <thai-l10n@googlegroups.com>\n"
-"Language: th\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:1001
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
-msgstr "กำลังตรวจสอบระบบแฟ้ม ${TYPE} ในพาร์ทิชัน #${PARTITION} ของ ${DEVICE}..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "กำลังตรวจสอบพื้นที่สลับในพาร์ทิชัน #${PARTITION} ของ ${DEVICE}..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
-msgstr "กำลังสร้างระบบแฟ้ม ${TYPE} ในพาร์ทิชัน #${PARTITION} ของ ${DEVICE}..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -61,15 +33,13 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"กำลังสร้างระบบแฟ้ม ${TYPE} สำหรับตำแหน่งเมานท์ ${MOUNT_POINT} ในพาร์ทิชัน #"
-"${PARTITION} ของ ${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "กำลังฟอร์แมตพื้นที่สลับในพาร์ทิชัน #${PARTITION} ของ ${DEVICE}..."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -80,7 +50,7 @@ msgstr "กำลังฟอร์แมตพื้นที่สลับใ
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "กลับไปยังเมนูเพื่อแก้ไขข้อผิดพลาดหรือไม่?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -90,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"การทดสอบระบบแฟ้มชนิด ${TYPE} ในพาร์ทิชัน #${PARTITION} ของ ${DEVICE} "
-"พบข้อผิดพลาดที่ยังไม่ได้รับการแก้ไข"
 
 #. Type: boolean
 #. Description
@@ -105,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"ถ้าคุณไม่กลับไปยังเมนูแบ่งพาร์ทิชันเพื่อแก้ไขข้อผิดพลาดเหล่านี้ "
-"ระบบจะใช้พาร์ทิชันดังกล่าวตามสภาพที่เป็นอยู่"
 
 #. Type: boolean
 #. Description
@@ -116,7 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"การทดสอบพื้นที่สลับในพาร์ทิชัน #${PARTITION} ของ ${DEVICE} พบข้อผิดพลาดที่ยังไม่ได้รับการแก้ไข"
 
 #. Type: boolean
 #. Description
@@ -127,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "คุณต้องการกลับไปยังเมนูแบ่งพาร์ทิชันหรือไม่?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -140,10 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"คุณยังไม่ได้เลือกพาร์ทิชันใดเพื่อใช้เป็นพื้นที่สลับเลย ขอแนะนำให้เปิดใช้พื้นที่สลับ "
-"เพื่อที่ระบบจะสามารถใช้หน่วยความจำจริงของเครื่องได้อย่างมีประสิทธิภาพ "
-"และเพื่อที่ระบบจะทำงานได้ดีขึ้นในสภาพที่หน่วยความจำเหลือน้อย "
-"คุณอาจพบปัญหาการติดตั้งถ้าคุณมีหน่วยความจำจริงไม่พอ"
 
 #. Type: boolean
 #. Description
@@ -153,14 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"ถ้าคุณไม่กลับไปยังเมนูแบ่งพาร์ทิชันเพื่อกำหนดพาร์ทิชันสลับ การติดตั้งจะดำเนินต่อไปโดยไม่อาศัยพื้นที่สลับ"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "สร้างระบบแฟ้มไม่สำเร็จ"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -169,14 +129,14 @@ msgstr "สร้างระบบแฟ้มไม่สำเร็จ"
 msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
-msgstr "สร้างระบบแฟ้ม ${TYPE} ในพาร์ทิชัน #${PARTITION} ของ ${DEVICE} ไม่สำเร็จ"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "สร้างพื้นที่สลับไม่สำเร็จ"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -184,7 +144,7 @@ msgstr "สร้างพื้นที่สลับไม่สำเร็
 #: ../partman-basicfilesystems.templates:10001
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
-msgstr "สร้างพื้นที่สลับในพาร์ทิชัน #${PARTITION} ของ ${DEVICE} ไม่สำเร็จ"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -194,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"ไม่มีการกำหนดตำแหน่งเมานท์สำหรับระบบแฟ้ม ${FILESYSTEM} ในพาร์ทิชัน #${PARTITION} ของ "
-"${DEVICE}"
 
 #. Type: boolean
 #. Description
@@ -204,14 +162,14 @@ msgstr ""
 msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
-msgstr "ถ้าคุณไม่กลับไปยังเมนูแบ่งพาร์ทิชันเพื่อกำหนดตำแหน่งเมานท์ ระบบจะไม่ใช้พาร์ทิชันนี้เลย"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "ระบบแฟ้มไม่ถูกต้องสำหรับตำแหน่งเมานท์นี้"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -222,8 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"ไม่สามารถเมานท์ระบบแฟ้ม ${FILESYSTEM} ที่ ${MOUNTPOINT} ได้ "
-"เนื่องจากไม่ใช่ระบบแฟ้มยูนิกซ์เต็มรูปแบบ กรุณาเลือกระบบแฟ้มอื่น เช่น ${EXT2}"
 
 #. Type: select
 #. Choices
@@ -233,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - ระบบแฟ้มราก"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -243,7 +199,7 @@ msgstr "/ - ระบบแฟ้มราก"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - แหล่งแฟ้มตายตัวสำหรับบูตโหลดเดอร์"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -253,7 +209,7 @@ msgstr "/boot - แหล่งแฟ้มตายตัวสำหรับ�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - แหล่งไดเรกทอรีส่วนตัวของผู้ใช้"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -263,7 +219,7 @@ msgstr "/home - แหล่งไดเรกทอรีส่วนตัว�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - ที่เก็บแฟ้มชั่วคราว"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -273,7 +229,7 @@ msgstr "/tmp - ที่เก็บแฟ้มชั่วคราว"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - แหล่งข้อมูลตายตัว"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -283,7 +239,7 @@ msgstr "/usr - แหล่งข้อมูลตายตัว"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - แหล่งข้อมูลเปลี่ยนแปลง"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -293,7 +249,7 @@ msgstr "/var - แหล่งข้อมูลเปลี่ยนแปล�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - แหล่งข้อมูลสำหรับบริการของระบบ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -303,7 +259,7 @@ msgstr "/srv - แหล่งข้อมูลสำหรับบริก�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - แหล่งซอฟต์แวร์เพิ่มขยาย"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -313,7 +269,7 @@ msgstr "/opt - แหล่งซอฟต์แวร์เพิ่มขย�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - โครงสร้างระบบแฟ้มใช้เป็นการภายใน"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -327,7 +283,7 @@ msgstr "/usr/local - โครงสร้างระบบแฟ้มใช�
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "ป้อนชื่อเอง"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -341,7 +297,7 @@ msgstr "ป้อนชื่อเอง"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "ไม่ต้องเมานท์"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -354,56 +310,56 @@ msgstr "ไม่ต้องเมานท์"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "ตำแหน่งเมานท์สำหรับพาร์ทิชันนี้:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "ตำแหน่งเมานท์ไม่ถูกต้อง"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "ตำแหน่งเมานท์ที่คุณป้อนไม่ถูกต้อง"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "ตำแหน่งเมานท์ต้องเริ่มต้นด้วย \"/\" และมีช่องว่างไม่ได้"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "ป้ายชื่อสำหรับระบบแฟ้มในพาร์ทิชันนี้:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "ฟอร์แมตพื้นที่สลับ:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -411,7 +367,7 @@ msgstr "ฟอร์แมตพื้นที่สลับ:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "ใช่"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -419,7 +375,7 @@ msgstr "ใช่"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "ไม่"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -427,7 +383,7 @@ msgstr "ไม่"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "ป้ายชื่อ:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -438,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "ไม่มี"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -446,14 +402,14 @@ msgstr "ไม่มี"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "บล็อคสงวน:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "เปอร์เซ็นต์ของบล็อคในระบบแฟ้มที่สงวนไว้สำหรับผู้ดูแลระบบ:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -461,7 +417,7 @@ msgstr "เปอร์เซ็นต์ของบล็อคในระบ
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "การใช้งานปกติ:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -469,13 +425,13 @@ msgstr "การใช้งานปกติ:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "มาตรฐาน"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "การใช้งานปกติของพาร์ทิชันนี้:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -483,7 +439,7 @@ msgstr "การใช้งานปกติของพาร์ทิชั
 msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
-msgstr "กรุณาระบุว่าระบบแฟ้มนี้จะใช้งานอย่างไร เพื่อจะได้เลือกพารามิเตอร์ที่เหมาะสมกับการใช้งาน"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -492,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = พารามิเตอร์มาตรฐาน, news = หนึ่ง inode ต่อบล็อค 4KB, largefile = หนึ่ง "
-"inode ต่อเมกะไบต์, largefile4 = หนึ่ง inode ต่อ 4 เมกะไบต์"
 
 #. Type: text
 #. Description
@@ -501,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "ตำแหน่งเมานท์:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -512,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "ไม่มี"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "ระบบแฟ้ม ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -527,14 +481,14 @@ msgstr "ระบบแฟ้ม ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "ระบบแฟ้ม FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -542,14 +496,14 @@ msgstr "ระบบแฟ้ม FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "ระบบแฟ้ม FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -557,14 +511,14 @@ msgstr "ระบบแฟ้ม FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
 msgid "NTFS journaling file system"
-msgstr "ระบบแฟ้ม journaling NTFS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -572,7 +526,7 @@ msgstr "ระบบแฟ้ม journaling NTFS"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:37001
 msgid "ntfs"
-msgstr "ntfs"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -582,7 +536,7 @@ msgstr "ntfs"
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "พื้นที่สลับ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -595,7 +549,7 @@ msgstr "พื้นที่สลับ"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "สลับ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -605,14 +559,14 @@ msgstr "สลับ"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "ตัวเลือกการเมานท์:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "ตัวเลือกการเมานท์สามารถใช้ปรับแต่งการทำงานของระบบแฟ้มได้"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -621,7 +575,7 @@ msgstr "ตัวเลือกการเมานท์สามารถใ
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - ไม่ต้องปรับค่าเวลาเข้าใช้ inode ทุกครั้งที่เข้าใช้"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -630,7 +584,7 @@ msgstr "noatime - ไม่ต้องปรับค่าเวลาเข�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "nodiratime - ไม่ต้องปรับค่าเวลาเข้าใช้ inode ของไดเรกทอรี"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -639,7 +593,7 @@ msgstr "nodiratime - ไม่ต้องปรับค่าเวลาเ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - ปรับค่าเวลาเข้าใช้ inode โดยเทียบกับเวลาที่แก้ไข"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -648,7 +602,7 @@ msgstr "relatime - ปรับค่าเวลาเข้าใช้ inode 
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - ไม่ต้องรองรับอุปกรณ์อักขระหรืออุปกรณ์บล็อคแบบพิเศษ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -657,7 +611,7 @@ msgstr "nodev - ไม่ต้องรองรับอุปกรณ์อ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - ไม่ใช้บิต set-user-identifier หรือ set-group-identifier"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -666,7 +620,7 @@ msgstr "nosuid - ไม่ใช้บิต set-user-identifier หรือ se
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - ไม่อนุญาตให้เรียกใช้โปรแกรมใดๆ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -675,7 +629,7 @@ msgstr "noexec - ไม่อนุญาตให้เรียกใช้โ
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - เมานท์ระบบแฟ้มแบบอ่านอย่างเดียว"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -684,7 +638,7 @@ msgstr "ro - เมานท์ระบบแฟ้มแบบอ่านอ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - การอ่าน/เขียนเกิดพร้อมกับการเปลี่ยนแปลงในดิสก์เสมอ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -693,7 +647,7 @@ msgstr "sync - การอ่าน/เขียนเกิดพร้อม�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - เปิดใช้การกำหนดโควตาสำหรับบัญชีผู้ใช้"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -702,7 +656,7 @@ msgstr "usrquota - เปิดใช้การกำหนดโควตา�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - เปิดใช้การกำหนดโควตาสำหรับกลุ่มผู้ใช้"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -711,7 +665,7 @@ msgstr "grpquota - เปิดใช้การกำหนดโควตา�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - รองรับแอตทริบิวต์ส่วนขยายสำหรับผู้ใช้"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -720,7 +674,7 @@ msgstr "user_xattr - รองรับแอตทริบิวต์ส่�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - การเปลี่ยนการอนุญาตสิทธิ์หรือเจ้าของไม่คืนค่าข้อผิดพลาด"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -729,7 +683,7 @@ msgstr "quiet - การเปลี่ยนการอนุญาตสิ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - ปิดการอัดแฟ้มเข้าไปในโครงสร้างระบบแฟ้ม"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -738,7 +692,7 @@ msgstr "notail - ปิดการอัดแฟ้มเข้าไปใน
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr "discard - ตัดบล็อคที่ว่างลงออกจากอุปกรณ์แบบบล็อคที่รองรับอยู่"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -747,7 +701,7 @@ msgstr "discard - ตัดบล็อคที่ว่างลงออก�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - รองรับ Access Control List ตาม POSIX.1e"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -756,7 +710,7 @@ msgstr "acls - รองรับ Access Control List ตาม POSIX.1e"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - ใช้ชื่อแฟ้มในแบบ 7.3 แบบเก่าของ MS-DOS เท่านั้น"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -767,7 +721,7 @@ msgstr "shortnames - ใช้ชื่อแฟ้มในแบบ 7.3 แบ
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "ย้อนกลับไปที่เมนูเพื่อแก้ไขปัญหานี้หรือไม่?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -778,8 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"พาร์ทิชันบูตของคุณไม่ได้กำหนดไว้ให้เป็นระบบแฟ้ม ext2 ซึ่งจำเป็นสำหรับการบูตเครื่องของคุณ "
-"กรุณาย้อนกลับไปกำหนดพาร์ทิชันบูตให้เป็นระบบแฟ้ม ext2"
 
 #. Type: boolean
 #. Description
@@ -794,8 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"ถ้าคุณไม่ย้อนกลับไปที่เมนูแบ่งพาร์ทิชันเพื่อแก้ไขข้อผิดพลาดนี้ ระบบจะใช้พาร์ทิชันตามสภาพที่มันเป็น "
-"ซึ่งอาจหมายถึงว่าคุณจะไม่สามารถบูตเครื่องจากฮาร์ดดิสก์ได้"
 
 #. Type: boolean
 #. Description
@@ -806,5 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"พาร์ทิชันบูตของคุณไม่ได้อยู่ในพาร์ทิชันแรกของฮาร์ดดิสก์ ซึ่งจำเป็นสำหรับการบูตเครื่องของคุณ "
-"กรุณาย้อนกลับไปกำหนดพาร์ทิชันแรกให้เป็นพาร์ทิชันบูต"

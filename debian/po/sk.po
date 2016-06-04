@@ -3,38 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Slovak messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# Peter Mann <peter.mann@tuke.sk>
-# Ivan Masár <helix84@centrum.sk>, 2007, 2008, 2009, 2010, 2011, 2013, 2014, 2015.
-# Translations from iso-codes:
-# (translations from drakfw)
-# Alastair McKinstry <mckinstry@computer.org>, 2001, 2002.
-# Copyright (C) 2002 Free Software Foundation, Inc.
-# Free Software Foundation, Inc., 2004
-# Ivan Masár <helix84@centrum.sk>, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015.
-# Translations taken from sk.wikipedia.org on 2008-06-17
-# Pavol Cvengros <orpheus@hq.alert.sk>, 2001.
-# Peter Mann <Peter.Mann@tuke.sk>, 2004, 2006.
-# bronto, 2007.
-# source:
-# http://www.geodesy.gov.sk
-# http://www.fao.org/ (historic names)
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: x\n"
-"Language: sk\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -42,8 +10,6 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Kontroluje sa súborový systém ${TYPE} na oblasti č.${PARTITION} na "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -51,8 +17,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Kontroluje sa odkladací (swap) priestor na oblasti č.${PARTITION} na "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -60,7 +24,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Vytvára sa súborový systém ${TYPE} na oblasti č.${PARTITION} na ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -70,8 +33,6 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Vytvára sa súborový systém ${TYPE} pre ${MOUNT_POINT} na oblasti č."
-"${PARTITION} na ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -79,8 +40,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Formátuje sa odkladací (swap) priestor na oblasti č.${PARTITION} na "
-"${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -91,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Vrátiť sa späť do menu a odstrániť chyby?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -101,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Pri kontrole súborového systému ${TYPE} na oblasti č.${PARTITION} na "
-"${DEVICE}...boli nájdené neodstránené chyby."
 
 #. Type: boolean
 #. Description
@@ -116,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Ak sa nevrátite späť do menu rozdeľovania a neodstránite chyby, táto oblasť "
-"sa použije tak ako je."
 
 #. Type: boolean
 #. Description
@@ -127,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Pri kontrole odkladacieho (swap) priestoru na oblasti č.${PARTITION} na "
-"${DEVICE} boli nájdené neodstránené chyby."
 
 #. Type: boolean
 #. Description
@@ -139,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Chcete sa vrátiť do menu rozdeľovania?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -152,10 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Nezvolili ste žiadnu oblasť pre použitie ako odkladacie miesto (swap). "
-"Použitie odkladacieho priestoru sa odporúča kvôli lepšiemu využitiu "
-"dostupnej fyzickej pamäte, a to hlavne vtedy, ak je jej málo. Pri nedostatku "
-"fyzickej pamäti môžete očakávať problémy pri inštalácii."
 
 #. Type: boolean
 #. Description
@@ -165,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Ak sa nevrátite späť do menu rozdeľovania a nepriradíte odtiaľ odkladaciu "
-"(swap) oblasť, inštalácia bude pokračovať bez odkladacieho miesta (swap)."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Vytvorenie súborového systému zlyhalo"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -183,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Vytvorenie súborového systému ${TYPE} na oblasti č.${PARTITION} na ${DEVICE} "
-"zlyhalo."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Vytvorenie odkladacieho priestoru (swap) zlyhalo"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -200,8 +145,6 @@ msgstr "Vytvorenie odkladacieho priestoru (swap) zlyhalo"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Vytvorenie odkladacieho priestoru (swap) na oblasti č.${PARTITION} na "
-"${DEVICE} zlyhalo."
 
 #. Type: boolean
 #. Description
@@ -211,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Súborovému systému ${FILESYSTEM} na oblasti č.${PARTITION} na ${DEVICE} nie "
-"je priradený žiaden prípojný bod."
 
 #. Type: boolean
 #. Description
@@ -222,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Ak sa nevrátite späť do menu rozdeľovania a nepriradíte odtiaľ prípojný bod, "
-"táto oblasť sa vôbec nepoužije"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Nesprávny súborový systém pre tento prípojný bod"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -241,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"Súborový systém ${FILESYSTEM} sa nedá pripojiť do ${MOUNTPOINT}, pretože to "
-"nie je plne funkčný unixový súborový systém. Zvoľte si iný súborový systém, "
-"napríklad ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -253,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - koreňový súborový systém"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -263,7 +199,7 @@ msgstr "/ - koreňový súborový systém"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - nemenné súbory zavádzača"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -273,7 +209,7 @@ msgstr "/boot - nemenné súbory zavádzača"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - domáce adresáre používateľov"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -283,7 +219,7 @@ msgstr "/home - domáce adresáre používateľov"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - dočasné súbory"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -293,7 +229,7 @@ msgstr "/tmp - dočasné súbory"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - nemenné údaje"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -303,7 +239,7 @@ msgstr "/usr - nemenné údaje"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - premenlivé údaje"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -313,7 +249,7 @@ msgstr "/var - premenlivé údaje"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - údaje pre služby, ktoré poskytuje tento systém"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -323,7 +259,7 @@ msgstr "/srv - údaje pre služby, ktoré poskytuje tento systém"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - prídavné aplikačné softvérové balíky"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -333,7 +269,7 @@ msgstr "/opt - prídavné aplikačné softvérové balíky"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - lokálna hierarchia"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -347,7 +283,7 @@ msgstr "/usr/local - lokálna hierarchia"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Zadať manuálne"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -361,7 +297,7 @@ msgstr "Zadať manuálne"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Nepripájať"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -374,56 +310,56 @@ msgstr "Nepripájať"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Prípojný bod pre túto oblasť:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Nesprávny prípojný bod"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Zadaný prípojný bod je nesprávny."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "Prípojné body musia začínať znakom „/“. Nesmú obsahovať medzery."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Označenie súborového systému v tejto oblasti:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Formátovať odkladací priestor (swap):"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -431,7 +367,7 @@ msgstr "Formátovať odkladací priestor (swap):"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "áno"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -439,7 +375,7 @@ msgstr "áno"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "nie"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -447,7 +383,7 @@ msgstr "nie"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Označenie:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -458,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "žiadne"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -466,7 +402,7 @@ msgstr "žiadne"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Rezervované bloky:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -474,8 +410,6 @@ msgstr "Rezervované bloky:"
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
-"Percentuálny podiel blokov súborového systému rezervovaných pre super-"
-"používateľa:"
 
 #. Type: text
 #. Description
@@ -483,7 +417,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Typické použitie:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -491,13 +425,13 @@ msgstr "Typické použitie:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "standard"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Typické použitie tejto oblasti:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -506,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Zadajte použitie súborového systému, aby sa mohli vybrať optimálne hodnoty "
-"súborového systému pre dané použitie."
 
 #. Type: select
 #. Description
@@ -516,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = štandardné parametre, news = jeden inode na 4kB blok, largefile = "
-"jeden inode na megabajt, largefile4 = jeden inode na 4 megabajty."
 
 #. Type: text
 #. Description
@@ -525,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Prípojný bod:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -536,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "žiaden"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "súborový systém ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -551,14 +481,14 @@ msgstr "súborový systém ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "súborový systém FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -566,14 +496,14 @@ msgstr "súborový systém FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "súborový systém FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -581,14 +511,14 @@ msgstr "súborový systém FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
 msgid "NTFS journaling file system"
-msgstr "žurnálovací súborový systém NTFS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -596,7 +526,7 @@ msgstr "žurnálovací súborový systém NTFS"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:37001
 msgid "ntfs"
-msgstr "ntfs"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -606,7 +536,7 @@ msgstr "ntfs"
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "odkladací priestor (swap)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -619,7 +549,7 @@ msgstr "odkladací priestor (swap)"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "swap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -629,14 +559,14 @@ msgstr "swap"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Voľby pripojenia:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "Pomocou volieb pripojenia môžete vyladiť správanie súborového systému."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -645,7 +575,7 @@ msgstr "Pomocou volieb pripojenia môžete vyladiť správanie súborového syst
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - neaktualizovať čas prístupu k inode pri každom prístupe"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -654,7 +584,7 @@ msgstr "noatime - neaktualizovať čas prístupu k inode pri každom prístupe"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "nodiratime - neaktualizovať čas prístupu k inode adresára"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -663,7 +593,7 @@ msgstr "nodiratime - neaktualizovať čas prístupu k inode adresára"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - obnovovať čas prístupu vzhľadom na čas zmeny"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -672,7 +602,7 @@ msgstr "relatime - obnovovať čas prístupu vzhľadom na čas zmeny"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - nepodporovať špeciálne blokové alebo znakové zariadenia"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -681,7 +611,7 @@ msgstr "nodev - nepodporovať špeciálne blokové alebo znakové zariadenia"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - ignorovať príznaky SUID alebo SGID"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -690,7 +620,7 @@ msgstr "nosuid - ignorovať príznaky SUID alebo SGID"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - nedovoliť vykonávanie spustiteľných súborov"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -699,7 +629,7 @@ msgstr "noexec - nedovoliť vykonávanie spustiteľných súborov"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - pripojiť súborový systém iba na čítanie (read-only)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -708,7 +638,7 @@ msgstr "ro - pripojiť súborový systém iba na čítanie (read-only)"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - všetky vstupno/výstupné činnosti sa vykonávať synchrónne"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -717,7 +647,7 @@ msgstr "sync - všetky vstupno/výstupné činnosti sa vykonávať synchrónne"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - aktivovať diskové kvóty používateľov"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -726,7 +656,7 @@ msgstr "usrquota - aktivovať diskové kvóty používateľov"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - aktivovať diskové kvóty skupín"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -735,7 +665,7 @@ msgstr "grpquota - aktivovať diskové kvóty skupín"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - podporovať rozšírené používateľské atribúty"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -744,7 +674,7 @@ msgstr "user_xattr - podporovať rozšírené používateľské atribúty"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - zmena vlastníka a prístupových práv bez hlásenia chýb"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -753,7 +683,7 @@ msgstr "quiet - zmena vlastníka a prístupových práv bez hlásenia chýb"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - zakáže zhusťovanie súborov do stromu súborového systému"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -763,8 +693,6 @@ msgstr "notail - zakáže zhusťovanie súborov do stromu súborového systému"
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
 msgstr ""
-"zahodiť - odstrániť uvoľnené bloky z blokových zariadení, na ktorých sa "
-"nachádzajú"
 
 #. Type: text
 #. Description
@@ -773,7 +701,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - podpora POSIX.1e Access Control List"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -782,7 +710,7 @@ msgstr "acls - podpora POSIX.1e Access Control List"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - používať iba názvy súborov v starom formáte 8.3 MS-DOSu"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -793,7 +721,7 @@ msgstr "shortnames - používať iba názvy súborov v starom formáte 8.3 MS-DO
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Vrátiť sa späť do menu a odstrániť tento problém?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -804,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Vaša štartovacia oblasť nepoužíva súborový systém ext2, čo je potrebné na "
-"spustenie vášho počítača. Prosím vráťte sa späť a použite súborový systém "
-"ext2."
 
 #. Type: boolean
 #. Description
@@ -821,9 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Ak sa nevrátite späť do menu rozdeľovania a neodstránite túto chybu, oblasť "
-"sa použije taká, aká je. To znamená, že váš systém nebudete môcť spustiť z "
-"pevného disku."
 
 #. Type: boolean
 #. Description
@@ -834,6 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Vaša štartovacia oblasť sa nenachádza na prvej oblasti vášho pevného disku, "
-"čo je potrebné pre spustenie vášho počítača. Prosím vráťte sa späť a ako "
-"štartovaciu oblasť použite vašu primárnu oblasť."

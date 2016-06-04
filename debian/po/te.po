@@ -3,53 +3,27 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of te.po to Telugu
-# Telugu translation for debian-installer
-# This file is distributed under the same license as the debian-installer package.
-# Copyright (c) 2007 Rosetta Contributors and Canonical Ltd 2007
-#
-# Translations from iso-codes:
-# వీవెన్ (Veeven) <launchpad.net>, 2007.
-# Y Giridhar Appaji Nag <giridhar@appaji.net>, 2008.
-# Arjuna Rao Chavala <arjunaraoc@gmail.com>,2010.
-# Y Giridhar Appaji Nag <appaji@debian.org>, 2008, 2009.
-# Krishna Babu K <kkrothap@redhat.com>, 2009.
-# Arjuna Rao Chavala <arjunaraoc@googlemail.com>, 2011, 2012.
-msgid ""
-msgstr ""
-"Project-Id-Version: te\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: d-i <kde-i18n-doc@kde.org>\n"
-"Language: te\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:1001
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE}  లో, #${PARTITION} యొక్క  ఫైల్ సిస్టమ్  ${TYPE}ని  పరిశీలించు..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE} లో  #${PARTITION} యొక్క స్వాప్ (swap) నిల్వ  పరిశీలించు..."
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE}  లో, #${PARTITION} యొక్క  ఫైల్ సిస్టమ్  ${TYPE}ని  సృష్టించు..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -59,15 +33,13 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"${DEVICE}  లో, #${PARTITION} యొక్క  ${MOUNT_POINT} వద్ద   ఫైల్ సిస్టమ్  ${TYPE}ని   "
-"సృష్టించు ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE} లో  #${PARTITION} యొక్క స్వాప్ (swap) నిల్వ   ఫార్మాట్ చేయు..."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -78,7 +50,7 @@ msgstr "${DEVICE} లో  #${PARTITION} యొక్క స్వాప్ (swap
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "మెనూ కి వెనక్కు వెళ్లి, పొరపాట్లు దిద్దాలా?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -88,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"${DEVICE} యొక్క  #${PARTITION} విభజన  కి  ఫైల్ సిస్టమ్  రకము ${TYPE} పరీక్షించినపుడు, "
-"సరిదిద్దని  తప్పులు కనబడినవి."
 
 #. Type: boolean
 #. Description
@@ -102,7 +72,7 @@ msgstr ""
 msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
-msgstr "విభజన మెనూ కి వెనక్కి వెళ్లి, ఈ తప్పులు సరి దిద్దనిచో, విభజన ఉన్నపళంగా వాడబడుతుంది."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -112,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"${DEVICE} యొక్క  #${PARTITION} విభజన   లో గల  swap స్థలం పరీక్షించినపుడు, సరిదిద్దని  "
-"తప్పులు కనబడినవి."
 
 #. Type: boolean
 #. Description
@@ -124,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "మీరు విభజన మెనూ కి తిరిగి  వెళ్లాలనుకుంటున్నారా?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -137,10 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"మీరు swap స్థలం గా వాడటానికి ఏ విభజన లు ఎంచుకోలేదు.  swap స్థలం చేతనంచెయ్యడం  వలన, వ్యవస్థ , "
-"ఉన్నటువంటిభౌతిక మెమొరీని  సరిగా వాడుకొనుట, ఖాళీగా వున్న భౌతిక మెమొరీ  తగ్గినపుడు, వ్యవస్థ  పనితీరు "
-"మెరుగుగా వుండటానికి వీలుంటుంది.  భౌతిక మెమొరీ చాలినంత లేకపోతే, స్థాపన లో సమస్యలు ఎదురయ్యే అవకాశం "
-"వుంది.  "
 
 #. Type: boolean
 #. Description
@@ -150,14 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"విభజన మెనూ కి వెనక్కి వెళ్లి, swap విభజన  ఇవ్వనిచో, స్థాపన  swap స్థలం లేకుండా కొనసాగుతుంది."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "ఫైల్ సిస్టమ్సృష్టించడంలో విఫలం"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -167,14 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"${DEVICE} యొక్క  #${PARTITION} విభజన  లో  ఫైల్ సిస్టమ్  రకము ${TYPE} సృష్టించటం విఫలమైంది"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "swap స్థలం  సృష్టించటం విఫలమైంది"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -182,7 +144,7 @@ msgstr "swap స్థలం  సృష్టించటం విఫలమై�
 #: ../partman-basicfilesystems.templates:10001
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
-msgstr "${DEVICE} యొక్క  #${PARTITION} విభజన  లో   swap స్థలం  సృష్టించటం విఫలమైంది."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -192,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"${DEVICE} యొక్క  #${PARTITION} విభజన  లో   ${FILESYSTEM}ఫైల్ సిస్టమ్ కి అనుసంధాన "
-"కేంద్రము  ఇవ్వబడలేదు."
 
 #. Type: boolean
 #. Description
@@ -202,14 +162,14 @@ msgstr ""
 msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
-msgstr "విభజన మెనూ కి వెనక్కి వెళ్లి, అనుసంధాన కేంద్రము ఇవ్వనిచో, ఈ విభజన వాడబడదు."
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "ఈ అనుసంధాన కేంద్రము కొరకు, ఫైల్ సిస్టమ్ సరిపోలేదు."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -220,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"ఫైల్ సిస్టమ్  రకము ${FILESYSTEM},  ${MOUNTPOINT} అనుసంధాన కేంద్రము దగ్గర జతచేయుట "
-"కుదరదు, ఎందుకంటే ఇది పూర్తిగా పని చేయుచున్న యునిక్స్ ఫైల్ సిస్టమ్ కాదు. ${EXT2} లాంటి వేరొక ఫైల్ "
-"సిస్టమ్ దయచేసి ఎంచుకో."
 
 #. Type: select
 #. Choices
@@ -232,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - రూట్ ఫైల్ సిస్టం"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -242,7 +199,7 @@ msgstr "/ - రూట్ ఫైల్ సిస్టం"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - బూట్ లోడర్ యొక్క స్థిర ఫైళ్లు "
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -252,7 +209,7 @@ msgstr "/boot - బూట్ లోడర్ యొక్క స్థిర ఫ
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - వాడుకరి నివాస  డైరెక్టరీలు "
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -262,7 +219,7 @@ msgstr "/home - వాడుకరి నివాస  డైరెక్టర�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - అశాశ్వతమయిన దస్త్రా"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -272,7 +229,7 @@ msgstr "/tmp - అశాశ్వతమయిన దస్త్రా"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - స్థిర డాటా"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -282,7 +239,7 @@ msgstr "/usr - స్థిర డాటా"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - మారుతున్న డాటా"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -292,7 +249,7 @@ msgstr "/var - మారుతున్న డాటా"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - వ్యవస్థ యిచ్చే  సేవల కొరకు డాటా"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -302,7 +259,7 @@ msgstr "/srv - వ్యవస్థ యిచ్చే  సేవల కొర�
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - తరువాత చేర్చగల అనువర్తన సాఫ్ట్వేర్ పాకేజీలు"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -312,7 +269,7 @@ msgstr "/opt - తరువాత చేర్చగల అనువర్తన
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - స్థానిక   హైర్అర్కీ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -326,7 +283,7 @@ msgstr "/usr/local - స్థానిక   హైర్అర్కీ"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "స్వయంగా ప్రవేశపెట్టండి"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -340,7 +297,7 @@ msgstr "స్వయంగా ప్రవేశపెట్టండి"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "దానిని అనుసంధానం చేయవద్దు"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -353,56 +310,56 @@ msgstr "దానిని అనుసంధానం చేయవద్దు"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "ఈ విభజన కొరకు అనుసంధాన కేంద్రము."
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "అనుసంధాన కేంద్రము సరిగా లేదు"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "మీరు ప్రవేశపెట్టిన అనుసంధాన కేంద్రము సరిగా లేదు"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "అనుసంధాన కేంద్రము \"/\" తొ ప్రారంభం కావాలి. వాటిలో ఖాళీలుండకూడదు."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "ఈ విభజన లో గల ఫైల్ సిస్టమ్  కొరకు లేబెల్:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "swap స్థలం  ఫార్మాట్ చేయు:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -410,7 +367,7 @@ msgstr "swap స్థలం  ఫార్మాట్ చేయు:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "అవును"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -418,7 +375,7 @@ msgstr "అవును"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "కాదు"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -426,7 +383,7 @@ msgstr "కాదు"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "లేబెల్:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -437,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "ఏదీ లేదు"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -445,14 +402,14 @@ msgstr "ఏదీ లేదు"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "రిజర్వు అయిన బ్లాక్ లు:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "ఫైల్ సిస్టమ్ బ్లాక్ లలో  super-user కి కేటాయించబడిన శాతం:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -460,7 +417,7 @@ msgstr "ఫైల్ సిస్టమ్ బ్లాక్ లలో  super-u
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "సాధారణ వాడుక:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -468,13 +425,13 @@ msgstr "సాధారణ వాడుక:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "ప్రామాణికము"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "ఈ విభజన (పార్టీషన్ )  వాడుక:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -482,7 +439,7 @@ msgstr "ఈ విభజన (పార్టీషన్ )  వాడుక:"
 msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
-msgstr "ఫైల్ సిస్టమ్  వాడే విధము తెలపండి. వాటికి అనుగుణమైన  సిస్టమ్   పరామీటర్స్ఎంచుకొనబడతాయి."
+msgstr ""
 
 #. Type: select
 #. Description
@@ -491,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"ప్రామాణికమైన= ప్రామాణిక పరామీటర్లు, వార్తలు= 4కిబై బ్లాకుకిఒక ఐనోడ్, పెద్ద ఫైలు= ఒక మెగాబైటుకి ఒక ఐనోడ్,"
-"పెద్దఫైలు4= 4 మెగాబైట్లకి ఒక ఐనోడ్ "
 
 #. Type: text
 #. Description
@@ -500,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "అనుసంధాన కేంద్రము:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -511,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "ఏదీ లేదు"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Ext2 దస్త్ర క్రమ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -526,14 +481,14 @@ msgstr "Ext2 దస్త్ర క్రమ"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "FAT16 దస్త్ర క్రమ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -541,14 +496,14 @@ msgstr "FAT16 దస్త్ర క్రమ"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "FAT32 దస్త్ర క్రమ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -556,15 +511,14 @@ msgstr "FAT32 దస్త్ర క్రమ"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "JFS జర్నలింగ్ ఫైల్ సిస్టం"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -582,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "swap స్థలం"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -595,7 +549,7 @@ msgstr "swap స్థలం"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "swap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -605,14 +559,14 @@ msgstr "swap"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "అనుసంధాన ఎంపికలు:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "అనుసంధాన ఎంపికలు ఫైల్ సిస్టమ్ ప్రవర్తన ని  స్వల్పంగా మార్చగలవు."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -621,7 +575,7 @@ msgstr "అనుసంధాన ఎంపికలు ఫైల్ సిస్
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - ప్రతి సంపర్కము లో  inode సంపర్క కాలాలను మార్చవద్దు "
+msgstr ""
 
 #. Type: text
 #. Description
@@ -629,9 +583,8 @@ msgstr "noatime - ప్రతి సంపర్కము లో  inode సం�
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
-#, fuzzy
 msgid "nodiratime - do not update directory inode access times"
-msgstr "noatime - ప్రతి సంపర్కము లో  inode సంపర్క కాలాలను మార్చవద్దు "
+msgstr ""
 
 #. Type: text
 #. Description
@@ -640,7 +593,7 @@ msgstr "noatime - ప్రతి సంపర్కము లో  inode సం�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - మార్పు కాలానికి సాపేక్షంగా  inode సంపర్క కాలాలను మార్చు"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -649,7 +602,7 @@ msgstr "relatime - మార్పు కాలానికి సాపేక�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - ప్రత్యేక కేరెక్టర్ లేక బ్లాక్ డివైసులకు తోడ్పాటు ఇవ్వవద్దు"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -658,7 +611,7 @@ msgstr "nodev - ప్రత్యేక కేరెక్టర్ లేక �
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid -  set-user-identifier లేక  set-group-identifier బిట్లని ఉపేక్షించు"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -667,7 +620,7 @@ msgstr "nosuid -  set-user-identifier లేక  set-group-identifier బిట�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - బైనరీల ను నడపడాన్ని  అనుమతించవద్దు "
+msgstr ""
 
 #. Type: text
 #. Description
@@ -676,7 +629,7 @@ msgstr "noexec - బైనరీల ను నడపడాన్ని  అన�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - ఫైల్ సిస్టమ్ ని  చదువుటకు మాత్రమే (read-only) అని అనుసంధానం చెయ్యి"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -685,7 +638,7 @@ msgstr "ro - ఫైల్ సిస్టమ్ ని  చదువుటకు
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - అన్ని  చదవటం/రాయటం (input/output) చర్యలు  occur సింక్రోనస్ గా  జరగాలి"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -694,7 +647,7 @@ msgstr "sync - అన్ని  చదవటం/రాయటం (input/output) �
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - వాడుకరి డిస్క్ కోటా  లెక్కించుట చేతనము"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -703,7 +656,7 @@ msgstr "usrquota - వాడుకరి డిస్క్ కోటా  లె
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - సమూహపు  డిస్క్ కోటా  లెక్కించుట చేతనము"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -712,7 +665,7 @@ msgstr "grpquota - సమూహపు  డిస్క్ కోటా  లె�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - వాడుకరి  అదనపు లక్షణాలకు తోడ్పాటు "
+msgstr ""
 
 #. Type: text
 #. Description
@@ -721,7 +674,7 @@ msgstr "user_xattr - వాడుకరి  అదనపు లక్షణా�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - స్వంతదారుని , అనుమతులను మార్చుట, దోషాలను ఇవ్వదు. "
+msgstr ""
 
 #. Type: text
 #. Description
@@ -730,7 +683,7 @@ msgstr "quiet - స్వంతదారుని , అనుమతులను 
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - ఫైల్ సిస్టమ్ ట్రీలో ఫైళ్లని  పాకింగ్ చేయుట అచేతనం "
+msgstr ""
 
 #. Type: text
 #. Description
@@ -748,7 +701,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - POSIX.1e అందుబాటు నియంత్రణ జాబితా  తోడ్పాటు"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -757,7 +710,7 @@ msgstr "acls - POSIX.1e అందుబాటు నియంత్రణ జా
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "పొట్టిపేర్లు- పాత MS-DOS 8.3 రూపుఫైల్ పేర్లు మాత్రమే"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -768,20 +721,17 @@ msgstr "పొట్టిపేర్లు- పాత MS-DOS 8.3 రూపు�
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "వెనక్కి వెళ్ళి జాబితాలో ఈ సమస్యని సరిచెయ్యాలా ?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-" మీ బూట్ విభజన  ext2 లేక  ext3 ఫైల్ సిస్టమ్ గా అమరిక చేయలేదు. మీ మెషీన్ బూట్ కావాలంటే ఇది కావాలి.  "
-"దయచేసి వెనక్కి వెళ్లి, ext2 లేక  ext3 ఫైల్ సిస్టమ్  వాడండి."
 
 #. Type: boolean
 #. Description
@@ -796,18 +746,13 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"విభజన మెనూ కి వెనక్కి వెళ్లి, ఈ తప్పు సరి దిద్దనిచో, విభజన ఉన్నపళంగా వాడబడుతుంది. అంటే, మీరు హార్డ్ "
-"డిస్క్ నుండి బూట్ చేయలేక పోవచ్చు."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-" మీ హార్డ్ డిస్క్ యొక్క మొదటి ప్రధాన విభజన లో బూట్ విభజన  లేదు.  మీ మెషీన్ బూట్ కావాలంటే ఇది కావాలి.  దయచేసి "
-"వెనక్కి వెళ్లి, మొదటి ప్రధాన విభజన ని బూట్ విభజన  గా వాడండి."

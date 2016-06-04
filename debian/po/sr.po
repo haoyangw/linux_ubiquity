@@ -3,36 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Serbian/Cyrillic messages for debian-installer.
-# Copyright (C) 2010-2012 Software in the Public Interest, Inc.
-# Copyright (C) 2008 THE cp6Linux'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the debian-installer package.
-# Karolina Kalic <karolina@resenje.org>, 2010-2012.
-# Janos Guljas <janos@resenje.org>, 2010-2012.
-# Veselin Mijušković <veselin.mijuskovic@gmail.com>, 2008.
-# Milan Kostic <kosticmilan77@open.telekom.rs>, 2012.
-#
-# Translations from iso-codes:
-#   Aleksandar Jelenak <aleksandar.jelenak@gmail.com>, 2010.
-#   Copyright (C) 2003, 2004 Free Software Foundation, Inc.
-#   Danilo Segan <dsegan@gmx.net>, 2003, 2004, 2005.
-#   Milos Komarcevic <kmilos@gmail.com>, Caslav Ilic <caslav.ilic@gmx.net>, 2009.
-#   Tobias Quathamer <toddy@debian.org>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Serbian <debian-l10n-serbian@lists.debian.org>\n"
-"Language: sr\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -40,8 +10,6 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Проверавање ${TYPE} фајл система на партицији #${PARTITION} уређаја "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -49,8 +17,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Проверавање простора за помоћну меморију на партицији #${PARTITION} уређаја "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -58,7 +24,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Креирање ${TYPE} фајл система на партицији #${PARTITION} уређаја ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -68,8 +33,6 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Креирање ${TYPE} фајл система за ${MOUNT_POINT} на партицији #${PARTITION} "
-"уређаја ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -77,8 +40,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Форматирање простора за помоћну меморију на партицији #${PARTITION} уређаја "
-"${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -89,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Да ли желите да се вратите назад у мени и исправите грешке?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -99,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Тест фајл система типа ${TYPE} на партицији бр. ${PARTITION} уређаја "
-"${DEVICE} је пронашао неисправљене грешке."
 
 #. Type: boolean
 #. Description
@@ -114,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Ако се не вратите назад на мени за партиционисање и исправите ове грешке "
-"партиција ће бити употребљена таква каква је."
 
 #. Type: boolean
 #. Description
@@ -125,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Тест простора за додатну меморију на партицији бр. ${PARTITION} уређаја "
-"${DEVICE} је пронашао неисправљене грешке."
 
 #. Type: boolean
 #. Description
@@ -137,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Да ли желите да се вратите на мени за партиционисање?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -150,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Нисте изабрали ниједну партицију за простор за додатну меморију. Укључивање "
-"простора за додатну меморију је препоручљиво јер ће систем онда боље "
-"користити доступну физичку меморију и понашаће се боље када недостаје иста. "
-"Можете искусити проблеме приликом инсталације уколико немате довољно физичке "
-"меморије."
 
 #. Type: boolean
 #. Description
@@ -164,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Ако се не вратите назад на мени за партиционисање и не доделите простор за "
-"додатну меморију инсталација ће се наставити без простора за њу."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Није креиран фајл систем"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -182,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Креирање ${TYPE} фајл система на партицији бр. ${PARTITION} уређаја "
-"${DEVICE} није успело."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Није креиран простор за додатну меморију"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -199,8 +145,6 @@ msgstr "Није креиран простор за додатну мемори�
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Креирање простора за додатну меморију на партицији бр. ${PARTITION} уређаја "
-"${DEVICE}није успело."
 
 #. Type: boolean
 #. Description
@@ -210,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Ниједна тачка монтирања није додељена ${FILESYSTEM} фајл систему на "
-"партицији бр.${PARTITION} уређаја ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -221,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Ако се не вратите назад на мени за партиционисање и не доделите тачку "
-"монтирања, партиција се уопште неће користити."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Неодговарајући фајл систем за ову тачку монтирања"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -240,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"Тип фајл система ${FILESYSTEM} не може бити монтирања на ${MOUNTPOINT}, јер "
-"није у питању потпуно функционалан Unix фајл систем. Изаберите други тип "
-"фајл система, као што је ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -252,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - root фајл систем"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -262,7 +199,7 @@ msgstr "/ - root фајл систем"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - статички фајлови бут лоудера"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -272,7 +209,7 @@ msgstr "/boot - статички фајлови бут лоудера"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - кориснички директоријуми"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -282,7 +219,7 @@ msgstr "/home - кориснички директоријуми"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - привремени фајлови"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -292,7 +229,7 @@ msgstr "/tmp - привремени фајлови"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - статички подаци"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -302,7 +239,7 @@ msgstr "/usr - статички подаци"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - променљиви подаци"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -312,7 +249,7 @@ msgstr "/var - променљиви подаци"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - подаци за сервисе које систем обезбеђује"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -322,7 +259,7 @@ msgstr "/srv - подаци за сервисе које систем обезб
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - додатне апликације"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -332,7 +269,7 @@ msgstr "/opt - додатне апликације"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - локална хијерархија"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -346,7 +283,7 @@ msgstr "/usr/local - локална хијерархија"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Ручно унеси"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -360,7 +297,7 @@ msgstr "Ручно унеси"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Не монтирај"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -373,56 +310,56 @@ msgstr "Не монтирај"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Тачка монтирања за ову партицију:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Неисправна тачка монтирања"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Тачка монирања коју сте унели није исправна"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "Тачке монирања морају почињати са „/“ и не смеју садржати размаке."
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Ознака за фајл систем на овој партицији:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Форматирај простор за додатну меморију:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -430,7 +367,7 @@ msgstr "Форматирај простор за додатну меморију
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "да"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -438,7 +375,7 @@ msgstr "да"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "не"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -446,7 +383,7 @@ msgstr "не"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Назив:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -457,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "нема"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -465,14 +402,14 @@ msgstr "нема"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Резервисани блокови:"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "Проценат фајл система резервисан за супер-корисника:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -480,7 +417,7 @@ msgstr "Проценат фајл система резервисан за су�
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Типична употреба:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -488,13 +425,13 @@ msgstr "Типична употреба:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "стандардна"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Типична употреба ове партиције:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -503,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Назначите како ће се овај фајл систем употребљавати како би се могли "
-"одабрати оптимални параметри за ту врсту употребе."
 
 #. Type: select
 #. Description
@@ -513,9 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = стандардни параметри, news = један и-нод по блоку од 4KB, "
-"largefile = један и-нод по мегабајту, largefile4 = један и-нод по 4 "
-"мегабајта."
 
 #. Type: text
 #. Description
@@ -523,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Тачка монирања:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -534,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "нема"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Ext2 фајл систем"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -549,14 +481,14 @@ msgstr "Ext2 фајл систем"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "FAT16 фајл систем"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -564,14 +496,14 @@ msgstr "FAT16 фајл систем"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "FAT32 фајл систем"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -579,14 +511,14 @@ msgstr "FAT32 фајл систем"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
 msgid "NTFS journaling file system"
-msgstr "NTFS журналски фајл систем"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -594,7 +526,7 @@ msgstr "NTFS журналски фајл систем"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:37001
 msgid "ntfs"
-msgstr "ntfs"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -604,7 +536,7 @@ msgstr "ntfs"
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "простор за додатну меморију"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -617,7 +549,7 @@ msgstr "простор за додатну меморију"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "помоћна меморија"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -627,14 +559,14 @@ msgstr "помоћна меморија"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Опције монирања:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "Опције монтирања могу подесити понашање фајл система."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -643,7 +575,7 @@ msgstr "Опције монтирања могу подесити понашањ
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - не ажурирај време приступа и-нода при сваком приступу"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -652,7 +584,7 @@ msgstr "noatime - не ажурирај време приступа и-нода 
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "nodiratime - не ажурирај време приступа и-нода"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -661,7 +593,7 @@ msgstr "nodiratime - не ажурирај време приступа и-нод
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - ажурирај atime и-нода релативно у односу на mtime"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -670,7 +602,7 @@ msgstr "relatime - ажурирај atime и-нода релативно у од
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - не подржавај карактер или блок специјалне уређаје"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -679,7 +611,7 @@ msgstr "nodev - не подржавај карактер или блок спе�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - игнориши suid и sgid битове"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -688,7 +620,7 @@ msgstr "nosuid - игнориши suid и sgid битове"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - не дозвољавај извршавање програма"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -697,7 +629,7 @@ msgstr "noexec - не дозвољавај извршавање програма
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - монтирај фајл систем само за читање"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -706,7 +638,7 @@ msgstr "ro - монтирај фајл систем само за читање"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - све активности улаза/излаза се дешавају синхроно"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -715,7 +647,7 @@ msgstr "sync - све активности улаза/излаза се деша
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - укључи рачунање корисничких квота"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -724,7 +656,7 @@ msgstr "usrquota - укључи рачунање корисничких квот
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - укључи рачунање групних квота"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -733,7 +665,7 @@ msgstr "grpquota - укључи рачунање групних квота"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - подржи корисничке проширене атрибуте"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -742,7 +674,7 @@ msgstr "user_xattr - подржи корисничке проширене атр
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - промена власника и права не враћа грешке"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -751,7 +683,7 @@ msgstr "quiet - промена власника и права не враћа г
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - онемогући паковање фајлова у стабло фајл система"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -760,7 +692,7 @@ msgstr "notail - онемогући паковање фајлова у стаб�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
-msgstr "discard - ослободи блокове који се више не користе"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -769,7 +701,7 @@ msgstr "discard - ослободи блокове који се више не к
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - подршка за POSIX.1e Access Control List"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -778,7 +710,7 @@ msgstr "acls - подршка за POSIX.1e Access Control List"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "кратки називи - користити старе MS-DOS 8.3 називе фајлова"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -789,7 +721,7 @@ msgstr "кратки називи - користити старе MS-DOS 8.3 н�
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Вратити се назад у мени и исправити проблем?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -800,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Ваша бут партиција није конфигурисана са ext2  фајл системом. Ово је "
-"потребно да би ваша машина могла да се покрене. Вратите се назад и "
-"употребите ext2 фајл систем."
 
 #. Type: boolean
 #. Description
@@ -817,9 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Ако се не вратите назад на мени за партиционисање и исправите ове грешке "
-"партиција ће бити употребљена таква каква је. То значи да можда нећете моћи "
-"да покренете систем са вашег диска."
 
 #. Type: boolean
 #. Description
@@ -830,6 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Ваша покретачка партиција није на првој примарној партицији вашег хард "
-"диска.  Ово је потребно да би ваша машина могла да се покрене.  Вратите се "
-"назад и употребите вашу прву примарну партицију као покретачку партицију."
