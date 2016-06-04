@@ -3,12 +3,49 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Estonian translation of Debian-installer
+#
+# This translation is released under the same licence as the debian-installer.
+#
+# Siim Põder <siim@p6drad-teel.net>, 2007.
+#
+# Thanks to following Ubuntu Translators for review and fixes:
+#     Laur Mõtus
+#     Heiki Nooremäe
+#     tabbernuk
+#
+#
+# Translations from iso-codes:
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#   Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
+#   Free Software Foundation, Inc., 2000, 2004, 2006
+#   Hasso Tepper <hasso@estpak.ee>, 2006.
+#   Margus Väli <mvali@hot.ee>, 2000.
+#   Siim Põder <windo@p6drad-teel.net>, 2006.
+#   Tõivo Leedjärv <leedjarv@interest.ee>, 2000, 2001, 2008.
+#   Mattias Põldaru <mahfiaz@gmail.com>, 2009-2012, 2014.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
+"POT-Creation-Date: 2010-10-26 22:47+0000\n"
+"PO-Revision-Date: 2014-08-23 09:54+0300\n"
+"Last-Translator: Mattias Põldaru <mahfiaz@gmail.com>\n"
+"Language-Team: Estonian <>\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr ""
+msgstr "Paigaldatav Debiani versioon:"
 
 #. Type: select
 #. Description
@@ -20,34 +57,38 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
+"Debiani on mitme erineva mekiga. Stabiilne on põhjalikult läbi testitud ja "
+"muutub harva. Ebastabiilne on testimata ja muutub pidevalt. Testitav on "
+"vahepealne - sellesse tuuakse ebastabiilsest sisse paljude pakettide uued "
+"versioonid, juhul kui need pole liiga vigased."
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
-msgstr ""
+msgstr "Kuvatakse ainult valitud peeglist saadaolevat."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr ""
+msgstr "Debiani arhiivi peegli kontrollimine"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr ""
+msgstr "Väljalaskefaili tõmbamine..."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr ""
+msgstr "Kas minna tagasi ja proovida mõnd teist peeglit?"
 
 #. Type: boolean
 #. Description
@@ -59,13 +100,17 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
+"Määratud (vaikimisi) Debiani versioon (${RELEASE}) ei ole valitud peeglist "
+"saadaval. On võimalik jätkata ja valida paigalduse jaoks teine väljalase, "
+"kuid tavaliselt tuleks minna tagasi ja valida selline peegel, mis toetab "
+"õiget versiooni."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr ""
+msgstr "Kehv arhiivi peegel"
 
 #. Type: error
 #. Description
@@ -74,7 +119,7 @@ msgstr ""
 msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
-msgstr ""
+msgstr "Määratud Debiani varamu peegli leidmisel esines viga."
 
 #. Type: error
 #. Description
@@ -86,6 +131,9 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
+"Vea võimalikud põhjused on: määrati vigane peegel; peegel ei olnud saadaval "
+"(näiteks töökindlusetu võrguühenduse tõttu); peegel on katki (näiteks vigase "
+"Release faili pärast); peegel ei toeta seda Debiani versiooni."
 
 #. Type: error
 #. Description
@@ -94,21 +142,21 @@ msgstr ""
 msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
-msgstr ""
+msgstr "Lisateavet leiab failist /var/log/syslog või virtuaalkonsoolist 4."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr ""
+msgstr "Palun kontrolli valitud peeglit või proovi mõnd teist."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr ""
+msgstr "Arhitektuuri tugi puudub"
 
 #. Type: error
 #. Description
@@ -118,34 +166,36 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
+"Määratud Debiani arhiivi peegel ei toeta su süsteemiarhitektuuri. Palun "
+"proovi mõnd teist peeglit."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr ""
+msgstr "vanastabiilne"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr ""
+msgstr "stabiilne"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr ""
+msgstr "testimisel"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr ""
+msgstr "ebastabiilne"
 
 #. Type: text
 #. Description
@@ -153,14 +203,14 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr ""
+msgstr "Debiani arhiivi peegli valimine"
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr ""
+msgstr "sisesta info käsitsi"
 
 #. Type: select
 #. Default
@@ -181,7 +231,7 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr ""
+msgstr "EE"
 
 #. Type: select
 #. Description
@@ -192,7 +242,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr ""
+msgstr "Debiani arhiivi peegli riik:"
 
 #. Type: select
 #. Description
@@ -207,6 +257,9 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
+"Otsi Debiani arhiivi peegel, mis asub sulle võrgus kõige lähemal. Pea "
+"meeles, et mitte alati ei ole naabruses või samas riigis asuv peegel kõige "
+"parem valik."
 
 #. Type: select
 #. Description
@@ -217,7 +270,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr ""
+msgstr "Debiani arhiivi peegel:"
 
 #. Type: select
 #. Description
@@ -232,6 +285,9 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
+"Palun vali Debiani arhiivi peegel. Kui sa ei tea, millise peegeliga sul "
+"parim Internetiühendus on, vali peegel, mis asub sinuga samas riigis või "
+"piirkonnas."
 
 #. Type: select
 #. Description
@@ -243,6 +299,8 @@ msgstr ""
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
 msgstr ""
+"Tavaliselt on ftp.<sinu riigi kood>.debian.org hea valik. Näiteks: ftp.ee."
+"debian.org."
 
 #. Type: string
 #. Description
@@ -253,7 +311,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr ""
+msgstr "Debiani arhiivi peegli võrgunimi:"
 
 #. Type: string
 #. Description
@@ -265,7 +323,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr ""
+msgstr "Palun sisesta peegli võrgunimi, kust Debian alla laaditakse."
 
 #. Type: string
 #. Description
@@ -279,6 +337,7 @@ msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
 msgstr ""
+"Alternatiivset porti saab määrata standardse formaadiga [võrgunimi]:[port]."
 
 #. Type: string
 #. Description
@@ -286,7 +345,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr ""
+msgstr "Debiani arhiivi peegli kataloog:"
 
 #. Type: string
 #. Description
@@ -296,14 +355,14 @@ msgstr ""
 msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
-msgstr ""
+msgstr "Palun sisesta kataloog, kus Debiani arhiivi peegel asub."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr ""
+msgstr "HTTP vahendaja andmed (kui pole, jäta tühjaks):"
 
 #. Type: string
 #. Description
@@ -313,6 +372,8 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"Kui pead välismaailmaga suhtlemiseks kasutama HTTP puhverserverit, sisesta "
+"siia puhverserveri info. Muul juhul jäta see väli tühjaks."
 
 #. Type: string
 #. Description
@@ -326,13 +387,15 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
+"Puhverserveri info tuleks anda standardsel kujul \"http://[[user][:pass]@]"
+"host[:port]/\""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr ""
+msgstr "FTP vahendaja informatsioon (jäta tühjaks, kui pole):"
 
 #. Type: string
 #. Description
@@ -342,6 +405,8 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"Kui pead välismaailmaga suhtlemiseks kasutama FTP vahendajat, sisesta siia "
+"vahendaja info. Vastasel juhul jäta tühjaks."
 
 #. Type: select
 #. Default
@@ -362,14 +427,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr ""
+msgstr "EE"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr ""
+msgstr "Failide allalaadimisprotokoll:"
 
 #. Type: select
 #. Description
@@ -379,3 +444,5 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
+"Palun vali failide allalaadimiseks kasutatav protokoll. Kahtluse korral vali "
+"\"http\" - nii on tulemüüriprobleemide oht väikseim."

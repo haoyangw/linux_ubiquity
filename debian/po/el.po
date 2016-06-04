@@ -3,12 +3,40 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# translation of el.po to
+# Greek messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+#
+# George Papamichelakis <george@step.gr>, 2004.
+# Emmanuel Galatoulas <galas@tee.gr>, 2004.
+# Konstantinos Margaritis <markos@debian.org>, 2004, 2006.
+# Greek Translation Team <debian-l10n-greek@lists.debian.org>, 2004, 2005.
+# quad-nrg.net <galaxico@quad-nrg.net>, 2005, 2006, 2007.
+# quad-nrg.net <yodesy@quad-nrg.net>, 2006, 2008.
+# QUAD-nrg.net <yodesy@quad-nrg.net>, 2006.
+# galaxico@quad-nrg.net <galaxico@quad-nrg.net>, 2009.
+# Emmanuel Galatoulas <galaxico@quad-nrg.net>, 2009, 2010.
+msgid ""
+msgstr ""
+"Project-Id-Version: el\n"
+"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
+"POT-Creation-Date: 2010-10-26 22:47+0000\n"
+"PO-Revision-Date: 2010-09-04 19:11+0300\n"
+"Last-Translator: Emmanuel Galatoulas <galaxico@quad-nrg.net>\n"
+"Language-Team: Greek <debian-l10n-greek@lists.debian.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms:  nplurals=2; plural=(n != 1);\n"
+
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr ""
+msgstr "Επιλέξτε την έκδοση του Debian προς εγκατάσταση:"
 
 #. Type: select
 #. Description
@@ -20,6 +48,11 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
+"Το Debian κυκλοφορεί σε αρκετές εκδόσεις. Η \"σταθερή\" (stable) έχει "
+"υποστεί πολλούς ελέγχους και σπάνια αλλάζει. Η \"ασταθής\" (unstable) δεν "
+"υπόκειται σε κανέναν έλεγχο και μεταβάλλεται πολύ συχνά. Η \"δοκιμαστική"
+"\" (testing) βρίσκεται κάπου στη μέση και δέχεται πολλές από τις νέες "
+"εκδόσεις των πακέτων από την unstable, αν δεν έχουν πολλά προβλήματα."
 
 #. Type: select
 #. Description
@@ -27,27 +60,29 @@ msgstr ""
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
 msgstr ""
+"Αναγράφονται μόνον οι \"γεύσεις\" της διανομής που είναι διαθέσιμες από τον "
+"συγκεκριμένο καθρέφτη."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr ""
+msgstr "Έλεγχος του καθρέφτη αρχειοθήκης του Debian"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr ""
+msgstr "Μεταφόρτωση των αρχείων Release..."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr ""
+msgstr "Θέλετε να γυρίσετε πίσω και να επιλέξετε έναν διαφορετικό καθρέφτη;"
 
 #. Type: boolean
 #. Description
@@ -59,13 +94,18 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
+"Η έκδοση του Debian (${RELEASE}) που προσδιρίσατε (η προκαθορισμένη) δεν "
+"είναι διαθέσιμη από τον καθρέφτη που έχετε επιλέξει. Είναι δυνατόν να "
+"συνεχίσετε και να επιλέξετε μια διαφορετική κυκλοφορία του Debian για την "
+"εγκατάστασή σας, αλλά κανονικά θα πρέπει να γυρίσετε πίσω και να επιλέξετε "
+"ένα καθρέφτη που να υποστηρίζει τη σωστή έκδοση."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr ""
+msgstr "Μη έγκυρος καθρέφτης της αρχειοθήκης:"
 
 #. Type: error
 #. Description
@@ -75,6 +115,8 @@ msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
 msgstr ""
+"Ανιχνεύτηκε κάποιο σφάλμα στην προσπάθεια να χρησιμοποιηθεί ο συγκεκριμένος "
+"καθρέφτης της αρχειοθήκης του Debian."
 
 #. Type: error
 #. Description
@@ -86,6 +128,11 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
+"Πιθανές αιτίες του σφάλματος είναι: προσδιορισμός λανθασμένου καθρέφτη, μη "
+"διαθεσιμότητα του καθρέφτη (πιθανόν εξαιτίας μιας μη αξιόπιστης δικτυακής "
+"σύνδεσης), ασυνέπεια διαμόρφωσης του καθρέφτη (επειδή για παράδειγμα βρέθηκε "
+"ένα μη έγκυρο αρχείο Release) ή ο συγκεκριμένος καθρέφτης δεν υποστηρίζει "
+"την σωστή έκδοση του Debian."
 
 #. Type: error
 #. Description
@@ -95,6 +142,8 @@ msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
 msgstr ""
+"Περισσότερες λεπτομέρεις μπορούν να είναι διαθέσιμες στο αρχείο /var/log/"
+"syslog ή στην εικονική κονσόλα 4."
 
 #. Type: error
 #. Description
@@ -102,13 +151,14 @@ msgstr ""
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
 msgstr ""
+"Παρακαλώ, ελέγξτε τον καθρέφτη που καθορίσατε ή δοκιμάστε έναν διαφορετικό."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr ""
+msgstr "Μη υποστηριζόμενη αρχιτεκτονική"
 
 #. Type: error
 #. Description
@@ -118,34 +168,36 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
+"Ο επιλεγμένος καθρέφτης της αρχειοθήκης του Debian φαίνεται να μην παρέχει "
+"υποστήριξη για την αρχιτεκτονική σας. Παρακαλώ δκιμάστε έναν άλλο καθρέφτη."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr ""
+msgstr "Παλιά Σταθερή (oldstable)"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr ""
+msgstr "σταθερή"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr ""
+msgstr "δοκιμαστική"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr ""
+msgstr "ασταθής"
 
 #. Type: text
 #. Description
@@ -153,14 +205,14 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr ""
+msgstr "Επιλέξτε έναν καθρέφτη της αρχειοθήκης του Debian"
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr ""
+msgstr "Εισάγετε τις πληροφορίες χειροκίνητα"
 
 #. Type: select
 #. Default
@@ -181,7 +233,7 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr ""
+msgstr "GR"
 
 #. Type: select
 #. Description
@@ -192,7 +244,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr ""
+msgstr "Χώρα καθρέφτη της αρχειοθήκης του Debian:"
 
 #. Type: select
 #. Description
@@ -207,6 +259,9 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
+"Το ζητούμενο είναι η εύρεση κάποιου καθρέφτη με γρήγορη δικτυακή σύνδεση με "
+"σας--έχετε υπόψιν σας ότι μερικές κοντινές χώρες, ή ακόμη και η δική σας, "
+"μπορεί να μην είναι η καλύτερη επιλογή."
 
 #. Type: select
 #. Description
@@ -217,7 +272,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr ""
+msgstr "Καθρέφτης της αρχειοθήκης του Debian:"
 
 #. Type: select
 #. Description
@@ -232,6 +287,9 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
+"Επιλέξτε έναν καθρέφτη (mirror) της αρχειοθήκης του Debian. Συνιστάται να "
+"επιλέξετε ένα καθρέφτη της χώρας ή της περιοχής σας αν δε γνωρίζετε ποιος "
+"έχει την πιο γρήγορη δικτυακή σύνδεση με τον υπολογιστή σας."
 
 #. Type: select
 #. Description
@@ -243,6 +301,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
 msgstr ""
+"Συνήθως, μια καλή επιλογή είναι η ftp.<κωδικός της χώρας σας>.debian.org."
 
 #. Type: string
 #. Description
@@ -253,7 +312,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr ""
+msgstr "Εισάγετε το όνομα του καθρέφτη της αρχειοθήκης του Debian: "
 
 #. Type: string
 #. Description
@@ -266,6 +325,8 @@ msgstr ""
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
 msgstr ""
+"Εισάγετε το όνομα του καθρέφτη της αρχειοθήκης απ' όπου θα μεταφορτωθεί το "
+"Debian."
 
 #. Type: string
 #. Description
@@ -279,6 +340,8 @@ msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
 msgstr ""
+"Μια εναλλακτική θύρα μπορεί να οριστεί στη τυπική μορφή [όνομα κόμβου]:"
+"[θύρα]:"
 
 #. Type: string
 #. Description
@@ -286,7 +349,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr ""
+msgstr "Κατάλογος καθρέφτη της αρχειοθήκης του Debian:"
 
 #. Type: string
 #. Description
@@ -297,13 +360,15 @@ msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
 msgstr ""
+"Παρακαλώ, εισάγετε τον κατάλογο στον οποίο βρίσκεται το Debian στον καθρέφτη "
+"της αρχειοθήκης."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr ""
+msgstr "Διαδρομή διαμεσολαβητή http (proxy) (κενό για μη χρήση):"
 
 #. Type: string
 #. Description
@@ -313,6 +378,9 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"Αν είναι απαραίτητη η χρήση διαμεσολαβητή HTTP (HTTP proxy) για πρόσβαση στο "
+"Internet, εισάγετε τις κατάλληλες ρυθμίσεις εδώ, διαφορετικά αφήστε το πεδίο "
+"κενό."
 
 #. Type: string
 #. Description
@@ -326,13 +394,15 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
+"Η πληροφορία για τον διαμεσολαβητή θα πρέπει να δοθεί στην κανονική μορφή "
+"\"http://[[user][:pass]@]host[:port]/\""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr ""
+msgstr "Διαδρομή διαμεσολαβητή FTP (ftp proxy) (ή κενό για μη χρήση):"
 
 #. Type: string
 #. Description
@@ -342,6 +412,9 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"Αν πρέπει να χρησιμοποιήσετε έναν διαμεσολαβητή FTP (FTP proxy) για πρόσβαση "
+"στον έξω κόσμο, εισάγετε εδώ τις σχετικές πληροφορίες. Διαφορετικά αφήστε το "
+"πεδίο κενό."
 
 #. Type: select
 #. Default
@@ -362,14 +435,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr ""
+msgstr "GR"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr ""
+msgstr "Πρωτόκολλο για τη μεταφόρτωση των αρχείων:"
 
 #. Type: select
 #. Description
@@ -379,3 +452,6 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
+"Παρακαλώ, επιλέξτε το πρωτόκολλο που επιθυμείτε για την μεταφόρτωση των "
+"αρχείων. Αν δεν είστε βέβαιοι, επιλέξτε την μέθοδο \"http\". Είναι λιγότερο "
+"επιρρεπής σε προβλήματα από την παρουσία firewall."

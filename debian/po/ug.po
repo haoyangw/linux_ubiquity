@@ -3,12 +3,36 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+#
+#
+# Debian Installer master translation for Uyghur
+# Don't forget to properly fill-in the header of PO files
+#
+# Debian Installer translators, please read the D-I i18n documentation
+# in doc/i18n/i18n.txt
+#
+#
+# Translations from iso-codes:
+# Sahran <sahran.ug@gmail.com>, 2010.
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
+"POT-Creation-Date: 2010-10-26 22:47+0000\n"
+"PO-Revision-Date: 2012-09-19 08:54+0600\n"
+"Last-Translator: Sahran <sahran.ug@gmail.com>\n"
+"Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr ""
+msgstr "ئورنىتىدىغان Debian نەشرى:"
 
 #. Type: select
 #. Description
@@ -20,6 +44,11 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
+"Debian نىڭ نۇرغۇن نەشرى تەڭلا مەۋجۇت. مۇقىم نەشرى (Stable) نۇرغۇن قېتىم "
+"سىناش ئارقىلىق ناھايىتى ئاز ئۆزگەرتىلىدىغان نەشرى. مۇقىمسىز نەشرى (Unstable) "
+"سىنالمىغان، ئۆزگىرىش دائىم يۈز بېرىپ تۇرىدىغان نەشرى. سىناش نەشرى (Testing) "
+"يۇقىرىقى ئىككى نەشرىنىڭ ئارىسىدىكى نەشرى بولۇپ، ئۇ مۇقىمسىز نەشرىدىن مەسىلە "
+"ئانچە كۆپ بولمىغان يېڭى نەشرىدىكى يۇمشاق دېتاللارنى قوبۇل قىلىدۇ."
 
 #. Type: select
 #. Description
@@ -27,27 +56,28 @@ msgstr ""
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
 msgstr ""
+"پەقەت تاللانغان تەسۋىر بېكەتتىكى ئىشلەتكىلى بولىدىغان نەشرىنىلا كۆرسىتىدۇ."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr ""
+msgstr "Debian بوغچىسى تەسۋىر مۇلازىمېتىرىنى تەكشۈرۈۋاتىدۇ"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr ""
+msgstr "تارقىتىلغان ھۆججەتلەرنى چۈشۈرۈۋاتىدۇ…"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr ""
+msgstr "ئارقىغا يېنىپ باشقا تەسۋىرنى سىنامسىز؟"
 
 #. Type: boolean
 #. Description
@@ -59,13 +89,17 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
+"تاللىغان تەسۋىردىكى بەلگىلەنگەن (كۆڭۈلدىكى) Debian نەشرى (${RELEASE})نى "
+"ئىشلەتكىلى بولمايدۇ. داۋاملاشتۇرۇپ ئورنىتىشىڭىزغا باشقا بىر نەشرىنى "
+"تاللىسىڭىز بولىدۇ، ئەمما ئادەتتە كەينىگە قايتىپ توغرا نەشرىنى قوللايدىغان "
+"تەسۋىرنى تاللاڭ."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr ""
+msgstr "ئىناۋەتسىز ئارخىپ تەسۋىرى"
 
 #. Type: error
 #. Description
@@ -75,6 +109,7 @@ msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
 msgstr ""
+"بەلگىلەنگەن Debian ئارخىپ تەسۋىرىنى ئىشلىتىشنى سىناۋاتقاندا خاتالىق بايقالدى."
 
 #. Type: error
 #. Description
@@ -86,6 +121,9 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
+"بۇ خاتالىقنىڭ مۇمكىن بولغان سەۋەبى: خاتا تەسۋىر كۆرسىتىلگەن؛ تەسۋىرنى "
+"ئىشلەتكىلى بولمايدۇ (بەلكىم ئىشەنچسىز تور ئۇلىنىشى بولۇشى مۇمكىن)؛ تەسۋىر "
+"بۇزۇلغان (مەسىلەن، ئىناۋەتسىز بولغان تارقاتقان نەشرىنى تاپقان)؛"
 
 #. Type: error
 #. Description
@@ -95,20 +133,22 @@ msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
 msgstr ""
+"تېخىمۇ كۆپ تەپسىلاتىنى /var/log/syslog ياكى 4 - مەۋھۇم تىزگىن سۇپىسىدىن "
+"تاپقىلى بولىدۇ."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr ""
+msgstr "بەلگىلەنگەن تەسۋىرنى تەكشۈرۈڭ ياكى باشقا بىرىنى سىناڭ."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr ""
+msgstr "بۇ قاتتىق دېتال قۇرۇلمىسىنى قوللىمايدۇ"
 
 #. Type: error
 #. Description
@@ -118,34 +158,36 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
+"بەلگىلەنگەن Debian بوغچا تەسۋىرى سىزنىڭ ئىشلىتىۋاتقان قاتتىق دېتالىڭىزنىڭ "
+"قۇرۇلمىسىنى قوللىمايدىكەن. باشقا تەسۋىرنى ئىشلىتىڭ."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr ""
+msgstr "كونا مۇقىم نەشرى"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr ""
+msgstr "مۇقىم نەشرى"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr ""
+msgstr "سىناق"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr ""
+msgstr "مۇقىم بولمىغان نەشرى"
 
 #. Type: text
 #. Description
@@ -153,14 +195,14 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr ""
+msgstr "Debian بوغچىسىنىڭ تەسۋىرىدىن بىرنى تاللاڭ"
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr ""
+msgstr "ئۇچۇرنى قولدا كىرگۈزۈڭ"
 
 #. Type: select
 #. Default
@@ -181,7 +223,7 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr ""
+msgstr "US"
 
 #. Type: select
 #. Description
@@ -192,7 +234,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr ""
+msgstr "Debian بوغچىسىنىڭ تەسۋىرى بار دۆلەت:"
 
 #. Type: select
 #. Description
@@ -207,6 +249,8 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
+"بۇ تەڭشەكنىڭ مەقسىتى سىزگە ئەڭ يېقىن Debian تەسۋىرنى تېپىش-- دىققەت، قوشنا "
+"دۆلىتىڭىز ھەتتا ئۆزىڭىزنىڭ دۆلىتى ئەڭ ياخشى تاللىشىڭىز بولماسلىقى مۇمكىن."
 
 #. Type: select
 #. Description
@@ -217,7 +261,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr ""
+msgstr "Debian بوغچىسىنىڭ تەسۋىرى:"
 
 #. Type: select
 #. Description
@@ -232,6 +276,9 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
+"Debian بوغچا تەسۋىرىدىن بىرنى تاللاڭ.  ئەگەر قايسى تەسۋىرنىڭ سىز بىلەن "
+"بولغان ئۇلىنىشىنىڭ ئەڭ ياخشى ئىكەنلىكىنى بىلمىسىڭىز دۆلىتىڭىزدىكى ياكى "
+"رايونىڭىزدىكى تەسۋىرنى تاللاڭ."
 
 #. Type: select
 #. Description
@@ -242,7 +289,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr ""
+msgstr "ئادەتتە ftp.<دۆلەت كودىڭىز>.debian.org نىسبەتەن ياخشى تاللىشىڭىز."
 
 #. Type: string
 #. Description
@@ -253,7 +300,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr ""
+msgstr "Debian بوغچىسىنىڭ تەسۋىرى بار مۇلازىمېتىر ئاتى:"
 
 #. Type: string
 #. Description
@@ -265,7 +312,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr ""
+msgstr "Debian تەسۋىرىنى چۈشۈرىدىغان ئاساسىي ئاپپارات ئاتىنى كىرگۈزۈڭ."
 
 #. Type: string
 #. Description
@@ -279,6 +326,8 @@ msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
 msgstr ""
+"سىز ئۆلچەملىك [ئېغىز]:[كومپيۇتېر ئاتى] شەكلىنى يەنە باشقىسىغا ئالماشتۇرۇشقا "
+"بولىدۇ."
 
 #. Type: string
 #. Description
@@ -286,7 +335,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr ""
+msgstr "Debian بوغچىسىنىڭ تەسۋىرى بار مۇندەرىجە:"
 
 #. Type: string
 #. Description
@@ -296,14 +345,14 @@ msgstr ""
 msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
-msgstr ""
+msgstr "Debian بوغچىسىنىڭ تەسۋىرى بار مۇندەرىجىنى كىرگۈزۈڭ."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr ""
+msgstr "HTTP ۋاكالەتچى ئۇچۇرى (يوق بولسا بوش قالدۇرۇڭ):"
 
 #. Type: string
 #. Description
@@ -313,6 +362,8 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"ئەگەر HTTP ۋاكالەتچى ئىشلىتىپ سىرتقى تورغا ئۇلانسىڭىز، بۇ جايدا ۋاكالەتچى "
+"ئۇچۇرىنى كىرگۈزۈڭ. بولمىسا بوش قالدۇرۇڭ."
 
 #. Type: string
 #. Description
@@ -326,13 +377,15 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
+"ۋاكالەتچى مۇلازىمېتىر ئۇچۇرى\"http://[[user][:pass]@]host[:port]/\"شەكلىدە "
+"بولىدۇ"
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr ""
+msgstr "FTP ۋاكالەتچى ئۇچۇرى (يوق بولسا بوش قالدۇرۇڭ):"
 
 #. Type: string
 #. Description
@@ -342,6 +395,8 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"ئەگەر FTP ۋاكالەتچى ئىشلىتىپ سىرتقى تورغا ئۇلانسىڭىز، بۇ جايدا ۋاكالەتچى "
+"ئۇچۇرىنى كىرگۈزۈڭ. بولمىسا بوش قالدۇرۇڭ."
 
 #. Type: select
 #. Default
@@ -362,14 +417,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr ""
+msgstr "US"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr ""
+msgstr "ھۆججەت چۈشۈرۈش كېلىشىمى:"
 
 #. Type: select
 #. Description
@@ -379,3 +434,5 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
+"ھۆججەت چۈشۈرۈشتە ئىشلىتىدىغان كېلىشىمنى تاللاڭ. ئەگەر جەزملىيەلمىسىڭىز،  "
+"\"http\" نى ئىشلىتىڭ. مۇداپىئە تېمى بولغان تەقدىردىمۇ خاتالىق كۆرۈلمەيدۇ."

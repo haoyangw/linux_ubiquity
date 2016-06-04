@@ -3,12 +3,38 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Georgian messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+#
+# Aiet Kolkhi <aietkolkhi@gmail.com>, 2005, 2006, 2007, 2008.
+#
+# This file is maintained by Aiet Kolkhi <aietkolkhi@gmail.com>
+#
+# Includes contributions by Malkhaz Barkalaza <malxaz@gmail.com>,
+# Alexander Didebulidze <didebuli@in.tum.de>, Vladimer Sichinava <vlsichinava@gmail.com>
+# Taya Kharitonashvili <taya13@gmail.com>, Gia Shervashidze - www.gia.ge
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer.2006071\n"
+"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
+"POT-Creation-Date: 2010-10-26 22:47+0000\n"
+"PO-Revision-Date: 2010-06-16 23:08+0400\n"
+"Last-Translator: Aiet Kolkhi <aietkolkhi@gmail.com>\n"
+"Language-Team: Georgian\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr ""
+msgstr "Debian-ის დასაყენებელი ვერსია:"
 
 #. Type: select
 #. Description
@@ -20,34 +46,38 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
+"არსებობს Debian-ის სხვადასხვა ვარიაცია. სტაბილური (Stable) ვარიანტი იშვიათად "
+"იცვლება. არასტაბილური (Unstable) ძირეულად გამოცდილი არ არის და ხშირად "
+"იცვლება. სატესტო (Testing) ვარიანტი კი ამ ორს შორის არის, ახალი პაკეტებიც "
+"ბევრი აქვს და არასტაბილურიდან და ნაკლებად ხარვეზიანია."
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
-msgstr ""
+msgstr "ნაჩვენებია მხოლოდ ამორჩეულ სარკეებზე ხელმისაწვდომი ვარიაციები."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr ""
+msgstr "Debian-ს არქივის სარკის შემოწმება"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr ""
+msgstr "Release-ფაილების ჩამოტვირთვა..."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr ""
+msgstr "გსირთ დაბრუნება და სხვა სარკის (სერვერის) ცდა?"
 
 #. Type: boolean
 #. Description
@@ -59,13 +89,18 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
+"მითითებული (ნაგულისხმევი) Debian ვერსია (${RELEASE}) ამორჩეულ სარკეზე "
+"(სერვერზე) არ არის ხელმისაწვდომი. თქვენ შეგიძლიათ გააგრძელოთ და "
+"საინსტალაციოდ სხვა გამოშვება ამოირჩიოთ, თუმცა უმეტეს შემთხვევაში "
+"რეკომენდირებულია დაბრუნება და სხვა სარკის ამორჩევა, რომელსახ სწორი ვერსიის "
+"მხარდაჭერა გააჩნია."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr ""
+msgstr "არქივის სარკის პრობლემა"
 
 #. Type: error
 #. Description
@@ -74,7 +109,7 @@ msgstr ""
 msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
-msgstr ""
+msgstr "შრიფტის ზომა:"
 
 #. Type: error
 #. Description
@@ -86,6 +121,10 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
+"შეცდომის შესაძლო მიზეზებია: არასწორი სარკის მითითება; სარკე არ არის "
+"ხელმისაწვდომი (სავარაუდოდ ქსელის არასტაბილური კავშირის გამო); სარკე "
+"გატეხილია (მაგ. არასწორი ფორმატის მქონე Release ფაილის გამო); სარკეს Debian-"
+"ის სწორი ვერსია არ გააჩნია."
 
 #. Type: error
 #. Description
@@ -95,20 +134,22 @@ msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
 msgstr ""
+"შეიძლება დამატებითი მონაცემების ნახვა /var/log/syslog მდებარეობიდან, 4-ე "
+"ვირტუალურ კონსოლზე."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr ""
+msgstr "შრიფტის ზომა:"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr ""
+msgstr "არქიტექტურა არ არის მხარდაჭერილი"
 
 #. Type: error
 #. Description
@@ -118,34 +159,36 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
+"Debian-ს არქივის მითითებული მირორი თქვენს არქიტექტურას არ უზრუნველყოფს. "
+"გთხოვთ გამოიყენოთ სხვა მირორი."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr ""
+msgstr "oldstable"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr ""
+msgstr "სტაბილური"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr ""
+msgstr "ტესტირება"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr ""
+msgstr "არასტაბილური"
 
 #. Type: text
 #. Description
@@ -153,14 +196,14 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr ""
+msgstr "აირჩიეთ Debian-ის არქივის მირორი"
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr ""
+msgstr "შეიყვანეთ ინფორმაცია ხელით"
 
 #. Type: select
 #. Default
@@ -181,7 +224,7 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr ""
+msgstr "GE"
 
 #. Type: select
 #. Description
@@ -192,7 +235,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr ""
+msgstr "Debian-ის არქივის სარკის ქვეყანა:"
 
 #. Type: select
 #. Description
@@ -207,6 +250,9 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
+"მიზანია ვიპოვოთ Debian-ის არქივი რომელიც ახლოა თქვენს ქსელთან -- "
+"გაითვალისწინეთ, რომ შესაძლოა მეზობელი ან თუნდაც საკუთარი ქვეყანა შესაძლოა "
+"საუკეთესო არჩევანი არ იყოს."
 
 #. Type: select
 #. Description
@@ -217,7 +263,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr ""
+msgstr "Debian-ის არქივის მირორი:"
 
 #. Type: select
 #. Description
@@ -232,6 +278,9 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
+"გთხოვთ ამოირჩიოთ Debian-ის არქივის მირორი. თუ არ ხართ დაწმუნებული, რომელ "
+"მირორს გააჩნია თქვენთან საუკეთესო კავშირი, გამოიყენეთ მირორი თქვენი "
+"ქვეყნიდან ან რეგიონიდან."
 
 #. Type: select
 #. Description
@@ -242,7 +291,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr ""
+msgstr "ხშირად კარგი არჩევანია <თქვენი ქვეყნის კოდი>.debian.org"
 
 #. Type: string
 #. Description
@@ -253,7 +302,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr ""
+msgstr "Debian-ს არქივის სარკის სერვერის სახელი:"
 
 #. Type: string
 #. Description
@@ -265,7 +314,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr ""
+msgstr "გთხოვთ შეიყვანოთ იმ სარკის სახელი, საიდანაც Debian ჩამოიტვირთება."
 
 #. Type: string
 #. Description
@@ -279,6 +328,8 @@ msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
 msgstr ""
+"ალტერნატიული პორტის მითითება შესაძლებელია სტანდარტულ [hostname]:[port] "
+"ფორმატში."
 
 #. Type: string
 #. Description
@@ -286,7 +337,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr ""
+msgstr "Debian-ს არქივის სარკის კატალოგი:"
 
 #. Type: string
 #. Description
@@ -296,14 +347,14 @@ msgstr ""
 msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
-msgstr ""
+msgstr "გთხოვთ მიუთითოთ კატალოგი, სადაც Debian-ს არქივის მირორია მოთავსებული."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr ""
+msgstr "HTTP-პროქსის მონაცემები (ან დატოვეთ ცარიელი):"
 
 #. Type: string
 #. Description
@@ -313,6 +364,8 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"თუ გარე კავშირების დასამყარებლად HTTP-პროქსის გამოყენება აუცილებელია, "
+"შეიყვანეთ აქ მისი მონაცემები. წინააღმდეგ შემთხვევაში დატოვეთ ცარიელი."
 
 #. Type: string
 #. Description
@@ -326,13 +379,15 @@ msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
 msgstr ""
+"proxy-ს მონაცემები სტანდარტული სახით უნდა იქნეს შეყვანილი „http://[[user][:"
+"pass]@]host[:port]/”."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr ""
+msgstr "FTP-პროქსის მონაცემები (ან დატოვეთ ცარიელი):"
 
 #. Type: string
 #. Description
@@ -342,6 +397,8 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"თუ გარე კავშირების დასამყარებლად FTP-პროქსის გამოყენება აუცილებელია, "
+"შეიყვანეთ აქ მისი მონაცემები. წინააღმდეგ შემთხვევაში დატოვეთ ცარიელი."
 
 #. Type: select
 #. Default
@@ -362,14 +419,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr ""
+msgstr "GE"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr ""
+msgstr "ფაილის ჩამოტვირთვების პროტოკოლი:"
 
 #. Type: select
 #. Description
@@ -379,3 +436,5 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
+"მიუთითეთ ფაილების ჩამოტვირთვის პროტოკოლი. თუ დარწმუნებული არ ხართ, ამოირჩიეთ "
+"\"http\", მას არა აქვს პრობლემები ქსელთაშორის ეკრანთან."

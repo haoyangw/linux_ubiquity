@@ -3,12 +3,30 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Thai translation of debian-installer.
+# Copyright (C) 2006-2011 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+# Theppitak Karoonboonyanan <thep@linux.thai.net>, 2006-2011.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: choose-mirror@packages.debian.org\n"
+"POT-Creation-Date: 2010-10-26 22:47+0000\n"
+"PO-Revision-Date: 2011-02-02 11:11+0700\n"
+"Last-Translator: Theppitak Karoonboonyanan <thep@linux.thai.net>\n"
+"Language-Team: Thai <thai-l10n@googlegroups.com>\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Debian version to install:"
-msgstr ""
+msgstr "รุ่นของเดเบียนที่จะติดตั้ง:"
 
 #. Type: select
 #. Description
@@ -20,34 +38,38 @@ msgid ""
 "that receives many of the new versions from unstable if they are not too "
 "buggy."
 msgstr ""
+"เดเบียนมีหลายรูปแบบให้เลือก  stable เป็นรุ่นที่ผ่านการทดสอบมาเป็นอย่างดี "
+"และไม่ค่อยมีความเปลี่ยนแปลง  unstable ไม่ได้ผ่านการทดสอบ และมีความเปลี่ยนแปลงบ่อยๆ  ส่วน "
+"testing อยู่ตรงกลาง โดยจะรับแพกเกจรุ่นใหม่ๆ จาก unstable เข้ามา "
+"ถ้าแพกเกจเหล่านั้นไม่มีข้อผิดพลาดมากนัก"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:3001
 msgid "Only flavors available on the selected mirror are listed."
-msgstr ""
+msgstr "จะแสดงรายชื่อเฉพาะรุ่นที่มีในแหล่งสำเนาที่เลือกเท่านั้น"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:5001
 msgid "Checking the Debian archive mirror"
-msgstr ""
+msgstr "กำลังตรวจสอบแหล่งสำเนาแพกเกจของเดเบียน"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:6001
 msgid "Downloading Release files..."
-msgstr ""
+msgstr "กำลังดาวน์โหลดแฟ้ม Release..."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:7001
 msgid "Go back and try a different mirror?"
-msgstr ""
+msgstr "จะย้อนกลับไปเพื่อลองดูแหล่งสำเนาอื่นหรือไม่?"
 
 #. Type: boolean
 #. Description
@@ -59,13 +81,16 @@ msgid ""
 "release for your installation, but normally you should go back and select a "
 "different mirror that does support the correct version."
 msgstr ""
+"รุ่น (ปริยาย) ที่ระบุของเดเบียน (${RELEASE}) ไม่มีในแหล่งสำเนาที่เลือก "
+"คุณอาจติดตั้งต่อไปโดยใช้รุ่นอื่นก็ได้ แต่โดยปกติแล้ว "
+"คุณควรย้อนกลับไปเพื่อเลือกแหล่งสำเนาอื่นที่รองรับรุ่นที่ถูกต้อง"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Bad archive mirror"
-msgstr ""
+msgstr "แหล่งสำเนาแพกเกจใช้การไม่ได้"
 
 #. Type: error
 #. Description
@@ -74,7 +99,7 @@ msgstr ""
 msgid ""
 "An error has been detected while trying to use the specified Debian archive "
 "mirror."
-msgstr ""
+msgstr "พบข้อผิดพลาดขณะพยายามใช้แหล่งสำเนาเดเบียนที่ระบุ"
 
 #. Type: error
 #. Description
@@ -86,6 +111,9 @@ msgid ""
 "broken (for example because an invalid Release file was found); mirror does "
 "not support the correct Debian version."
 msgstr ""
+"สาเหตุต่างๆ ที่เป็นไปได้คือ: ระบุแหล่งสำเนาไม่ถูกต้อง; แหล่งสำเนาไม่มีอยู่ "
+"(อาจเกิดจากการเชื่อมต่อเครือข่ายที่ไม่เสถียร); แหล่งสำเนาเสียหาย (เช่น พบแฟ้ม Release "
+"ที่ผิดพลาด); แหล่งสำเนาไม่รองรับรุ่นของเดเบียนที่ถูกต้อง"
 
 #. Type: error
 #. Description
@@ -94,21 +122,21 @@ msgstr ""
 msgid ""
 "Additional details may be available in /var/log/syslog or on virtual console "
 "4."
-msgstr ""
+msgstr "อาจมีรายละเอียดเพิ่มเติมอยู่ที่ /var/log/syslog หรือที่คอนโซลเสมือนที่ 4"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:8001
 msgid "Please check the specified mirror or try a different one."
-msgstr ""
+msgstr "กรุณาตรวจสอบแหล่งสำเนาที่ระบุ หรือลองใช้แหล่งอื่น"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../choose-mirror-bin.templates-in:9001
 msgid "Architecture not supported"
-msgstr ""
+msgstr "ไม่รองรับสถาปัตยกรรมนี้"
 
 #. Type: error
 #. Description
@@ -118,34 +146,36 @@ msgid ""
 "The specified Debian archive mirror does not seem to support your "
 "architecture. Please try a different mirror."
 msgstr ""
+"ดูเหมือนแหล่งสำเนาแพกเกจเดเบียนที่ระบุจะไม่รองรับสถาปัตยกรรมของเครื่องคุณ "
+"กรุณาลองใช้แหล่งสำเนาอื่น"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:10001
 msgid "oldstable"
-msgstr ""
+msgstr "oldstable"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:11001
 msgid "stable"
-msgstr ""
+msgstr "stable"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:12001
 msgid "testing"
-msgstr ""
+msgstr "testing"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates-in:13001
 msgid "unstable"
-msgstr ""
+msgstr "unstable"
 
 #. Type: text
 #. Description
@@ -153,14 +183,14 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates-in:14001
 msgid "Choose a mirror of the Debian archive"
-msgstr ""
+msgstr "เลือกแหล่งสำเนาแพกเกจของเดเบียน"
 
 #. Type: select
 #. Choices
 #: ../choose-mirror-bin.templates.http-in:2001
 #: ../choose-mirror-bin.templates.ftp.sel-in:2001
 msgid "enter information manually"
-msgstr ""
+msgstr "ป้อนข้อมูลเอง"
 
 #. Type: select
 #. Default
@@ -181,7 +211,7 @@ msgstr ""
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:2002
 msgid "US[ Default value for http]"
-msgstr ""
+msgstr "TH"
 
 #. Type: select
 #. Description
@@ -192,7 +222,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:2003
 #: ../choose-mirror-bin.templates.ftp.sel-in:2003
 msgid "Debian archive mirror country:"
-msgstr ""
+msgstr "ใช้แหล่งสำเนาแพกเกจเดเบียนสำหรับประเทศ:"
 
 #. Type: select
 #. Description
@@ -207,6 +237,8 @@ msgid ""
 "the network -- be aware that nearby countries, or even your own, may not be "
 "the best choice."
 msgstr ""
+"จุดประสงค์คือหาแหล่งสำเนาแพกเกจของเดเบียนในเครือข่ายที่อยู่ใกล้คุณมากที่สุด "
+"พึงระวังว่าประเทศข้างเคียง หรือแม้แต่ประเทศของคุณเอง ก็อาจไม่ใช่ตัวเลือกที่ดีที่สุด"
 
 #. Type: select
 #. Description
@@ -217,7 +249,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Debian archive mirror:"
-msgstr ""
+msgstr "แหล่งสำเนาแพกเกจเดเบียน:"
 
 #. Type: select
 #. Description
@@ -232,6 +264,8 @@ msgid ""
 "country or region if you do not know which mirror has the best Internet "
 "connection to you."
 msgstr ""
+"กรุณาเลือกแหล่งสำเนาแพกเกจเดเบียน หากคุณไม่ทราบว่าแหล่งใดดาวน์โหลดได้เร็วที่สุดสำหรับคุณ "
+"คุณควรเลือกแหล่งสำเนาที่อยู่ในประเทศหรือในภูมิภาคของคุณ"
 
 #. Type: select
 #. Description
@@ -242,7 +276,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:3001
 #: ../choose-mirror-bin.templates.ftp.sel-in:3001
 msgid "Usually, ftp.<your country code>.debian.org is a good choice."
-msgstr ""
+msgstr "โดยปกติแล้ว ftp.<รหัสประเทศของคุณ>.debian.org มักเป็นตัวเลือกที่ดี"
 
 #. Type: string
 #. Description
@@ -253,7 +287,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:4001
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid "Debian archive mirror hostname:"
-msgstr ""
+msgstr "ชื่อโฮสต์ของแหล่งสำเนาแพกเกจเดเบียน:"
 
 #. Type: string
 #. Description
@@ -265,7 +299,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.ftp.base-in:2001
 msgid ""
 "Please enter the hostname of the mirror from which Debian will be downloaded."
-msgstr ""
+msgstr "กรุณาป้อนชื่อโฮสต์ของแหล่งสำเนาที่จะใช้ดาวน์โหลดเดเบียน"
 
 #. Type: string
 #. Description
@@ -278,7 +312,7 @@ msgstr ""
 msgid ""
 "An alternate port can be specified using the standard [hostname]:[port] "
 "format."
-msgstr ""
+msgstr "พอร์ตที่ต่างจากค่าปกติสามารถระบุได้ในรูปแบบมาตรฐาน [ชื่อโฮสต์]:[พอร์ต]"
 
 #. Type: string
 #. Description
@@ -286,7 +320,7 @@ msgstr ""
 #: ../choose-mirror-bin.templates.http-in:5001
 #: ../choose-mirror-bin.templates.ftp.base-in:3001
 msgid "Debian archive mirror directory:"
-msgstr ""
+msgstr "ไดเรกทอรีของแหล่งสำเนาแพกเกจเดเบียน:"
 
 #. Type: string
 #. Description
@@ -296,14 +330,14 @@ msgstr ""
 msgid ""
 "Please enter the directory in which the mirror of the Debian archive is "
 "located."
-msgstr ""
+msgstr "กรุณาป้อนไดเรกทอรีที่เก็บสำเนาของแพกเกจเดเบียน"
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../choose-mirror-bin.templates.http-in:6001
 msgid "HTTP proxy information (blank for none):"
-msgstr ""
+msgstr "ข้อมูลพร็อกซี HTTP (ปล่อยว่างไว้ถ้าไม่มี):"
 
 #. Type: string
 #. Description
@@ -313,6 +347,8 @@ msgid ""
 "If you need to use a HTTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"หากคุณจำเป็นต้องใช้พร็อกซี HTTP เพื่อติดต่อกับโลกภายนอก กรุณาป้อนข้อมูลพร็อกซีที่นี่ หากไม่ต้องใช้ "
+"ก็ปล่อยว่างไว้ได้"
 
 #. Type: string
 #. Description
@@ -325,14 +361,14 @@ msgstr ""
 msgid ""
 "The proxy information should be given in the standard form of \"http://"
 "[[user][:pass]@]host[:port]/\"."
-msgstr ""
+msgstr "ข้อมูลพร็อกซีควรอยู่ในรูปมาตรฐาน \"http://[[ผู้ใช้][:รหัสผ่าน]@]โฮสต์[:พอร์ต]/\""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.base-in:4001
 msgid "FTP proxy information (blank for none):"
-msgstr ""
+msgstr "ข้อมูลพร็อกซี FTP (ปล่อยว่างไว้ถ้าไม่มี):"
 
 #. Type: string
 #. Description
@@ -342,6 +378,8 @@ msgid ""
 "If you need to use a FTP proxy to access the outside world, enter the proxy "
 "information here. Otherwise, leave this blank."
 msgstr ""
+"หากคุณจำเป็นต้องใช้พร็อกซี FTP เพื่อติดต่อกับโลกภายนอก กรุณาป้อนข้อมูลพร็อกซีที่นี่ หากไม่ต้องใช้ "
+"ก็ปล่อยว่างไว้ได้"
 
 #. Type: select
 #. Default
@@ -362,14 +400,14 @@ msgstr ""
 #. :sl2:
 #: ../choose-mirror-bin.templates.ftp.sel-in:2002
 msgid "US[ Default value for ftp]"
-msgstr ""
+msgstr "TH"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../choose-mirror-bin.templates.both-in:2001
 msgid "Protocol for file downloads:"
-msgstr ""
+msgstr "โพรโทคอลสำหรับดาวน์โหลดแฟ้ม:"
 
 #. Type: select
 #. Description
@@ -379,3 +417,5 @@ msgid ""
 "Please select the protocol to be used for downloading files. If unsure, "
 "select \"http\"; it is less prone to problems involving firewalls."
 msgstr ""
+"กรุณาเลือกโพรโทคอลสำหรับดาวน์โหลดแฟ้ม หากไม่แน่ใจ คุณควรเลือก \"http\" "
+"เนื่องจากมีโอกาสที่จะมีปัญหากับไฟร์วอลล์น้อยกว่า"
