@@ -3,6 +3,36 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# translation of ar.po to Arabic
+# Arabic messages for debian-installer. Copyright (C) 2003 Software in the Public Interest, Inc. This file is distributed under the same license as debian-installer. Ossama M. Khayat <okhayat@yahoo.com>, 2005.
+#
+# Translations from iso-codes:
+#     Translations taken from ICU SVN on 2007-09-09
+#   Translations from kde-i18n/desktop.po:
+#
+# Ossama M. Khayat <okhayat@yahoo.com>, 2006, 2007, 2008, 2009, 2010.
+#   Abdulaziz Al-Arfaj <alarfaj0@yahoo.com>, 2004.
+#   Alastair McKinstry <mckinstry@computer.org>, 2002.
+#   Free Software Foundation, Inc., 2002, 2004.
+#   Ossama M. Khayat <okhayat@yahoo.com>, 2006, 2008, 2010.
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#   Mohammad Gamal <f2c2001@yahoo.com>, 2001.
+# Ossama Khayat <okhayat@yahoo.com>, 2011, 2012, 2013.
+msgid ""
+msgstr ""
+"Project-Id-Version: ar\n"
+"Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
+"POT-Creation-Date: 2014-11-13 22:01+0000\n"
+"PO-Revision-Date: 2013-09-30 11:24+0300\n"
+"Last-Translator: Ossama Khayat <okhayat@gmail.com>\n"
+"Language-Team: American English <okhayat@gmail.com>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && n⇐10 ? "
+"3 : n>=11 && n⇐99 ? 4 : 5\n"
+
 #. Type: text
 #. Description
 #. :sl5:
@@ -15,6 +45,11 @@ msgid ""
 "Most installations place the EFI partition on the first primary partition of "
 "the same hard disk that holds the root file system."
 msgstr ""
+"كي تستطيع بدء تشغيل نظامك الجديد، تقوم البرمجيات الضمنيّة بنظام Itanium الخاص "
+"بك بتحميل مُحمّل الإقلاع من جزء EFI الخاص به على القرص الصلب. يقوم محمّل "
+"الإقلاع بعدها بتحميل نظام التشغيل من نفس الجزء. يحتوي جزء EFI نظام ملفات "
+"FAT16 منسّق عليه وعلامة إقلاع. تضع معظم التثبيتات جزء EFI على الجزء الأوّلي "
+"الأول لنفس القرص الصلب والذي يحتوي نظام الملفات الجذر."
 
 #. Type: text
 #. Description
@@ -23,22 +58,23 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
+#, fuzzy
 msgid "EFI System Partition"
-msgstr ""
+msgstr "جزء إقلاع EFI"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "Go back to the menu and resume partitioning?"
-msgstr ""
+msgstr "العودة إلى القائمة وإكمال التجزئة؟"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
-msgstr ""
+msgstr "لم يعثر على جزء EFI."
 
 #. Type: text
 #. Description
@@ -54,30 +90,34 @@ msgstr ""
 #. :sl5:
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
-msgstr ""
+msgstr "EFI-fat16"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
 msgid "EFI partition too small"
-msgstr ""
+msgstr "جزء EFI صغير جداً"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
+#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
+"أجزاء إقلاع EFI على هذه المنصة لا يمكن إنشاؤها بحجم أقل من ٣٥ ميجابايت. رجاءً "
+"تأكد من أن جزء إقلاع EFI أكبر من ذلك."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:9001
+#, fuzzy
 msgid "Force UEFI installation?"
-msgstr ""
+msgstr "أوقف التثبيت"
 
 #. Type: boolean
 #. Description

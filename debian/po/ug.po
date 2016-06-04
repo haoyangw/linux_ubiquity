@@ -3,6 +3,30 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+#
+#
+# Debian Installer master translation for Uyghur
+# Don't forget to properly fill-in the header of PO files
+#
+# Debian Installer translators, please read the D-I i18n documentation
+# in doc/i18n/i18n.txt
+#
+#
+# Translations from iso-codes:
+# Sahran <sahran.ug@gmail.com>, 2010.
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
+"POT-Creation-Date: 2014-11-13 22:01+0000\n"
+"PO-Revision-Date: 2014-03-03 14:41+0600\n"
+"Last-Translator: Abduqadir Abliz <sahran.ug@gmail.com>\n"
+"Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
+"Language: ug\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 #. Type: text
 #. Description
 #. :sl5:
@@ -15,6 +39,12 @@ msgid ""
 "Most installations place the EFI partition on the first primary partition of "
 "the same hard disk that holds the root file system."
 msgstr ""
+"يېڭى سىستېمىنى قوزغىتىش ئۈچۈن Itanium سىستېمىڭىزدىكى مۇقىم دېتال قاتتىق "
+"دىسكىدىن شەخسىي EFI رايونىغا قوزغىتىش يېتەكلەش پروگراممىسىنى يۈكلەيدۇ. "
+"ئاندىن قوزغىتىش يېتەكلەش پروگراممىسى بىر رايوندىكى مەشغۇلات سىستېمىسىنى "
+"يۈكلەيدۇ. EFI رايون FAT16 ھۆججەت سىستېمىسىدىن بىرنى ۋە قوزغىتىش بەلگىسىنى "
+"ئۆز ئىچىگە ئالىدۇ. مۇتلەق كۆپ قىسىم ئورنىتىش پروگراممىسى EFI رايوننى غول "
+"ھۆججەت سىستېمىسى بار دىسكىدىكى بىرىنچى ئاساسلىق(primary) رايوننى بېكىتىدۇ."
 
 #. Type: text
 #. Description
@@ -23,22 +53,23 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
+#, fuzzy
 msgid "EFI System Partition"
-msgstr ""
+msgstr "EFI قوزغىتىش رايونى"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "Go back to the menu and resume partitioning?"
-msgstr ""
+msgstr "تىزىملىككە قايتىپ رايونغا ئايرىشنى ئەسلىگە كەلتۈرەمسىز؟"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
-msgstr ""
+msgstr "EFI رايونى تېپىلمىدى."
 
 #. Type: text
 #. Description
@@ -54,30 +85,34 @@ msgstr ""
 #. :sl5:
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
-msgstr ""
+msgstr "EFI-fat16"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
 msgid "EFI partition too small"
-msgstr ""
+msgstr "بۇ EFI رايون بەك كىچىك"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
+#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
+"بۇ قۇرۇلمىدىكى EFI قوزغىتىش رايونى 35MB دىن كىچىك بولسا قۇرالمايدۇ. EFI "
+"قوزغىتىش رايوننى چوڭايتىڭ."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:9001
+#, fuzzy
 msgid "Force UEFI installation?"
-msgstr ""
+msgstr "ئورنىتىشتىن چېكىن"
 
 #. Type: boolean
 #. Description

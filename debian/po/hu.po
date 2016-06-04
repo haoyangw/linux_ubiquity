@@ -3,6 +3,42 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Hungarian messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+# coor: SZERVÁC Attila - sas 321hu -- 2006-2008
+#
+#
+# Translations from iso-codes:
+#   Tobias Quathamer <toddy@debian.org>, 2007.
+#     Translations taken from ICU SVN on 2007-09-09
+#
+#   Arpad Biro <biro_arpad@yahoo.com>, 2001.
+#   VERÓK István <vi@fsf.hu>, 2004.
+#   SZERVÁC Attila <sas@321.hu>, 2006.
+#   Kálmán Kéménczy <kkemenczy@novell.com>, 2007, 2008.
+#   Gabor Kelemen <kelemeng@gnome.hu>, 2006, 2007.
+#   Kalman Kemenczy <kkemenczy@gmail.com>, 2010.
+#   Andras TIMAR <timar@gnome.hu>, 2000-2001.
+# SZERVÁC Attila <sas@321.hu>, 2012.
+# Dr. Nagy Elemér Károly <eknagy@omikk.bme.hu>, 2012.
+# Judit Gyimesi <judit.gyimesi.x@gmail.com>, 2013.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
+"POT-Creation-Date: 2014-11-13 22:01+0000\n"
+"PO-Revision-Date: 2014-01-08 11:31:26 GMT+0100\n"
+"Last-Translator: Judit Gyimesi <judit.gyimesi.x@gmail.com>\n"
+"Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
+"org>\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n>1;\n"
+
 #. Type: text
 #. Description
 #. :sl5:
@@ -15,6 +51,12 @@ msgid ""
 "Most installations place the EFI partition on the first primary partition of "
 "the same hard disk that holds the root file system."
 msgstr ""
+"Az új rendszer indításához, az Itanium rendszer firmware-e a boot betöltőt a "
+"privát EFI partíciójáról tölti be a merevlemezről. E partícióról tölti aztán "
+"be a boot betöltő az operációs rendszert. Egy EFI partíció FAT16 "
+"fájlrendszerű és bekapcsolt indító zászlóval bír. A legtöbb telepítés az EFI "
+"partíciót a gyökér fájlrendszert is tartalmazó merevlemez 1. elsődleges "
+"partíciójára teszi."
 
 #. Type: text
 #. Description
@@ -23,22 +65,23 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
+#, fuzzy
 msgid "EFI System Partition"
-msgstr ""
+msgstr "EFI indító partíció"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "Go back to the menu and resume partitioning?"
-msgstr ""
+msgstr "Visszalépsz a menübe és folytatod a particionálást?"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
-msgstr ""
+msgstr "Nem leltem EFI partíciót."
 
 #. Type: text
 #. Description
@@ -54,30 +97,34 @@ msgstr ""
 #. :sl5:
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
-msgstr ""
+msgstr "EFI-fat16"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
 msgid "EFI partition too small"
-msgstr ""
+msgstr "Az EFI partíció túl kicsi"
 
 #. Type: error
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
+#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
+"Ezen az architektúrán nem lehet 35 MB-nál kisebb EFI indítópartíciót "
+"létrehozni. Kérlek növeld meg az EFI indítópartíció méretét."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:9001
+#, fuzzy
 msgid "Force UEFI installation?"
-msgstr ""
+msgstr "Telepítés megszakítása"
 
 #. Type: boolean
 #. Description
