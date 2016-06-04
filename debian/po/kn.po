@@ -3,19 +3,45 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Kannada Translations
+# Vikram Vincent <vincentvikram@gmail.com>, 2007, 2010, 2011.
+# Raghavendra S <raghuarr@gmail.com>, 2010.
+#
+# Translators:
+# shashi kiran <shashi859@gmail.com>, 2010, 2011.
+# Prabodh CP <prabodhcp@gmail.com>, 2011.
+#
+# Credits: Thanks to contributions from Free Software Movement Karnataka (FSMK), 2011.
+#
+# Translations from iso-codes:
+#   Shankar Prasad <svenkate@redhat.com>, 2009.
+#   Vikram Vincent <vincentvikram@gmail.com>, 2007.
+msgid ""
+msgstr ""
+"Project-Id-Version: kn\n"
+"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
+"POT-Creation-Date: 2008-01-26 07:32+0000\n"
+"PO-Revision-Date: 2011-12-17 11:35+0530\n"
+"Last-Translator: Prabodh C P <prabodh@fsmk.org>\n"
+"Language-Team: Kannada <debian-l10n-kannada@lists.debian.org>\n"
+"Language: kn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
 msgid "Go back to the menu?"
-msgstr ""
+msgstr "ಮೆನುವಿಗೆ ಹಿಂತಿರುಗುವುದೇ?"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
 msgid "No file system is specified for partition #${PARTITION} of ${DEVICE}."
-msgstr ""
+msgstr "${DEVICE}ನ #${PARTITION} ವಿಭಜನೆಗೆ ಯಾವುದೇ ಕಡತ ವ್ಯವಸ್ಥೆಯನ್ನು ಹೆಸರಿಸಲಾಗಿಲ್ಲ."
 
 #. Type: boolean
 #. Description
@@ -25,13 +51,15 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a file system to "
 "this partition, it won't be used at all."
 msgstr ""
+"ನೀವೀಗ ವಿಭಜನಾ ಆಯ್ಕೆಪಟ್ಟಿಗೆ ಹಿಂದಿರುಗಿ ಈ ವಿಭಜನೆಗೆ ಕಡತ ವ್ಯವಸ್ಥೆಯೊಂದನ್ನು ನೇಮಿಸದಿದ್ದರೆ, "
+"ಇದು ಹಾಗೆಯೇ ಬಳಸದೇ ಉಳಿದು ಬಿಡುತ್ತದೆ."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:2001
 msgid "do not use the partition"
-msgstr ""
+msgstr "ವಿಭಜನೆಯನ್ನು ಬಳಸಬೇಡಿ"
 
 #. Type: text
 #. Description
@@ -39,28 +67,28 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicmethods.templates:3001
 msgid "Format the partition:"
-msgstr ""
+msgstr "ವಿಭಜನೆಯನ್ನು ಸಿದ್ಧಗೊಳಿಸುವುದೆ:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:4001
 msgid "yes, format it"
-msgstr ""
+msgstr "ಹೌದು, ಸಿದ್ಧಗೊಳಿಸಿ"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:5001
 msgid "no, keep existing data"
-msgstr ""
+msgstr "ಬೇಡ ಇರುವ ಮಾಹಿತಿಯನ್ನು ಹಾಗೆ ಉಳಿಸಿ"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:6001
 msgid "do not use"
-msgstr ""
+msgstr "ಉಪಯೋಗಿಸಬೇಡಿ"
 
 #. Type: text
 #. Description
@@ -68,14 +96,14 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:7001
 msgid "unused"
-msgstr ""
+msgstr "ಬಳಕೆಯಾಗದ"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:8001
 msgid "format the partition"
-msgstr ""
+msgstr "ವಿಭಜನೆಯನ್ನು ಸಿದ್ಧಪಡಿಸಿ"
 
 #. Type: text
 #. Description
@@ -83,14 +111,14 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:9001
 msgid "format"
-msgstr ""
+msgstr "ಫಾರ್ಮ್ಯಾಟ್"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:10001
 msgid "keep and use the existing data"
-msgstr ""
+msgstr "ಇರುವ ಮಾಹಿತಿಯನ್ನು ಹಾಗೆ ಉಳಿಸಿ ಹಾಗು ಬಳಸಿ"
 
 #. Type: text
 #. Description
@@ -98,4 +126,4 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:11001
 msgid "keep"
-msgstr ""
+msgstr "ಇರಿಸಿಕೊ"
