@@ -3,38 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Catalan messages for debian-installer.
-# Copyright 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2012, 2015 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# Jordi Mallach <jordi@debian.org>, 2002, 2003, 2004, 2006, 2007, 2008, 2010, 2012, 2015.
-# Guillem Jover <guillem@debian.org>, 2005, 2007.
-#
-# Translations from iso-codes:
-# Alastair McKinstry <mckinstry@computer.org>, 2001.
-# Free Software Foundation, Inc., 2002,2004,2006
-# Orestes Mas i Casals <orestes@tsc.upc.es>, 2004-2006. (orestes: He usat la nomenclatura de http://www.traduim.com/)
-# Softcatalà <info@softcatala.org>, 2000-2001
-# Toni Hermoso Pulido <toniher@softcatala.cat>, 2010.
-# Traductor: Jordi Ferré <jordiferre@catalonia.altranet.fr>
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer jessie\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Catalan <debian-l10n-catalan@lists.debian.org>\n"
-"Language: ca\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
 msgid "Go back to the menu?"
-msgstr "Voleu tornar al menú?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -42,8 +16,6 @@ msgstr "Voleu tornar al menú?"
 #: ../partman-basicmethods.templates:1001
 msgid "No file system is specified for partition #${PARTITION} of ${DEVICE}."
 msgstr ""
-"No s'ha especificat cap sistema de fitxers per a la partició no. "
-"${PARTITION} de ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -53,15 +25,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a file system to "
 "this partition, it won't be used at all."
 msgstr ""
-"Si no aneu enrere al menú de partició i assigneu un sistema de fitxers a "
-"aquesta partició, no s'utilitzarà en absolut."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:2001
 msgid "do not use the partition"
-msgstr "no utilitzes aquesta partició"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -69,28 +39,28 @@ msgstr "no utilitzes aquesta partició"
 #. :sl2:
 #: ../partman-basicmethods.templates:3001
 msgid "Format the partition:"
-msgstr "Formata la partició:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:4001
 msgid "yes, format it"
-msgstr "sí, formata-la"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:5001
 msgid "no, keep existing data"
-msgstr "no, conserva les dades existents"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:6001
 msgid "do not use"
-msgstr "no utilitzes"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -98,14 +68,14 @@ msgstr "no utilitzes"
 #. :sl1:
 #: ../partman-basicmethods.templates:7001
 msgid "unused"
-msgstr "no utilitzat"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:8001
 msgid "format the partition"
-msgstr "formata la partició"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -113,14 +83,14 @@ msgstr "formata la partició"
 #. :sl1:
 #: ../partman-basicmethods.templates:9001
 msgid "format"
-msgstr "formata"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:10001
 msgid "keep and use the existing data"
-msgstr "conserva i utilitza les dades existents"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -128,4 +98,4 @@ msgstr "conserva i utilitza les dades existents"
 #. :sl1:
 #: ../partman-basicmethods.templates:11001
 msgid "keep"
-msgstr "conserva"
+msgstr ""

@@ -3,53 +3,12 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of sl.po to Slovenian
-#
-#
-# Slovenian messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-#
-# Jure Čuhalev <gandalf@owca.info>, 2005.
-# Jure Cuhalev <gandalf@owca.info>, 2006.
-# Matej Kovačič <matej.kovacic@owca.info>, 2006.
-# Jožko Škrablin <jozko.skrablni@gmail.com>, 2006.
-# Vanja Cvelbar <cvelbar@gmail.com>, 2008
-# Vanja Cvelbar <cvelbar@gmail.com>, 2009, 2010.
-#
-# Translations from iso-codes:
-#   Tobias Toedter <t.toedter@gmx.net>, 2007.
-#     Translations taken from ICU SVN on 2007-09-09
-#   Primož Peterlin <primozz.peterlin@gmail.com>, 2005, 2007, 2008, 2009, 2010.
-# Copyright (C) 2000, 2002, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011 Free Software Foundation, Inc.
-# Alastair McKinstry <mckinstry@computer.org>, 2002.
-# Translations from KDE:
-# Roman Maurer <roman.maurer@amis.net>, 2002.
-# Primož Peterlin <primozz.peterlin@gmail.com>, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011.
-#
-# Andraz Tori <andraz.tori1@@guest.arnes.si> 2000.
-# Alastair McKinstry, <mckinstry@@computer.org>, 2001.
-msgid ""
-msgstr ""
-"Project-Id-Version: sl\n"
-"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
-"POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Slovenian <gnome-si@googlegroups.com>\n"
-"Language: sl\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n"
-"%100==4 ? 2 : 3);\n"
-
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
 msgid "Go back to the menu?"
-msgstr "Želite nazaj v meni?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -57,7 +16,6 @@ msgstr "Želite nazaj v meni?"
 #: ../partman-basicmethods.templates:1001
 msgid "No file system is specified for partition #${PARTITION} of ${DEVICE}."
 msgstr ""
-"Za razdelek #${PARTITION} v ${DEVICE} ni določen noben datotečni sistem."
 
 #. Type: boolean
 #. Description
@@ -67,15 +25,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a file system to "
 "this partition, it won't be used at all."
 msgstr ""
-"Če se ne boste vrnili na meni za razdeljevanje in dodelili datotečnega "
-"sistema temu razdelku, le ta ne bo uporabljen."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:2001
 msgid "do not use the partition"
-msgstr "ne uporabi razdelka"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -83,28 +39,28 @@ msgstr "ne uporabi razdelka"
 #. :sl2:
 #: ../partman-basicmethods.templates:3001
 msgid "Format the partition:"
-msgstr "Formatiraj razdelek:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:4001
 msgid "yes, format it"
-msgstr "da, formatiraj ga"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:5001
 msgid "no, keep existing data"
-msgstr "ne, obdrži obstoječe podatke"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:6001
 msgid "do not use"
-msgstr "ne uporabi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -112,14 +68,14 @@ msgstr "ne uporabi"
 #. :sl1:
 #: ../partman-basicmethods.templates:7001
 msgid "unused"
-msgstr "neuporabljen"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:8001
 msgid "format the partition"
-msgstr "formatiraj razdelek"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -127,14 +83,14 @@ msgstr "formatiraj razdelek"
 #. :sl1:
 #: ../partman-basicmethods.templates:9001
 msgid "format"
-msgstr "formatiraj"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:10001
 msgid "keep and use the existing data"
-msgstr "obdrži in uporabi obstoječe podatke"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -142,4 +98,4 @@ msgstr "obdrži in uporabi obstoječe podatke"
 #. :sl1:
 #: ../partman-basicmethods.templates:11001
 msgid "keep"
-msgstr "obdrži"
+msgstr ""
