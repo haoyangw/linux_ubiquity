@@ -3,6 +3,45 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# translation of id.po to Bahasa Indonesia
+# Indonesian messages for debian-installer.
+#
+#
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+# Translators:
+#
+# Debian Indonesian L10N Team <debian-l10n-id@gurame.fisika.ui.ac.id>, 2004.
+# * Parlin Imanuel Toh (parlin_i@yahoo.com), 2004-2005.
+# * I Gede Wijaya S (gwijayas@yahoo.com), 2004.
+# * Arief S F (arief@gurame.fisika.ui.ac.id), 2004-2007.
+# * Setyo Nugroho (setyo@gmx.net), 2004.
+# Arief S Fitrianto <arief@gurame.fisika.ui.ac.id>, 2008-2011.
+#
+# Translations from iso-codes:
+#   Alastair McKinstry <mckinstry@computer.org>, 2002.
+#   Andhika Padmawan <andhika.padmawan@gmail.com>, 2010,2011.
+#   Arief S Fitrianto <arief@gurame.fisika.ui.ac.id>, 2004-2006.
+#   Erwid M Jadied <jadied@gmail.com>, 2008.
+#   Free Software Foundation, Inc., 2002,2004
+#   Translations from KDE:
+#   Ahmad Sofyan <fade@2bl.ac>, 2001.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer (level1)\n"
+"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
+"POT-Creation-Date: 2014-08-31 22:00+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: Debian Indonesia Translators <debian-l10n-indonesian@lists."
+"debian.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+
 #. Type: text
 #. Description
 #. :sl1:
@@ -10,13 +49,14 @@
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
+"Memeriksa sistem berkas ${TYPE} pada partisi  #${PARTITION} dari ${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr ""
+msgstr "Memeriksa ruang swap pada partisi #${PARTITION} dari ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -24,6 +64,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
+"Membuat sistem berkas ${TYPE} pada partisi #${PARTITION} dari ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -33,13 +74,15 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
+"Membuat sistem berkas ${TYPE} untuk ${MOUNT_POINT} pada partisi #"
+"${PARTITION} dari ${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr ""
+msgstr "Memformat ruang swap pada partisi #${PARTITION} dari ${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -50,7 +93,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr ""
+msgstr "Kembali ke menu dan memperbaiki kesalahan-kesalahan tersebut?"
 
 #. Type: boolean
 #. Description
@@ -60,6 +103,8 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
+"Pengujian sistem berkas dengan jenis ${TYPE} pada partisi #${PARTITION} dari "
+"${DEVICE} menemukan adanya kesalahan-kesalahan yang belum diperbaiki."
 
 #. Type: boolean
 #. Description
@@ -73,6 +118,8 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
+"Jika Anda tidak kembali ke menu partisi sebelumnya dan memperbaiki kesalahan-"
+"kesalahan ini, partisi ini akan digunakan apa adanya."
 
 #. Type: boolean
 #. Description
@@ -82,6 +129,8 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
+"Pengujian ruang swap pada partisi #${PARTITION} dari ${DEVICE} menemukan "
+"adanya kesalahan-kesalahan yang belum diperbaiki."
 
 #. Type: boolean
 #. Description
@@ -92,7 +141,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr ""
+msgstr "Apakah Anda ingin kembali ke menu partisi?"
 
 #. Type: boolean
 #. Description
@@ -105,6 +154,10 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
+"Anda belum memilih partisi yang akan digunakan sebagai swap. Disarankan "
+"untuk menggunakan swap, karena sistem dapat menggunakan memori fisikal "
+"secara lebih efisien. Anda juga dapat menemui masalah saat instalasi bila "
+"memori fisikal tidak cukup."
 
 #. Type: boolean
 #. Description
@@ -114,13 +167,15 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
+"Jika Anda tidak kembali ke menu partisi untuk menentukan partisi swap, "
+"instalasi akan dilanjutkan tanpa ruang swap."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr ""
+msgstr "Gagal membuat sistem berkas"
 
 #. Type: error
 #. Description
@@ -130,13 +185,15 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
+"Pembuatan sistem berkas ${TYPE} pada partisi #${PARTITION} dari ${DEVICE} "
+"gagal."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr ""
+msgstr "Gagal membuat sebuah ruang swap"
 
 #. Type: error
 #. Description
@@ -144,7 +201,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:10001
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
-msgstr ""
+msgstr "Pembuatan ruang swap pada partisi #${PARTITION} dari ${DEVICE} gagal."
 
 #. Type: boolean
 #. Description
@@ -154,6 +211,8 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
+"Tidak ada titik kait untuk sistem berkas ${FILESYSTEM} pada partisi #"
+"${PARTITION} dari ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -163,13 +222,15 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
+"Jika Anda tidak kembali ke menu partisi untuk menentukan titik kait pada "
+"menu tersebut, partisi ini tidak akan digunakan sama sekali."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr ""
+msgstr "Sistem berkas tak sah untuk titik kait ini"
 
 #. Type: error
 #. Description
@@ -180,6 +241,9 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
+"Sistem berkas ${FILESYSTEM} tidak dapat dikaitkan pada ${MOUNTPOINT}, karena "
+"ia bukan sistem berkas UNIX yang dapat berfungsi penuh. Silakan pilih sistem "
+"berkas yang berbeda, misalnya ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -189,7 +253,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr ""
+msgstr "/ - sistem berkas root"
 
 #. Type: select
 #. Choices
@@ -199,7 +263,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr ""
+msgstr "/boot - berkas-berkas statis dari boot loader"
 
 #. Type: select
 #. Choices
@@ -209,7 +273,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr ""
+msgstr "/home - direktori home pengguna"
 
 #. Type: select
 #. Choices
@@ -219,7 +283,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr ""
+msgstr "/tmp - berkas-berkas sementara"
 
 #. Type: select
 #. Choices
@@ -229,7 +293,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr ""
+msgstr "/usr - data statis"
 
 #. Type: select
 #. Choices
@@ -239,7 +303,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr ""
+msgstr "/var - data dinamis"
 
 #. Type: select
 #. Choices
@@ -249,7 +313,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr ""
+msgstr "/srv -- data untuk layanan yang disediakan sistem ini"
 
 #. Type: select
 #. Choices
@@ -259,7 +323,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr ""
+msgstr "/opt - paket-paket perangkat lunak tambahan"
 
 #. Type: select
 #. Choices
@@ -269,7 +333,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr ""
+msgstr "/usr/local - hirarki untuk instalasi lokal"
 
 #. Type: select
 #. Choices
@@ -283,7 +347,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr ""
+msgstr "Masukkan secara manual"
 
 #. Type: select
 #. Choices
@@ -297,7 +361,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr ""
+msgstr "Jangan kaitkan"
 
 #. Type: select
 #. Description
@@ -310,56 +374,56 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr ""
+msgstr "Titik kait untuk partisi ini:"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr ""
+msgstr "/dos"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr ""
+msgstr "/windows"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr ""
+msgstr "Titik kait tidak sah"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr ""
+msgstr "Titik kait yang Anda tentukan tidak sah."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr ""
+msgstr "Titik kait harus diawali dengan \"/\" dan tidak boleh berisi spasi."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr ""
+msgstr "Nama bagi sistem berkas pada partisi ini:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr ""
+msgstr "Format ruang swap:"
 
 #. Type: text
 #. Description
@@ -367,7 +431,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr ""
+msgstr "ya"
 
 #. Type: text
 #. Description
@@ -375,7 +439,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr ""
+msgstr "tidak"
 
 #. Type: text
 #. Description
@@ -383,7 +447,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr ""
+msgstr "Nama:"
 
 #. Type: text
 #. Description
@@ -394,7 +458,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr ""
+msgstr "kosong"
 
 #. Type: text
 #. Description
@@ -402,14 +466,14 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr ""
+msgstr "Blok khusus:"
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr ""
+msgstr "Persentase blok sistem berkas yang dikhususkan untuk super-user:"
 
 #. Type: text
 #. Description
@@ -417,7 +481,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr ""
+msgstr "Penggunaan umum:"
 
 #. Type: text
 #. Description
@@ -425,13 +489,13 @@ msgstr ""
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr ""
+msgstr "standard"
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr ""
+msgstr "Penggunaan umum untuk partisi ini:"
 
 #. Type: select
 #. Description
@@ -440,6 +504,8 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
+"Silakan tentukan bagaimana sistem berkas ini akan digunakan, sehingga dapat "
+"ditentukan parameter optimal sistem berkas."
 
 #. Type: select
 #. Description
@@ -448,6 +514,8 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
+"standard = parameter standar, news = satu inode per blok 4KB, largefile = "
+"satu inode per megabyte, largefile4 = satu inode per 4 megabyte."
 
 #. Type: text
 #. Description
@@ -455,7 +523,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr ""
+msgstr "Titik kait:"
 
 #. Type: text
 #. Description
@@ -466,14 +534,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr ""
+msgstr "tidak ada"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr ""
+msgstr "sistem berkas Ext2"
 
 #. Type: text
 #. Description
@@ -481,14 +549,14 @@ msgstr ""
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr ""
+msgstr "Ext2"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr ""
+msgstr "sistem berkas FAT16"
 
 #. Type: text
 #. Description
@@ -496,14 +564,14 @@ msgstr ""
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr ""
+msgstr "fat16"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr ""
+msgstr "sistem berkas FAT32"
 
 #. Type: text
 #. Description
@@ -511,14 +579,15 @@ msgstr ""
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr ""
+msgstr "fat32"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
+#, fuzzy
 msgid "NTFS journaling file system"
-msgstr ""
+msgstr "Sistem berkas berjurnal JFS"
 
 #. Type: text
 #. Description
@@ -536,7 +605,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr ""
+msgstr "ruang swap"
 
 #. Type: text
 #. Description
@@ -549,7 +618,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr ""
+msgstr "swap"
 
 #. Type: text
 #. Description
@@ -559,14 +628,14 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr ""
+msgstr "Pilihan-pilihan pengaitan:"
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr ""
+msgstr "Pilihan-pilihan pengaitan dapat mengubah cara kerja sistem berkas."
 
 #. Type: text
 #. Description
@@ -575,7 +644,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr ""
+msgstr "noatime - jangan mengubah waktu akses pada tiap inode"
 
 #. Type: text
 #. Description
@@ -583,8 +652,9 @@ msgstr ""
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
+#, fuzzy
 msgid "nodiratime - do not update directory inode access times"
-msgstr ""
+msgstr "noatime - jangan mengubah waktu akses pada tiap inode"
 
 #. Type: text
 #. Description
@@ -593,7 +663,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr ""
+msgstr "relatime - ubah waktu akses relatif terhadap waktu penyuntingan"
 
 #. Type: text
 #. Description
@@ -602,7 +672,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr ""
+msgstr "nodev - jangan mendukung karakter atau piranti khusus blok"
 
 #. Type: text
 #. Description
@@ -612,6 +682,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
 msgstr ""
+"nosuid - abaikan bit-bit 'set-user-identifier' atau 'set-group-identifier'"
 
 #. Type: text
 #. Description
@@ -620,7 +691,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr ""
+msgstr "noexec - jangan izinkan eksekusi program biner apapun"
 
 #. Type: text
 #. Description
@@ -629,7 +700,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr ""
+msgstr "ro - kaitkan sistem berkas sebagai hanya-baca (read-only)"
 
 #. Type: text
 #. Description
@@ -638,7 +709,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr ""
+msgstr "sync - semua masukan/keluaran terjadi secara serempak"
 
 #. Type: text
 #. Description
@@ -647,7 +718,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr ""
+msgstr "usrquota - lakukan perhitungan kuota untuk setiap pengguna"
 
 #. Type: text
 #. Description
@@ -656,7 +727,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr ""
+msgstr "grpquota - lakukan perhitungan kuota untuk grup pengguna"
 
 #. Type: text
 #. Description
@@ -665,7 +736,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr ""
+msgstr "user_xattr - dukungan atribut tambahan untuk pengguna"
 
 #. Type: text
 #. Description
@@ -675,6 +746,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
 msgstr ""
+"quiet - perubahan kepemilikan dan perijinan tidak menampilkan kesalahan"
 
 #. Type: text
 #. Description
@@ -683,7 +755,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr ""
+msgstr "notail - mematikan pengepakan berkas pada pohon sistem berkas"
 
 #. Type: text
 #. Description
@@ -701,7 +773,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr ""
+msgstr "acl - dukungan untuk POSIX.1e Access Control List"
 
 #. Type: text
 #. Description
@@ -710,7 +782,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr ""
+msgstr "namasingkat - hanya menggunakan sistem penamaan 8.3 MS-DOS"
 
 #. Type: boolean
 #. Description
@@ -721,17 +793,21 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr ""
+msgstr "Kembali ke menu sebelumnya dan perbaiki kesalahan tersebut?"
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
+#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
+"Partisi boot Anda belum dikonfigurasi untuk menggunakan sistem berkas ext2 "
+"atau ext3. Hal ini diperlukan Anda agar dapat menjalankan komputer. Silakan "
+"kembali ke menu sebelumnya dan gunakan sistem berkas ext2 atau ext3."
 
 #. Type: boolean
 #. Description
@@ -746,13 +822,21 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
+"Jika Anda tidak kembali ke menu partisi dan memperbaiki kesalahan-kesalahan "
+"ini, partisi ini akan digunakan menurut kondisi sebelumnya. Hal ini berarti "
+"Anda mungkin tidak dapat menyalakan komputer lewat hard disk."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
+#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
+"Partisi boot Anda tidak terletak pada partisi utama (primer) pertama hard "
+"disk. Hal ini diperlukan agar dapat menyalakan komputer Anda. Silakan "
+"kembali ke menu sebelumnya dan gunakan partisi utama pertama hard disk "
+"sebagai partisi boot."

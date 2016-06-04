@@ -3,53 +3,78 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# Tagalog messages for debian-installer.
+# Copyright (C) 2004-2010 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+# Ipinamamahagi ang talaksang ito alinsunod sa lisensiya ng debian-installer.
+# Eric Pareja <xenos@upm.edu.ph>, 2004-200
+# Rick Bahague, Jr. <rbahaguejr@gmail.com>, 2004
+# Reviewed by Roel Cantada on Feb-Mar 2005.
+# Sinuri ni Roel Cantada noong Peb-Mar 2005.
+# This file is maintained by Eric Pareja <eric.pareja@gmail.com>
+# Inaalagaan ang talaksang ito ni Eric Pareja <eric.pareja@gmail.com>
+#
+# ituloy angsulong mga kapatid http://www.upm.edu.ph/~xenos
+#
+#
+# Translations from iso-codes:
+#   Eric Pareja <xenos@upm.edu.ph> 2005,2006
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
+"POT-Creation-Date: 2014-08-31 22:00+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: Tagalog <debian-tl@banwa.upm.edu.ph>\n"
+"Language: tl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:1001
-#, fuzzy
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Sinusuri ang JFS file system sa partisyon #${PARTITION} ng ${DEVICE}..."
+"Sinusuri ang file system na ${TYPE} sa partisyon #${PARTITION} ng "
+"${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
-#, fuzzy
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr ""
-"Sinusuri ang JFS file system sa partisyon #${PARTITION} ng ${DEVICE}..."
+msgstr "Sinusuri ang swap space sa partisyon #${PARTITION} ng ${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:3001
-#, fuzzy
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"Sinusuri ang JFS file system sa partisyon #${PARTITION} ng ${DEVICE}..."
+"Binubuo ang file system na ${TYPE} sa partisyon #${PARTITION} ng ${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:4001
-#, fuzzy
 msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"Sinusuri ang JFS file system sa partisyon #${PARTITION} ng ${DEVICE}..."
+"Binubuo ang file system na ${TYPE} para sa ${MOUNT_POINT} sa partisyon #"
+"${PARTITION} ng ${DEVICE}..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
-#, fuzzy
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr ""
-"Sinusuri ang JFS file system sa partisyon #${PARTITION} ng ${DEVICE}..."
+msgstr "Fino-format ang swap space sa partisyon #${PARTITION} ng ${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -60,18 +85,17 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr ""
+msgstr "Bumalik sa menu at magayos ng mga error?"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:6001
-#, fuzzy
 msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Ang pagsusuri ng file system na uring jfs sa partisyon #${PARTITION} ng "
+"Ang pagsuri ng file system na uring ${TYPE} sa partisyon #${PARTITION} ng "
 "${DEVICE} ay nahanapan ng hindi naayos na mga error."
 
 #. Type: boolean
@@ -82,25 +106,23 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
-#, fuzzy
 msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Kung hindi niyo babalikan ang menu ng pag-partisyon at ayusin ang mga error "
-"na ito, hindi gagamitin ang partisyon."
+"Kung hindi kayo bumalik sa menu ng pag-partisyon at ayusin ang mga error na "
+"mga ito, gagamitin ang partisyon ng ganito."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:7001
-#, fuzzy
 msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Ang pagsusuri ng file system na uring jfs sa partisyon #${PARTITION} ng "
-"${DEVICE} ay nahanapan ng hindi naayos na mga error."
+"Ang pagsuri ng swap space sa partisyon #${PARTITION} ng ${DEVICE} ay "
+"nakahanap ng mga hindi naayos na mga error."
 
 #. Type: boolean
 #. Description
@@ -110,9 +132,8 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
-#, fuzzy
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Nais mo bang i-unmount ang mga partisyon upang baguhin ang pagkaayos?"
+msgstr "Nais ba ninyong bumalik sa menu ng pag-partisyon?"
 
 #. Type: boolean
 #. Description
@@ -125,62 +146,60 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
+"Wala pa kayong napiling mga partisyon na gagamitin bilang swap. Rekomendado "
+"na gumamit ng swap space upang mas-magamit ng husto ang pisikal na memory, "
+"at upang umandar ng mas-maayos kapag kapos ang pisikal na memory. Maaaring "
+"makaranas ng mga problema sa pagluklok kung kulang ang inyong pisikal na "
+"memory."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:8001
-#, fuzzy
 msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Kung hindi niyo babalikan ang menu ng pag-partisyon at ayusin ang mga error "
-"na ito, hindi gagamitin ang partisyon."
+"Kung hindi kayo bumalik sa menu ng pag-partisyon at maglaan ng swap "
+"partition mula doon, magpapatuloy ang pagluklok na walang swap space."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
-#, fuzzy
 msgid "Failed to create a file system"
-msgstr "Hindi nabuo ang ${FS} file system sa ${PARTITION}"
+msgstr "Bigo ang pagbuo ng file system"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
-#, fuzzy
 msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Bigo ang pagbuo ng jfs file system sa partisyon #${PARTITION} ng ${DEVICE}."
+"Bigo ang pagbuo ng file system na ${TYPE} sa partisyon #${PARTITION} sa "
+"${DEVICE}."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
-#, fuzzy
 msgid "Failed to create a swap space"
-msgstr "Bigo ang pagbuo ng swap space sa ${PARTITION}"
+msgstr "Bigo ang pagbuo ng swap space"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
-#, fuzzy
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
-msgstr ""
-"Bigo ang pagbuo ng file system na ext3 sa partisyon #${PARTITION} ng "
-"${DEVICE}."
+msgstr "Bigo ang pagbuo ng swap space sa partisyon #${PARTITION} ng ${DEVICE}."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:11001
-#, fuzzy
 msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
@@ -192,21 +211,19 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:11001
-#, fuzzy
 msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Kung hindi niyo babalikan ang menu ng pag-partisyon at ayusin ang mga error "
-"na ito, hindi gagamitin ang partisyon."
+"Kung hindi kayo bumalik sa menu ng pag-partisyon at maglaan ng mount point "
+"mula doon, hindi gagamitin ang partisyon na ito."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
-#, fuzzy
 msgid "Invalid file system for this mount point"
-msgstr "File system ng bagong partisyon:"
+msgstr "Di tanggap na file system para sa mount point na ito"
 
 #. Type: error
 #. Description
@@ -217,6 +234,9 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
+"Hindi maaaring isalang sa ${MOUNTPOINT} ang uri ng file system na "
+"${FILESYSTEM} dahil hindi ito buo-ang-kakayahan na Unix file system. Pumili "
+"na lamang ng ibang file system, katulad ng ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -225,9 +245,8 @@ msgstr ""
 #. in single-byte languages) including the initial path
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
-#, fuzzy
 msgid "/ - the root file system"
-msgstr "Bumuo ng %s file system"
+msgstr "/ - ang root file system"
 
 #. Type: select
 #. Choices
@@ -237,7 +256,7 @@ msgstr "Bumuo ng %s file system"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr ""
+msgstr "/boot - mga talaksan ng boot loader na hindi nagbabago"
 
 #. Type: select
 #. Choices
@@ -247,7 +266,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr ""
+msgstr "/home - pamamahay na salansan ng mga gumagamit"
 
 #. Type: select
 #. Choices
@@ -257,7 +276,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr ""
+msgstr "/tmp - mga talaksan na pansamantala"
 
 #. Type: select
 #. Choices
@@ -267,7 +286,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr ""
+msgstr "/usr - datos na hindi nagbabago"
 
 #. Type: select
 #. Choices
@@ -277,7 +296,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr ""
+msgstr "/var - datos na nagbabago"
 
 #. Type: select
 #. Choices
@@ -287,7 +306,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr ""
+msgstr "/srv - mga datos ng mga serbisyong nilalaan ng sistemang ito"
 
 #. Type: select
 #. Choices
@@ -297,7 +316,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr ""
+msgstr "/opt - mga karagdagang mga pakete ng application software"
 
 #. Type: select
 #. Choices
@@ -307,7 +326,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr ""
+msgstr "/usr/local - pang-lokal na mga salansan"
 
 #. Type: select
 #. Choices
@@ -321,7 +340,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr ""
+msgstr "Ipasok ng mano-mano"
 
 #. Type: select
 #. Choices
@@ -334,7 +353,6 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
-#, fuzzy
 msgid "Do not mount it"
 msgstr "Huwag i-mount"
 
@@ -348,38 +366,36 @@ msgstr "Huwag i-mount"
 #: ../partman-basicfilesystems.templates:13002
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
-#, fuzzy
 msgid "Mount point for this partition:"
-msgstr "Naghahanap ng root partisyon..."
+msgstr "Mount point para sa partisyon na ito:"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr ""
+msgstr "/dos"
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr ""
+msgstr "/windows"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
-#, fuzzy
 msgid "Invalid mount point"
-msgstr "Huwag i-mount"
+msgstr "Hindi tanggap na mount point"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr ""
+msgstr "Ang mount point na ibinigay niyo ay hindi tinatanggap."
 
 #. Type: error
 #. Description
@@ -387,22 +403,22 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
+"Ang mga mount point ay kinakailangang mag-umpisa sa \"/\". Hindi maaaring "
+"may puwang ito."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
-#, fuzzy
 msgid "Label for the file system in this partition:"
-msgstr "Huwag galawin ang file system"
+msgstr "Label para sa file system sa partisyon na ito:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
-#, fuzzy
 msgid "Format the swap area:"
-msgstr "Bumuo ng swap space"
+msgstr "I-format ang swap area:"
 
 #. Type: text
 #. Description
@@ -410,7 +426,7 @@ msgstr "Bumuo ng swap space"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr ""
+msgstr "oo"
 
 #. Type: text
 #. Description
@@ -418,7 +434,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr ""
+msgstr "hindi"
 
 #. Type: text
 #. Description
@@ -426,7 +442,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr ""
+msgstr "Label:"
 
 #. Type: text
 #. Description
@@ -437,7 +453,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr ""
+msgstr "wala"
 
 #. Type: text
 #. Description
@@ -445,7 +461,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr ""
+msgstr "Reserbang mga block:"
 
 #. Type: string
 #. Description
@@ -453,6 +469,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
+"Bahagdan ng file system blocks na nakareserba para sa punong mangagamit:"
 
 #. Type: text
 #. Description
@@ -460,7 +477,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr ""
+msgstr "Madalas na gamit:"
 
 #. Type: text
 #. Description
@@ -468,14 +485,13 @@ msgstr ""
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr ""
+msgstr "standard"
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
-#, fuzzy
 msgid "Typical usage of this partition:"
-msgstr "File system ng bagong partisyon:"
+msgstr "Madalas na paggamit nitong partisyon:"
 
 #. Type: select
 #. Description
@@ -484,6 +500,8 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
+"Ibigay kung paano gagamitin ang file system na ito upang makapili ng akmang "
+"mga parameter para sa file system para sa paggamit na iyon."
 
 #. Type: select
 #. Description
@@ -492,6 +510,9 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
+"standard = karaniwang mga parameter, news = isang inode sa bawat 4KB na "
+"block, largefile = isang inode sa bawat megabyte, largefile4 = isang inode "
+"sa bawat 4 na megabyte."
 
 #. Type: text
 #. Description
@@ -499,7 +520,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr ""
+msgstr "Mount point:"
 
 #. Type: text
 #. Description
@@ -510,30 +531,27 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr ""
+msgstr "wala"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
-#, fuzzy
 msgid "Ext2 file system"
-msgstr "FAT16 file system"
+msgstr "Ext2 file system"
 
 #. Type: text
 #. Description
 #. :sl1:
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
-#, fuzzy
 msgid "ext2"
-msgstr "ext2r0"
+msgstr "ext2"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
-#, fuzzy
 msgid "FAT16 file system"
 msgstr "FAT16 file system"
 
@@ -543,15 +561,14 @@ msgstr "FAT16 file system"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr ""
+msgstr "fat16"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
-#, fuzzy
 msgid "FAT32 file system"
-msgstr "FAT16 file system"
+msgstr "FAT32 file system"
 
 #. Type: text
 #. Description
@@ -559,7 +576,7 @@ msgstr "FAT16 file system"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr ""
+msgstr "fat32"
 
 #. Type: text
 #. Description
@@ -567,7 +584,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:36001
 #, fuzzy
 msgid "NTFS journaling file system"
-msgstr "ReiserFS journaling file system"
+msgstr "JFS journaling file system"
 
 #. Type: text
 #. Description
@@ -585,7 +602,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr ""
+msgstr "swap area"
 
 #. Type: text
 #. Description
@@ -598,7 +615,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr ""
+msgstr "swap"
 
 #. Type: text
 #. Description
@@ -608,7 +625,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr ""
+msgstr "Mount options:"
 
 #. Type: multiselect
 #. Description
@@ -616,6 +633,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
 msgstr ""
+"Mga options sa mount ay maaaring mapahusay ang pag-andar ng file system."
 
 #. Type: text
 #. Description
@@ -624,7 +642,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr ""
+msgstr "noatime - do not update inode access times at each access"
 
 #. Type: text
 #. Description
@@ -632,8 +650,9 @@ msgstr ""
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
+#, fuzzy
 msgid "nodiratime - do not update directory inode access times"
-msgstr ""
+msgstr "noatime - do not update inode access times at each access"
 
 #. Type: text
 #. Description
@@ -642,7 +661,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr ""
+msgstr "relatime - update inode access times relative to modify time"
 
 #. Type: text
 #. Description
@@ -651,7 +670,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr ""
+msgstr "nodev - do not support character or block special devices"
 
 #. Type: text
 #. Description
@@ -660,7 +679,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr ""
+msgstr "nosuid - ignore set-user-identifier or set-group-identifier bits"
 
 #. Type: text
 #. Description
@@ -669,7 +688,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr ""
+msgstr "noexec - do not allow execution of any binaries"
 
 #. Type: text
 #. Description
@@ -678,7 +697,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr ""
+msgstr "ro - mount the file system read-only"
 
 #. Type: text
 #. Description
@@ -687,7 +706,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr ""
+msgstr "sync - all input/output activities occur synchronously"
 
 #. Type: text
 #. Description
@@ -696,7 +715,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr ""
+msgstr "usrquota - user disk quota accounting enabled"
 
 #. Type: text
 #. Description
@@ -705,7 +724,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr ""
+msgstr "grpquota - group disk quota accounting enabled"
 
 #. Type: text
 #. Description
@@ -714,7 +733,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr ""
+msgstr "user_xattr - suportahan ang kaukulang dagdag ng gumagamit"
 
 #. Type: text
 #. Description
@@ -723,7 +742,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr ""
+msgstr "quiet - changing owner and permissions does not return errors"
 
 #. Type: text
 #. Description
@@ -732,7 +751,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr ""
+msgstr "notail - disable packing of files into the file system tree"
 
 #. Type: text
 #. Description
@@ -770,7 +789,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr ""
+msgstr "Bumalik sa menu at ayusin ang problemang ito?"
 
 #. Type: boolean
 #. Description
@@ -782,10 +801,9 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Ang boot partisyon niyo ay hindi nakaayos na gumamit ng lumang ext2 "
-"(revision 0) na file system.  Ito ay kailangan ng inyong makina upang ito ay "
-"makapag-boot.  Bumalik at gamitin ang lumang ext2 (revision 0) na file "
-"system."
+"Ang boot partisyon niyo ay hindi nakaayos na gumamit ng ext2 o ext3 na file "
+"system. Ito ay kailangan ng inyong makina upang ito ay makapag-boot. Bumalik "
+"at gamitin ang alinman sa ext2 o ext3 na file system."
 
 #. Type: boolean
 #. Description
@@ -795,7 +813,6 @@ msgstr ""
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "If you do not go back to the partitioning menu and correct this error, the "
 "partition will be used as is. This means that you may not be able to boot "
