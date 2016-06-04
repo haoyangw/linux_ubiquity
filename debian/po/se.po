@@ -3,20 +3,42 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
+# translation of se.po to Northern Saami
+#
+# Debian Installer master translation file template
+# Don't forget to properly fill-in the header of PO files#
+# Debian Installer translators, please read the D-I i18n documentation
+# in doc/i18n/i18n.txt#
+#
+# Børre Gaup <boerre@skolelinux.no>, 2006, 2010.
+msgid ""
+msgstr ""
+"Project-Id-Version: se\n"
+"Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
+"POT-Creation-Date: 2008-01-26 07:32+0000\n"
+"PO-Revision-Date: 2010-12-31 02:09+0100\n"
+"Last-Translator: Børre Gaup <boerre@skolelinux.no>\n"
+"Language-Team: Northern Sami <i18n-sme@lister.ping.uio.no>\n"
+"Language: se\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
 #. Type: text
 #. Description
 #. Main menu item
 #. :sl1:
 #: ../clock-setup.templates:1001
 msgid "Configure the clock"
-msgstr ""
+msgstr "Heivet diimmu"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../clock-setup.templates:2001
 msgid "Is the system clock set to UTC?"
-msgstr ""
+msgstr "Čájehago vuogádatdiibmu UTC-áiggi?"
 
 #. Type: boolean
 #. Description
@@ -28,6 +50,12 @@ msgid ""
 "This is recommended unless you also use another operating system that "
 "expects the clock to be set to local time."
 msgstr ""
+"Vuogádatdiimmut dábálaččat geavahit koordinerejuvvon universealla áiggi "
+"(UTC).\n"
+"Operatiivavuogádat konvertere dan áiggi báikkáláš áigái du áigeavádaga "
+"dieđuid \n"
+"bokte. Bargga dán jus dus ii leat eará operatiivavuogádat mii vuordá ahte \n"
+"vuogádatdiibmu lea bidjon báikkálaš áigái."
 
 #. Type: text
 #. Description
@@ -35,14 +63,14 @@ msgstr ""
 #. :sl1:
 #: ../clock-setup.templates:3001
 msgid "Configuring clock settings..."
-msgstr ""
+msgstr "Vurkemin diibmoheivehusaid …"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../clock-setup.templates:4001
 msgid "Setting up the clock"
-msgstr ""
+msgstr "Heiveheamen diimmu"
 
 #. Type: boolean
 #. Description
@@ -64,8 +92,9 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../clock-setup.templates:6001
+#, fuzzy
 msgid "NTP server to use:"
-msgstr ""
+msgstr "Nammabálvváid čujuhusat:"
 
 #. Type: string
 #. Description
@@ -82,7 +111,7 @@ msgstr ""
 #. :sl1:
 #: ../clock-setup.templates:7001
 msgid "Getting the time from a network time server..."
-msgstr ""
+msgstr "Viežžamin áiggi fierpmádatáigebálvvás …"
 
 #. Type: text
 #. Description
@@ -90,7 +119,7 @@ msgstr ""
 #. :sl1:
 #: ../clock-setup.templates:8001
 msgid "Setting the hardware clock..."
-msgstr ""
+msgstr "Bidjamin mášiinna diimmu …"
 
 #. Type: boolean
 #. Description
