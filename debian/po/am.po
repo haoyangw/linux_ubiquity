@@ -3,30 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Amharic translation for debian-installer
-# This file is distributed under the same license as the debian-installer package.
-# tegegne tefera <tefera@mekuria.com>, 2006.
-#
-#
-# Translations from iso-codes:
-#   Alastair McKinstry <mckinstry@debian.org>, 2004.
-#   Data taken from ICU-2.8; contributed by:
-#   - Daniel Yacob <yacob@geez.org>, Ge'ez Frontier Foundation
-#
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: 2014-04-04 22:07+0100\n"
-"Last-Translator: Tegegne Tefera <tefera@mekuria.com>\n"
-"Language-Team: Amharic <linux-ethiopia@googlegroups.com>\n"
-"Language: am\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: n>1;\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -34,14 +10,13 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"የአካል ${DEVICE} የሆነው ክፋይ #${PARTITION} ላይ ያለውን ${TYPE} ፋይል ስርዓትን በመመርመር ላይ..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "በአካል ${DEVICE} በክፋይ #${PARTITION} ላይ ያለውን የ መቀየሪያ ቦታ በመመርመር ላይ..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -49,7 +24,6 @@ msgstr "በአካል ${DEVICE} በክፋይ #${PARTITION} ላይ ያለውን �
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"የአካል ${DEVICE} በሆነው ክፋይ #${PARTITION} ላይ  የ${TYPE} ፋይል ስርዓትን በመፍጠር ላይ..."
 
 #. Type: text
 #. Description
@@ -59,15 +33,13 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"በ${DEVICE}  ላይ ላለው ክፋይ #${PARTITION}   የ${TYPE} ፋይል ስርዓትና  ${MOUNT_POINT}  "
-"በመፍጠር ላይ።"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "በአካል ${DEVICE} በክፋይ #${PARTITION} ላይ ያለውን የ መቀየሪያ ቦታ በማሟሸት ላይ..."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -78,7 +50,7 @@ msgstr "በአካል ${DEVICE} በክፋይ #${PARTITION} ላይ ያለውን �
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "ወደ ምናሌው ልመለስና ስህተቱ ይታረም?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -88,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"በአካል ${DEVICE} ውስጥ በሚገኘው ክፋይ #${PARTITION} ውስጥ ያለው የፋይል ስርዓት ${TYPE} ላይ "
-"በተደረገው ምርመራ ያልተስተካከሉ ስህተቶች ተገኝተዋል፡፡"
 
 #. Type: boolean
 #. Description
@@ -102,7 +72,7 @@ msgstr ""
 msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
-msgstr "ወደ መክፈያው ምናሌ ተመልሰው ስህተቱን ካላረሙ ክፋዩ እንዳለ በጥቅም ላይ ይውላል፡፡"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -111,7 +81,7 @@ msgstr "ወደ መክፈያው ምናሌ ተመልሰው ስህተቱን ካላ�
 msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
-msgstr "የ${DEVICE} የሆነው የመቀየሪያ ቦታ #${PARTITION}  ምርመራ ያልተስተካከሉ ስህተቶችን አግኝቷል፡፡"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -122,7 +92,7 @@ msgstr "የ${DEVICE} የሆነው የመቀየሪያ ቦታ #${PARTITION}  ም�
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "ወደ መክፈያ ምናሌው መመለስ ይፈልጋሉ?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -135,8 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"ለመለወጫ ቦታ ምንም ክፋይ አልተመደበም፡፡ የጊዜያዊ አስታዋሽ እጥረት ሲኖርና ያለውን በሚገባ ለመጠቀም የመለውጫ ቦታ "
-"መኖር ጠቃሚ ነው፡፡ በቂ ጊዜያዊ አስታዋሽ ከሌሎት የተከላ ችግር ያጋጥሞት ይሆናል፡፡"
 
 #. Type: boolean
 #. Description
@@ -145,14 +113,14 @@ msgstr ""
 msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
-msgstr "ወደ ክፋይ ምናሌው ተመልሰው መለወጫ ክፋይ ካልሰየሙ ተከላው ያለመለወጫ ቦታ ይቀጥላል።"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "የፋይል ስርዓትን መፍጠር አልተቻለም"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -162,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"በአካል ${DEVICE} ውስጥ በሚገኘው ክፋይ #${PARTITION} የተሞከረው የ${TYPE} ፋይል ስርዓት ፈጠራ "
-"አልተሳካም።"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "swap ቦታን መፍጠር አልተቻለም"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -179,7 +145,6 @@ msgstr "swap ቦታን መፍጠር አልተቻለም"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"በአካል ${DEVICE} ውስጥ በሚገኘው ክፋይ #${PARTITION} የተሞከረው የመለወጫ ፋይል ስርዓት ፈጠራ አልተሳካም።"
 
 #. Type: boolean
 #. Description
@@ -189,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"በ${DEVICE} ክፋይ #${PARTITION} ላይ ያለው የ${FILESYSTEM} ፋይል ስርዓት ምንም መጫኛ ጣቢያ "
-"አልተመደበለትም."
 
 #. Type: boolean
 #. Description
@@ -199,14 +162,14 @@ msgstr ""
 msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
-msgstr "ወደ ክፋይ ምናሌው ተመልሰው መጫኛ ጣቢያ ካልመረጡለት ይህን ክፋይ መጠቀም አይችሉም።"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "ለዚህ የመጫኛ ጣቢያ የማይሰራ የፋይል ስርዓት"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -217,8 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"የፋይል ስርዓት ዓይነት ${FILESYSTEM}ን በ ${MOUNTPOINT} ላይ መጫን አይቻልም፣ ምክንያቱም ሙሉ በሙሉ "
-"ተግባራዊ የሆነ የዩኒክስ ፋይል ስርዓት አይደለም፡፡ እባክዎን እንደ ${EXT2} ያለ ሌላ የፋይል ስርዓት ይምረጡ፡፡"
 
 #. Type: select
 #. Choices
@@ -228,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ -የስር ፋይል ስርዓት"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -238,7 +199,7 @@ msgstr "/ -የስር ፋይል ስርዓት"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot -የገዢስልት አስነሺ ቋሚ ፋይሎች"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -248,7 +209,7 @@ msgstr "/boot -የገዢስልት አስነሺ ቋሚ ፋይሎች"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - የተጠቃሚ ቤት ዶሴዎች"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -258,7 +219,7 @@ msgstr "/home - የተጠቃሚ ቤት ዶሴዎች"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - ጊዜያዊ ፋይሎች"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -268,7 +229,7 @@ msgstr "/tmp - ጊዜያዊ ፋይሎች"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - ቋሚ መረጃ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -278,7 +239,7 @@ msgstr "/usr - ቋሚ መረጃ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - ተለዋዋጭ መረጃ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -288,7 +249,7 @@ msgstr "/var - ተለዋዋጭ መረጃ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - በዚህ ስርዓት ለሚሰጡ አገልግሎቶች ዴታ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -298,7 +259,7 @@ msgstr "/srv - በዚህ ስርዓት ለሚሰጡ አገልግሎቶች ዴታ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - የተጨማሪ ስልት ጥቅሎች"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -308,7 +269,7 @@ msgstr "/opt - የተጨማሪ ስልት ጥቅሎች"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - የከባቢ መዋቅር"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -322,7 +283,7 @@ msgstr "/usr/local - የከባቢ መዋቅር"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "በእጅ አስገባ"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -336,7 +297,7 @@ msgstr "በእጅ አስገባ"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "አትጫን"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -349,56 +310,56 @@ msgstr "አትጫን"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "ለዚህ ክፋይ የመጫኛ ጣቢያ"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "የተሳሳተ የመጫኛ ጣቢያ:"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "ያስገቡት የመጫኛ ጣቢያ ተገቢ አይደለም።"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
-msgstr "መጫኛ ጣቢያዎች በ \"/\" መጀመር ይኖርባቸዋል። ባዶ ቦታ እንዲኖርባቸው አያስፈልግም።"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "የዚህ ክፋይ ፋይል ስርዓት መለያ፦"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "የswap ቦታን አሟሽ፦"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -406,7 +367,7 @@ msgstr "የswap ቦታን አሟሽ፦"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "አዎ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -414,7 +375,7 @@ msgstr "አዎ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "አይ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -422,7 +383,7 @@ msgstr "አይ"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "መለያ:-"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -433,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "ምንም"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -441,14 +402,14 @@ msgstr "ምንም"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "የተከለለ መደብ፦"
+msgstr ""
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
-msgstr "ለዋና ተጠቃሚው የተመደበ የፋይል ስርዓት ቦታ በፐርሰንት።"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -456,7 +417,7 @@ msgstr "ለዋና ተጠቃሚው የተመደበ የፋይል ስርዓት ቦ�
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "የተለመደ አጠቃቀም፦"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -464,13 +425,13 @@ msgstr "የተለመደ አጠቃቀም፦"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "ቀዳሚ"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "የዚህ ክፋይ ጥቅም፦"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -479,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"እባክዎ የፋይል ስርዓቱ እንዴት በጥቅም ላይ እንደሚውል ይምረጡ። ይህም ለዚያ ጥቅም ተስማሚ የሆኑ ባህሪዎች እንዲመረጡ "
-"ይረዳል።"
 
 #. Type: select
 #. Description
@@ -489,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = ቀዳሚ እሴቶች, news = one inode per 4KB block, largefile = one inode "
-"per megabyte, largefile4 = one inode per 4 megabytes."
 
 #. Type: text
 #. Description
@@ -498,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "የመጫኛ ጣቢያ፦"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -509,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "ምንም"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Ext2 የፋይል ሥርዓት"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -524,14 +481,14 @@ msgstr "Ext2 የፋይል ሥርዓት"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "Ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "FAT16 የፋይል ሥርዓት"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -539,14 +496,14 @@ msgstr "FAT16 የፋይል ሥርዓት"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "FAT32 የፋይል ሥርዓት"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -554,15 +511,14 @@ msgstr "FAT32 የፋይል ሥርዓት"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "JFS journaling ፋይል ስርዓት"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -580,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "መለወጫ ክፋይ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -593,7 +549,7 @@ msgstr "መለወጫ ክፋይ"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "መለወጫ ክፋይ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -603,14 +559,14 @@ msgstr "መለወጫ ክፋይ"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "የመጫኛ ምርጫዎች"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "የMount ምርጫዎች የፋይል ስርዓቱን ባህሪዎች መቃኘት ይችላሉ።"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -619,7 +575,7 @@ msgstr "የMount ምርጫዎች የፋይል ስርዓቱን ባህሪዎች �
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime -  የinode access ጊዜዎችን በተነሳበት ጊዜ ሁሉ አያሻሻሽል"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -627,9 +583,8 @@ msgstr "noatime -  የinode access ጊዜዎችን በተነሳበት ጊዜ ሁ
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
-#, fuzzy
 msgid "nodiratime - do not update directory inode access times"
-msgstr "noatime -  የinode access ጊዜዎችን በተነሳበት ጊዜ ሁሉ አያሻሻሽል"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -647,7 +602,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - character ወይም block special devicesን አትደግፍ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -656,7 +611,7 @@ msgstr "nodev - character ወይም block special devicesን አትደግፍ"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - set-user-identifier ወይም set-group-identifier አትመልከት"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -665,7 +620,7 @@ msgstr "nosuid - set-user-identifier ወይም set-group-identifier አትመል
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - ምንም አይነት የባይነሪ ማስኬድን አትፍቀድ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -674,7 +629,7 @@ msgstr "noexec - ምንም አይነት የባይነሪ ማስኬድን አት�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - የፋይል ስርዓቱን ተነባቢ-ብቻ አድርገህ ጫን"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -683,7 +638,7 @@ msgstr "ro - የፋይል ስርዓቱን ተነባቢ-ብቻ አድርገህ �
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - ሁሉም የገቢ/ወጪ ተግባራት በጣምራነት ይከናወናሉ፡፡"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -692,7 +647,7 @@ msgstr "sync - ሁሉም የገቢ/ወጪ ተግባራት በጣምራነት ይ
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "የተጠቃሚ ድርሻ - የተጠቃሚ ዲስክ ድርሻ መዝገብ ተግባራዊ ሆኗል፡፡"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -701,7 +656,7 @@ msgstr "የተጠቃሚ ድርሻ - የተጠቃሚ ዲስክ ድርሻ መዝ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "ግሩፕ-ኮታ - የግሩፕ ዲስክ ኮታ ተግባራዊ ሆኗል"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -710,7 +665,7 @@ msgstr "ግሩፕ-ኮታ - የግሩፕ ዲስክ ኮታ ተግባራዊ ሆኗ�
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - በተጠቃሚ የተሰየመ ባህሪን ደግፍ"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -719,7 +674,7 @@ msgstr "user_xattr - በተጠቃሚ የተሰየመ ባህሪን ደግፍ"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "ውጣ- ባለቤትንና ፈቃድን መቀየር የስህተት መልዕክት አይሰጥም"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -728,7 +683,7 @@ msgstr "ውጣ- ባለቤትንና ፈቃድን መቀየር የስህተት መ
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - በስርዓት ዛፍ ውስጥ ጥቅሎችን መስራትን ከልክል"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -766,20 +721,17 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "ወደ ምናሌው ልመለስና ስህተቱ ይታረም?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"ማስነሻ ክፋይ በext2 ወይም ext3 ፋይል ስርዓት አልተስተካከለም፡፡ አስሊ መኪናዎ ለመነሳት ይህንን የፋይል ስርዓት "
-"ይፈልጋል፡፡ እባክዎ ወደኋላ ይመለሱና ext2 ወይም ext3 ን ይጠቀሙ፡፡"
 
 #. Type: boolean
 #. Description
@@ -793,17 +745,14 @@ msgid ""
 "If you do not go back to the partitioning menu and correct this error, the "
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
-msgstr "ወደ መክፈያው ምናሌ ተመልሰው ስህተቱን ካላረሙ ክፋዩ እንዳለ በጥቅም ላይ ይውላል፡፡"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"የማስነሻ ክፋዩ በመጀመሪያ በዲስክዎ ዋና ክፋይ ላይ አይደለም። አስሊዎ እንዲነሳ ይህን ማድረግ ያስፈልጋል። እባክዎ ወደ "
-"ኋላ ይመለሱና የመጀመሪያ ዋና ክፋይን አንደ ማስነሻ ክፋይ ይሰይሙ"
