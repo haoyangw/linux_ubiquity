@@ -3,32 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# Catalan messages for debian-installer.
-# Copyright 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2012, 2015 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# Jordi Mallach <jordi@debian.org>, 2002, 2003, 2004, 2006, 2007, 2008, 2010, 2012, 2015.
-# Guillem Jover <guillem@debian.org>, 2005, 2007.
-#
-# Translations from iso-codes:
-# Alastair McKinstry <mckinstry@computer.org>, 2001.
-# Free Software Foundation, Inc., 2002,2004,2006
-# Orestes Mas i Casals <orestes@tsc.upc.es>, 2004-2006. (orestes: He usat la nomenclatura de http://www.traduim.com/)
-# Softcatalà <info@softcatala.org>, 2000-2001
-# Toni Hermoso Pulido <toniher@softcatala.cat>, 2010.
-# Traductor: Jordi Ferré <jordiferre@catalonia.altranet.fr>
-msgid ""
-msgstr ""
-"Project-Id-Version: debian-installer jessie\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: Catalan <debian-l10n-catalan@lists.debian.org>\n"
-"Language: ca\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -36,8 +10,6 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"S'està comprovant el sistema de fitxers ${TYPE} a la partició no. "
-"${PARTITION} de ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -45,8 +17,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"S'està comprovant l'espai d'intercanvi a la partició no. ${PARTITION} de "
-"${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -54,8 +24,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"S'està creant un sistema de fitxers ${TYPE} a la partició no. ${PARTITION} "
-"del dispositiu ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -65,8 +33,6 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"S'està creant un sistema de fitxers ${TYPE} per al punt de muntatge "
-"${MOUNT_POINT} a la partició no. ${PARTITION} del dispositiu ${DEVICE}..."
 
 #. Type: text
 #. Description
@@ -74,8 +40,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"S'està formatant espai d'intercanvi a la partició no. ${PARTITION} del "
-"dispositiu ${DEVICE}..."
 
 #. Type: boolean
 #. Description
@@ -86,7 +50,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Voleu tornar al menú i corregir els errors?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -96,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"La comprovació del sistema de fitxers de tipus ${TYPE} a la partició no. "
-"${PARTITION} de ${DEVICE} ha trobat errors no corregits."
 
 #. Type: boolean
 #. Description
@@ -111,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Si no aneu enrere al menú de partició i corregiu aquests errors, la partició "
-"no s'utilitzarà tal com està."
 
 #. Type: boolean
 #. Description
@@ -122,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"La comprovació de l'espai d'intercanvi a la partició no. ${PARTITION} de "
-"${DEVICE} ha trobat errors no corregits."
 
 #. Type: boolean
 #. Description
@@ -134,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Voleu tornar al menú de partició?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -147,11 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"No heu seleccionat cap partició per a utilitzar com a espai d'intercanvi. "
-"Habilitar espai d'intercanvi és recomanable per a que el sistema puga fer "
-"millor ús de la memòria física disponible, i per a que es comporte millor "
-"quan la memòria física és escassa. Podeu tindre problemes amb la "
-"instal·lació si no teniu suficient memòria física."
 
 #. Type: boolean
 #. Description
@@ -161,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Si no aneu enrere al menú de partició i assigneu una partició d'intercanvi, "
-"la instal·lació continuarà sense espai d'intercanvi."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "No s'ha pogut crear un sistema de fitxers"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -179,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Ha fallat la creació del sistema de fitxers ${TYPE} a la partició no. "
-"${PARTITION} de ${DEVICE}."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "No s'ha pogut crear un espai d'intercanvi"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -196,8 +145,6 @@ msgstr "No s'ha pogut crear un espai d'intercanvi"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"La creació d'espai d'intercanvi a la partició no. ${PARTITION} de ${DEVICE} "
-"ha fallat."
 
 #. Type: boolean
 #. Description
@@ -207,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"No s'ha assignat cap punt de muntatge per al sistema de fitxers "
-"${FILESYSTEM} a la partició no. ${PARTITION} de ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -218,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Si no aneu enrere al menú de partició i hi assigneu un punt de muntatge, "
-"aquesta partició no s'utilitzarà en absolut."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "El sistema de fitxers és invàlid per a aquest punt de muntatge"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -237,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"El tipus de sistema de fitxers ${FILESYSTEM} no es pot muntar a "
-"${MOUNTPOINT}, perquè no és un sistema de fitxers UNIX totalment funcional. "
-"Seleccioneu un altre sistema de fitxers, com ara ${EXT2}."
 
 #. Type: select
 #. Choices
@@ -249,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - el sistema de fitxers arrel"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -259,7 +199,7 @@ msgstr "/ - el sistema de fitxers arrel"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - fitxers estàtics del carregador"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -269,7 +209,7 @@ msgstr "/boot - fitxers estàtics del carregador"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - directoris personals dels usuaris"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -279,7 +219,7 @@ msgstr "/home - directoris personals dels usuaris"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - fitxers temporals"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -289,7 +229,7 @@ msgstr "/tmp - fitxers temporals"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - dades estàtiques"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -299,7 +239,7 @@ msgstr "/usr - dades estàtiques"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - dades variables"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -309,7 +249,7 @@ msgstr "/var - dades variables"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - dades per als serveis proveïts per aquest sistema"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -319,7 +259,7 @@ msgstr "/srv - dades per als serveis proveïts per aquest sistema"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - paquets de programari d'aplicacions afegides"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -329,7 +269,7 @@ msgstr "/opt - paquets de programari d'aplicacions afegides"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - jerarquia local"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -343,7 +283,7 @@ msgstr "/usr/local - jerarquia local"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Introdueix manualment"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -357,7 +297,7 @@ msgstr "Introdueix manualment"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "No el muntes"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -370,35 +310,35 @@ msgstr "No el muntes"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Punt de muntatge per a aquesta partició:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "El punt de muntatge és invàlid"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "El punt de muntatge que heu introduït és invàlid."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -406,21 +346,20 @@ msgstr "El punt de muntatge que heu introduït és invàlid."
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
-"Els punts de muntatge han de començar amb «/». No poden contindre espais."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Etiqueta per al sistema de fitxers en aquesta partició:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Formata l'àrea d'intercanvi:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -428,7 +367,7 @@ msgstr "Formata l'àrea d'intercanvi:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "sí"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -436,7 +375,7 @@ msgstr "sí"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "no"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -444,7 +383,7 @@ msgstr "no"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Etiqueta:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -455,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "cap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -463,7 +402,7 @@ msgstr "cap"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Blocs reservats:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -471,7 +410,6 @@ msgstr "Blocs reservats:"
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
-"Percentatge de blocs del sistema de fitxers reservats per al superusuari:"
 
 #. Type: text
 #. Description
@@ -479,7 +417,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Ús típic:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -487,13 +425,13 @@ msgstr "Ús típic:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "estàndard"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Ús típic d'aquesta partició:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -502,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Especifiqueu com es va a utilitzar el sistema de fitxers, per a que es "
-"puguen utilitzar els paràmetres de sistema de fitxers òptims per a eixe ús."
 
 #. Type: select
 #. Description
@@ -512,8 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"estàndard = paràmetres estàndard, news = un inode per bloc de 4KiB, "
-"largefile = un inode per megabyte, largefile4 = un inode per 4 megabytes."
 
 #. Type: text
 #. Description
@@ -521,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Punt de muntatge:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -532,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "cap"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Sistema de fitxers ext2"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -547,14 +481,14 @@ msgstr "Sistema de fitxers ext2"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "sistema de fitxers FAT16"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -562,14 +496,14 @@ msgstr "sistema de fitxers FAT16"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "sistema de fitxers FAT32"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -577,14 +511,14 @@ msgstr "sistema de fitxers FAT32"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
 msgid "NTFS journaling file system"
-msgstr "Sistema de fitxers transaccional NTFS"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -592,7 +526,7 @@ msgstr "Sistema de fitxers transaccional NTFS"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:37001
 msgid "ntfs"
-msgstr "ntfs"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -602,7 +536,7 @@ msgstr "ntfs"
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "àrea d'intercanvi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -615,7 +549,7 @@ msgstr "àrea d'intercanvi"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "intercanvi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -625,7 +559,7 @@ msgstr "intercanvi"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Opcions de muntatge:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
@@ -633,7 +567,6 @@ msgstr "Opcions de muntatge:"
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
 msgstr ""
-"Les opcions de muntatge poden afinar el comportament del sistema de fitxers."
 
 #. Type: text
 #. Description
@@ -642,7 +575,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - no actualitza els temps d'accés als inodes en cada accés"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -651,7 +584,7 @@ msgstr "noatime - no actualitza els temps d'accés als inodes en cada accés"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
 msgid "nodiratime - do not update directory inode access times"
-msgstr "nodiratime - no actualitza els temps d'accés als inodes de directori"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -661,8 +594,6 @@ msgstr "nodiratime - no actualitza els temps d'accés als inodes de directori"
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
 msgstr ""
-"relatime - actualitza els temps d'accés als inodes amb relació al temps de "
-"modificació"
 
 #. Type: text
 #. Description
@@ -671,7 +602,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - no suporta dispositius especials de caràcter o bloc"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -680,7 +611,7 @@ msgstr "nodev - no suporta dispositius especials de caràcter o bloc"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
-msgstr "nosuid - ignora els bits set-user-identifier o set-group-identifier"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -689,7 +620,7 @@ msgstr "nosuid - ignora els bits set-user-identifier o set-group-identifier"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - no permet l'execució de cap binari"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -698,7 +629,7 @@ msgstr "noexec - no permet l'execució de cap binari"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - munta el sistema de fitxers en mode només lectura"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -708,7 +639,6 @@ msgstr "ro - munta el sistema de fitxers en mode només lectura"
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
 msgstr ""
-"sync - totes les activitats d'entrada/eixida tenen lloc sincronitzadament"
 
 #. Type: text
 #. Description
@@ -717,7 +647,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - habilita la quota de disc per a usuaris"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -726,7 +656,7 @@ msgstr "usrquota - habilita la quota de disc per a usuaris"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - habilita la quota de disc per a grups"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -735,7 +665,7 @@ msgstr "grpquota - habilita la quota de disc per a grups"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - suporta atributs estesos d'usuari"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -744,7 +674,7 @@ msgstr "user_xattr - suporta atributs estesos d'usuari"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - els canvis de propietari i permisos no retornen errors"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -754,7 +684,6 @@ msgstr "quiet - els canvis de propietari i permisos no retornen errors"
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
 msgstr ""
-"notail - inhabilita l'empaquetat de fitxers al arbre del sistema de fitxers"
 
 #. Type: text
 #. Description
@@ -764,7 +693,6 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:57001
 msgid "discard - trim freed blocks from underlying block device"
 msgstr ""
-"discard - retalla els blocs alliberats del dispositiu de bloc subjacent"
 
 #. Type: text
 #. Description
@@ -773,7 +701,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - suport per a Llistes de Control d'Accés POSIX.1e (ACL)"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -782,7 +710,7 @@ msgstr "acls - suport per a Llistes de Control d'Accés POSIX.1e (ACL)"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames - empra l'estil de noms de fitxer 8.3 de l'MS-DOS"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -793,7 +721,7 @@ msgstr "shortnames - empra l'estil de noms de fitxer 8.3 de l'MS-DOS"
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Voleu tornar al menú i corregir aquest problema?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -804,9 +732,6 @@ msgid ""
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"La partició d'arrencada no s'ha configurat amb el sistema de fitxers ext2. "
-"Això és necessari per a que l'ordinador puga arrencar. Aneu enrere i "
-"utilitzeu el sistema de fitxers ext2."
 
 #. Type: boolean
 #. Description
@@ -821,9 +746,6 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Si no aneu enrere al menú de partició i corregiu aquest error, la partició "
-"s'utilitzarà com està. Això vol dir que potser no podreu arrencar des del "
-"disc dur."
 
 #. Type: boolean
 #. Description
@@ -834,6 +756,3 @@ msgid ""
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"La partició d'arrencada no està ubicada a la primera partició del disc dur. "
-"Això és necessari per a que l'ordinador puga arrencar. Aneu enrere i "
-"utilitzeu la partició com a partició d'arrencada."

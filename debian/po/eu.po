@@ -3,38 +3,6 @@
 #
 # DO NOT MODIFY THIS FILE DIRECTLY: SUCH CHANGES WILL BE LOST
 #
-# translation of eu.po to Euskara
-# Basque messages for debian-installer.
-# Copyright (C) 2003 Software in the Public Interest, Inc.
-# This file is distributed under the same license as debian-installer.
-# Translations from iso-codes:
-# Copyright (C)
-# Translations from KDE:
-# Piarres Beobide <pi@beobide.net>, 2004-2009, 2011.
-# Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2008, 2010.
-# Mikel Olasagasti <hey_neken@mundurat.net>, 2004.
-# Piarres Beobide Egaña <pi@beobide.net>, 2004,2006,2007, 2008, 2009.
-# Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2010.
-# Free Software Foundation, Inc., 2002.
-# Alastair McKinstry <mckinstry@computer.org>, 2002.
-# Marcos Goienetxe <marcos_g@infonegocio.com>, 2002.
-# Piarres Beobide <pi@beobide.net>, 2008.
-# Xabier Bilbao <xabidu@gmail.com>, 2008.
-msgid ""
-msgstr ""
-"Project-Id-Version: eu\n"
-"Report-Msgid-Bugs-To: partman-basicfilesystems@packages.debian.org\n"
-"POT-Creation-Date: 2014-08-31 22:00+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: debian-l10n-eu@lists.debian.org\n"
-"Language: eu\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"Content-Transfer-Encoding=UTF-8Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
 #. Type: text
 #. Description
 #. :sl1:
@@ -42,15 +10,13 @@ msgstr ""
 msgid ""
 "Checking the ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${DEVICE} gailuko ${PARTITION}. partizioan ${TYPE} fitxategi-sistema "
-"egiaztatzen..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:2001
 msgid "Checking the swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "${DEVICE} gailuko ${PARTITION}. partizioan Swap lekua egiaztatzen..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -58,8 +24,6 @@ msgstr "${DEVICE} gailuko ${PARTITION}. partizioan Swap lekua egiaztatzen..."
 #: ../partman-basicfilesystems.templates:3001
 msgid "Creating ${TYPE} file system in partition #${PARTITION} of ${DEVICE}..."
 msgstr ""
-"${TYPE} fitxategi-sistema sortzen ${DEVICE} gailuko ${PARTITION}. "
-"partizioan..."
 
 #. Type: text
 #. Description
@@ -69,15 +33,13 @@ msgid ""
 "Creating ${TYPE} file system for ${MOUNT_POINT} in partition #${PARTITION} "
 "of ${DEVICE}..."
 msgstr ""
-"${MOUNT_POINT}(e)n ${TYPE} fitxategi-sistema sortzen ${DEVICE} gailuko "
-"${PARTITION}. partizioan..."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-basicfilesystems.templates:5001
 msgid "Formatting swap space in partition #${PARTITION} of ${DEVICE}..."
-msgstr "Swap lekua formateatzen ${DEVICE} gailuko ${PARTITION}. partizioan..."
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -88,7 +50,7 @@ msgstr "Swap lekua formateatzen ${DEVICE} gailuko ${PARTITION}. partizioan..."
 #: ../partman-basicfilesystems.templates:6001
 #: ../partman-basicfilesystems.templates:7001
 msgid "Go back to the menu and correct errors?"
-msgstr "Menura itzuli eta erroreak zuzendu nahi dituzu?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -98,8 +60,6 @@ msgid ""
 "The test of the file system with type ${TYPE} in partition #${PARTITION} of "
 "${DEVICE} found uncorrected errors."
 msgstr ""
-"Zuzendu gabeko erroreak aurkitu dira ${TYPE} motako fitxategi-sistema "
-"probatzean (${DEVICE} gailuko ${PARTITION}. partizioan)."
 
 #. Type: boolean
 #. Description
@@ -113,8 +73,6 @@ msgid ""
 "If you do not go back to the partitioning menu and correct these errors, the "
 "partition will be used as is."
 msgstr ""
-"Partizioak egiteko menura itzuli eta erroreak zuzentzen ez badituzu, "
-"partizioa dagoen bezala erabiliko da."
 
 #. Type: boolean
 #. Description
@@ -124,8 +82,6 @@ msgid ""
 "The test of the swap space in partition #${PARTITION} of ${DEVICE} found "
 "uncorrected errors."
 msgstr ""
-"Zuzendu gabeko erroreak aurkitu dira ${DEVICE} gailuko ${PARTITION}. "
-"partizioan swap lekua probatzean."
 
 #. Type: boolean
 #. Description
@@ -136,7 +92,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:8001
 #: ../partman-basicfilesystems.templates:11001
 msgid "Do you want to return to the partitioning menu?"
-msgstr "Partizioak egiteko menura itzuli nahi duzu?"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -149,10 +105,6 @@ msgid ""
 "scarce. You may experience installation problems if you do not have enough "
 "physical memory."
 msgstr ""
-"Ez duzu partiziorik hautatu swap leku gisa erabiltzeko. Swap lekua gaitzea "
-"gomendatzen da sistemak memoria fisikoa egokiago erabiltzeko, eta memoria "
-"fisikoa urria denean portaera hobeagoa izateko. Instalazioan arazoak gerta "
-"daitezke nahikoa memoria fisikorik ez badago."
 
 #. Type: boolean
 #. Description
@@ -162,15 +114,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a swap partition, "
 "the installation will continue without swap space."
 msgstr ""
-"Partizioak egiteko menura itzultzen ez bazara eta swap partiziorik esleitzen "
-"ez baduzu, instalazioak swap partiziorik gabe jarraituko du."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:9001
 msgid "Failed to create a file system"
-msgstr "Huts egin du fitxategi-sistema sortzean"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -180,15 +130,13 @@ msgid ""
 "The ${TYPE} file system creation in partition #${PARTITION} of ${DEVICE} "
 "failed."
 msgstr ""
-"Ezin izan da ${TYPE} fitxategi-sistema sortu ${DEVICE} gailuko ${PARTITION}. "
-"partizioan."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:10001
 msgid "Failed to create a swap space"
-msgstr "Huts egin du swap lekua sortzean"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -197,12 +145,7 @@ msgstr "Huts egin du swap lekua sortzean"
 msgid ""
 "The creation of swap space in partition #${PARTITION} of ${DEVICE} failed."
 msgstr ""
-"Ezin izan da swap lekua sortu ${DEVICE} gailuko ${PARTITION}. partizioan."
 
-# <span class="translation-space"> </span>
-# msgid ""<br /><span class="translation-space"> </span>
-# "No mount point is assigned for ${FILESYSTEM} file system in partition #"<br /><span class="translation-space"> </span>
-# "${PARTITION} of ${DEVICE}."
 #. Type: boolean
 #. Description
 #. :sl2:
@@ -211,8 +154,6 @@ msgid ""
 "No mount point is assigned for the ${FILESYSTEM} file system in partition #"
 "${PARTITION} of ${DEVICE}."
 msgstr ""
-"Ez da muntatze-punturik ezarri ${FILESYSTEM} fitxategi-sistemarako "
-"(${DEVICE} gailuko ${PARTITION} partizioan)."
 
 #. Type: boolean
 #. Description
@@ -222,15 +163,13 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a mount point from "
 "there, this partition will not be used at all."
 msgstr ""
-"Partizioak egiteko menura itzultzen ez bazara eta muntatze-punturik "
-"esleitzen ez baduzu, partizio hau ez da erabiliko."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:12001
 msgid "Invalid file system for this mount point"
-msgstr "Fitxategi-sistema baliogabea muntatze-puntu honentzat"
+msgstr ""
 
 #. Type: error
 #. Description
@@ -241,9 +180,6 @@ msgid ""
 "because it is not a fully-functional Unix file system. Please choose a "
 "different file system, such as ${EXT2}."
 msgstr ""
-"${FILESYSTEM} fitxategi-sistema ezin da ${MOUNTPOINT}(e)n muntatu, ez baita "
-"guztiz funtzionala den UNIX fitxategi-sistema. Aukeratu ${EXT2} bezalako "
-"beste fitxategi-sistema."
 
 #. Type: select
 #. Choices
@@ -253,7 +189,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/ - the root file system"
-msgstr "/ - erroko fitxategi-sistema"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -263,7 +199,7 @@ msgstr "/ - erroko fitxategi-sistema"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/boot - static files of the boot loader"
-msgstr "/boot - abioko kargatzailearen fitxategi estatikoak"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -273,7 +209,7 @@ msgstr "/boot - abioko kargatzailearen fitxategi estatikoak"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/home - user home directories"
-msgstr "/home - erabiltzaileen etxeko direktorioak"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -283,7 +219,7 @@ msgstr "/home - erabiltzaileen etxeko direktorioak"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/tmp - temporary files"
-msgstr "/tmp - aldi baterako fitxategiak"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -293,7 +229,7 @@ msgstr "/tmp - aldi baterako fitxategiak"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr - static data"
-msgstr "/usr - datu estatikoak"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -303,7 +239,7 @@ msgstr "/usr - datu estatikoak"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/var - variable data"
-msgstr "/var - datu aldakorrak"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -313,7 +249,7 @@ msgstr "/var - datu aldakorrak"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/srv - data for services provided by this system"
-msgstr "/srv - sistema honek hornitutako zerbitzuen datuak"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -323,7 +259,7 @@ msgstr "/srv - sistema honek hornitutako zerbitzuen datuak"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/opt - add-on application software packages"
-msgstr "/opt - aplikazio gehigarrien software paketeak"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -333,7 +269,7 @@ msgstr "/opt - aplikazio gehigarrien software paketeak"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:13001
 msgid "/usr/local - local hierarchy"
-msgstr "/usr/local - hierarkia lokala"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -347,7 +283,7 @@ msgstr "/usr/local - hierarkia lokala"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Enter manually"
-msgstr "Sartu eskuz"
+msgstr ""
 
 #. Type: select
 #. Choices
@@ -361,7 +297,7 @@ msgstr "Sartu eskuz"
 #: ../partman-basicfilesystems.templates:13001
 #: ../partman-basicfilesystems.templates:14001
 msgid "Do not mount it"
-msgstr "Ez muntatu"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -374,35 +310,35 @@ msgstr "Ez muntatu"
 #: ../partman-basicfilesystems.templates:14002
 #: ../partman-basicfilesystems.templates:15001
 msgid "Mount point for this partition:"
-msgstr "Partizio honen muntatze-puntua:"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/dos"
-msgstr "/dos"
+msgstr ""
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../partman-basicfilesystems.templates:14001
 msgid "/windows"
-msgstr "/windows"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "Invalid mount point"
-msgstr "Muntatze-puntu baliogabea"
+msgstr ""
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:16001
 msgid "The mount point you entered is invalid."
-msgstr "Sartutako muntatze-puntua baliogabea da."
+msgstr ""
 
 #. Type: error
 #. Description
@@ -410,21 +346,20 @@ msgstr "Sartutako muntatze-puntua baliogabea da."
 #: ../partman-basicfilesystems.templates:16001
 msgid "Mount points must start with \"/\". They cannot contain spaces."
 msgstr ""
-"Muntatze-puntuek \"/\" izan behar dute hasieran. Ezin dute hutsunerik eduki."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:17001
 msgid "Label for the file system in this partition:"
-msgstr "Partizio honetako fitxategi-sistemaren etiketa:"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:18001
 msgid "Format the swap area:"
-msgstr "Formateatu swap area:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -432,7 +367,7 @@ msgstr "Formateatu swap area:"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:19001
 msgid "yes"
-msgstr "bai"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -440,7 +375,7 @@ msgstr "bai"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:20001
 msgid "no"
-msgstr "ez"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -448,7 +383,7 @@ msgstr "ez"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:21001
 msgid "Label:"
-msgstr "Etiketa:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -459,7 +394,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Label:\" ]"
-msgstr "bat ere ez"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -467,7 +402,7 @@ msgstr "bat ere ez"
 #. :sl2:
 #: ../partman-basicfilesystems.templates:23001
 msgid "Reserved blocks:"
-msgstr "Erreserbatutako blokeak:"
+msgstr ""
 
 #. Type: string
 #. Description
@@ -475,8 +410,6 @@ msgstr "Erreserbatutako blokeak:"
 #: ../partman-basicfilesystems.templates:24001
 msgid "Percentage of the file system blocks reserved for the super-user:"
 msgstr ""
-"Supererabiltzailearentzako erreserbatutako fitxategi-sistemen blokeen "
-"ehunekoa:"
 
 #. Type: text
 #. Description
@@ -484,7 +417,7 @@ msgstr ""
 #. Up to 25 character positions
 #: ../partman-basicfilesystems.templates:25001
 msgid "Typical usage:"
-msgstr "Erabilera arrunta:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -492,13 +425,13 @@ msgstr "Erabilera arrunta:"
 #. In the following context: "Typical usage: standard"
 #: ../partman-basicfilesystems.templates:26001
 msgid "standard"
-msgstr "estandarra"
+msgstr ""
 
 #. Type: select
 #. Description
 #: ../partman-basicfilesystems.templates:27001
 msgid "Typical usage of this partition:"
-msgstr "Partizio honen erabilera arrunta:"
+msgstr ""
 
 #. Type: select
 #. Description
@@ -507,8 +440,6 @@ msgid ""
 "Please specify how the file system is going to be used, so that optimal file "
 "system parameters can be chosen for that use."
 msgstr ""
-"Zehaztu fitxategi-sistema nola erabiliko den, erabilera horretarako "
-"fitxategi-sistemaren parametro optimoak aukeratzeko."
 
 #. Type: select
 #. Description
@@ -517,9 +448,6 @@ msgid ""
 "standard = standard parameters, news = one inode per 4KB block, largefile = "
 "one inode per megabyte, largefile4 = one inode per 4 megabytes."
 msgstr ""
-"standard = parametro estandarrak, news = inodo bat 4 KBko blokeko, "
-"largefile  = inodo bat megabyte bakoitzeko, largefile4 = inodo bat 4 "
-"megabyteko."
 
 #. Type: text
 #. Description
@@ -527,7 +455,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicfilesystems.templates:28001
 msgid "Mount point:"
-msgstr "Muntatze-puntua:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -538,14 +466,14 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Mount point:\" ]"
-msgstr "bat ere ez"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:30001
 msgid "Ext2 file system"
-msgstr "Ext2 fitxategi-sistema"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -553,14 +481,14 @@ msgstr "Ext2 fitxategi-sistema"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:31001
 msgid "ext2"
-msgstr "ext2"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:32001
 msgid "FAT16 file system"
-msgstr "FAT16 fitxategi-sistema"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -568,14 +496,14 @@ msgstr "FAT16 fitxategi-sistema"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:33001
 msgid "fat16"
-msgstr "fat16"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:34001
 msgid "FAT32 file system"
-msgstr "FAT32 fitxategi-sistema"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -583,15 +511,14 @@ msgstr "FAT32 fitxategi-sistema"
 #. Short file system name (untranslatable in many languages)
 #: ../partman-basicfilesystems.templates:35001
 msgid "fat32"
-msgstr "fat32"
+msgstr ""
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:36001
-#, fuzzy
 msgid "NTFS journaling file system"
-msgstr "JFS egunkaridun fitxategi-sistema"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -609,7 +536,7 @@ msgstr ""
 #: ../partman-basicfilesystems.templates:38001
 #: ../partman-basicfilesystems.templates:40001
 msgid "swap area"
-msgstr "swap area"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -622,7 +549,7 @@ msgstr "swap area"
 #: ../partman-basicfilesystems.templates:39001
 #: ../partman-basicfilesystems.templates:41001
 msgid "swap"
-msgstr "swap"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -632,14 +559,14 @@ msgstr "swap"
 #: ../partman-basicfilesystems.templates:42001
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options:"
-msgstr "Muntatze-aukerak:"
+msgstr ""
 
 #. Type: multiselect
 #. Description
 #. :sl2:
 #: ../partman-basicfilesystems.templates:43001
 msgid "Mount options can tune the behavior of the file system."
-msgstr "Muntatze-aukerek fitxategi-sistemaren portaera doi dezakete."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -648,7 +575,7 @@ msgstr "Muntatze-aukerek fitxategi-sistemaren portaera doi dezakete."
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:44001
 msgid "noatime - do not update inode access times at each access"
-msgstr "noatime - ez eguneratu inodoen atzipen orduak atzipen bakoitzeko"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -656,9 +583,8 @@ msgstr "noatime - ez eguneratu inodoen atzipen orduak atzipen bakoitzeko"
 #. Note to translators: Please keep your translations of this string below
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:45001
-#, fuzzy
 msgid "nodiratime - do not update directory inode access times"
-msgstr "noatime - ez eguneratu inodoen atzipen orduak atzipen bakoitzeko"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -667,7 +593,7 @@ msgstr "noatime - ez eguneratu inodoen atzipen orduak atzipen bakoitzeko"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:46001
 msgid "relatime - update inode access times relative to modify time"
-msgstr "relatime - eguneratu inodoen atzipen ordua eraldaketa orduaren arabera"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -676,7 +602,7 @@ msgstr "relatime - eguneratu inodoen atzipen ordua eraldaketa orduaren arabera"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:47001
 msgid "nodev - do not support character or block special devices"
-msgstr "nodev - ez onartu karaktereen edo blokeen gailu berezirik"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -686,7 +612,6 @@ msgstr "nodev - ez onartu karaktereen edo blokeen gailu berezirik"
 #: ../partman-basicfilesystems.templates:48001
 msgid "nosuid - ignore set-user-identifier or set-group-identifier bits"
 msgstr ""
-"nosuid - ez ikusi egin set-user-identifier edo set-group-identifier bitei"
 
 #. Type: text
 #. Description
@@ -695,7 +620,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:49001
 msgid "noexec - do not allow execution of any binaries"
-msgstr "noexec - ez eman bitarrak exekutatzeko baimenik"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -704,7 +629,7 @@ msgstr "noexec - ez eman bitarrak exekutatzeko baimenik"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:50001
 msgid "ro - mount the file system read-only"
-msgstr "ro - irakurtzeko soilik muntatu fitxategi-sistema"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -713,7 +638,7 @@ msgstr "ro - irakurtzeko soilik muntatu fitxategi-sistema"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:51001
 msgid "sync - all input/output activities occur synchronously"
-msgstr "sync - sarrerako/irteerako jarduerak sinkronikoki gertatzen dira"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -722,7 +647,7 @@ msgstr "sync - sarrerako/irteerako jarduerak sinkronikoki gertatzen dira"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:52001
 msgid "usrquota - user disk quota accounting enabled"
-msgstr "usrquota - erabiltzailearen disko kuotaren kontua gaituta dago"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -731,7 +656,7 @@ msgstr "usrquota - erabiltzailearen disko kuotaren kontua gaituta dago"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:53001
 msgid "grpquota - group disk quota accounting enabled"
-msgstr "grpquota - taldearen disko kuotaren kontua gaituta dago"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -740,7 +665,7 @@ msgstr "grpquota - taldearen disko kuotaren kontua gaituta dago"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:54001
 msgid "user_xattr - support user extended attributes"
-msgstr "user_xattr - onartu erabiltzailearen hedaturiko atributuak"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -749,7 +674,7 @@ msgstr "user_xattr - onartu erabiltzailearen hedaturiko atributuak"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:55001
 msgid "quiet - changing owner and permissions does not return errors"
-msgstr "quiet - jabea eta baimenak aldatzeak ez du errorerik ematen"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -758,7 +683,7 @@ msgstr "quiet - jabea eta baimenak aldatzeak ez du errorerik ematen"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:56001
 msgid "notail - disable packing of files into the file system tree"
-msgstr "notail - desgaitu fitxategiak paketatzea sistemako zuhaitzean"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -776,7 +701,7 @@ msgstr ""
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:58001
 msgid "acls - support POSIX.1e Access Control List"
-msgstr "acls - POSIX.1e Sarbideko Kontrol Zerrenda (ACL) euskarria"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -785,7 +710,7 @@ msgstr "acls - POSIX.1e Sarbideko Kontrol Zerrenda (ACL) euskarria"
 #. a 65 columns limit (which means 65 characters in single-byte languages)
 #: ../partman-basicfilesystems.templates:59001
 msgid "shortnames - only use the old MS-DOS 8.3 style filenames"
-msgstr "shortnames -  zahartutako MS-DOS 8.3 estiloko izenak bakarrik erabili"
+msgstr ""
 
 #. Type: boolean
 #. Description
@@ -796,21 +721,17 @@ msgstr "shortnames -  zahartutako MS-DOS 8.3 estiloko izenak bakarrik erabili"
 #: ../partman-basicfilesystems.templates:60001
 #: ../partman-basicfilesystems.templates:61001
 msgid "Go back to the menu and correct this problem?"
-msgstr "Menura itzuli eta arazo hau konpondu nahi duzu?"
+msgstr ""
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:60001
-#, fuzzy
 msgid ""
 "Your boot partition has not been configured with the ext2 file system. This "
 "is needed by your machine in order to boot. Please go back and use the ext2 "
 "file system."
 msgstr ""
-"Abioko partizioa ez da ext2 edo ext3 motako fitxategi-sistema batekin "
-"konfiguratu. Makinak hori behar du abiarazi ahal izateko. Joan atzera eta "
-"erabili ext2 edo ext3 fitxategi-sistema."
 
 #. Type: boolean
 #. Description
@@ -825,20 +746,13 @@ msgid ""
 "partition will be used as is. This means that you may not be able to boot "
 "from your hard disk."
 msgstr ""
-"Partizioak egiteko menura itzuli eta errore hau zuzentzen ez baduzu, "
-"partizioa dagoen bezala erabiliko da. Horrek esan nahi du agian ezingo "
-"duzula disko gogorretik abiarazi."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-basicfilesystems.templates:61001
-#, fuzzy
 msgid ""
 "Your boot partition is not located on the first partition of your hard disk. "
 "This is needed by your machine in order to boot.  Please go back and use "
 "your first partition as a boot partition."
 msgstr ""
-"Abioko partizioa ez dago disko gogorreko lehen mailako partizioan kokatuta. "
-"Makinak hori behar du abiarazi ahal izateko. Joan atzera eta erabili lehen "
-"mailako partizioa abioko partizio gisa."
