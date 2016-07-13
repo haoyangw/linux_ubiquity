@@ -39,8 +39,8 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_da\n"
 "Report-Msgid-Bugs-To: debian-boot@lists.debian.org\n"
 "POT-Creation-Date: 2008-01-26 07:32+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
+"PO-Revision-Date: 2015-08-16 20:20+0200\n"
+"Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: <dansk@dansk-gruppen.dk>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
@@ -53,7 +53,7 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicmethods.templates:1001
 msgid "Go back to the menu?"
-msgstr ""
+msgstr "Gå tilbage til menuen?"
 
 #. Type: boolean
 #. Description
@@ -61,6 +61,7 @@ msgstr ""
 #: ../partman-basicmethods.templates:1001
 msgid "No file system is specified for partition #${PARTITION} of ${DEVICE}."
 msgstr ""
+"Der er ikke angivet noget filsystem for partition ${PARTITION} på ${DEVICE}."
 
 #. Type: boolean
 #. Description
@@ -70,13 +71,15 @@ msgid ""
 "If you do not go back to the partitioning menu and assign a file system to "
 "this partition, it won't be used at all."
 msgstr ""
+"Hvis du ikke går tilbage til partitioneringsmenuen og angiver et filsystem "
+"til denne partition, vil den slet ikke blive benyttet."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:2001
 msgid "do not use the partition"
-msgstr ""
+msgstr "benyt ikke partitionen"
 
 #. Type: text
 #. Description
@@ -84,28 +87,28 @@ msgstr ""
 #. :sl2:
 #: ../partman-basicmethods.templates:3001
 msgid "Format the partition:"
-msgstr ""
+msgstr "Formatér partitionen:"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:4001
 msgid "yes, format it"
-msgstr ""
+msgstr "ja, formatér den"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:5001
 msgid "no, keep existing data"
-msgstr ""
+msgstr "nej, bevar eksisterende data"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:6001
 msgid "do not use"
-msgstr ""
+msgstr "brug ikke"
 
 #. Type: text
 #. Description
@@ -113,14 +116,14 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:7001
 msgid "unused"
-msgstr ""
+msgstr "ubenyttet"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:8001
 msgid "format the partition"
-msgstr ""
+msgstr "formatér partitionen"
 
 #. Type: text
 #. Description
@@ -128,14 +131,14 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:9001
 msgid "format"
-msgstr ""
+msgstr "formatér"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-basicmethods.templates:10001
 msgid "keep and use the existing data"
-msgstr ""
+msgstr "Bevar og benyt eksisterende data"
 
 #. Type: text
 #. Description
@@ -143,4 +146,4 @@ msgstr ""
 #. :sl1:
 #: ../partman-basicmethods.templates:11001
 msgid "keep"
-msgstr ""
+msgstr "bevar"
