@@ -39,8 +39,8 @@ msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_da\n"
 "Report-Msgid-Bugs-To: partman-lvm@packages.debian.org\n"
 "POT-Creation-Date: 2014-09-15 22:01+0000\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
+"PO-Revision-Date: 2015-08-16 20:20+0200\n"
+"Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: <dansk@dansk-gruppen.dk>\n"
 "Language: da\n"
 "MIME-Version: 1.0\n"
@@ -53,28 +53,28 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:1001
 msgid "Unallocated physical volumes:"
-msgstr ""
+msgstr "Ej allokerede fysiske diskenheder:"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:2001
 msgid "Volume groups:"
-msgstr ""
+msgstr "Diskenhedsgrupper:"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:3001
 msgid "Uses physical volume:"
-msgstr ""
+msgstr "Benytter fysisk diskenhed:"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:4001
 msgid "Provides logical volume:"
-msgstr ""
+msgstr "Tilbyder logisk diskenhed:"
 
 #. Type: text
 #. Description
@@ -85,7 +85,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Physical Volumes:\" ]"
-msgstr ""
+msgstr "ingen"
 
 #. Type: text
 #. Description
@@ -96,7 +96,7 @@ msgid ""
 "none[ Do not translate what's inside the brackets and just put the "
 "translation for the word \"none\" in your language without any brackets. "
 "This \"none\" relates to \"Volume Groups:\" ]"
-msgstr ""
+msgstr "ingen"
 
 #. Type: text
 #. Description
@@ -107,7 +107,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:7001 ../partman-lvm.templates:23001
 msgid "Configure the Logical Volume Manager"
-msgstr ""
+msgstr "Opsætning af den logiske diskenhedshåndtering (LVM)"
 
 #. Type: text
 #. Description
@@ -115,7 +115,7 @@ msgstr ""
 #. Translators: use the acronym for "Physical Volume" in your language here
 #: ../partman-lvm.templates:8001
 msgid "PV"
-msgstr ""
+msgstr "FD"
 
 #. Type: text
 #. Description
@@ -123,7 +123,7 @@ msgstr ""
 #. What is "in use" is a partition
 #: ../partman-lvm.templates:9001
 msgid "In use by LVM volume group ${VG}"
-msgstr ""
+msgstr "I brug af LVM-diskenhedsgruppen ${VG}"
 
 #. Type: text
 #. Description
@@ -132,7 +132,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:10001
 msgid "Display configuration details"
-msgstr ""
+msgstr "Vis opsætningsdetaljer"
 
 #. Type: text
 #. Description
@@ -141,7 +141,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:11001
 msgid "Create volume group"
-msgstr ""
+msgstr "Opret diskenhedsgruppe"
 
 #. Type: text
 #. Description
@@ -150,7 +150,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:12001
 msgid "Delete volume group"
-msgstr ""
+msgstr "Slet diskenhedsgruppe"
 
 #. Type: text
 #. Description
@@ -159,7 +159,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:13001
 msgid "Extend volume group"
-msgstr ""
+msgstr "Udvid diskenhedsgruppe"
 
 #. Type: text
 #. Description
@@ -168,7 +168,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:14001
 msgid "Reduce volume group"
-msgstr ""
+msgstr "Reducer diskenhedsgruppe"
 
 #. Type: text
 #. Description
@@ -177,7 +177,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:15001
 msgid "Create logical volume"
-msgstr ""
+msgstr "Opret logisk diskenhed"
 
 #. Type: text
 #. Description
@@ -186,7 +186,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:16001
 msgid "Delete logical volume"
-msgstr ""
+msgstr "Slet logisk diskenhed"
 
 #. Type: text
 #. Description
@@ -195,7 +195,7 @@ msgstr ""
 #. Use infinitive form
 #: ../partman-lvm.templates:17001
 msgid "Finish"
-msgstr ""
+msgstr "Afslut"
 
 #. Type: boolean
 #. Description
@@ -203,6 +203,7 @@ msgstr ""
 #: ../partman-lvm.templates:18001
 msgid "Write the changes to disks and configure LVM?"
 msgstr ""
+"Skriv ændringerne til diskene og sæt den logiske diskenhedshåndtering op?"
 
 #. Type: boolean
 #. Description
@@ -213,6 +214,8 @@ msgid ""
 "partitioning scheme has to be written to disk. These changes cannot be "
 "undone."
 msgstr ""
+"Den valgte partitionering skal skrives til disken før den logiske "
+"diskenhedshåndtering kan sættes op. Disse ændringer kan ikke fortrydes."
 
 #. Type: boolean
 #. Description
@@ -224,13 +227,17 @@ msgid ""
 "the installation. Please decide if you are satisfied with the current "
 "partitioning scheme before continuing."
 msgstr ""
+"Når den logiske diskenhedshåndtering er sat op, er det ikke tilladt at ændre "
+"partitionerne på de diske, der indeholder fysiske diskenheder under "
+"installationen. Afgør med dig selv, om du er tilfreds med den aktuelle "
+"partitionsudlægning, før du fortsætter."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:19001
 msgid "Keep current partition layout and configure LVM?"
-msgstr ""
+msgstr "Bevar nuværende partitionslayout og sæt LVM op?"
 
 #. Type: boolean
 #. Description
@@ -242,20 +249,24 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme in these "
 "disks before continuing."
 msgstr ""
+"Når den logiske diskenhedshåndtering er sat op, er det ikke tilladt at ændre "
+"partitionerne på de diske, der indeholder benyttede fysiske diskenheder. Vær "
+"sikker på at du er tilfreds med det aktuelle partitionslayout på disse "
+"diske, inden du fortsætter."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "LVM configuration failure"
-msgstr ""
+msgstr "LVM-opsætningsfejl"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:20001
 msgid "An error occurred while writing the changes to the disks."
-msgstr ""
+msgstr "Der opstod en fejl under skrivning af ændringerne til diskene."
 
 #. Type: error
 #. Description
@@ -263,13 +274,14 @@ msgstr ""
 #: ../partman-lvm.templates:20001
 msgid "Logical Volume Manager configuration has been aborted."
 msgstr ""
+"Opsætningen af den logiske diskenhedshåndtering (LVM) er blevet afbrudt."
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:21001
 msgid "physical volume for LVM"
-msgstr ""
+msgstr "fysisk diskenhed til LVM"
 
 #. Type: text
 #. Description
@@ -277,21 +289,21 @@ msgstr ""
 #. keep it short (ideally a 3-letter acronym)
 #: ../partman-lvm.templates:22001
 msgid "lvm"
-msgstr ""
+msgstr "lam"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "LVM configuration action:"
-msgstr ""
+msgstr "LVM-opsætningshandling:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:24001
 msgid "Summary of current LVM configuration:"
-msgstr ""
+msgstr "Opsummering af den aktuelle LVM-opsætning:"
 
 #. Type: select
 #. Description
@@ -303,27 +315,31 @@ msgid ""
 " Volume Groups:          ${VGS}\n"
 " Logical Volumes:        ${LVS}"
 msgstr ""
+" Ledige fysiske diskenheder:    ${FREE_PVS}\n"
+" Benyttede fysiske diskenheder: ${USED_PVS}\n"
+" Diskenhedsgrupper:             ${VGS}\n"
+" Logiske diskenheder:           ${LVS}"
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:25001
 msgid "Current LVM configuration:"
-msgstr ""
+msgstr "Aktuel LVM-opsætning:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Devices for the new volume group:"
-msgstr ""
+msgstr "Enheder til den nye diskenhedsgruppe:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:26001
 msgid "Please select the devices for the new volume group."
-msgstr ""
+msgstr "Vælg de enheder, der skal fjernes fra den nye diskenhedsgruppe."
 
 #. Type: multiselect
 #. Description
@@ -337,21 +353,21 @@ msgstr ""
 #: ../partman-lvm.templates:26001 ../partman-lvm.templates:39001
 #: ../partman-lvm.templates:44001
 msgid "You can select one or more devices."
-msgstr ""
+msgstr "Du kan angive en eller flere enheder."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Volume group name:"
-msgstr ""
+msgstr "Diskenhedsgruppens navn:"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:27001
 msgid "Please enter the name you would like to use for the new volume group."
-msgstr ""
+msgstr "Indtast det navn, du vil give den nye diskenhedsgruppe."
 
 #. Type: error
 #. Description
@@ -365,7 +381,7 @@ msgstr ""
 #: ../partman-lvm.templates:28001 ../partman-lvm.templates:40001
 #: ../partman-lvm.templates:45001
 msgid "No physical volumes selected"
-msgstr ""
+msgstr "Der blev ikke valgt nogen fysiske diskenheder"
 
 #. Type: error
 #. Description
@@ -375,13 +391,15 @@ msgid ""
 "No physical volumes were selected. The creation of a new volume group has "
 "been aborted."
 msgstr ""
+"Der blev ikke valgt nogle fysiske diskenheder. Oprettelsen af en ny "
+"diskenhedsgruppe blev afbrudt."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:29001
 msgid "No volume group name entered"
-msgstr ""
+msgstr "Ingen diskenhedsgruppe angivet"
 
 #. Type: error
 #. Description
@@ -389,13 +407,15 @@ msgstr ""
 #: ../partman-lvm.templates:29001
 msgid "No name for the volume group has been entered. Please enter a name."
 msgstr ""
+"Der er ikke angivet noget navn til den valgte diskenhedsgruppe. Angiv "
+"venligst et navn."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:30001
 msgid "Volume group name already in use"
-msgstr ""
+msgstr "Diskenhedsgruppenavnet er allerede i brug"
 
 #. Type: error
 #. Description
@@ -405,13 +425,14 @@ msgid ""
 "The selected volume group name is already in use. Please choose a different "
 "name."
 msgstr ""
+"Det valgte diskenhedsgruppenavn er allerede i brug. Vælg et andet navn."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:31001
 msgid "Volume group name overlaps with device name"
-msgstr ""
+msgstr "Diskenhedsgruppenavnet overlapper et enhedsnavn"
 
 #. Type: error
 #. Description
@@ -421,20 +442,22 @@ msgid ""
 "The selected volume group name overlaps with an existing device name. Please "
 "choose a different name."
 msgstr ""
+"Det valgte diskenhedsgruppenavn overlapper med navnet på en eksisterende "
+"enhed. Vælg et andet navn."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "Error while creating volume group"
-msgstr ""
+msgstr "Fejl under oprettelse af diskenhedsgruppe"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:32001
 msgid "The volume group ${VG} could not be created."
-msgstr ""
+msgstr "Diskenhedsgruppen ${VG} kunne ikke oprettes."
 
 #. Type: error
 #. Description
@@ -455,21 +478,21 @@ msgstr ""
 #: ../partman-lvm.templates:53001 ../partman-lvm.templates:57001
 #: ../partman-lvm.templates:60001
 msgid "Check /var/log/syslog or see virtual console 4 for the details."
-msgstr ""
+msgstr "Tjek /var/log/syslog eller kig på den virtuelle konsol 4 for detaljer."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Volume group to delete:"
-msgstr ""
+msgstr "Vælg en diskenhedsgruppe at slette:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:33001
 msgid "Please select the volume group you wish to delete."
-msgstr ""
+msgstr "Vælg den diskenhedsgruppe, du ønsker at slette."
 
 #. Type: error
 #. Description
@@ -486,7 +509,7 @@ msgstr ""
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001 ../partman-lvm.templates:47001
 msgid "No volume group found"
-msgstr ""
+msgstr "Fandt ingen diskenhedsgrupper"
 
 #. Type: error
 #. Description
@@ -500,35 +523,35 @@ msgstr ""
 #: ../partman-lvm.templates:34001 ../partman-lvm.templates:37001
 #: ../partman-lvm.templates:42001
 msgid "No volume group has been found."
-msgstr ""
+msgstr "Fandt ingen diskenhedsgrupper."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:34001
 msgid "The volume group may have already been deleted."
-msgstr ""
+msgstr "Diskenhedsgruppen kan allerede være blevet slettet."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Really delete the volume group?"
-msgstr ""
+msgstr "Vil du virkelig slette diskenhedsgruppen?"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:35001
 msgid "Please confirm the ${VG} volume group removal."
-msgstr ""
+msgstr "Bekræft fjernelsen af diskenhedsgruppen ${VG}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:36001
 msgid "Error while deleting volume group"
-msgstr ""
+msgstr "Fejl under sletning af diskenhedsgruppe"
 
 #. Type: error
 #. Description
@@ -538,41 +561,43 @@ msgid ""
 "The selected volume group could not be deleted. One or more logical volumes "
 "may currently be in use."
 msgstr ""
+"Den valgte diskenhedsgruppe kunne ikke slettes. Måske er en eller flere "
+"logiske diskenhedsgrupper stadig i brug."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:37001
 msgid "No volume group can be deleted."
-msgstr ""
+msgstr "Ingen diskenhedsgruppe kan slettes."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Volume group to extend:"
-msgstr ""
+msgstr "Diskenhedsgruppe at udvide:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:38001
 msgid "Please select the volume group you wish to extend."
-msgstr ""
+msgstr "Vælg den diskenhedsgruppe, du ønsker at udvide."
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Devices to add to the volume group:"
-msgstr ""
+msgstr "Enheder at føje til diskenhedsgruppen:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:39001
 msgid "Please select the devices you wish to add to the volume group."
-msgstr ""
+msgstr "Vælg de enheder, du ønsker at føje til diskenhedsgruppen."
 
 #. Type: error
 #. Description
@@ -582,13 +607,15 @@ msgid ""
 "No physical volumes were selected. Extension of the volume group has been "
 "aborted."
 msgstr ""
+"Der blev ikke valgt nogle fysiske diskenheder. Afbryder udvidelsen af "
+"diskenhedsgruppen."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:41001
 msgid "Error while extending volume group"
-msgstr ""
+msgstr "Fejl under udvidelse af diskenhedsgruppe"
 
 #. Type: error
 #. Description
@@ -598,41 +625,43 @@ msgid ""
 "The physical volume ${PARTITION} could not be added to the selected volume "
 "group."
 msgstr ""
+"Den fysiske diskenhed ${PARTITION} kunne ikke føjes til den valgte "
+"diskenhedsgruppe."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:42001
 msgid "No volume group can be reduced."
-msgstr ""
+msgstr "Ingen diskenhedsgruppe kan reduceres."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Volume group to reduce:"
-msgstr ""
+msgstr "Diskenhedsgruppe at reducere:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:43001
 msgid "Please select the volume group you wish to reduce."
-msgstr ""
+msgstr "Vælg den diskenhedsgruppe, du ønsker at reducere."
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Devices to remove from the volume group:"
-msgstr ""
+msgstr "Enheder at fjerne fra diskenhedsgruppen:"
 
 #. Type: multiselect
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:44001
 msgid "Please select the devices you wish to remove from the volume group."
-msgstr ""
+msgstr "Vælg de enheder, du vil fjerne fra diskenhedsgruppen."
 
 #. Type: error
 #. Description
@@ -641,13 +670,15 @@ msgstr ""
 msgid ""
 "No physical volumes were selected. Reduction of the volume group was aborted."
 msgstr ""
+"Der blev ikke valgt nogen fysiske diskenheder. Afbryder reduktionen af "
+"diskenhedsgruppen."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:46001
 msgid "Error while reducing volume group"
-msgstr ""
+msgstr "Fejl under reduktion af diskenhedsgruppe"
 
 #. Type: error
 #. Description
@@ -657,6 +688,8 @@ msgid ""
 "The physical volume ${PARTITION} could not be removed from the selected "
 "volume group."
 msgstr ""
+"Den fysiske diskenhed ${PARTITION} kunne ikke fjernes fra den valgte "
+"diskenhedsgruppe."
 
 #. Type: error
 #. Description
@@ -667,27 +700,30 @@ msgid ""
 "create more physical volumes and volume groups, or reduce an existing volume "
 "group."
 msgstr ""
+"Der blev ikke fundet nogen diskenhedsgrupper til oprettelse af en ny logisk "
+"diskenhed. Opret flere fysiske diskenheder og diskenhedsgrupper eller "
+"reducer en eksisterende diskenhed."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Logical volume name:"
-msgstr ""
+msgstr "Navn på logisk diskenhed:"
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:48001
 msgid "Please enter the name you would like to use for the new logical volume."
-msgstr ""
+msgstr "Angiv det navn, du vil bruge til det nye logiske diskenhed."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:49001
 msgid "Volume group:"
-msgstr ""
+msgstr "Diskenhedsgruppe:"
 
 #. Type: select
 #. Description
@@ -697,13 +733,14 @@ msgid ""
 "Please select the volume group where the new logical volume should be "
 "created."
 msgstr ""
+"Vælg den diskenhedsgruppe, hvori den nye logiske diskenhed skal oprettes."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:50001
 msgid "No logical volume name entered"
-msgstr ""
+msgstr "Der er ikke angivet noget navn til den logiske diskenhed"
 
 #. Type: error
 #. Description
@@ -711,6 +748,8 @@ msgstr ""
 #: ../partman-lvm.templates:50001
 msgid "No name for the logical volume has been entered. Please enter a name."
 msgstr ""
+"Der er ikke angivet noget navn for den logiske diskenhed. Angiv venligst et "
+"navn."
 
 #. Type: error
 #. Description
@@ -720,7 +759,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-lvm.templates:51001 ../partman-lvm.templates:53001
 msgid "Error while creating a new logical volume"
-msgstr ""
+msgstr "Fejl under oprettelse af ny logisk diskenhed"
 
 #. Type: error
 #. Description
@@ -730,13 +769,15 @@ msgid ""
 "The name ${LV} is already in use by another logical volume on the same "
 "volume group (${VG})."
 msgstr ""
+"Det angivne navn ${LV} er allerede i brug af en anden logisk diskenhed i den "
+"samme diskenhedsgruppe (${VG})."
 
 #. Type: string
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:52001
 msgid "Logical volume size:"
-msgstr ""
+msgstr "Størrelse på logisk diskenhed:"
 
 #. Type: string
 #. Description
@@ -747,6 +788,9 @@ msgid ""
 "the following formats: 10K (Kilobytes), 10M (Megabytes), 10G (Gigabytes), "
 "10T (Terabytes). The default unit is Megabytes."
 msgstr ""
+"Angiv størrelsen på den nye logiske diskenhed. Størrelsen kan angives i "
+"følgende formater: 10K (Kilobyte), 10M (Megabyte), 10G (Gigabyte), 10T "
+"(Terabyte). Som standard antages Megabyte."
 
 #. Type: error
 #. Description
@@ -756,62 +800,64 @@ msgid ""
 "Unable to create a new logical volume (${LV}) on ${VG} with the new size "
 "${SIZE}."
 msgstr ""
+"Kunne ikke oprette den logiske diskenhed (${LV}) på ${VG} med den nye "
+"størrelse ${SIZE}."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume found"
-msgstr ""
+msgstr "Fandt ingen logiske diskenheder"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:54001
 msgid "No logical volume has been found. Please create a logical volume first."
-msgstr ""
+msgstr "Fandt ingen logiske diskenheder. Opret en logisk diskenhed først."
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Logical volume:"
-msgstr ""
+msgstr "Logisk diskenhed:"
 
 #. Type: select
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:55001
 msgid "Please select the logical volume to delete."
-msgstr ""
+msgstr "Vælg den logiske diskenhed, der skal slettes."
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:56001
 msgid "in VG ${VG}"
-msgstr ""
+msgstr "i AG ${VG}"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "Error while deleting the logical volume"
-msgstr ""
+msgstr "Fejl under sletning af logisk diskenhed"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:57001
 msgid "The logical volume ${LV} on ${VG} could not be deleted."
-msgstr ""
+msgstr "Den logiske diskenhed ${LV} på ${VG} kunne ikke slettes."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:58001
 msgid "No usable physical volumes found"
-msgstr ""
+msgstr "Fandt ingen brugbare fysiske diskenheder"
 
 #. Type: error
 #. Description
@@ -822,13 +868,17 @@ msgid ""
 "physical volumes may already be in use. You may also need to load some "
 "required kernel modules or re-partition the hard drives."
 msgstr ""
+"Kunne ikke finde nogen fysiske diskenheder (f.eks. partitioner) på dit "
+"system. Alle fysiske diskenheder er muligvis allerede i brug. Det kan også "
+"være, at du er nødt til at indlæse nogle nødvendige kernemoduler eller "
+"repartitionere harddiskene."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:59001
 msgid "Logical Volume Manager not available"
-msgstr ""
+msgstr "Logisk diskenhedshåndtering ikke tilgængelig"
 
 #. Type: error
 #. Description
@@ -838,27 +888,29 @@ msgid ""
 "The current kernel doesn't support the Logical Volume Manager. You may need "
 "to load the lvm-mod module."
 msgstr ""
+"Den aktuelle kerne understøtter ikke den logiske diskenhedshåndtering (LVM). "
+"Måske skal du indlæse modulet lvm-mod."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "Error while initializing physical volume"
-msgstr ""
+msgstr "Fejl under initialisering af logisk diskenhed"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:60001
 msgid "The physical volume ${PV} could not be initialized."
-msgstr ""
+msgstr "Den fysiske diskenhed ${PV} kunne ikke initialiseres."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Invalid logical volume or volume group name"
-msgstr ""
+msgstr "Ugyldigt navn på logisk diskenhed eller diskenhedsgruppe"
 
 #. Type: error
 #. Description
@@ -871,20 +923,25 @@ msgid ""
 "\" are not allowed. In addition, logical volume names cannot begin with "
 "\"snapshot\"."
 msgstr ""
+"Navne på logiske diskenheder eller diskenhedsgrupper må kun indeholde "
+"alfanumeriske tegn, bindestreger, plus, punktum og understreger. De skal "
+"være 128 tegn eller kortere, og må ikke starte med en bindestreg. Navnene "
+"».« og »..« er ikke tilladte. Desuden må navne på logiske diskenheder ikke "
+"starte med »snapshot«."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:61001
 msgid "Please choose a different name."
-msgstr ""
+msgstr "Angiv venligst et andet navn."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Remove existing logical volume data?"
-msgstr ""
+msgstr "Fjern eksisterende data om logiske diskenheder?"
 
 #. Type: boolean
 #. Description
@@ -894,27 +951,29 @@ msgid ""
 "The selected device already contains the following LVM logical volumes, "
 "volume groups and physical volumes which are about to be removed:"
 msgstr ""
+"Den valgte enhed indeholder allerede nedenstående logiske diskenheder, "
+"diskenhedsgrupper og fysiske diskenheder, som er ved at blive fjernet:"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Logical volume(s) to be removed: ${LVTARGETS}"
-msgstr ""
+msgstr "Logiske diskenheder der skal fjernes: ${LVTARGETS}"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Volume group(s) to be removed: ${VGTARGETS}"
-msgstr ""
+msgstr "Diskenhedsgrupper, der skal slettes: ${VGTARGETS}"
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:62001
 msgid "Physical volume(s) to be removed: ${PVTARGETS}"
-msgstr ""
+msgstr "Fysiske diskenheder, der skal fjernes: ${PVTARGETS}"
 
 #. Type: boolean
 #. Description
@@ -924,13 +983,14 @@ msgid ""
 "Note that this will also permanently erase any data currently on the logical "
 "volumes."
 msgstr ""
+"Bemærk at dette også vil slette data på de logiske diskenheder permanent."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:63001
 msgid "Unable to automatically remove LVM data"
-msgstr ""
+msgstr "Kan ikke fjerne LVM-data automatisk"
 
 #. Type: error
 #. Description
@@ -942,13 +1002,17 @@ msgid ""
 "automatically. If you wish to use this device for partitioning, please "
 "remove its LVM data first."
 msgstr ""
+"Da diskenhedsgrupper på det den valgte enhed også består af fysiske "
+"diskenheder på andre enheder, regnes det ikke for sikkert at fjerne dens LVM-"
+"data automatisk. Hvis du vil bruge denne enhed til partitionering, så fjern "
+"dens LVM-data først."
 
 #. Type: note
 #. Description
 #. :sl3:
 #: ../partman-lvm.templates:64001
 msgid "Logical Volume Management"
-msgstr ""
+msgstr "Logisk diskenhedshåndtering"
 
 #. Type: note
 #. Description
@@ -960,6 +1024,10 @@ msgid ""
 "other partition is underused. The Logical Volume Manager (LVM) can help with "
 "this."
 msgstr ""
+"En almindelig situation for systemadministratorer er, at en eller anden "
+"diskpartition (ofte den vigtigste) har utilstrækkelig diskplads, mens en "
+"anden partition ikke udnyttes fuldt. Logisk diskenhedshåndtering (LVM) kan "
+"hjælpe med dette."
 
 #. Type: note
 #. Description
@@ -973,6 +1041,13 @@ msgid ""
 "volume group at any time, and logical volumes can be resized up to the "
 "amount of unallocated space in the volume group."
 msgstr ""
+"LVM tillader at diske eller partitionsenheder (»fysiske diskenheder«) udgør "
+"en virtuel disk (»diskenhedsgruppe«), som så kan underinddeles i virtuelle "
+"partitioner (»logiske diskenheder«). Diskenhedsgrupper og logiske "
+"diskenheder kan omfatte adskillige fysiske diske. Nye fysiske diskenheder "
+"kan til enhver tid føjes til en diskenhedsgruppe, og logiske diskenheders "
+"størrelser kan ændres indtil de fylder al den uallokerede plads i "
+"diskenhedsgruppen."
 
 #. Type: note
 #. Description
@@ -984,3 +1059,8 @@ msgid ""
 "logical volumes will be displayed in the same way as ordinary partitions, "
 "and should be treated as such."
 msgstr ""
+"Punkterne i LVM-opsætningsmenuen kan bruges til at redigere "
+"diskenhedsgrupper og logiske diskenheder. Når du vender tilbage til "
+"hovedskærmen for partitionshåndteringen, vil de logiske diskenheder blive "
+"vist på samme måde som almindelige partitioner, og bør endvidere behandles "
+"som sådan."
