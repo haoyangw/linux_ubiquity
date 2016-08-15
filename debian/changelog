@@ -3,6 +3,10 @@ choose-mirror (2.71) UNRELEASED; urgency=medium
   * Check during the build that choose-mirror-bin's templates file isn't
     obviously broken, to avoid new occurrences of bad breakages like the
     issue fixed below.
+  * Revert 0c8d7d077692349350a4798a4a52c6f399ce973c (part of the 2.70
+    upload), which resulted in empty templates and in choose-mirror
+    segfaults (Closes: #834383). Further changes related to po2debconf
+    and intltool-merge will be tracked in a separate bug report.
 
  -- Cyril Brulebois <kibi@debian.org>  Mon, 15 Aug 2016 05:52:19 +0200
 
