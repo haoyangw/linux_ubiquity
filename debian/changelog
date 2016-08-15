@@ -1,7 +1,8 @@
 choose-mirror (2.71) UNRELEASED; urgency=medium
 
   * Check during the build that choose-mirror-bin's templates file isn't
-    obviously broken, to avoid new occurrences of bad breakages like #834383.
+    obviously broken, to avoid new occurrences of bad breakages like the
+    issue fixed below.
 
  -- Cyril Brulebois <kibi@debian.org>  Mon, 15 Aug 2016 05:52:19 +0200
 
