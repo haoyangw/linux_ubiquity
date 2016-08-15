@@ -25,4 +25,4 @@ override_dh_installdebconf:
 	# MUST be after dh_installdebconf
 	./sort-templates
 	# Make sure templates are not obviously broken (#834383):
-	grep -qs '^Template:' ./debian/choose-mirror-bin/DEBIAN/templates
+	[ ! -d debian/choose-mirror-bin/DEBIAN ] || grep -qs '^Template:' debian/choose-mirror-bin/DEBIAN/templates
