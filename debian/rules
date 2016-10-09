@@ -42,7 +42,7 @@ udeb-fonts-freebsd = $(addprefix Fonts/, $(addsuffix .fnt, $(udeb-fonts)))
 
 debian/kbdnames.gz: $./Keyboard/KeyboardNames.pl
 	( cd Keyboard \
-	&& ./kbdnames-maker KeyboardNames.pl \
+	&& ./kbdnames-maker ./KeyboardNames.pl \
 		| grep -v '^C[*]' | grep -v '[*]model[*]' | sort | gzip -9n ) >$@
 
 models := amiga ataritt macintosh_old pc105 sun4 sun5
@@ -57,13 +57,13 @@ di-kbdnames := $(shell grep -A 2 keyboard-configuration/xkb-keymap debian/consol
 $./%.ekmap : model = $(notdir $(@:%.ekmap=%))
 $./%.ekmap :
 	(cd Keyboard \
-	&& ./kbdcompiler $(model) KeyboardNames.pl $(xkbdir) \
+	&& ./kbdcompiler $(model) ./KeyboardNames.pl $(xkbdir) \
 		"$(di-kbdnames)") >$@
 
 $./%.ekbd : model = $(notdir $(@:%.ekbd=%))
 $./%.ekbd :
 	(cd Keyboard \
-	&& ./kbdcompiler freebsd-$(model) KeyboardNames.pl $(xkbdir) \
+	&& ./kbdcompiler freebsd-$(model) ./KeyboardNames.pl $(xkbdir) \
 		"$(di-kbdnames)") >$@
 
 # The following rules ensure that kbdcompiler is not run
@@ -163,7 +163,8 @@ deb-install-main: build
 		prefix=debian/console-setup-mini/usr install-ckbcomp-mini
 	$(pre) --mini debian/console-setup-mini/bin/setupcon
 	$(pre) --mini debian/console-setup-mini/usr/bin/ckbcomp-mini
-	ls debian/console-setup*/usr/share/man/*/* \
+	ls debian/console-setup/usr/share/man/*/* \
+	   debian/console-setup-mini/usr/share/man/*/* \
 		| xargs -n 1 $(manprocessor) -i
 	install -d debian/keyboard-configuration/usr/share/console-setup/
 	mv debian/console-setup/etc/default/keyboard \
