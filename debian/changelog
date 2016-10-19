@@ -1,6 +1,9 @@
 choose-mirror (2.73) UNRELEASED; urgency=medium
 
   * Update Mirrors.masterlist
+  * Fix perl deprecation warnings by adding a backslash before each
+    problematic character in mirrorlist script:
+     - Unescaped left brace in regex is deprecated
 
  -- Cyril Brulebois <kibi@debian.org>  Wed, 19 Oct 2016 02:11:21 +0200
 
