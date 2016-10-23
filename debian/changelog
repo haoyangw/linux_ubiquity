@@ -5,6 +5,12 @@ partman-base (190) UNRELEASED; urgency=medium
     e.g. partman-partitioning can elect dasd partitioning table for dasd
     drives. (Closes: #815916)
 
+  [ Dimitri John Ledkov ]
+  * On s390[x], prevent using extended partitions on DASD drives that can
+    only hold 3 partitions. Parted doesn't have special knowledge about
+    that and claims that msdos partition table on DASD drives can hold
+    the usual maximum number of partitions types.
+
  -- Philipp Kern <pkern@debian.org>  Mon, 24 Oct 2016 00:03:00 +0200
 
 partman-base (189) unstable; urgency=medium
