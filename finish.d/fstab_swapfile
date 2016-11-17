@@ -7,9 +7,4 @@ if [ ! -f /target/swapfile ]; then
     return 0
 fi
 
-# Only add swap to fstab, if it worked...
-if grep -q "^$(readlink -f /target/swapfile) " /proc/swaps; then
-    printf "%-15s %-15s %-7s %-15s %-7s %s\n" /target/swapfile none swap sw 0 0 >> /target/etc/fstab
-else
-    printf "%-15s %-15s %-7s %-15s %-7s %s\n" /target/swapfile none swap sw 0 0 >> /target/etc/fstab    
-fi
+printf "%-41s %-15s %-7s %-15s %-7s %s\n" /swapfile none swap sw 0 0 >> /target/etc/fstab

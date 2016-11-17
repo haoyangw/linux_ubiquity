@@ -92,7 +92,7 @@ fi
 db_progress START 0 5 partman/text/formatting
 db_progress INFO partman-swapfile/progress_swap_formatting
 db_progress SET 1
-if fallocatesupport; then
+if type fallocate >/dev/null 2>&1 && $fallocatesupport; then
     log-output -t partman-swapfile --pass-stdout fallocate -l ${size}KiB /target/swapfile
 else
     log-output -t partman-swapfile --pass-stdout dd if=/dev/zero of=/target/swapfile bs=1024 count=$size
