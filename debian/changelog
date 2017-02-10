@@ -3,6 +3,13 @@ partman-base (192) UNRELEASED; urgency=medium
   [ Aurelien Jarno ]
   * debian/isinstallable: drop support for unsupported mips platforms.
 
+  [ Karsten Merker ]
+  * For systems that are known to have their boot firmware on an mmcblk
+    device, protect the firmware area on all mmcblk devices (and not
+    only on mmcblk0) from being clobbered during guided partitioning
+    and add missing whitespace to the corresponding log output.
+    (Closes: #854822)
+
  -- Aurelien Jarno <aurel32@debian.org>  Sun, 25 Jun 2017 18:34:43 +0200
 
 partman-base (191) unstable; urgency=medium
