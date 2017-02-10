@@ -1,8 +1,12 @@
 partman-base (191) UNRELEASED; urgency=medium
 
+  [ Mathieu Trudel-Lapierre ]
   * init.d/parted: part_of_multipath(): Update grep expression for more
     recent output of 'multipath -l'.
   * lib/base.sh: humandev(): Accept spaces in multipath WWID.
+
+  [ Cyril Brulebois ]
+  * Merge Mathieu's work, with apologies for the delay.
 
  -- Mathieu Trudel-Lapierre <mathieu.tl@gmail.com>  Wed, 02 Dec 2015 21:12:24 -0500
 
