@@ -906,9 +906,9 @@ humandev () {
 	        printf "$RET" $mapping
 	    elif [ "$type" = multipath ]; then
 		device=${1#/dev/mapper/}
-		wwid=$(multipath -l ${device} | head -n 1 | sed "s/^${device} \+(\([a-f0-9]\+\)).*/\1/")
+		wwid=$(multipath -l ${device} | head -n 1 | sed "s/^${device} \+(\([^)]\+\)).*/\1/")
 		db_metaget partman/text/multipath description
-		printf "$RET" ${device} ${wwid}
+		printf "$RET" ${device} "${wwid}"
 	    elif is_multipath_part $1; then
 		part=$(echo "$1" | sed 's%.*-part\([0-9]\+\)$%\1%')
 		device=$(echo "$1" | sed 's%/dev/mapper/\(.*\)-part[0-9]\+$%\1%')
