@@ -31,7 +31,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2014-11-13 22:01+0000\n"
-"PO-Revision-Date: 2013-09-30 14:59+0800\n"
+"PO-Revision-Date: 2017-06-06 20:39+0800\n"
 "Last-Translator: Yao Wei (魏銘廷) <mwei@lxde.org>\n"
 "Language-Team: Debian-user in Chinese [Big5] <debian-chinese-big5@lists."
 "debian.org>\n"
@@ -88,7 +88,7 @@ msgstr "找不到 EFI 分割區。"
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -131,6 +131,9 @@ msgid ""
 "might be difficult to reboot the machine into any BIOS-mode operating "
 "systems later."
 msgstr ""
+"這個機器的韌體使用 UEFI 模式啟動安裝程式，但是似乎先前使用了「BIOS 相容模式」"
+"安裝作業系統。如果您繼續使用 UEFI 模式安裝 Debian，之後啟動使用 BIOS 模式安裝"
+"的作業系統可能會造成困難。"
 
 #. Type: boolean
 #. Description
@@ -142,3 +145,6 @@ msgid ""
 "If you wish to keep the option to boot an existing operating system, you "
 "should choose NOT to force UEFI installation here."
 msgstr ""
+"如果您想要繼續透過 UEFI 模式安裝作業系統而不理會既有作業系統的開機的話，請選"
+"擇「是」。如果您想要保留既有作業系統的開機方式的話，請選擇「否」不強制 UEFI "
+"安裝。"
