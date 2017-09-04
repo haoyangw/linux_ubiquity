@@ -12,13 +12,14 @@
 # Translations from iso-codes:
 #   Alastair McKinstry <mckinstry@debian.org>, 2004
 #   Elian Myftiu <elian.myftiu@gmail.com>, 2004,2006.
+#   Eva Vranici <evavranici@gmail.com>, 2017.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2014-11-13 22:01+0000\n"
-"PO-Revision-Date: 2010-02-21 18:30+0100\n"
-"Last-Translator:  Elian Myftiu <elian.myftiu@gmail.com>\n"
+"PO-Revision-Date: 2017-09-04 19:01+0300\n"
+"Last-Translator: Redon Skikuli <rskikuli@gmail.com>\n"
 "Language-Team: Albanian \n"
 "Language: sq\n"
 "MIME-Version: 1.0\n"
@@ -52,9 +53,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "Ndarje nisjeje EFI"
+msgstr "Ndarje Sistemi EFI"
 
 #. Type: boolean
 #. Description
@@ -77,7 +77,7 @@ msgstr "Nuk u gjet asnjë ndarje EFI."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -102,14 +102,16 @@ msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
+"Ndarjet e Sistemit EFI në këtë arkitekturë nuk mund të krijohen në një "
+"madhësi më të vogël se 35 MB. Ju lutem bëjeni Ndarjen e Sistemit EFI më të "
+"madhe."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:9001
-#, fuzzy
 msgid "Force UEFI installation?"
-msgstr "Ndalo instalimin"
+msgstr "Forco instalimin UEFI?"
 
 #. Type: boolean
 #. Description
@@ -122,6 +124,11 @@ msgid ""
 "might be difficult to reboot the machine into any BIOS-mode operating "
 "systems later."
 msgstr ""
+"Firmware i kësaj pajisjeje ka filluar instaluesin në mënyrën UEFI por duket "
+"sikur mund të jenë sisteme ekzistuese operative tashmë të instaluara duke "
+"përdorur \"BIOS compatibility mode\". Nëse vazhdoni të instaloni Debian në "
+"mënyrën UEFI, mund të jetë e vështirë më vonë për të rindezur pajisjen në "
+"çdo mënyrë-BIOS që operon sistemet më vonë."
 
 #. Type: boolean
 #. Description
@@ -133,3 +140,8 @@ msgid ""
 "If you wish to keep the option to boot an existing operating system, you "
 "should choose NOT to force UEFI installation here."
 msgstr ""
+"Nëse dëshironi të instaloni në mënyrën UEFI dhe nuk ju duhet ta mbani "
+"mundesinë për të rifilluar një nga sistemet ekzistuese, ju keni opsionin për "
+"ta ushtruar atë ketu. Nëse dëshironi të mbani mundësinë për të rifilluar një "
+"sistem ekzistues operativ, ju duhet të zgjidhni TË MOS ushtroni instalimin e "
+"UEFI këtu."
