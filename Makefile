@@ -1,4 +1,4 @@
-all: check-scripts debian/languagelist.data debian/SUPPORTED-short debian/short-tmp/shortlists debian/templates check-data check-utf8
+all: check-scripts debian/languagelist.data debian/short-tmp/shortlists debian/templates check-scripts check-data check-utf8
 
 LIST     = languagelist
 
@@ -20,9 +20,6 @@ debian/iso_3166.tab:
 debian/templates: $(LIST) debian/templates.base debian/short-tmp/shortlists
 	./mktemplates.shortlist
 	./mktemplates.warnings $(LIST) debian/templates
-
-debian/SUPPORTED-short:
-	./get-SUPPORTED
 
 debian/short-tmp/shortlists: debian/iso_3166.tab debian/iso-codes
 	./mkshort
@@ -55,5 +52,5 @@ demo: localechooser.templates localechooser
 	DEBIAN_FRONTEND=dialog DEBCONF_DEBUG=developer /usr/share/debconf/frontend ./localechooser
 
 clean:
-	$(RM) localechooser.templates debian/templates debian/templates.continents debian/templates.base-in debian/templates.base debian/templates.tmp debian/languagelist.data SUPPORTED-short debian/iso_3166.tab
+	$(RM) localechooser.templates debian/templates debian/templates.continents debian/templates.base-in debian/templates.base debian/templates.tmp debian/languagelist.data debian/iso_3166.tab
 	$(RM) -rf debian/short-tmp debian/iso-codes

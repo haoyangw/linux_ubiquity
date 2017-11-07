@@ -1,3 +1,33 @@
+localechooser (2.71ubuntu1) bionic; urgency=low
+
+  * Merge with Debian.  Remaining changes:
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - localechooser: Use grep -a to make sure grep sees our language list data 
+      as ASCII and not random binary since it contains some glyphs for language
+      name translations. Fixes at least one crash in Ubiquity. 
+    - Always support English, unless preseeded otherwise.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - Cancel any locale preseeding if the user changes the language.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - For cases where selecting a different location may imply a different
+      dialect of the language, i.e. Portuguese and Chinese, take care to set
+      LANG and LANGUAGE to something reflecting the language and LC_NUMERIC,
+      LC_TIME, LC_MONETARY, LC_PAPER, LC_NAME, LC_ADDRESS, LC_TELEPHONE,
+      LC_MEASUREMENT, and LC_IDENTIFICATION to something reflecting the
+      location.
+    - Better match for commented lines and preseeded values in the list of
+      supported locales.
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Tue, 07 Nov 2017 14:51:02 -0500
+
 localechooser (2.71) unstable; urgency=medium
 
   [ Updated translations ]
@@ -41,6 +71,57 @@ localechooser (2.66) unstable; urgency=medium
   * Turkish (tr.po) by Mert Dirik
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 25 Jun 2015 11:39:37 +0200
+
+localechooser (2.65ubuntu4) xenial; urgency=medium
+
+  * localechooser: Use grep -a to make sure grep sees our language list data
+    as ASCII and not random binary since it contains some glyphs for language
+    name translations. Fixes at least one crash in Ubiquity. (LP: #1551285)
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Wed, 13 Apr 2016 10:04:25 -0400
+
+localechooser (2.65ubuntu3) wily; urgency=medium
+
+  * Re-drop fallbacks for Norwegian Bokmål and Nynorsk. Sorry! (LP: #1507985)
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Tue, 20 Oct 2015 15:12:20 +0100
+
+localechooser (2.65ubuntu2) wily; urgency=medium
+
+  * Properly handle Portugese and Chinese special-cases for LANG and LANGUAGE:
+    the format of languagelist has changed a bit so the cut commands need to
+    be updated accordingly. (LP: #1465530)
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Mon, 19 Oct 2015 11:07:05 +0100
+
+localechooser (2.65ubuntu1) wily; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Cancel any locale preseeding if the user changes the language.
+    - For cases where selecting a different location may imply a different
+      dialect of the language, i.e. Portuguese and Chinese, take care to set
+      LANG and LANGUAGE to something reflecting the language and LC_NUMERIC,
+      LC_TIME, LC_MONETARY, LC_PAPER, LC_NAME, LC_ADDRESS, LC_TELEPHONE,
+      LC_MEASUREMENT, and LC_IDENTIFICATION to something reflecting the
+      location.
+    - Create skeleton locale-langpack subdirectories for each language being
+      installed, so that accountsservice knows to offer the
+      incomplete-language-support prompt (LP: #1307983).
+  * Add Breaks for system-config-kickstart and casper due to change in the
+    languagelist file format.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Wed, 27 May 2015 17:24:38 -0400
 
 localechooser (2.65) unstable; urgency=medium
 
@@ -163,6 +244,61 @@ localechooser (2.50) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Tue, 01 Jan 2013 09:19:44 +0100
 
+localechooser (2.49ubuntu5) trusty; urgency=medium
+
+  * Create skeleton locale-langpack subdirectories for each language being
+    installed, so that accountsservice knows to offer the
+    incomplete-language-support prompt (LP: #1307983).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 15 Apr 2014 19:50:37 +0100
+
+localechooser (2.49ubuntu4) raring; urgency=low
+
+  * Revert previous change since at least language-selector also needs to be
+    brought into sync, and it's too late for 13.04.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 18 Apr 2013 17:31:57 +0100
+
+localechooser (2.49ubuntu3) raring; urgency=low
+
+  * Set LC_TIME to reflect the language rather than the location, as the
+    lesser of two evils since it includes translations of day and month
+    names (LP: #1160441).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 18 Apr 2013 12:30:53 +0100
+
+localechooser (2.49ubuntu2) raring; urgency=low
+
+  * languagelist: Use the official name Bangla for the language spoken
+    in Bangladesh (LP: #991002).
+
+ -- Gunnar Hjalmarsson <gunnarhj@ubuntu.com>  Sun, 03 Feb 2013 04:51:00 +0100
+
+localechooser (2.49ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Cancel any locale preseeding if the user changes the language.
+    - For cases where selecting a different location may imply a different
+      dialect of the language, i.e. Portuguese and Chinese, take care to set
+      LANG and LANGUAGE to something reflecting the language and LC_NUMERIC,
+      LC_TIME, LC_MONETARY, LC_PAPER, LC_NAME, LC_ADDRESS, LC_TELEPHONE,
+      LC_MEASUREMENT, and LC_IDENTIFICATION to something reflecting the
+      location.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 13 Dec 2012 16:01:01 +0000
+
 localechooser (2.49) unstable; urgency=low
 
   [ Updated translations ]
@@ -241,6 +377,31 @@ localechooser (2.41) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 14 Jun 2012 22:23:04 +0200
 
+localechooser (2.40ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Cancel any locale preseeding if the user changes the language.
+    - For cases where selecting a different location may imply a different
+      dialect of the language, i.e. Portuguese and Chinese, take care to set
+      LANG and LANGUAGE to something reflecting the language and LC_NUMERIC,
+      LC_TIME, LC_MONETARY, LC_PAPER, LC_NAME, LC_ADDRESS, LC_TELEPHONE,
+      LC_MEASUREMENT, and LC_IDENTIFICATION to something reflecting the
+      location.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 02 May 2012 11:16:58 +0100
+
 localechooser (2.40) unstable; urgency=low
 
   * Add commented entry for Sindhi
@@ -248,6 +409,39 @@ localechooser (2.40) unstable; urgency=low
     the translation team completed the first two sublevels)
 
  -- Christian Perrier <bubulle@debian.org>  Tue, 17 Apr 2012 19:37:13 +0200
+
+localechooser (2.39ubuntu2) precise; urgency=low
+
+  * Invert the set of locale categories set in case of a language/location
+    conflict, so we now set LC_NUMERIC, LC_TIME, LC_MONETARY, LC_PAPER,
+    LC_NAME, LC_ADDRESS, LC_TELEPHONE, LC_MEASUREMENT, and LC_IDENTIFICATION
+    instead (LP: #926207).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 23 Mar 2012 16:32:43 +0000
+
+localechooser (2.39ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Cancel any locale preseeding if the user changes the language.
+    - For cases where selecting a different location may imply a different
+      dialect of the language, i.e. Portuguese and Chinese, take care to set
+      LANG to something reflecting the location and
+      LANGUAGE/LC_MESSAGES/LC_CTYPE/LC_COLLATE to something reflecting the
+      language.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 27 Nov 2011 15:22:57 +0000
 
 localechooser (2.39) unstable; urgency=low
 
@@ -273,6 +467,30 @@ localechooser (2.39) unstable; urgency=low
 
  -- Aurelien Jarno <aurel32@debian.org>  Sun, 06 Nov 2011 20:21:27 +0100
 
+localechooser (2.38ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Cancel any locale preseeding if the user changes the language.
+    - For cases where selecting a different location may imply a different
+      dialect of the language, i.e. Portuguese and Chinese, take care to set
+      LANG to something reflecting the location and
+      LANGUAGE/LC_MESSAGES/LC_CTYPE/LC_COLLATE to something reflecting the
+      language.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 23 Oct 2011 20:16:18 +0100
+
 localechooser (2.38) unstable; urgency=low
 
   [ Samuel Thibault ]
@@ -286,6 +504,36 @@ localechooser (2.38) unstable; urgency=low
   * Macedonian (mk.po) by Arangel Angov
 
  -- Colin Watson <cjwatson@debian.org>  Fri, 29 Jul 2011 15:04:16 +0100
+
+localechooser (2.37ubuntu2) oneiric; urgency=low
+
+  * For cases where selecting a different location may imply a different
+    dialect of the language, i.e. Portuguese and Chinese, take care to set
+    LANG to something reflecting the location and
+    LANGUAGE/LC_MESSAGES/LC_CTYPE/LC_COLLATE to something reflecting the
+    language (LP: #590108).  This roughly matches the behaviour of
+    language-selector.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 05 Oct 2011 23:27:33 +0100
+
+localechooser (2.37ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Cancel any locale preseeding if the user changes the language.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 04 May 2011 00:04:37 +0100
 
 localechooser (2.37) unstable; urgency=low
 
@@ -314,6 +562,43 @@ localechooser (2.35) unstable; urgency=low
     /usr/share/i18n/SUPPORTED does.
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 21 Apr 2011 20:06:03 +0200
+
+localechooser (2.34ubuntu4) natty; urgency=low
+
+  * Cancel any locale preseeding if the user changes the language
+    (LP: #741304).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 10 Apr 2011 21:59:41 +0100
+
+localechooser (2.34ubuntu3) natty; urgency=low
+
+  * Filter out commented lines from /usr/share/i18n/SUPPORTED (LP: #465120).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 23 Mar 2011 16:36:38 +0000
+
+localechooser (2.34ubuntu2) natty; urgency=low
+
+  * Fix architecture-dependent-only builds.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 15 Mar 2011 16:29:07 +0000
+
+localechooser (2.34ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 15 Mar 2011 15:33:13 +0000
 
 localechooser (2.34) unstable; urgency=low
 
@@ -718,6 +1003,40 @@ localechooser (2.13) unstable; urgency=low
 
  -- Otavio Salvador <otavio@ossystems.com.br>  Thu, 23 Jul 2009 12:55:06 -0300
 
+localechooser (2.12ubuntu3) lucid; urgency=low
+
+  * Make sure /target/etc/default exists before creating
+    /target/etc/default/locale (LP: #491198).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 19 Jan 2010 18:17:03 +0000
+
+localechooser (2.12ubuntu2) karmic; urgency=low
+
+  * mktemplates.shortlist sometimes seems to hang in "sed -e 's/,/\\\\,/'"
+    when running in a UTF-8 locale. Work around this by forcing LC_ALL=C,
+    which we need to be able to operate in anyway for buildds.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 25 Jun 2009 20:20:52 +0100
+
+localechooser (2.12ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Allow preseeding of debian-installer/language.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 25 Jun 2009 01:09:45 +0100
+
 localechooser (2.12) unstable; urgency=low
 
   [ Christian Perrier ]
@@ -740,6 +1059,25 @@ localechooser (2.12) unstable; urgency=low
   * Slovak (sk.po) by Ivan Masár
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 13 Jun 2009 12:06:09 +0200
+
+localechooser (2.11ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Allow preseeding of debian-installer/language.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 05 May 2009 10:14:04 +0100
 
 localechooser (2.11) unstable; urgency=low
 
@@ -772,11 +1110,66 @@ localechooser (2.10) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 28 Feb 2009 11:01:16 +0100
 
+localechooser (2.09ubuntu2) jaunty; urgency=low
+
+  * Don't add en_US.UTF-8 to the supported language pack set if the locale
+    is set to C; this is probably fine by people using the C locale, and it
+    means that lowmem installations avoid installing language-pack-en and
+    thereby calling localedef lots of times.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Feb 2009 04:34:00 +0000
+
+localechooser (2.09ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Allow preseeding of debian-installer/language.
+    - Install kbd rather than console-tools. Remove configuration file
+      changes that: (a) modify a dpkg-handled conffile and so are policy
+      violations; (b) are partly composed of workarounds for console-tools
+      bugs not present in kbd; (c) are superseded by console-setup anyway.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 28 Jan 2009 11:43:23 +0000
+
 localechooser (2.09) unstable; urgency=low
 
   * Fix incorrect use of no longer existing variable.
 
  -- Frans Pop <fjp@debian.org>  Sat, 03 Jan 2009 16:37:28 +0000
+
+localechooser (2.08ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Allow preseeding of debian-installer/language.
+    - Install kbd rather than console-tools. Remove configuration file
+      changes that: (a) modify a dpkg-handled conffile and so are policy
+      violations; (b) are partly composed of workarounds for console-tools
+      bugs not present in kbd; (c) are superseded by console-setup anyway.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 17 Nov 2008 14:08:00 +0000
 
 localechooser (2.08) unstable; urgency=low
 
@@ -879,6 +1272,43 @@ localechooser (2.04) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by Kov Chai
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 12 Jul 2008 15:24:31 +0200
+
+localechooser (2.03ubuntu3) intrepid; urgency=low
+
+  * Install kbd rather than console-tools. Remove configuration file changes
+    that: (a) modify a dpkg-handled conffile and so are policy violations;
+    (b) are partly composed of workarounds for console-tools bugs not
+    present in kbd; (c) are superseded by console-setup anyway.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 16 Sep 2008 10:39:42 +0100
+
+localechooser (2.03ubuntu2) intrepid; urgency=low
+
+  * Fix preseeding of languages that only have country variants (e.g. zh_CN)
+    in languagelist.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 26 Jul 2008 10:51:02 +0100
+
+localechooser (2.03ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+    - If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+      languages regardless of frontend.
+    - Allow preseeding of debian-installer/language.
+  * localechooser-data Breaks: system-config-kickstart (<< 2.5.20-0ubuntu17)
+    due to languagelist format changes.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 16 Jun 2008 15:52:37 +0100
 
 localechooser (2.03) unstable; urgency=low
 
@@ -1094,6 +1524,53 @@ localechooser (1.43) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Wed, 19 Dec 2007 16:07:12 -0500
 
+localechooser (1.42ubuntu5) hardy; urgency=low
+
+  * Don't assume that /etc/lsb-release is valid shell (LP: #214861).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 10 Apr 2008 00:35:24 +0100
+
+localechooser (1.42ubuntu4) hardy; urgency=low
+
+  * Allow preseeding of debian-installer/language (LP: #85162).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 06 Apr 2008 13:46:16 +0100
+
+localechooser (1.42ubuntu3) hardy; urgency=low
+
+  * If OVERRIDE_SHOW_ALL_LANGUAGES is set in the environment, display all
+    languages regardless of frontend (LP: #202291).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 17 Mar 2008 20:07:38 +0000
+
+localechooser (1.42ubuntu2) hardy; urgency=low
+
+  * Drop build dependency on python-xml.
+  * iso3166tab.py: Include ErrorPrinter and DefaultHandler from obsolete
+    saxutils.py
+
+ -- Matthias Klose <doko@ubuntu.com>  Fri, 29 Feb 2008 16:45:05 +0000
+
+localechooser (1.42ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Check whether the language has changed after asking the country
+      question, and recalculate a number of things if so.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Move Portuguese above Portuguese (Brazil) in languagelist.l10n.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+  * Set Vcs-Bzr for Ubuntu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 27 Nov 2007 12:24:59 +0000
+
 localechooser (1.42) unstable; urgency=low
 
   * Since /etc/default/locale is now a conffile provided by locales,
@@ -1194,6 +1671,34 @@ localechooser (1.39) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 21 May 2007 20:55:03 +0200
 
+localechooser (1.38ubuntu2) gutsy; urgency=low
+
+  * Backport from trunk (Christian Perrier, LP: #140931):
+    - Add the new Serbia and Montenegro entries to Europe.
+      Remove the former entry for "Serbia and Montenegro"
+      Thanks to Piotr Engelking for the patch. Closes: #426821
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 20 Sep 2007 02:30:59 +0100
+
+localechooser (1.38ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Check whether the language has changed after asking the country
+      question, and recalculate a number of things if so.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Move Portuguese above Portuguese (Brazil) in languagelist.l10n.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 15 May 2007 14:11:57 +0100
+
 localechooser (1.38) unstable; urgency=low
 
   * Multiply menu-item-numbers by 100
@@ -1203,6 +1708,26 @@ localechooser (1.38) unstable; urgency=low
   * Tamil (ta.po) by Dr.T.Vasudevan
 
  -- Joey Hess <joeyh@debian.org>  Tue, 10 Apr 2007 14:41:33 -0400
+
+localechooser (1.37ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Check whether the language has changed after asking the country
+      question, and recalculate a number of things if so.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Move Portuguese above Portuguese (Brazil) in languagelist.l10n.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+  * Set Maintainer to ubuntu-installer@lists.ubuntu.com.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  6 Mar 2007 10:41:47 +0000
 
 localechooser (1.37) unstable; urgency=low
 
@@ -1261,6 +1786,25 @@ localechooser (1.34) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed, 24 Jan 2007 02:17:05 +0100
 
+localechooser (1.33ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Check whether the language has changed after asking the country
+      question, and recalculate a number of things if so.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Move Portuguese above Portuguese (Brazil) in languagelist.l10n.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 15 Dec 2006 10:34:14 +0000
+
 localechooser (1.33) unstable; urgency=low
 
   * Switch default font used in graphical installer based on selected
@@ -1304,6 +1848,29 @@ localechooser (1.31) unstable; urgency=low
   * Slovenian (sl.po) by Matej Kovacic
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 16 Nov 2006 08:12:21 +0100
+
+localechooser (1.30ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Add a localechooser-data package containing lists useful for packages
+      that create automatic installation scripts.
+    - Always support English, unless preseeded otherwise.
+    - Check whether the language has changed after asking the country
+      question, and recalculate a number of things if so.
+    - Drop fallbacks for Norwegian Bokmål and Nynorsk.
+    - Simplify use of locale-gen using the new command-line argument
+      facility in Ubuntu's locales package.
+    - Move Portuguese above Portuguese (Brazil) in languagelist.l10n.
+    - Add encoding field to languagelist file and use the full SUPPORTED
+      file rather than SUPPORTED-short.
+    - If the language question was already marked as seen and the answer
+      didn't change, then don't recalculate the locale.
+  * Drop wording change in location question. I think the wording in Debian
+    is sufficiently better now than it was back in the dawn of time when we
+    changed this that we no longer need to carry around a giant diff for all
+    the resulting translation changes.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 27 Nov 2006 13:44:11 +0000
 
 localechooser (1.30) unstable; urgency=low
 
@@ -1449,6 +2016,69 @@ localechooser (1.21) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 24 Jul 2006 17:55:34 +0200
 
+localechooser (1.20ubuntu8) edgy; urgency=low
+
+  * Fetch the previous language before processing preseeding, so that
+    preseeding still works properly (closes: Malone #66532).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 17 Oct 2006 12:58:44 +0100
+
+localechooser (1.20ubuntu7) edgy; urgency=low
+
+  * If the language question was already marked as seen and the answer
+    didn't change, then don't recalculate the locale (closes: Malone #63569;
+    also see Malone #60067).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  9 Oct 2006 10:40:02 +0100
+
+localechooser (1.20ubuntu6) edgy; urgency=low
+
+  * Remove oem-config-locale package, moved into oem-config proper.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 22 Aug 2006 16:37:08 +0100
+
+localechooser (1.20ubuntu5) edgy; urgency=low
+
+  * Ignore failures from locale-gen.
+  * Backport from trunk:
+    - Fix check-data target.
+    - Fix incorrect field ordering in Finnish languagelist line.
+  * Add encoding field to languagelist file and use the full SUPPORTED file
+    rather than SUPPORTED-short, so that we can tell that (e.g.) se_NO and
+    vi_VN are really UTF-8 locales (closes: Malone #47742).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  3 Aug 2006 04:55:38 +0100
+
+localechooser (1.20ubuntu4) edgy; urgency=low
+
+  * Backport from trunk:
+    - Fix mktemplates.country to avoid bashisms and reliance on multiple
+      counterintuitive backslash expansions.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 19 Jul 2006 15:59:16 +0100
+
+localechooser (1.20ubuntu3) edgy; urgency=low
+
+  * Backport from trunk:
+    - Fix mk_shortlist_templates to avoid literal "EN_DESCR" showing up in
+      templates files when countrychooser/shortlist is untranslated in the
+      associated language.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 16 Jul 2006 13:07:52 +0100
+
+localechooser (1.20ubuntu2) edgy; urgency=low
+
+  * Ignore errors while unregistering shortlist templates (e.g. not
+    previously registered).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 13 Jul 2006 14:52:50 +0100
+
+localechooser (1.20ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Jul 2006 16:30:37 +0100
+
 localechooser (1.20) unstable; urgency=low
 
   [ Christian Perrier ]
@@ -1470,6 +2100,22 @@ localechooser (1.20) unstable; urgency=low
     templates when /bin/sh is dash.
 
  -- Christian Perrier <bubulle@debian.org>  Sat,  8 Jul 2006 08:12:49 +0200
+
+localechooser (1.19ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+  * Unregister shortlist templates before registering new ones, to ensure
+    that the question gets effectively reset. The debconf specification does
+    not say what happens when you re-register an existing template, and
+    cdebconf and debconf have different (reasonable) interpretations;
+    unregistration forces the old question to go away. This replaces
+    previous hacks done for the benefit of oem-config.
+  * Restore build-dependency on dash | ash, as dash is in Ubuntu's base
+    system again.
+  * Drop Default-$LANG.UTF-8: -> Default: shortlist template change, which
+    is no longer needed thanks to the unregistration fix above.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Jul 2006 12:12:31 +0100
 
 localechooser (1.19) unstable; urgency=low
 
@@ -1779,6 +2425,197 @@ localechooser (0.28) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Wed,  4 Jan 2006 10:24:37 +0100
 
+localechooser (0.27ubuntu22) dapper; urgency=low
+
+  * Fix handling of debian-installer/locale preseeding to cope with
+    languages that only have ll_CC in shortlists (closes: Malone #43911).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 30 May 2006 23:13:02 +0100
+
+localechooser (0.27ubuntu21) dapper; urgency=low
+
+  * oem-config/locale: Fix /etc/environment modification to avoid
+    accidentally clobbering other variables (closes: Malone #40328).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 24 May 2006 11:22:02 +0100
+
+localechooser (0.27ubuntu20) dapper; urgency=low
+
+  * Change button order in oem-config's glade file. Malone #40226.
+
+ -- Tollef Fog Heen <tfheen@ubuntu.com>  Mon, 15 May 2006 12:25:21 +0200
+
+localechooser (0.27ubuntu19) dapper; urgency=low
+
+  * Stop running locale-gen on live CDs and in oem-config when changing
+    language. localedef is extremely memory-hungry, and it turns out that
+    it's possible to get correct debconf translations (which is all we
+    actually care about) by setting LANGUAGE instead (closes: Malone
+    #43071).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 12 May 2006 15:20:23 +0100
+
+localechooser (0.27ubuntu18) dapper; urgency=low
+
+  * Set default $LANGUAGE for English installs to just "en" rather than
+    "en_US:en_GB:en" (it will be prefixed with the appropriate en_* for the
+    selected country), since fallbacks from American to British English and
+    vice versa are too annoying (closes: Malone #10822). Previously fixed in
+    localechooser 0.04.0ubuntu9, but lost in localechooser 0.22ubuntu1.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  3 May 2006 10:36:40 +0100
+
+localechooser (0.27ubuntu17) dapper; urgency=low
+
+  * Use vi_VN (which is UTF-8) rather than the non-existent vi_VN.UTF-8 for
+    Vietnamese (bug misfiled as a comment in Malone #42260).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  2 May 2006 20:13:35 +0100
+
+localechooser (0.27ubuntu16) dapper; urgency=low
+
+  * Set Thai console font to tis-phaisarn.f16 (closes: Malone #35022).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 13 Apr 2006 15:14:39 +0100
+
+localechooser (0.27ubuntu15) dapper; urgency=low
+
+  * Guard locale-gen calls to make sure that we don't try to call locale-gen
+    with C or with an empty argument list, neither of which will work as
+    desired.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 12 Apr 2006 17:00:58 +0100
+
+localechooser (0.27ubuntu14) dapper; urgency=low
+
+  * Never select C when preseeding debian-installer/locale=en_*.
+  * Set countrychooser/shortlist as well as countrychooser/shortlist-$LANG;
+    debconf doesn't always take the default value of a question from its
+    registered template.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 12 Apr 2006 14:26:03 +0100
+
+localechooser (0.27ubuntu13) dapper; urgency=low
+
+  * Remove espresso-locale package, moved into espresso proper.
+  * Re-enable country name sorting for Turkish now that the tr_TR locale has
+    been fixed.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  5 Apr 2006 15:51:23 +0100
+
+localechooser (0.27ubuntu12) dapper; urgency=low
+
+  * Update Portuguese translation from Rosetta.
+  * Add Thai (thanks, Theppitak Karoonboonyanan; closes: Malone #35022).
+  * Allow country selection for Catalan (thanks, Robert Millan; closes:
+    Malone #37007).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat,  1 Apr 2006 21:15:32 +0100
+
+localechooser (0.27ubuntu11) dapper; urgency=low
+
+  * espresso/language.py: Change values in dictionary passed to
+    frontend.set_language_choices() to be (English name, code). Requires
+    espresso (>= 0.99.30).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 Mar 2006 00:27:16 +0000
+
+localechooser (0.27ubuntu10) dapper; urgency=low
+
+  * Backport from trunk (Christian Perrier, closes: Malone #31722):
+    - Re-add some code to install the bterm-unifont package which brings a
+      complete unifont font for later steps of d-i
+      Closes: #346339
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  2 Mar 2006 11:04:01 +0000
+
+localechooser (0.27ubuntu9) dapper; urgency=low
+
+  * espresso/language.py, oem-config/locale.py: Explicitly decode strings
+    returned by debconf as UTF-8, since apparently we get confused when
+    running with the KDE frontend otherwise (which presumably does something
+    funky with Python's default encoding).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 22 Feb 2006 17:44:29 +0000
+
+localechooser (0.27ubuntu8) dapper; urgency=low
+
+  * Generate the locale immediately if locale-gen is present; improves
+    support for running localechooser on a live CD.
+  * Add a cleanup method to espresso/language.py to switch the LANG
+    environment variable according to the result of localechooser.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 21 Feb 2006 12:38:29 +0000
+
+localechooser (0.27ubuntu7) dapper; urgency=low
+
+  * Add an espresso-locale package, providing localechooser as an Espresso
+    module (only language selection for now).
+  * Fix a couple of bugs introduced into locale2langname in 0.27ubuntu5.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 21 Feb 2006 11:25:25 +0000
+
+localechooser (0.27ubuntu6) dapper; urgency=low
+
+  * post-base-installer: Don't clobber existing contents of
+    /etc/environment.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 16 Feb 2006 15:21:28 +0000
+
+localechooser (0.27ubuntu5) dapper; urgency=low
+
+  * oem-config/locale: Add /usr/lib/oem-config/locale to localechooser's
+    $PATH.
+  * locale2langname: If there are multiple matches for a given language
+    code, try matching the country as well; improves handling of preseeding
+    for Portuguese and Chinese (closes: Malone #31477).
+  * Move Portuguese above Portuguese (Brazil) in languagelist so that
+    debian-installer/locale=pt selects Portuguese.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 16 Feb 2006 13:49:20 +0000
+
+localechooser (0.27ubuntu4) dapper; urgency=low
+
+  * oem-config/locale.mnu: Update Repeat-If-Changed template names.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 28 Jan 2006 10:23:39 +0000
+
+localechooser (0.27ubuntu3) dapper; urgency=low
+
+  * Remove language pack installation from here, since it doesn't work
+    properly before apt-setup in all cases; moved to pkgsel.
+  * Remove anna-install, apt-install, and udpkg oem-config compatibility
+    helpers; moved to oem-config.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 17 Jan 2006 15:35:39 +0000
+
+localechooser (0.27ubuntu2) dapper; urgency=low
+
+  * Disable country name sorting for Turkish for now, since glibc's ISO 4217
+    list is out of sync with the LC_MONETARY definition for tr_TR in locales
+    and so our build fails.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 13 Jan 2006 10:25:59 +0000
+
+localechooser (0.27ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Various languagelist updates for UTF-8 consistency.
+  * Drop casper symlinks, no longer required following casper's
+    reimplementation as initramfs hooks.
+  * Drop neutralisation of some templates to apply to both the installer and
+    live CDs; the live CD no longer uses localechooser, and we never did get
+    the new text fully translated, so just drop back to Debian's versions.
+  * Put back the sorting of country names by each language's collation
+    order, since locales now provides actual locale data again.
+  * Simplify use of locale-gen using the new command-line argument facility
+    in locales (>= 2.3.7-1). Drop oem-config-locale's dependency on
+    base-config since we no longer use validlocale.
+  * Drop build-dependency on dash | ash; only check scripts if one of these
+    happens to be installed.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun,  1 Jan 2006 18:36:38 +0000
+
 localechooser (0.27) unstable; urgency=low
 
   * Kazakh is now supported
@@ -1852,6 +2689,38 @@ localechooser (0.23) unstable; urgency=low
     languagelist and not 3rd field where they are useless)
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 20 Nov 2005 13:08:50 +0100
+
+localechooser (0.22ubuntu4) dapper; urgency=low
+
+  * Disable the nice sorting of country names by each language's collation
+    order for now, to avoid having to build-depend on all language packs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 13 Dec 2005 16:28:02 +0000
+
+localechooser (0.22ubuntu3) dapper; urgency=low
+
+  * Arrange for the appropriate language pack to be installed after
+    installing the base system.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 12 Dec 2005 22:39:36 +0000
+
+localechooser (0.22ubuntu2) dapper; urgency=low
+
+  * Update oem-config handling to check $langname_all rather than $langname.
+  * Make oem-config hooks executable.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 15 Nov 2005 18:16:27 +0000
+
+localechooser (0.22ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+    - UTF-8-ise all locales again
+    - Remove locale generation part from prebaseconfig
+    - Ship casper hooks
+    - Fix up English in templates.
+    - Ship oem-config
+
+ -- Tollef Fog Heen <tfheen@ubuntu.com>  Mon, 14 Nov 2005 16:24:51 +0100
 
 localechooser (0.22) unstable; urgency=low
 
@@ -1990,6 +2859,105 @@ localechooser (0.14) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat,  3 Sep 2005 07:49:21 +0200
 
+localechooser (0.13ubuntu12) breezy; urgency=low
+
+  * Set labels in oem-config locale window to the translated descriptions of
+    the same questions in the installer (Ubuntu #17366).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 11 Oct 2005 21:45:44 +0100
+
+localechooser (0.13ubuntu11) breezy; urgency=low
+
+  * Make nb_NO.UTF8 the locale for Norwegian installs, not no_NO.UTF8.
+    Ubuntu #16780
+
+ -- Tollef Fog Heen <tfheen@ubuntu.com>  Mon,  3 Oct 2005 10:50:06 +0200
+
+localechooser (0.13ubuntu10) breezy; urgency=low
+
+  * Update French translation (thanks, Sebastien Bacher).
+  * Update Ubuntu-specific translations from Rosetta (with some strings from
+    Debian where available): Finnish, Hungarian, Indonesian, Macedonian,
+    Portuguese, Slovak, Swedish.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 30 Sep 2005 17:56:27 +0100
+
+localechooser (0.13ubuntu9) breezy; urgency=low
+
+  * Backport from trunk (Christian Perrier, closes: Ubuntu #14670):
+    - languagemap: always set LOCALE, FALLBACKLOCALE, LANGUAGE, COUNTRY
+                   even when they were already set before calling the script
+      Closes: #315929
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 20 Sep 2005 15:49:18 +0100
+
+localechooser (0.13ubuntu8) breezy; urgency=low
+
+  * oem-config/locale.glade: Set window gravity to center.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 14 Sep 2005 13:22:15 +0100
+
+localechooser (0.13ubuntu7) breezy; urgency=low
+
+  * List pt_PT ahead of pt in LANGUAGE for Portuguese (Portugal)
+    installations, otherwise pt_BR translations get displayed in preference
+    if the pt translations are shipped as pt_PT.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  2 Sep 2005 14:26:22 +0100
+
+localechooser (0.13ubuntu6) breezy; urgency=low
+
+  * Drop fallbacks for Norwegian bokmål and nynorsk (Ubuntu #4172)
+
+ -- Tollef Fog Heen <tfheen@ubuntu.com>  Wed, 24 Aug 2005 10:47:06 +0200
+
+localechooser (0.13ubuntu5) breezy; urgency=low
+
+  * oem-config-locale: Forcibly fetch languagechooser/language-name's list
+    of choices in English, to match how the templates file is laid out.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  9 Aug 2005 16:31:03 +0100
+
+localechooser (0.13ubuntu4) breezy; urgency=low
+
+  * oem-config-locale: Write the new default LANG to /etc/default/gdm too.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 29 Jul 2005 16:30:43 +0100
+
+localechooser (0.13ubuntu3) breezy; urgency=low
+
+  * oem-config-locale:
+    - Generate the new locale even when backing up out of localechooser, so
+      that the debconf frontend can be restarted under it. Yes, this does
+      mean that if you select lots of languages in turn you'll end up with a
+      huge /etc/locale.gen ...
+    - Don't reset debian-installer/locale at the end of localechooser;
+      oem-config needs the value, and will reset it itself.
+    - When changing the language, continue through localechooser until
+      localechooser/supported-locales is asked, so that
+      debian-installer/locale gets set.
+    - Check whether the language has changed after asking the country
+      question, and recalculate a number of things if so.
+    - Recover from broken debian-installer/locale settings.
+  * Just use Default: rather than Default-$LANG.UTF-8: in shortlist
+    templates, so that they can be reset without having to switch debconf's
+    locale.
+  * Set a sensible default when re-registering countrychooser/shortlist.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 29 Jul 2005 15:32:09 +0100
+
+localechooser (0.13ubuntu2) breezy; urgency=low
+
+  * Add oem-config-locale, providing localechooser as an oem-config module.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 28 Jul 2005 18:51:44 +0100
+
+localechooser (0.13ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 19 Jul 2005 17:16:30 +0100
+
 localechooser (0.13) unstable; urgency=low
 
   [ Frans Pop ]
@@ -2123,6 +3091,133 @@ localechooser (0.05) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Tue,  3 May 2005 17:32:14 +0200
 
+localechooser (0.04.0ubuntu17) hoary; urgency=low
+
+  * Update Norwegian Bokmål translation (thanks, Terance Edward Sola).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  5 Apr 2005 16:40:36 +0100
+
+localechooser (0.04.0ubuntu16) hoary; urgency=low
+
+  * Add symlink to post-base-installer hook in /usr/lib/casper/pre.d/,
+    restoring locale generation on the live CD.
+  * Update Greek translation (thanks, Giorgos Logiotatidis).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  5 Apr 2005 13:58:45 +0100
+
+localechooser (0.04.0ubuntu15) hoary; urgency=low
+
+  * Actually create /usr/lib/post-base-installer.d.
+  * Include copyright file and changelog in localechooser-data.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 31 Mar 2005 18:21:35 +0100
+
+localechooser (0.04.0ubuntu14) hoary; urgency=low
+
+  * Move locale generation to a post-base-installer hook, so that
+    base-config questions that are pulled back to the first stage are
+    properly translated. Requires base-installer 1.15ubuntu14.
+  * Update Romanian translation (thanks, Ovidiu Damian).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 31 Mar 2005 17:30:14 +0100
+
+localechooser (0.04.0ubuntu13) hoary; urgency=low
+
+  * anna-install bterm-unifont rather than trying to apt-install it (closes:
+    Ubuntu #8172).
+  * Update Spanish translation (thanks, Enrique Matías Sánchez).
+  * Update Xhosa translation (thanks, Adi Attar).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 29 Mar 2005 16:48:20 +0100
+
+localechooser (0.04.0ubuntu12) hoary; urgency=low
+
+  * Update Hungarian translation (thanks, Gabor Burjan).
+  * Update Indonesian translation (thanks, Yoppy Hidayanto).
+  * Update Polish translation (thanks, Dominik Zabłotny).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 28 Mar 2005 20:05:05 +0100
+
+localechooser (0.04.0ubuntu11) hoary; urgency=low
+
+  * Update Brazilian Portuguese translation (thanks, Carlos Eduardo Pedroza
+    Santiviago).
+  * Update French translation (thanks, Sebastien Bacher).
+  * Update German translation (thanks, Herbert Straub).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 26 Mar 2005 01:20:00 +0000
+
+localechooser (0.04.0ubuntu10) hoary; urgency=low
+
+  * Add draft Xhosa translation (thanks, Adi Attar).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 22 Mar 2005 13:25:49 +0000
+
+localechooser (0.04.0ubuntu9) hoary; urgency=low
+
+  * Set default $LANGUAGE for English installs to just "en" rather than
+    "en_US:en_GB:en" (it will be prefixed with the appropriate en_* for the
+    selected country), since fallbacks from American to British English and
+    vice versa are too annoying (closes: Ubuntu #4271).
+  * Add Xhosa, xh_ZA (thanks, Adi Attar).
+  * Don't try to install localization-config, since it's not in Ubuntu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 17 Mar 2005 18:36:27 +0000
+
+localechooser (0.04.0ubuntu8) hoary; urgency=low
+
+  * Use locale-gen --keep-existing, for better performance on the live CD.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 10 Mar 2005 18:32:03 +0000
+
+localechooser (0.04.0ubuntu7) hoary; urgency=low
+
+  * Fix missing space while adding en_US.UTF-8 to
+    localechooser/supported-locales.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  9 Mar 2005 01:24:25 +0000
+
+localechooser (0.04.0ubuntu6) hoary; urgency=low
+
+  * Always support English (unless preseeded otherwise), so that we get
+    English language packs (closes: Ubuntu #7103).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  8 Mar 2005 02:00:28 +0000
+
+localechooser (0.04.0ubuntu5) hoary; urgency=low
+
+  * Run debconf-updatepo.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  8 Feb 2005 11:55:37 +0000
+
+localechooser (0.04.0ubuntu4) hoary; urgency=low
+
+  * Add localechooser/supported-locales, asked at medium priority, to allow
+    the user to select support for extra locales in expert mode.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  8 Feb 2005 11:30:10 +0000
+
+localechooser (0.04.0ubuntu3) hoary; urgency=low
+
+  * Add a localechooser-data package containing lists useful for packages
+    (like the Kickstart user interface) that create automatic installation
+    scripts.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  3 Feb 2005 12:09:41 +0000
+
+localechooser (0.04.0ubuntu2) hoary; urgency=low
+
+  * Re-merge changes from 0.03ubuntu1 to 0.03ubuntu4.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 28 Jan 2005 16:56:05 +0000
+
+localechooser (0.04.0ubuntu1) hoary; urgency=low
+
+  * Neutralize template text so that it applies to both the installer and live
+    CDs
+
+ -- Matt Zimmerman <mdz@canonical.com>  Tue, 25 Jan 2005 23:19:17 -0800
+
 localechooser (0.04) unstable; urgency=low
 
   * Colin Watson
@@ -2135,6 +3230,30 @@ localechooser (0.04) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 13 Jan 2005 18:06:10 +0000
 
+localechooser (0.03ubuntu4) hoary; urgency=low
+
+  * Add link to prebaseconfig script in /usr/lib/casper/pre.d.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 18 Jan 2005 19:40:38 +0000
+
+localechooser (0.03ubuntu3) hoary; urgency=low
+
+  * Fix prebaseconfig progress bar template name.
+
+ -- Colin Watson <cjwatson@canonical.com>  Wed, 12 Jan 2005 23:23:27 +0000
+
+localechooser (0.03ubuntu2) hoary; urgency=low
+
+  * Drop country question priority back to high.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sat,  1 Jan 2005 23:54:11 +0000
+
+localechooser (0.03ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@canonical.com>  Fri, 24 Dec 2004 16:46:15 +0000
+
 localechooser (0.03) unstable; urgency=low
 
   * Christian Perrier
@@ -2142,6 +3261,18 @@ localechooser (0.03) unstable; urgency=low
       Closes: #286848
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 23 Dec 2004 09:01:07 +0100
+
+localechooser (0.02ubuntu1) hoary; urgency=low
+
+  * Merge changes from Ubuntu languagechooser and countrychooser:
+    - Switch to UTF-8 for all languages where it's available in
+      /usr/share/i18n/SUPPORTED (all except Bosnian and Tagalog).
+    - Ask about your "location" rather than "country, territory or area"
+      (Ubuntu #1686).
+    - Go back to asking country question at critical priority, not high.
+  * Ubuntu branding.
+
+ -- Colin Watson <cjwatson@canonical.com>  Thu, 23 Dec 2004 12:56:56 +0000
 
 localechooser (0.02) unstable; urgency=low
 

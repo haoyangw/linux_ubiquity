@@ -17,8 +17,14 @@ tpl_countrytxt="localechooser/text/country"
 tpl_supportedlocales="localechooser/supported-locales"
 tpl_preferredlocale="localechooser/preferred-locale"
 
-SUPPORTEDLOCALES=/etc/SUPPORTED-short
+SUPPORTEDLOCALES=/usr/share/localechooser/SUPPORTED
+if [ ! -f "$SUPPORTEDLOCALES" ]; then
+	SUPPORTEDLOCALES=/usr/share/i18n/SUPPORTED
+fi
 SHORTLISTS=/etc/shortlists
+if [ ! -f "$SHORTLISTS" ]; then
+	SHORTLISTS=/usr/share/localechooser/shortlists
+fi
 LANGUAGELISTFILE=/usr/share/localechooser/languagelist
 LANGUAGELISTDATA=/usr/share/localechooser/languagelist.data.gz
 
@@ -88,6 +94,9 @@ language_display_level() {
 		;;
 	esac
 
+	if [ "$OVERRIDE_SHOW_ALL_LANGUAGES" ]; then
+		level=4
+	fi
 	#log "Language display level is $level"
 	echo $level
 }
@@ -105,7 +114,7 @@ build_language_template() {
 	rm -f /var/lib/localechooser/langlevel
 
 	IFS="$NL"
-	for line in $(zcat $LANGUAGELISTDATA | grep "^[0-$level]:"); do
+	for line in $(zcat $LANGUAGELISTDATA | grep -a "^[0-$level]:"); do
 		name="$(echo "$line" | cut -d: -f3)"
 		codes="$(choices_add "$codes" \
 			"$(echo "$line" | cut -d: -f2)")"
@@ -159,7 +168,7 @@ do_preseed() {
 			country_preseeded=1
 		fi
 		if [ "$ps_locale" ]; then
-			if grep -q "^$ps_locale$" $SUPPORTEDLOCALES; then
+			if grep -q "^$ps_locale " $SUPPORTEDLOCALES; then
 				db_fset $tpl_di_locale seen $seenflag || true
 				db_fset $tpl_supportedlocales seen $seenflag || true
 				locale_preseeded=1
@@ -195,7 +204,7 @@ do_preseed() {
 
 		# Avoid (accidental) preseeding of legacy locales
 		if [ "$ps_locale" != "${ps_language}_$ps_country" ] && \
-		   grep -q "^$ps_locale$" $SUPPORTEDLOCALES; then
+		   grep -q "^$ps_locale " $SUPPORTEDLOCALES; then
 			db_set $tpl_di_locale $ps_locale
 			db_fset $tpl_di_locale seen $seenflag || true
 			db_fset $tpl_supportedlocales seen $seenflag || true
@@ -374,7 +383,7 @@ get_default_locale() {
 	# Check if a valid locale exists for the selected language + country
 	for entry in ${lang}_$COUNTRYCODE$DEFAULT_LOCALE_POSTFIX \
 	             ${lang}_$COUNTRYCODE; do
-		if grep -q "^$entry$" $SUPPORTEDLOCALES; then
+		if grep -q "^$entry " $SUPPORTEDLOCALES; then
 			echo "$entry"
 			break
 		fi
@@ -403,9 +412,9 @@ build_preferredlocale_choices() {
 		country="$(echo "$sl_choices" | cut -d, -f $i)"
 		i=$(($i + 1))
 
-		if grep -q "^${lang}_$ccode\.UTF-8$" $SUPPORTEDLOCALES; then
+		if grep -q "^${lang}_$ccode\.UTF-8 " $SUPPORTEDLOCALES; then
 			locale=${lang}_$ccode.UTF-8
-		elif grep -q "^${lang}_$ccode$" $SUPPORTEDLOCALES; then
+		elif grep -q "^${lang}_$ccode " $SUPPORTEDLOCALES; then
 			locale=${lang}_$ccode
 		else
 			continue
@@ -427,6 +436,7 @@ build_preferredlocale_choices() {
 validate_supportedlocales() {
 	local choices="$1"
 	local locale current new
+	local english=
 
 	db_get $tpl_supportedlocales
 	current="$(echo "$RET" | sed 's/, */ /g')"
@@ -434,8 +444,17 @@ validate_supportedlocales() {
 		if echo ", $choices, " | grep -q ", $locale, "; then
 			new="${new:+$new, }$locale"
 		fi
+		if [ "$locale" = C ] || [ "$locale" = en_US.UTF-8 ]; then
+			english=1
+		fi
 	done
-	db_set $tpl_supportedlocales "$new"
+	# Always support English (unless preseeded otherwise), so that we
+	# get English language packs etc.
+	if [ "$english" ]; then
+		db_set $tpl_supportedlocales "$new"
+	else
+		db_set $tpl_supportedlocales "${new:+$new, }en_US.UTF-8"
+	fi
 }
 
 # Extract a value from /etc/lsb-release
@@ -469,6 +488,14 @@ locale_preseeded=""
 if [ ! -f /var/lib/localechooser/preseeded ]; then
 	do_preseed
 	>/var/lib/localechooser/preseeded
+fi
+
+db_fget $tpl_languagelist seen
+if [ "$RET" = true ]; then
+	db_get $tpl_languagelist
+	PREVIOUS_LANGUAGE="$RET"
+else
+	PREVIOUS_LANGUAGE=""
 fi
 
 
@@ -539,6 +566,14 @@ while :; do
 			/usr/lib/espeakup/espeakup.restart "$LANGUAGE"
 		fi
 
+		if [ "$LANGUAGE" = "$PREVIOUS_LANGUAGE" ]; then
+			# The user picked the same language as before. We
+			# don't need to reset the default country and
+			# locale, and doing so may be confusing.
+			STATE=12
+			continue
+		fi
+
 		# Determine defaults based on languagelist
 		. languagemap
 		db_set "$tpl_di_language" "$LANGUAGELIST"
@@ -559,6 +594,10 @@ while :; do
 		   [ "$X_INSTALLATION_MEDIUM" = "floppy" ]; then
 			db_input high localechooser/translation/none-yet || true
 		fi
+
+		# The language was changed, so a preseeded locale is no
+		# longer relevant.
+		locale_preseeded=""
 		;;
 
 	   12)	# Warn if translation is incomplete
@@ -782,7 +821,7 @@ while :; do
 
 				# Fall back to a supported locale
 				if [ -z "$LOCALE" ]; then
-					if grep -q "^$DEFAULT_LOCALE$" $SUPPORTEDLOCALES; then
+					if grep -q "^$DEFAULT_LOCALE " $SUPPORTEDLOCALES; then
 						LOCALE="$DEFAULT_LOCALE"
 					else
 						LOCALE=$(echo $DEFAULT_LOCALE | \
@@ -827,7 +866,7 @@ while :; do
 
 		CHOICES=
 		# *.UTF-8@euro locales are deprecated; don't use them
-		for i in $(grep -v '\.UTF-8@euro$' $SUPPORTEDLOCALES | grep -v "^$LOCALE$"); do
+		for i in $(grep -v '^#' $SUPPORTEDLOCALES | grep -v '\.UTF-8@euro$' | cut -d' ' -f1 | grep -v "^$LOCALE$"); do
 			CHOICES="${CHOICES:+$CHOICES, }$i"
 		done
 
