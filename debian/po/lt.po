@@ -19,21 +19,21 @@
 # Gediminas Paulauskas <menesis@delfi.lt>, 2000-2001.
 # Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
 # Kęstutis Biliūnas <kebil@kaunas.init.lt>, 2004, 2006, 2008, 2009, 2010.
-# Rimas Kudelis <rq@akl.lt>, 2012.
+# Rimas Kudelis <rq@akl.lt>, 2012, 2017.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2014-11-13 22:01+0000\n"
-"PO-Revision-Date: 2012-08-26 02:00+0300\n"
+"PO-Revision-Date: 2017-11-26 20:23+0000\n"
 "Last-Translator: Rimas Kudelis <rq@akl.lt>\n"
 "Language-Team: Lithuanian <komp_lt@konferencijos.lt>\n"
 "Language: lt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n"
-"%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 0 : n%10>=2 && (n%100<10 || n"
+"%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3;\n"
 
 #. Type: text
 #. Description
@@ -61,9 +61,8 @@ msgstr ""
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "EFI pradinio įkėlimo (boot) disko skirsnis"
+msgstr "EFI sistemos skaidinys"
 
 #. Type: boolean
 #. Description
@@ -86,7 +85,7 @@ msgstr "EFI disko skirsnis nerastas."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -106,21 +105,19 @@ msgstr "EFI skaidinys per mažas"
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"Šioje architektūroje EFI paleidimo skaidinys turi būti bent 35 MB dydžio. "
-"Prašom padidinti EFI paleidimo skaidinį."
+"Šioje architektūroje EFI sistemos skaidinys turi būti bent 35 MB dydžio. "
+"Padidinkite EFI sistemos skaidinį."
 
 #. Type: boolean
 #. Description
 #. :sl5:
 #: ../partman-efi.templates:9001
-#, fuzzy
 msgid "Force UEFI installation?"
-msgstr "Nutraukti įdiegimą"
+msgstr "Ar diegti, priverstinai naudojant UEFI veikseną?"
 
 #. Type: boolean
 #. Description
@@ -133,6 +130,11 @@ msgid ""
 "might be difficult to reboot the machine into any BIOS-mode operating "
 "systems later."
 msgstr ""
+"Diegimo procesas buvo pradėtas UEFI veiksena, tačiau panašu, jog šiame "
+"kompiuteryje jau yra operacinių sistemų, įdiegtų naudojant „BIOS "
+"suderinamumo veikseną“. Jei tęsite „Debian“ įdiegimą UEFI veiksena, vėliau "
+"gali būti sudėtinga paleisti kompiuterį naudojant vieną iš šių jame jau "
+"įdiegtų operacinių sistemų."
 
 #. Type: boolean
 #. Description
@@ -144,3 +146,7 @@ msgid ""
 "If you wish to keep the option to boot an existing operating system, you "
 "should choose NOT to force UEFI installation here."
 msgstr ""
+"Jei norite diegimą tęsti UEFI veiksena ir Jums nereikia galimybės ateityje "
+"paleisti vieną iš jau įdiegtų operacinių sistemų, galite tai nurodyti dabar. "
+"Jei norite, kad galimybė tas sistemas paleisti liktų ir ateityje, "
+"NENAUDOKITE prieverstinio diegimo UEFI veiksena."
