@@ -95,6 +95,10 @@ case $TYPE in
     partition)
 	for x in /sys/block/*/*[0-9]; do
 		[ -d "$x" ] || continue
+		name="$(device_name "$x")"
+		if part_of_lvmvg "$name"; then
+			continue
+		fi
 		syspaths="${syspaths:+$syspaths }$x"
 	done
 	for x in /sys/block/dm-*; do
