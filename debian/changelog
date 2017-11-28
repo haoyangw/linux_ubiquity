@@ -1,3 +1,13 @@
+partman-lvm (117) UNRELEASED; urgency=medium
+
+  * Catch errors in device_remove_lvm() and interrupt the process before
+    too much damage is done. Automatic partitioning uses this function to
+    release a device but it can rightfully fail if a logical volume is in
+    use (for example, with the hd-media image using an ISO image out of
+    the logical volume).
+
+ -- Raphaël Hertzog <hertzog@debian.org>  Tue, 28 Nov 2017 14:28:52 +0100
+
 partman-lvm (116) unstable; urgency=medium
 
   [ Updated translations ]
