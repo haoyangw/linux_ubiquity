@@ -1,9 +1,14 @@
-debian-installer-utils (1.121) UNRELEASED; urgency=medium
+debian-installer-utils (1.122) unstable; urgency=medium
 
+  [ Raphaël Hertzog ]
   * Fix "list-devices partition" to also report LVM logical volumes.
     (Closes: #868848)
 
- -- Raphaël Hertzog <hertzog@debian.org>  Mon, 27 Nov 2017 21:28:36 +0100
+  [ Updated translations ]
+  * Lithuanian (lt.po) by Rimas Kudelis
+  * Norwegian Nynorsk (nn.po) by Allan Nordhøy
+
+ -- Christian Perrier <bubulle@debian.org>  Wed, 29 Nov 2017 22:03:57 +0100
 
 debian-installer-utils (1.120) unstable; urgency=medium
 
