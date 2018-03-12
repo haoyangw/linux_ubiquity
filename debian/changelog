@@ -1,3 +1,16 @@
+console-setup (1.179) unstable; urgency=medium
+
+  [ Samuel Thibault ]
+  * debian/font-switch: Complete language coverage.
+  * debian/rules: Include more fonts for more complete speakup & brltty
+    support.
+  * debian/console-setup.config: Fix typo for Ethiopian font codeset.
+  * Add FullCyrAsia, FullCyrSlav and FullGreek variants which are 512-glyph
+    fonts without the character equivalence, which is needed for screen
+    readers to properly get the text.
+
+ -- Christian Perrier <bubulle@debian.org>  Mon, 12 Mar 2018 19:12:28 +0100
+
 console-setup (1.178) unstable; urgency=medium
 
   [ Updated translations ]
