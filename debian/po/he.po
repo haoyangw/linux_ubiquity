@@ -28,14 +28,14 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-crypto@packages.debian.org\n"
 "POT-Creation-Date: 2013-10-30 22:04+0000\n"
-"PO-Revision-Date: 2018-02-06 08:37+0000\n"
+"PO-Revision-Date: 2018-03-19 21:38+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew (https://www.transifex.com/yaron/teams/79473/he/)\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Type: text
 #. Description
@@ -44,7 +44,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-crypto.templates:1001
 msgid "physical volume for encryption"
-msgstr "נפח פיזי להצפנה"
+msgstr "כרך פיזי להצפנה"
 
 #. Type: text
 #. Description
@@ -352,7 +352,7 @@ msgstr "בונה הצפנה..."
 #. :sl3:
 #: ../partman-crypto.templates:31001
 msgid "Configure encrypted volumes"
-msgstr "הגדרת נפחים מוצפנים"
+msgstr "הגדרת כרכים מוצפנים"
 
 #. Type: note
 #. Description
@@ -420,7 +420,7 @@ msgstr "חסר"
 #. What is "in use" is a partition
 #: ../partman-crypto.templates:36001
 msgid "In use as physical volume for encrypted volume ${DEV}"
-msgstr "בשימוש כנפח פיזי עבור נפח מוצפן ${DEV}"
+msgstr "בשימוש ככרך פיזי עבור כרך מוצפן ${DEV}"
 
 #. Type: error
 #. Description
@@ -456,7 +456,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-crypto.templates:38001
 msgid "Write the changes to disk and configure encrypted volumes?"
-msgstr "לכתוב את השינויים לדיסקים ולהגדיר נפחים מוצפנים?"
+msgstr "לכתוב את השינויים לכוננים ולהגדיר כרכים מוצפנים?"
 
 #. Type: boolean
 #. Description
@@ -466,8 +466,8 @@ msgid ""
 "Before encrypted volumes can be configured, the current partitioning scheme "
 "has to be written to disk.  These changes cannot be undone."
 msgstr ""
-"לפני שניתן יהיה להגדיר נפחים מוצפנים, הסכמה הנוכחית של החלוקה למחיצות צריכה "
-"להיכתב לדיסק. שינויים אלה אינם הפיכים."
+"בטרם יתאפשר להגדיר כרכים מוצפנים, יש לכתוב את הרכב החלוקה הנוכחי לכונן. לא "
+"ניתן לבטל שינויים אלה."
 
 #. Type: boolean
 #. Description
@@ -482,30 +482,30 @@ msgid ""
 "decide if you are satisfied with the current partitioning scheme for these "
 "disks before continuing."
 msgstr ""
-"אחרי שנפחים מוצפנים הוגדרו, נאסר לעשות שינויים במחיצות שבדיסקים המכילים "
-"נפחים מוצפנים. וודא כי אתה מרוצה עם החלוקה הנוכחית למחיצות בדיסקים האלו לפני "
-"שתמשיך."
+"לאחר הגדרת כרכים מוצפנים, לא ניתן לערוך שינויים נוספים במחיצות בכונן שמכיל "
+"את הכרכים המוצפנים. מוטב לקבל החלטה על שביעות רצונך בנוגע להרכב החלוקה "
+"הנוכחי של הכוננים האלה בטרם המשך התהליך."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-crypto.templates:39001
 msgid "Keep current partition layout and configure encrypted volumes?"
-msgstr "לשמור את הפריסה הקיימת של המחיצות ולהגדיר נפחים מוצפנים?"
+msgstr "לשמור את הפריסה הקיימת של המחיצות ולהגדיר כרכים מוצפנים?"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-crypto.templates:40001
 msgid "Configuration of encrypted volumes failed"
-msgstr "הגדרת נפחים מוצפנים נכשלה"
+msgstr "הגדרת כרכים מוצפנים נכשלה"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-crypto.templates:40001
 msgid "An error occurred while configuring encrypted volumes."
-msgstr "שגיאה קרתה בזמן הגדרת נפחים מוצפנים."
+msgstr "אירעה שגיאה בזמן הגדרת כרכים מוצפנים."
 
 #. Type: error
 #. Description
@@ -519,14 +519,14 @@ msgstr "תהליך ההגדרה בוטל."
 #. :sl3:
 #: ../partman-crypto.templates:41001
 msgid "Initialisation of encrypted volume failed"
-msgstr "כישלון באתחול נפח מוצפן"
+msgstr "אתחול כרך מוצפן נכשל"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-crypto.templates:41001
 msgid "An error occurred while setting up encrypted volumes."
-msgstr "שגיאה קרתה בזמן הגדרת נפחים מוצפנים."
+msgstr "אירעה שגיאה בעת הגדרת כרכים מוצפנים."
 
 #. Type: text
 #. Description
@@ -584,8 +584,8 @@ msgid ""
 "unencrypted. This would allow someone with access to the disk to recover "
 "parts of the encryption key or passphrase."
 msgstr ""
-"זו שגיאה קטלנית, מאחר ומידע רגיש עלול להיכתב לדיסק בצורה לא מוצפנת. כלומר "
-"מישהו עם גישה לדיסק יכול לדלות חלקים של מפתח ההצפנה או משפט הסיסמה. "
+"מדובר בשגיאה חמורה כיוון שעלולים להיכתב לכונן נתונים רגישים ללא הצפנה. מצב "
+"זה יאפשר לכל מי שיש לו גישה לכונן לשחזר חלקים ממפתח או מילת הצופן."
 
 #. Type: error
 #. Description
@@ -596,8 +596,9 @@ msgid ""
 "encrypted swap space and then run setup of encrypted volumes again. This "
 "program will now abort."
 msgstr ""
-"בטל הפעלת שטח הדפדוף (לדוגמה על ידי הרצה של swapoff) או הגדר שטח דפדוף "
-"מוצפן. לאחר מכן הרץ את התקנת נפחים המוצפנים מחדש. תוכנית זאת תסיים עכשיו."
+"נא להשבית את שטח הדפדוף (לדוגמה: על ידי הרצה של swapoff) או להגדיר שטח דפדוף "
+"מוצפן. לאחר מכן יש להריץ את התקנת הכרכים המוצפנים מחדש. תכנית זאת תסיים "
+"עכשיו."
 
 #. Type: password
 #. Description
@@ -856,7 +857,7 @@ msgstr ""
 #. :sl3:
 #: ../partman-crypto.templates:59001
 msgid "Create encrypted volumes"
-msgstr "יצירת נפחים מוצפנים"
+msgstr "יצירת כרכים מוצפנים"
 
 #. Type: select
 #. Choices
@@ -880,7 +881,7 @@ msgstr "פעולות להגדרת הצפנה"
 #. :sl3:
 #: ../partman-crypto.templates:59002
 msgid "This menu allows you to configure encrypted volumes."
-msgstr "תפריט זה מאפשר לך להגדיר נפחים מוצפנים."
+msgstr "תפריט זה מאפשר לך להגדיר כרכים מוצפנים."
 
 #. Type: multiselect
 #. Description
