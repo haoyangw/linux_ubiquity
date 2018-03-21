@@ -28,7 +28,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-crypto@packages.debian.org\n"
 "POT-Creation-Date: 2013-10-30 22:04+0000\n"
-"PO-Revision-Date: 2018-03-19 21:38+0000\n"
+"PO-Revision-Date: 2018-03-21 17:01+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew (https://www.transifex.com/yaron/teams/79473/he/)\n"
 "Language: he\n"
@@ -774,9 +774,9 @@ msgid ""
 "load the kernel and initrd. Continuing now would result in an installation "
 "that cannot be used."
 msgstr ""
-"בחרת כי מערכת הקבצים /boot תאוחסן במחיצה מוצפנת. אפשרות זאת אינה אפשרית, "
-"מאחר ומנהל האתחול לא יוכל לטעון את הליבה ואת ה-initrd. המשך בכיוון זה יבנה "
-"התקנה שאינה ניתנת לשימוש."
+"בחרת לאחסן את מערכת הקבצים ‎/boot על מחיצה מוצפנת. מצב זה אינו אפשרי כיוון "
+"שמערכת האתחול אמורה לטעון את הליבה ואת ה־initrd. המשך בתהליך עשוי להוביל "
+"למערכת בלתי שמישה."
 
 #. Type: error
 #. Description
@@ -785,14 +785,14 @@ msgstr ""
 msgid ""
 "You should go back and choose a non-encrypted partition for the /boot file "
 "system."
-msgstr "עליך לחזור אחורה, ולבחור במחיצה לא מוצפת עבור מערכת הקבצים /boot."
+msgstr "עליך לחזור אחורה ולבחור במחיצה בלתי מוצפת עבור מערכת הקבצים ‎/boot."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-crypto.templates:56001
 msgid "Are you sure you want to use a random key?"
-msgstr "האם אתה בטוח שברצונך להשתמש במפתח אקראי?"
+msgstr "להשתמש במפתח אקראי?"
 
 #. Type: boolean
 #. Description
@@ -821,21 +821,21 @@ msgstr ""
 #. :sl3:
 #: ../partman-crypto.templates:57001
 msgid "Failed to download crypto components"
-msgstr "כישלון בהורדה של רכיבי הצפנה"
+msgstr "הורדת רכיבי ההצפנה נכשלה"
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../partman-crypto.templates:57001
 msgid "An error occurred trying to download additional crypto components."
-msgstr "שגיאה קרתה בזמן הורדה של רכיבי הצפנה נוספים."
+msgstr "אירעה שגיאה במהלך הניסיון להורדת רכיבי הצפנה נוספים."
 
 #. Type: boolean
 #. Description
 #. :sl3:
 #: ../partman-crypto.templates:58001
 msgid "Proceed to install crypto components despite insufficient memory?"
-msgstr "להמשיך להתקנת רכיבי הצפנה למרות זיכרון לא מספיק?"
+msgstr "להמשיך בהתקנת רכיבי ההצפנה למרות שאין מספיק זיכרון?"
 
 #. Type: boolean
 #. Description
@@ -846,8 +846,8 @@ msgid ""
 "crypto components. If you choose to go ahead and continue anyway, the "
 "installation process could fail."
 msgstr ""
-"נראה שאין מספיק מקום פנוי בזיכרון כדי להתקין רכיבי הצפנה נוספים. אם תבחר "
-"להמשיך בכל זאת, תהליך ההתקנה עלול להיכשל."
+"נראה שאין מספיק מקום פנוי בזיכרון כדי להתקין רכיבי הצפנה נוספים. בחירה "
+"להמשיך בתהליך בכל זאת עשויה להוביל להכשלת ההתקנה."
 
 #. Type: select
 #. Choices
@@ -895,7 +895,7 @@ msgstr "התקנים להצפנה:"
 #. :sl3:
 #: ../partman-crypto.templates:60001
 msgid "Please select the devices to be encrypted."
-msgstr "בחר התקנים להצפנה."
+msgstr "נא לבחור התקנים להצפנה."
 
 #. Type: multiselect
 #. Description
