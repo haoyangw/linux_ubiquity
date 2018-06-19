@@ -28,7 +28,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
 "POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: 2018-03-21 17:01+0000\n"
+"PO-Revision-Date: 2018-06-14 08:38+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew (https://www.transifex.com/yaron/teams/79473/he/)\n"
 "Language: he\n"
@@ -115,9 +115,9 @@ msgid ""
 "etc.), a free space to create partitions, or a device to initialize its "
 "partition table."
 msgstr ""
-"זוהי סקירה של המחיצות ונקודות העגינה המוגדרות כרגע במערכת שלך. בחר במחיצה "
-"כדי לשנות את הגדרותיה (מערכת קבצים, נקודת עגינה וכו') או בחר בשטח הפנוי כדי "
-"להוסיף מחיצות חדשות, או בהתקן כדי לאתחל את טבלת המחיצות שלו."
+"זוהי סקירה של המחיצות ונקודות העגינה המוגדרות כרגע במערכת שלך. נא לבחור "
+"במחיצה כדי לשנות את הגדרותיה (מערכת קבצים, נקודת עגינה וכו׳) או בשטח הפנוי "
+"כדי להוסיף מחיצות חדשות או בהתקן כדי לאתחל את טבלת המחיצות שלו."
 
 #. Type: boolean
 #. Description
@@ -153,7 +153,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:11001 ../partman-base.templates:12001
 msgid "Write the changes to disks?"
-msgstr "לכתוב את השינויים לכונן הקשיח?"
+msgstr "לכתוב את השינויים לכוננים הקשיחים?"
 
 #. Type: boolean
 #. Description
@@ -484,7 +484,7 @@ msgstr "כרטיס MMC‏/SD מס׳ %s‏ (%s)"
 #: ../partman-base.templates:52001
 #, no-c-format
 msgid "MMC/SD card #%s, partition #%s (%s)"
-msgstr "MMC/SD card #%s, מחיצה #%s (%s)"
+msgstr "כרטיס MMC/SD מס׳ %s, מחיצה מס׳ %s‏ (%s)"
 
 #. Type: text
 #. Description
@@ -585,7 +585,7 @@ msgstr "DASD %s (%s)"
 #: ../partman-base.templates:63001
 #, no-c-format
 msgid "DASD %s (%s), partition #%s"
-msgstr "DASD %s (%s), מחיצה מספר%s"
+msgstr "DASD %s (%s), מחיצה מס׳ %s"
 
 #. Type: text
 #. Description
