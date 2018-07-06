@@ -1,8 +1,12 @@
 partman-crypto (99) UNRELEASED; urgency=medium
 
+  [ Cyril Brulebois ]
   * Update Vcs-{Browser,Git} to point to salsa (alioth's replacement).
 
- -- Cyril Brulebois <kibi@debian.org>  Fri, 27 Apr 2018 03:43:04 +0200
+  [ Michael Schaller ]
+  * Set discard option on LUKS containers. Closes: #902912
+
+ -- Michael Schaller <misch@google.com>  Fri, 06 Jul 2018 11:49:26 +0200
 
 partman-crypto (98) unstable; urgency=medium
 
