@@ -471,7 +471,9 @@ do_lv_delete() {
 		db_subst partman-lvm/text/lvdelete_invg VG "$vg"
 		db_metaget partman-lvm/text/lvdelete_invg description
 		lv_get_info "$vg" "$lv"
-		output=$(printf "%-30s (%sMB - %s)" "$lv" "$SIZE" "$RET")
+		# In non-latin locale environment, $RET contains extra characters
+		# clean it as valid ascii characters name
+		output=$(printf "%-30s (%sMB - %s)" "$lv" "$SIZE" "$(echo $RET | sed -e 's/^VG//' -e 's/[^-+_\.[:alnum:]]//g')")
 		lvs="${lvs:+$lvs, }$output"
 	done
 
