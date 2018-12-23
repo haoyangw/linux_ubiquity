@@ -1,3 +1,14 @@
+localechooser (2.82) unstable; urgency=medium
+
+  * Team upload
+  * Add missing english string 'Choose language' to some translations:
+    * Bosnian (bs.po)
+    * Hungarian (hu.po)
+    * Tajik (tg.po)
+  * Remove trailing whitespaces from changelog file, to fix lintian tag.
+
+ -- Holger Wansing <hwansing@mailbox.org>  Sun, 23 Dec 2018 14:00:10 +0100
+
 localechooser (2.81) unstable; urgency=medium
 
   * Team upload
@@ -1163,7 +1174,7 @@ localechooser (1.44) unstable; urgency=low
   * Activate Amharic
   * Add localized name for Kashmiri.
   * Add (commented) entry for Kashmiri in the language list.
-  
+
   [ Updated translations ]
   * Amharic (am.po) by tegegne tefera
   * Kurdish (ku.po) by Erdal Ronahi
@@ -2004,7 +2015,7 @@ localechooser (0.18) unstable; urgency=low
   * Use log-output --pass-stdout to convert remaining parts of prebaseconfig
     to syslogging.
 
-  * Updated translations: 
+  * Updated translations:
     - Dutch (nl.po) by Bart Cornelis
 
  -- Joey Hess <joeyh@debian.org>  Thu, 22 Sep 2005 09:25:21 +0200
@@ -2015,7 +2026,7 @@ localechooser (0.17) unstable; urgency=low
   * languagemap: always set LOCALE, FALLBACKLOCALE, LANGUAGE, COUNTRY
                  even when they were already set before calling the script
     Closes: #315929
-  * languagelist: correct 3rd field for Persian which only has one 
+  * languagelist: correct 3rd field for Persian which only has one
     supported country. Closes: #278009
   * Updated translations:
     - Basque (eu.po) by Piarres Beobide
@@ -2095,7 +2106,7 @@ localechooser (0.13) unstable; urgency=low
 localechooser (0.12) unstable; urgency=low
 
   * Rebuilt to get correct defaults for all languages
-  * Added translations: 
+  * Added translations:
     - Vietnamese (vi.po) added by Clytie Siddall
 
  -- Christian Perrier <bubulle@debian.org>  Wed,  6 Jul 2005 14:47:09 +0200
@@ -2140,8 +2151,8 @@ localechooser (0.08) unstable; urgency=low
     preseeding w/o seen flag setting to work also, but means that to avoid
     the questions lowmem must set the seen flag.
   * Clean up seen flag misuses, except for some I didn't fully understand.
-  
-  * Updated translations: 
+
+  * Updated translations:
     - Greek, Modern (1453-) (el.po) by Greek Translation Team
     - French (fr.po) by Christian Perrier
     - Portuguese (pt.po) by Miguel Figueiredo
@@ -2166,7 +2177,7 @@ localechooser (0.06) unstable; urgency=low
       allow the user to select support for extra locales in expert mode.
   * Joey Hess
     - Add missing dependency on iso-3166-udeb.
-  * Updated translations: 
+  * Updated translations:
     - Arabic (ar.po) by Ossama M. Khayat
     - Bulgarian (bg.po) by Ognyan Kulev
     - Czech (cs.po) by Miroslav Kure
