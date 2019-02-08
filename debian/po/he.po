@@ -21,14 +21,14 @@
 # Meni Livne <livne@kde.org>, 2000.
 # Meital Bourvine <meitalbourvine@gmail.com>, 2007.
 # Lior Kaplan <kaplan@debian.org>, 2004-2007, 2008, 2010, 2011, 2015, 2017.
-# Yaron Shahrabani <sh.yaron@gmail.com>, 2018.
+# Yaron Shahrabani <sh.yaron@gmail.com>, 2018, 2019.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-base@packages.debian.org\n"
 "POT-Creation-Date: 2011-07-27 22:47+0000\n"
-"PO-Revision-Date: 2018-07-22 13:38+0000\n"
+"PO-Revision-Date: 2019-02-08 13:09+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew (https://www.transifex.com/yaron/teams/79473/he/)\n"
 "Language: he\n"
@@ -42,7 +42,7 @@ msgstr ""
 #. :sl1:
 #: ../partman-base.templates:1001
 msgid "Starting up the partitioner"
-msgstr "הפעלת מנהל החלוקה למחיצות"
+msgstr "מנהל החלוקה למחיצות מופעל"
 
 #. Type: text
 #. Description
@@ -142,8 +142,8 @@ msgid ""
 "If you plan on using already created file systems, be aware that existing "
 "files may prevent the successful installation of the base system."
 msgstr ""
-"לתשומת לבך אם אתה מתכנן להשתמש במערכת קבצים קיימת, הקבצים הקיימים יכולים "
-"למנוע התקנה מוצלחת של בסיס המערכת."
+"מוטב לשים לב כי אם תכננת להשתמש במערכות קבצים קיימות, הקבצים הקיימים עשויים "
+"למנוע התקנה מוצלחת של מערכת הבסיס."
 
 #. Type: boolean
 #. Description
@@ -208,7 +208,7 @@ msgstr "${DEVICE} מסוג ${TYPE}"
 #. :sl2:
 #: ../partman-base.templates:16001
 msgid "The partition tables of the following devices are changed:"
-msgstr "טבלת המחיצות של ההתקנים הבאים שונתה:"
+msgstr "טבלאות המחיצות של ההתקנים הבאים עברו שינוי:"
 
 #. Type: select
 #. Description
@@ -239,14 +239,14 @@ msgid ""
 "You are editing partition #${PARTITION} of ${DEVICE}. ${OTHERINFO} "
 "${DESTROYED}"
 msgstr ""
-"אתה עורך את המחיצה #${PARTITION} של ${DEVICE}. ${OTHERINFO} ${DESTROYED}"
+"המחיצה מספר ${PARTITION} של ${DEVICE} נערכת כעת. ${OTHERINFO} ${DESTROYED}"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../partman-base.templates:20001
 msgid "This partition is formatted with the ${FILESYSTEM}."
-msgstr "המחיצה מפורמטת כך שתכיל את מערכת הקבצים ${FILESYSTEM}."
+msgstr "המחיצה מאותחלת בתצורת מערכת הקבצים ${FILESYSTEM}."
 
 #. Type: text
 #. Description
@@ -260,7 +260,7 @@ msgstr "לא אותרה מערכת קבצים קיימת במחיצה זו."
 #. :sl2:
 #: ../partman-base.templates:22001
 msgid "All data in it WILL BE DESTROYED!"
-msgstr "כל המידע בתוכו ייהרס!"
+msgstr "כל הנתונים שבה יושמדו!"
 
 #. Type: note
 #. Description
@@ -380,7 +380,7 @@ msgstr "ראש/לוג"
 #: ../partman-base.templates:40001
 #, no-c-format
 msgid "#%s"
-msgstr "%s"
+msgstr "מס׳ %s"
 
 #. Type: text
 #. Description
