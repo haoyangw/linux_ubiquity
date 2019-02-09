@@ -8,7 +8,7 @@ ARCH=$(shell dpkg-architecture -qDEB_HOST_ARCH)
 
 ifeq (,$(findstring $(ARCH), s390 s390x))
 MENUITEMNUM=1000
-else # run after network-console for s390 
+else # run after network-console for s390
 MENUITEMNUM=2110
 endif
 
