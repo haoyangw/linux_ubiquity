@@ -1,7 +1,11 @@
 partman-efi (81) UNRELEASED; urgency=medium
 
+  [ Cyril Brulebois ]
   * Remove Christian Perrier from Uploaders, with many thanks for all
     his contributions over the years! (Closes: #927572)
+
+  [ Holger Wansing ]
+  * Remove trailing whitespaces from changelog file, to fix lintian tag.
 
  -- Cyril Brulebois <kibi@debian.org>  Sat, 20 Apr 2019 22:38:52 +0200
 
@@ -800,7 +804,7 @@ partman-efi (8) unstable; urgency=low
 
   * Note that this includes fix(es) for variable substition bugs in translated
     templates.
-  * Updated translations: 
+  * Updated translations:
     - Bosnian (bs.po) by Safir Šećerović
     - Welsh (cy.po) by Dafydd Harries
     - Greek, Modern (1453-) (el.po) by Greek Translation Team
@@ -815,7 +819,7 @@ partman-efi (8) unstable; urgency=low
 
 partman-efi (7) unstable; urgency=low
 
-  * Updated translations: 
+  * Updated translations:
     - Bulgarian (bg.po) by Ognyan Kulev
     - Greek, Modern (1453-) (el.po) by Greek Translation Team
     - French (fr.po) by French Team
@@ -826,7 +830,7 @@ partman-efi (7) unstable; urgency=low
 
 partman-efi (6) unstable; urgency=low
 
-  * Updated translations: 
+  * Updated translations:
     - Welsh (cy.po) by Dafydd Harries
     - Hebrew (he.po) by Lior Kaplan
     - Hungarian (hu.po) by VEROK Istvan
@@ -841,7 +845,7 @@ partman-efi (5) unstable; urgency=low
   * Jim Lieb
     - remove format flag test in efi partition verification in finish.d/efi
     - Closes: #268554
-  * Updated translations: 
+  * Updated translations:
     - Czech (cs.po) by Miroslav Kure
     - Greek, Modern (1453-) (el.po) by Greek Translation Team
     - Indonesian (id.po) by Debian Indonesia Team
@@ -857,7 +861,7 @@ partman-efi (4) unstable; urgency=low
   * Joey Hess
     - Use a string in the filesystem list that is consistent with the others
       used there. No string changes, but dropped an unused string.
-  * Updated translations: 
+  * Updated translations:
     - Lithuanian (lt.po) by [unknown]
 
  -- Joey Hess <joeyh@debian.org>  Thu, 30 Sep 2004 13:44:06 -0400
@@ -871,7 +875,7 @@ partman-efi (3) unstable; urgency=low
     - Get file system type displayed properly
     - remove extra menu label
     - Closes: #268555
-  * Updated translations: 
+  * Updated translations:
     - Arabic (ar.po) by Ossama M. Khayat
     - Bulgarian (bg.po) by Ognyan Kulev
     - Bosnian (bs.po) by Safir Å eÄeroviÄ
