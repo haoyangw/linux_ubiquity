@@ -24,7 +24,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Icelandic (Debian Installer)\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2014-11-13 22:01+0000\n"
+"POT-Creation-Date: 2019-11-29 20:02+0000\n"
 "PO-Revision-Date: 2019-11-21 11:04+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic <translation-team-is@lists.sourceforge.net>\n"
@@ -36,29 +36,10 @@ msgstr ""
 
 #. Type: text
 #. Description
-#. :sl5:
-#: ../partman-efi.templates:1001
-msgid ""
-"In order to start your new system, the firmware on your Itanium system loads "
-"the boot loader from its private EFI partition on the hard disk.  The boot "
-"loader then loads the operating system from that same partition.  An EFI "
-"partition has a FAT16 file system formatted on it and the bootable flag set. "
-"Most installations place the EFI partition on the first primary partition of "
-"the same hard disk that holds the root file system."
-msgstr ""
-"Til þess að ræsa kerfið þitt mun fastbúnaður Itanium kerfisins hlaða "
-"ræsihleðsluforrit frá sinni einka EFI sneið á harða disknum. "
-"Ræsihleðsluforritið mun síða hlaða stýrikerfinu frá sömu sneið. EFI sneið er "
-"forsniðin með FAT16 forsniði og er ræsanlegt flaggið sett. Flestar "
-"uppsetningar koma EFI sneiðinni fyrir á fyrstu aðalsneiðinni á sama harða "
-"disk og hefur að geyma rótar skráarkerfið."
-
+#. :sl1:
 #. Type: text
 #. Description
-#. :sl5:
-#. Type: text
-#. Description
-#. :sl5:
+#. :sl1:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
 #, fuzzy
 msgid "EFI System Partition"
@@ -66,21 +47,21 @@ msgstr "EFI ræsisneið"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:3001
 msgid "Go back to the menu and resume partitioning?"
 msgstr "Fara aftur í valmynd og halda áfram með sneiðingu?"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
 msgstr "Engin EFI disksneið fannst."
 
 #. Type: text
 #. Description
-#. :sl5:
+#. :sl1:
 #. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
@@ -89,14 +70,14 @@ msgstr ""
 
 #. Type: text
 #. Description
-#. :sl5:
+#. :sl1:
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
 msgstr "EFI-fat16"
 
 #. Type: error
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:8001
 #, fuzzy
 msgid "EFI partition too small"
@@ -104,7 +85,7 @@ msgstr "Disksneiðar sem á að setja saman:"
 
 #. Type: error
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:8001
 #, fuzzy
 msgid ""
@@ -116,7 +97,7 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 #, fuzzy
 msgid "Force UEFI installation?"
@@ -124,7 +105,7 @@ msgstr "Hætta við uppsetninguna"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid ""
 "This machine's firmware has started the installer in UEFI mode but it looks "
@@ -136,7 +117,7 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid ""
 "If you wish to install in UEFI mode and don't care about keeping the ability "

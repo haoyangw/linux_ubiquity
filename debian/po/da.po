@@ -38,7 +38,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_da\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2014-11-13 22:01+0000\n"
+"POT-Creation-Date: 2019-11-29 20:02+0000\n"
 "PO-Revision-Date: 2018-12-28 22:08+0000\n"
 "Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: <dansk@dansk-gruppen.dk>\n"
@@ -50,50 +50,31 @@ msgstr ""
 
 #. Type: text
 #. Description
-#. :sl5:
-#: ../partman-efi.templates:1001
-msgid ""
-"In order to start your new system, the firmware on your Itanium system loads "
-"the boot loader from its private EFI partition on the hard disk.  The boot "
-"loader then loads the operating system from that same partition.  An EFI "
-"partition has a FAT16 file system formatted on it and the bootable flag set. "
-"Most installations place the EFI partition on the first primary partition of "
-"the same hard disk that holds the root file system."
-msgstr ""
-"For at starte dit nye system, vil dit Itanium-systems firmware indlæse "
-"opstartsindlæseren fra sin private EFI-partition på harddisken. "
-"Opstartsindlæseren indlæser derefter styresystemet fra den samme partition. "
-"EFI-partitionen er formateret med et FAT16-filsystem markeret som opstartbar "
-"(\"bootable flag\" sat). De fleste installationer lægger EFI-partitionen på "
-"den første primære partition på den harddisk, der indeholder rodfilsystemet."
-
+#. :sl1:
 #. Type: text
 #. Description
-#. :sl5:
-#. Type: text
-#. Description
-#. :sl5:
+#. :sl1:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
 msgid "EFI System Partition"
 msgstr "EFI-systempatition"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:3001
 msgid "Go back to the menu and resume partitioning?"
 msgstr "Gå tilbage til menuen og fortsæt partitioneringen?"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
 msgstr "Fandt ingen EFI-partition."
 
 #. Type: text
 #. Description
-#. :sl5:
+#. :sl1:
 #. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
@@ -102,14 +83,14 @@ msgstr "ESP"
 
 #. Type: text
 #. Description
-#. :sl5:
+#. :sl1:
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
 msgstr "EFI-fat16"
 
 #. Type: error
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:8001
 #, fuzzy
 msgid "EFI partition too small"
@@ -117,7 +98,7 @@ msgstr "Partitioner at samle:"
 
 #. Type: error
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:8001
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
@@ -128,14 +109,14 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid "Force UEFI installation?"
 msgstr "Fremtving UEFI-installation?"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid ""
 "This machine's firmware has started the installer in UEFI mode but it looks "
@@ -152,7 +133,7 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid ""
 "If you wish to install in UEFI mode and don't care about keeping the ability "

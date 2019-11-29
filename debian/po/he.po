@@ -27,7 +27,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2014-11-13 22:01+0000\n"
+"POT-Creation-Date: 2019-11-29 20:02+0000\n"
 "PO-Revision-Date: 2019-11-19 12:04+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew (https://www.transifex.com/yaron/teams/79473/he/)\n"
@@ -39,28 +39,10 @@ msgstr ""
 
 #. Type: text
 #. Description
-#. :sl5:
-#: ../partman-efi.templates:1001
-msgid ""
-"In order to start your new system, the firmware on your Itanium system loads "
-"the boot loader from its private EFI partition on the hard disk.  The boot "
-"loader then loads the operating system from that same partition.  An EFI "
-"partition has a FAT16 file system formatted on it and the bootable flag set. "
-"Most installations place the EFI partition on the first primary partition of "
-"the same hard disk that holds the root file system."
-msgstr ""
-"כדי להתחיל את המערכת החדשה שלך, ה-firmware על מערכת ה-Itanium טוענת את מנהל "
-"האתחול ממחיצת EFI הפרטית על הדיסק הקשיח. מנהל האתחול טוען את מערכת ההפעלה "
-"מאותה מחיצה. מחיצת EFI היא בעלת מערכת קבצים מסוג FAT16 ובעלת דגל אתחול. רוב "
-"ההתקנות שמות את מחיצת ה-EFI על המחיצה הראשית הראשונה של הדיסק הקשיח שמכיל את "
-"שורש מערכת הקבצים."
-
+#. :sl1:
 #. Type: text
 #. Description
-#. :sl5:
-#. Type: text
-#. Description
-#. :sl5:
+#. :sl1:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
 #, fuzzy
 msgid "EFI System Partition"
@@ -68,21 +50,21 @@ msgstr "מחיצת אתחול של EFI"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:3001
 msgid "Go back to the menu and resume partitioning?"
 msgstr "חזור חזרה לתפריט והמשך את החלוקה למחיצות?"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
 msgstr "לא נמצאה מחיצת EFI"
 
 #. Type: text
 #. Description
-#. :sl5:
+#. :sl1:
 #. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
@@ -91,14 +73,14 @@ msgstr "ESP"
 
 #. Type: text
 #. Description
-#. :sl5:
+#. :sl1:
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
 msgstr "EFI-fat16"
 
 #. Type: error
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:8001
 #, fuzzy
 msgid "EFI partition too small"
@@ -106,7 +88,7 @@ msgstr "מחיצות להרכבה:"
 
 #. Type: error
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:8001
 #, fuzzy
 msgid ""
@@ -118,14 +100,14 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid "Force UEFI installation?"
 msgstr "להכריח התקנת UEFI?"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid ""
 "This machine's firmware has started the installer in UEFI mode but it looks "
@@ -137,7 +119,7 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid ""
 "If you wish to install in UEFI mode and don't care about keeping the ability "

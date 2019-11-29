@@ -26,7 +26,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
-"POT-Creation-Date: 2014-11-13 22:01+0000\n"
+"POT-Creation-Date: 2019-11-29 20:02+0000\n"
 "PO-Revision-Date: 2019-02-01 20:18+0000\n"
 "Last-Translator: Juhani Numminen <juhaninumminen0@gmail.com>\n"
 "Language-Team: Finnish <debian-l10n-finnish@lists.debian.org>\n"
@@ -38,30 +38,10 @@ msgstr ""
 
 #. Type: text
 #. Description
-#. :sl5:
-#: ../partman-efi.templates:1001
-msgid ""
-"In order to start your new system, the firmware on your Itanium system loads "
-"the boot loader from its private EFI partition on the hard disk.  The boot "
-"loader then loads the operating system from that same partition.  An EFI "
-"partition has a FAT16 file system formatted on it and the bootable flag set. "
-"Most installations place the EFI partition on the first primary partition of "
-"the same hard disk that holds the root file system."
-msgstr ""
-"Kun uusi järjestelmä käynnistetään lataa Itanium-järjestelmän "
-"laiteohjelmisto alkulatausohjelman kiintolevyltä yksityiseltä EFI-osioltaan. "
-"Alkulatausohjelma lataa sitten käyttöjärjestelmän tuolta samalta osiolta. "
-"EFI-osio on alustettu FAT16-tiedostojärjestelmäksi ja käynnistyskelpoisuuden "
-"ilmaisin on päällä. Useimmat laitteistot sijoittavat EFI-osion "
-"juuritiedostojärjestelmän kanssa samalle kiintolevylle sen ensimmäiseksi "
-"ensisijaiseksi osioksi."
-
+#. :sl1:
 #. Type: text
 #. Description
-#. :sl5:
-#. Type: text
-#. Description
-#. :sl5:
+#. :sl1:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
 #, fuzzy
 msgid "EFI System Partition"
@@ -69,21 +49,21 @@ msgstr "EFI-käynnistysosio"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:3001
 msgid "Go back to the menu and resume partitioning?"
 msgstr "Palataanko valikkoon jatkamaan osioiden tekoa?"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
 msgstr "Yhtään EFI-osiota ei löytynyt."
 
 #. Type: text
 #. Description
-#. :sl5:
+#. :sl1:
 #. short variant of 'EFI System Partition'
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
@@ -92,14 +72,14 @@ msgstr ""
 
 #. Type: text
 #. Description
-#. :sl5:
+#. :sl1:
 #: ../partman-efi.templates:7001
 msgid "EFI-fat16"
 msgstr "EFI-fat16"
 
 #. Type: error
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:8001
 #, fuzzy
 msgid "EFI partition too small"
@@ -107,7 +87,7 @@ msgstr "Koottavat osiot:"
 
 #. Type: error
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:8001
 #, fuzzy
 msgid ""
@@ -119,7 +99,7 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 #, fuzzy
 msgid "Force UEFI installation?"
@@ -127,7 +107,7 @@ msgstr "Keskeytä asennus"
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid ""
 "This machine's firmware has started the installer in UEFI mode but it looks "
@@ -139,7 +119,7 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#. :sl5:
+#. :sl2:
 #: ../partman-efi.templates:9001
 msgid ""
 "If you wish to install in UEFI mode and don't care about keeping the ability "
