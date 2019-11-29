@@ -6,6 +6,9 @@ partman-efi (81) UNRELEASED; urgency=medium
 
   [ Holger Wansing ]
   * Remove trailing whitespaces from changelog file, to fix lintian tag.
+  * Adapt sublevel defintions for template strings; also mark an ia64-only
+    string as not-translatable (no need for translators to work on this
+    dropped arch).
 
  -- Cyril Brulebois <kibi@debian.org>  Sat, 20 Apr 2019 22:38:52 +0200
 
