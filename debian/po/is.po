@@ -25,7 +25,7 @@ msgstr ""
 "Project-Id-Version: Icelandic (Debian Installer)\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2019-11-29 20:02+0000\n"
-"PO-Revision-Date: 2019-11-21 11:04+0000\n"
+"PO-Revision-Date: 2019-12-02 10:05+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic <translation-team-is@lists.sourceforge.net>\n"
 "Language: is\n"
@@ -41,9 +41,8 @@ msgstr ""
 #. Description
 #. :sl1:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "EFI ræsisneið"
+msgstr "EFI-kerfissneið"
 
 #. Type: boolean
 #. Description
@@ -66,7 +65,7 @@ msgstr "Engin EFI disksneið fannst."
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
@@ -79,29 +78,26 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl2:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "Disksneiðar sem á að setja saman:"
+msgstr "EFI-disksneið er of lítil"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"EFI ræsidisksneiðar minni en 35 MB er ekki hægt að búa til á þessari tegund "
-"kerfis. Endilega stækkaðu EFI disksneiðina."
+"EFI-kerfisdisksneiðar minni en 35 MB er ekki hægt að búa til á þessari "
+"tegund kerfis. Endilega stækkaðu EFI-kerfisdisksneiðina."
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-efi.templates:9001
-#, fuzzy
 msgid "Force UEFI installation?"
-msgstr "Hætta við uppsetninguna"
+msgstr "Þvinga UEFI-uppsetningu?"
 
 #. Type: boolean
 #. Description

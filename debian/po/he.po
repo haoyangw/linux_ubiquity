@@ -28,7 +28,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2019-11-29 20:02+0000\n"
-"PO-Revision-Date: 2019-11-19 12:04+0000\n"
+"PO-Revision-Date: 2019-12-03 17:59+0000\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew (https://www.transifex.com/yaron/teams/79473/he/)\n"
 "Language: he\n"
@@ -44,9 +44,8 @@ msgstr ""
 #. Description
 #. :sl1:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "מחיצת אתחול של EFI"
+msgstr "מחיצת מערכת מסוג EFI"
 
 #. Type: boolean
 #. Description
@@ -60,7 +59,7 @@ msgstr "חזור חזרה לתפריט והמשך את החלוקה למחיצו
 #. :sl2:
 #: ../partman-efi.templates:3001
 msgid "No EFI partition was found."
-msgstr "לא נמצאה מחיצת EFI"
+msgstr "לא נמצאה מחיצת EFI."
 
 #. Type: text
 #. Description
@@ -82,21 +81,19 @@ msgstr "EFI-fat16"
 #. Description
 #. :sl2:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "מחיצות להרכבה:"
+msgstr "מחיצת ה־EFI קטנה מדי"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
-"בארכיטקטורה זו לא ניתן ליצור מחיצת אתחול מסוג EFI בגודל הקטן מ-35MB. יש "
-"לעשות את מחיצת האתחול מסוג EFI גדולה יותר."
+"עבור ארכיטקטורה זו לא ניתן ליצור מחיצות מערכת מסוג EFI שגודלן קטן מ־35 מ״ב. "
+"נא להגדיל את מחיצת המערכת מסוג EFI."
 
 #. Type: boolean
 #. Description
@@ -116,6 +113,9 @@ msgid ""
 "might be difficult to reboot the machine into any BIOS-mode operating "
 "systems later."
 msgstr ""
+"הקושחה של המכונה הזאת הפעילה את תכנית ההתקנה במצב UEFI אך כנראה שכבר הותקנה "
+"מערכת הפעלה בתצורת „מצב תאימות BIOS”. בחירתך להמשיך בהתקנת דביאן במצב UEFI "
+"עשויה להקשות על הפעלת המכונה למערכות הפעלה שהותקנו במצב BIOS בהמשך."
 
 #. Type: boolean
 #. Description
@@ -127,3 +127,6 @@ msgid ""
 "If you wish to keep the option to boot an existing operating system, you "
 "should choose NOT to force UEFI installation here."
 msgstr ""
+"אם ברצונך להתקין במצב UEFI ולא אכפת לך לאבד את האפשרות להפעיל את מערכות "
+"ההפעלה הקיימות, ניתן לאלץ מצב זה דרך כאן. אם ברצונך לשמר את האפשרות להפעיל "
+"מערכת הפעלה קיימת, עדיף שלא לאלץ התקנה בתצורת UEFI מכאן."
