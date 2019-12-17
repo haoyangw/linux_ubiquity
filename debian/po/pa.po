@@ -27,7 +27,7 @@ msgstr ""
 "Project-Id-Version: pa\n"
 "Report-Msgid-Bugs-To: partman-efi@packages.debian.org\n"
 "POT-Creation-Date: 2019-11-29 20:02+0000\n"
-"PO-Revision-Date: 2019-08-26 15:24+0000\n"
+"PO-Revision-Date: 2019-12-15 20:21+0000\n"
 "Last-Translator: Aman ALam <alam.yellow@gmail.com>\n"
 "Language-Team: Punjabi <punjabi-users@lists.sf.net>\n"
 "Language: pa\n"
@@ -43,25 +43,22 @@ msgstr ""
 #. Description
 #. :sl1:
 #: ../partman-efi.templates:2001 ../partman-efi.templates:4001
-#, fuzzy
 msgid "EFI System Partition"
-msgstr "ਪਾਰਟੀਸ਼ਨ ਫਾਰਮੈਟ:"
+msgstr "EFI ਸਿਸਟਮ ਪਾਰਟੀਸ਼ਨ"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-efi.templates:3001
-#, fuzzy
 msgid "Go back to the menu and resume partitioning?"
-msgstr "ਕੀ ਮੇਨੂ ਉੱਤੇ ਪਿੱਛੇ ਜਾ ਕੇ ਗਲਤੀਆਂ ਠੀਕ ਕਰਨੀਆਂ ਨੇ?"
+msgstr "ਕੀ ਮੇਨੂ ਤੇ ਵਾਪਸ ਜਾ ਕੇ ਪਾਰਟੀਸ਼ਿਨਿੰਗ ਮੁੜ-ਸ਼ੁਰੂ ਕਰਨੀ ਹੈ?"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-efi.templates:3001
-#, fuzzy
 msgid "No EFI partition was found."
-msgstr "ਕੋਈ PALO ਪਾਰਟੀਸ਼ਨ ਨਹੀਂ ਲੱਭਿਆ।"
+msgstr "ਕੋਈ EFI ਪਾਰਟੀਸ਼ਨ ਨਹੀਂ ਲੱਭਿਆ।"
 
 #. Type: text
 #. Description
@@ -70,23 +67,21 @@ msgstr "ਕੋਈ PALO ਪਾਰਟੀਸ਼ਨ ਨਹੀਂ ਲੱਭਿਆ।"
 #. Up to 10 character positions
 #: ../partman-efi.templates:5001
 msgid "ESP"
-msgstr ""
+msgstr "ESP"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../partman-efi.templates:7001
-#, fuzzy
 msgid "EFI-fat16"
-msgstr "fat16"
+msgstr "EFI-fat16"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../partman-efi.templates:8001
-#, fuzzy
 msgid "EFI partition too small"
-msgstr "ਜੋੜਨ ਲਈ ਪਾਰਟੀਸ਼ਨ:"
+msgstr "EFI ਪਾਰਟੀਸ਼ਨ ਬਹੁਤ ਛੋਟਾ ਹੈ"
 
 #. Type: error
 #. Description
@@ -96,14 +91,15 @@ msgid ""
 "EFI System Partitions on this architecture cannot be created with a size "
 "less than 35 MB. Please make the EFI System Partition larger."
 msgstr ""
+"ਇਸ ਢਾਂਚੇ ਲਈ EFI ਸਿਸਟਮ ਪਾਰਟੀਸ਼ਨ ਨੂੰ 35 MB ਤੋਂ ਘੱਟ ਆਕਾਰ ਉੱਤੇ ਬਣਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ। ਵੱਡਾ "
+"EFI ਸਿਸਟਮ ਪਾਰਟੀਸ਼ਨ ਬਣਾਉਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../partman-efi.templates:9001
-#, fuzzy
 msgid "Force UEFI installation?"
-msgstr "ਇੰਸਟਾਲੇਸ਼ਨ ਨੂੰ ਛੱਡੋ"
+msgstr "UEFI ਇੰਸਟਾਲੇਸ਼ਨ ਲਈ ਮਜ਼ਬੂਰ ਕਰਨਾ ਹੈ?"
 
 #. Type: boolean
 #. Description
@@ -116,6 +112,10 @@ msgid ""
 "might be difficult to reboot the machine into any BIOS-mode operating "
 "systems later."
 msgstr ""
+"ਇਸ ਮਸ਼ੀਨ ਦੇ ਫਿਰਮਵੇਅਰ ਨੇ ਇੰਸਟਾਲਰ ਨੂੰ UEFI ਢੰਗ ਨਾਲ ਚਾਲੂ ਕੀਤਾ ਹੈ, ਪਰ ਜਾਪਦਾ ਹੈ ਕਿ \"BIOS "
+"ਅਨੁਕੂਲਤਾ ਢੰਗ\" ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਇੰਸਟਾਲ ਕੀਤਾ ਗਿਆ ਹੋ ਸਕਦਾ ਹੈ। ਜੇ "
+"ਤੁਸੀਂ UEFI ਢੰਗ ਵਿੱਚ ਡੇਬੀਅਨ ਨੂੰ ਇੰਸਟਾਲ ਕਰਨਾ ਜਾਰੀ ਰੱਖਿਆ ਤਾਂ ਬਾਅਦ ਵਿੱਚ ਮਸ਼ੀਨ ਨੂੰ ਕਿਸੇ ਵੀ BIOS-"
+"ਢੰਗ ਵਿੱਚ ਮੁੜ-ਚਾਲੂ ਕਰਨਾ ਔਖਾ ਹੋ ਜਾਵੇਗਾ।"
 
 #. Type: boolean
 #. Description
@@ -127,3 +127,6 @@ msgid ""
 "If you wish to keep the option to boot an existing operating system, you "
 "should choose NOT to force UEFI installation here."
 msgstr ""
+"ਜੇ ਤੁਸੀਂ UEFI ਵਿੱਚ ਇੰਸਟਾਲ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ ਅਤੇ ਮੌਜੂਦਾ ਸਿਸਟਮ ਵਿੱਚੋਂ ਕਿਸੇ ਵਿੱਚ ਬੂਟ ਕਰਨਾ ਜਾਰੀ ਰੱਖਣ "
+"ਦਾ ਖਿਆਲ ਨਹੀਂ ਰੱਖਦੇ ਹੋ ਤਾਂ ਤੁਸੀਂ ਇੱਥੇ ਚੋਣ ਲਈ ਮਜ਼ਬੂਰ ਕਰ ਸਕਦੇ ਹੋ। ਜੇ ਤੁਸੀਂ ਮੌਜੂਦਾ ਓਪਰੇਟਿੰਗ ਸਿਸਤਮ ਵਿੱਚ "
+"ਬੂਟ ਕਰਨਾ ਜਾਰੀ ਰੱਖਣਾ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ ਤੁਹਾਨੂੰ ਇੱਥੇ UEFI ਇੰਸਟਾਲੇਸ਼ਨ ਲਈ ਮਜ਼ਬੂਰ ਨਹੀਂ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ।"
