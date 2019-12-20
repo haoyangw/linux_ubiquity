@@ -1,4 +1,4 @@
-partman-efi (81) UNRELEASED; urgency=medium
+partman-efi (81) unstable; urgency=medium
 
   [ Cyril Brulebois ]
   * Remove Christian Perrier from Uploaders, with many thanks for all
@@ -9,8 +9,20 @@ partman-efi (81) UNRELEASED; urgency=medium
   * Adapt sublevel defintions for template strings; also mark an ia64-only
     string as not-translatable (no need for translators to work on this
     dropped arch).
+    Includes udating all po|pot files.
 
- -- Cyril Brulebois <kibi@debian.org>  Sat, 20 Apr 2019 22:38:52 +0200
+  [ Updated translations ]
+  * German (de.po) by Holger Wansing
+  * French (fr.po) by Baptiste Jammet
+  * Hebrew (he.po) by Yaron Shahrabani
+  * Indonesian (id.po) by Andika Triwidada
+  * Icelandic (is.po) by Sveinn í Felli
+  * Dutch (nl.po) by Frans Spiesschaert
+  * Punjabi (Gurmukhi) (pa.po) by Aman ALam
+  * Portuguese (pt.po) by Miguel Figueiredo
+  * Serbian (sr.po) by Filipovic Dragan
+
+ -- Holger Wansing <hwansing@mailbox.org>  Fri, 20 Dec 2019 16:36:16 +0100
 
 partman-efi (80) unstable; urgency=medium
 
