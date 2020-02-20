@@ -16,6 +16,7 @@ if [ "$1" = "prepare" ]; then
 	    NOOEM="--no-oem"
     fi
 
+    rm -f /run/ubuntu-drivers.autoinstall
     ubuntu-drivers install $FREEONLY $NOOEM --package-list /run/ubuntu-drivers.autoinstall || \
         logger -t ubiquity "ubuntu-drivers install failed with code: $?"
 
