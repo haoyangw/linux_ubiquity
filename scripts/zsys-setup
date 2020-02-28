@@ -57,8 +57,9 @@ Usage: $(basename "$0") [COMMAND] [OPTIONS...]
     Prepares a zsys compatible ZFS system.
 
 Commands:
-    init		Initialize the pools and datasets
-	finalize	Finalize the installation after the system has been installed
+    layout      Get layout to display before formatting to ubiquity. Give the chosen disk as argument
+    init        Initialize the pools and datasets
+    finalize    Finalize the installation after the system has been installed
 Options:
     -h, --help      This help
     -d, --debug     Enable debug mode
@@ -102,10 +103,10 @@ check_prerequisites() {
     #   Exit program is a requirement is not met
     echo "I: Checking system requirements"
 
-	if [ $(id -u) -ne 0 ]; then
-		echo "E: Script must be executed as root. Exiting!"
-		exit 1
-	fi
+    if [ $(id -u) -ne 0 ]; then
+        echo "E: Script must be executed as root. Exiting!"
+        exit 1
+    fi
 
     for pkg in $@; do
         if ! dpkg-query -W -f'${Status}' "${pkg}"|grep -q "install ok installed" 2>/dev/null; then
