@@ -89,6 +89,10 @@ while true ; do
 done
 
 COMMAND=$( echo $1| tr '[:upper:]' '[:lower:]' )
+EXTRAARG=""
+if [ $# -gt 1 ]; then
+    EXTRAARG="${2}"
+fi
 
 check_prerequisites() {
     # Check and set requirements to run this script
@@ -165,23 +169,39 @@ prepare_target() {
 get_layout() {
 	# Returns disk, base name of the partition and partition numbers to create
 	target="$1"
+	disk="$2"
 
-	# The entire disk has been formatted with use_device
-	# There is either one ext4 partition or one ext4 and one ESP
-	part="$(grep -E "\s${target}\s" /proc/mounts | awk '{print $1}')"
-	disk=""
-	partbase=""
+	if [ -z "${disk}" ]; then
+		# The entire disk has been formatted with use_device
+		# There is either one ext4 partition or one ext4 and one ESP
+		part="$(grep -E "\s${target}\s" /proc/mounts | awk '{print $1}')"
+		partbase=""
 
-	if [ -n "${part}" ]; then
-		disk="$(lsblk -lns -o TYPE,PATH ${part}| grep disk| awk '{print $2}')"
-		if [ -z "${disk}" ]; then
-			echo "E: Couldn't identify disk for partition ${part}. Exiting!"
-			exit 1
+		if [ -n "${part}" ]; then
+			disk="$(lsblk -lns -o TYPE,PATH ${part}| grep disk| awk '{print $2}')"
+			if [ -z "${disk}" ]; then
+				echo "E: Couldn't identify disk for partition ${part}. Exiting!"
+				exit 1
+			fi
+			# Some disks have letters in the partition number like /dev/nvme0n1p1
+			# In this case we want to retrieve 'p' so we deal only with partition number
+			# in the rest of the script and prepend the base.
+			partbase="$(echo ${part} | sed -e 's/[0-9]*$//' | sed -e "s#${disk}##")"
 		fi
-		# Some disks have letters in the partition number like /dev/nvme0n1p1
-		# In this case we want to retrieve 'p' so we deal only with partition number
-		# in the rest of the script and prepend the base.
-		partbase="$(echo ${part} | sed -e 's/[0-9]*$//' | sed -e "s#${disk}##")"
+	else
+		# The only purpose of this code is to display a friendly message in ubiquity to show the user
+		# what partitioning will be performed. However, on first call, the disk is not yet partitioned
+		# and collecting the information about disk partitioning would require to query partman. But we
+		# don't want to add this extra complexity just to display a message. Instead we hardcode the
+		# extension of the partition name depending on the type of disk, basically it's 'p' for anything
+		# else than standard drives (eg nvme01pX)
+		case "${disk}" in
+			/dev/sd*|/dev/hd*|/dev/vd*)
+				partbase=""
+				;;
+			*)
+				partbase="p"
+		esac
 	fi
 
 	partesp=1
@@ -431,7 +451,7 @@ elif [ "${COMMAND}" = "layout" ]; then
 	# Just displays de layout that will be created without any change to the disk.
 	# At this stage we don't now yet the size of the partition that will be created.
 	IFS="|" read ERR DISK PARTBASE PARTESP PARTSWAP PARTBPOOL PARTRPOOL<<EOF
-$(get_layout ${TARGET})
+$(get_layout ${TARGET} "${EXTRAARG}")
 EOF
 
 	if [ "${ERR}" != "OK" ]; then
@@ -458,7 +478,7 @@ elif [ "${COMMAND}" = "init" ]; then
 	rm -f "${INIT_FLAG}"
 
 	IFS="|" read ERR DISK PARTBASE PARTESP PARTSWAP PARTBPOOL PARTRPOOL<<EOF
-$(get_layout ${TARGET})
+$(get_layout ${TARGET} "")
 EOF
 
 	if [ "${ERR}" != "OK" ]; then
