@@ -326,7 +326,6 @@ init_zfs() {
 		-o feature@large_blocks=enabled \
 		-o feature@lz4_compress=enabled \
 		-o feature@spacemap_histogram=enabled \
-		-o feature@userobj_accounting=enabled \
 		-O compression=lz4 \
 		-O acltype=posixacl \
 		-O xattr=sa \
