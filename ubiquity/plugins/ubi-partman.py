@@ -3306,7 +3306,7 @@ class Page(plugin.Plugin):
         disks = re.findall(r"\(([^)]+)\)", description)
         device = ""
         if disks:
-            device = "/dev/"+disks[0]
+            device = "/dev/" + disks[0]
 
         misc.execute_root('/usr/share/ubiquity/zsys-setup', 'layout', device)
 
