@@ -704,7 +704,7 @@ EndSection
             if 'access=v1' not in proc_cmdline:
                 log('paint background')
                 path = \
-                    '/usr/share/wallpapers/Next/contents/images/2560x1600.png'
+                    '/usr/share/wallpapers/Next/contents/images/2560x1600.jpg'
                 extras.append(subprocess.Popen(
                     ['ubiquity-qtsetbg', path],
                     stdin=null, stdout=logfile, stderr=logfile,

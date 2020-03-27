@@ -1,8 +1,15 @@
 ubiquity (20.04.7) UNRELEASED; urgency=medium
 
+  [ Sebastien Bacher ]
   * debian/control:
     - don't build-depends on xkb-data-i18n which has been merged back
       to xkb-data now
+
+  [ Rik Mills ]
+  * bin/ubiquity-dm: Switch the default KDE Plasma wallpaper looked for
+    from .png to .jpg, as Plasma 5.18 switched default extension for
+    that release. Fixes no background on the Try/Install screen for
+    Kubuntu. (LP: #1863073)
 
  -- Sebastien Bacher <seb128@ubuntu.com>  Tue, 10 Mar 2020 13:59:42 +0100
 
