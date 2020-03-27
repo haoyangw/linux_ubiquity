@@ -534,10 +534,8 @@ EndSection
                        '/usr/libexec/gsd-a11y-settings',
                        '/usr/libexec/gsd-clipboard',
                        '/usr/libexec/gsd-media-keys',
-                       '/usr/libexec/gsd-power']
-
-                if not osextras.find_on_path('gnome-shell'):
-                    gsd += ['/usr/libexec/gsd-xsettings']
+                       '/usr/libexec/gsd-power',
+                       '/usr/libexec/gsd-xsettings']
 
                 if osextras.find_on_path(msd):
                     extras.append(subprocess.Popen(
