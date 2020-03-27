@@ -5,13 +5,32 @@ ubiquity (20.04.7) UNRELEASED; urgency=medium
     - don't build-depends on xkb-data-i18n which has been merged back
       to xkb-data now
 
+  [ Hugh Chao ]
+  * Add a preseed option which can let oem project reboot before OOBE i
+    (LP: #1867711)
+
   [ Rik Mills ]
   * bin/ubiquity-dm: Switch the default KDE Plasma wallpaper looked for
     from .png to .jpg, as Plasma 5.18 switched default extension for
     that release. Fixes no background on the Try/Install screen for
     Kubuntu. (LP: #1863073)
 
- -- Sebastien Bacher <seb128@ubuntu.com>  Tue, 10 Mar 2020 13:59:42 +0100
+  [ Iain Lane ]
+  * In GNOME 3.36 the `gnome-session-x11-services.target` unit gained some
+    dependencies that aren't satisfied in the ubiquity-dm environment. So
+    GNOME Shell starting up this unit doesn't work any more: go back to the
+    old way of starting it directly.
+  * ubiquity-dm: gnome-settings-daemon binaries have moved under /usr/libexec
+    and adjust the paths accordingly.
+  * ubiquity.json: Specify the path to the new theme GResource used by GNOME
+    Shell
+
+  [ Jean-Baptiste Lallement ]
+  * Updated changelog
+  * Automatic update of included source packages: console-setup
+    1.194ubuntu3.
+
+ -- Jean-Baptiste Lallement <jean-baptiste.lallement@ubuntu.com>  Fri, 27 Mar 2020 20:58:49 +0100
 
 ubiquity (20.04.6) focal; urgency=medium
 
