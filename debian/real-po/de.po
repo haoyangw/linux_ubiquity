@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2019-10-13 18:23+0000\n"
+"PO-Revision-Date: 2020-01-26 19:21+0000\n"
 "Last-Translator: Torsten Franz <Unknown>\n"
 "Language-Team: Debian German <debian-l10n-german@lists.debian.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:48+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -195,7 +195,7 @@ msgstr "Ihr Name:"
 #. Description
 #: ../ubiquity.templates:26001
 msgid "Pick a username:"
-msgstr "Wählen Sie einen Benutzernamen:"
+msgstr "Bitte Benutzernamen auswählen:"
 
 #. Type: text
 #. Description
@@ -1984,47 +1984,45 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Advanced Features"
-msgstr ""
+msgstr "Erweiterte Funktionen"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:279001
 msgid "None"
-msgstr ""
+msgstr "Keine"
 
 #. Type: text
 #. Description
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "Verbunden."
+msgstr "Keine ausgewählt"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:281001
 msgid "Advanced features..."
-msgstr ""
+msgstr "Erweiterte Funktionen …"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:283001
 msgid "LVM selected"
-msgstr ""
+msgstr "LVM ausgewählt"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:284001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "LVM und Verschlüsselung ausgewählt"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "ZFS selected"
-msgstr ""
+msgstr "ZFS ausgewählt"
 
 #. Type: text
 #. Description
@@ -2205,7 +2203,7 @@ msgstr "SecureBoot-Schlüssel für MokPW"
 #: ../ubiquity.templates:307001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "Partition #%(partid)s als %(parttype)s benutzt für %(partusage)s"
 
 #. Type: title
 #. Description
@@ -2270,43 +2268,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "Pakete werden entfernt"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "Meine persönlichen Dateien verschlüsseln"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "${CURDISTRO} auf die Version ${VER} aktualisieren"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "Die Installation von Treibern von Drittanbietern erfordert das Abschalten "
-#~ "von Secure Boot. Um das zu tun, müssen Sie jetzt einen "
-#~ "Sicherheitsschlüssel wählen, den Sie nach dem Neustart des Systems "
-#~ "eingeben müssen."
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "Nach erfolgreichem Abschluss der Installation wird Ubuntu Ihnen beim "
-#~ "Deaktivieren von »UEFI Secure Boot« helfen. Um sicherzustellen, dass "
-#~ "diese Änderung nur von Ihnen als legitimen Benutzer durchgeführt wird und "
-#~ "nicht von einem Angreifer, müssen Sie jetzt ein Passwort festlegen, "
-#~ "welches Sie nach dem Neustart zum Bestätigen der Änderung benötigen."
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "Sie haben Drittanbieterprogramme als Komponente der Installation "
-#~ "ausgewählt. Für dieses System beinhaltet das Treiber für Grafikkarten und/"
-#~ "oder WLAN-Geräte. Ebenfalls ist das UEFI-Secure-Boot-Verfahren aktiviert. "
-#~ "UEFI Secure Boot ist nicht mit dem Einsatz der zu installierenden "
-#~ "Drittanbieterprogramme kompatibel."

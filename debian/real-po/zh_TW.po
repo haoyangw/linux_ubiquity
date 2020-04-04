@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2018-10-21 15:45+0000\n"
+"PO-Revision-Date: 2019-11-21 05:24+0000\n"
 "Last-Translator: Cheng-Chia Tseng <pswo10680@gmail.com>\n"
 "Language-Team: Debian-user in Chinese [Big5] <debian-chinese-big5@lists."
 "debian.org>\n"
@@ -15,8 +15,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:49+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -445,7 +445,7 @@ msgstr "要如何處理？"
 #. Description
 #: ../ubiquity.templates:66001
 msgid "_Skip"
-msgstr ""
+msgstr "略過(_S)"
 
 #. Type: title
 #. Description
@@ -1490,7 +1490,7 @@ msgstr "本軟體依據文件中所列的授權條款給予授權。部分屬於
 msgid ""
 "Install third-party software for graphics and Wi-Fi hardware and additional "
 "media formats"
-msgstr "安裝圖形、Wi-Fi 硬體與額外媒體格式的第三方軟體"
+msgstr "安裝第三方軟體：以支援圖像卡及 Wi-Fi 無線網路卡，以及額外的媒體格式"
 
 #. Type: text
 #. Description
@@ -1575,6 +1575,8 @@ msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
 msgstr ""
+"安裝第三方驅動程式需要設定 Secure Boot。此舉需要馬上選擇安全金鑰，並在系統重"
+"新啟動時輸入。"
 
 #. Type: text
 #. Description
@@ -1866,7 +1868,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:275001
 msgid "EXPERIMENTAL: Erase disk and use ZFS"
-msgstr ""
+msgstr "＊實驗性質＊：清除磁碟並使用 ZFS 檔案系統"
 
 #. Type: text
 #. Description
@@ -1876,6 +1878,8 @@ msgid ""
 "on all operating systems. This is experimental and may cause data loss. Do "
 "not use on production systems."
 msgstr ""
+"<span foreground=\"darkred\">警告：</span>這會刪除所有作業系統上您所有的檔"
+"案。此選項為實驗性質，並可能導致資料受損。請勿用於正式運作的系統。"
 
 #. Type: text
 #. Description
@@ -1894,10 +1898,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "已連線。"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2052,6 +2054,9 @@ msgid ""
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
+"安裝時選擇了啟用第三方軟體，以在此系統使用圖像卡及/或 Wi-Fi 無線網路硬體驅動"
+"程式。您的系統也啟用了 UEFI Secure Boot，因此需要設定，以使用該等第三方驅動程"
+"式。"
 
 #. Type: text
 #. Description
@@ -2062,6 +2067,9 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
+"安裝完成後，Ubuntu 會協助您設定 UEFI Secure Boot。為確保此程序是由獲得授權的"
+"使用者 (您)，而非入侵者進行，您必須馬上選擇密碼，並在重新開機後使用相同密碼確"
+"認變更。"
 
 #. Type: text
 #. Description
@@ -2149,37 +2157,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "正在移除軟體包"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "將我的家資料夾加密"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "將 ${CURDISTRO} 升級為 ${VER}"
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "安裝完成後，Ubuntu 會協功您停用 UEFI Secure Boot。請確保此變更是由您以獲授"
-#~ "權者的身分作出，而非由入侵者作出。您現在必須選取密碼，然後在重新開機後再輸"
-#~ "入一次以確認。"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "安裝第三方驅動程式需要關閉 Secure Boot。若要將之關閉，您現在需要選擇一隻安"
-#~ "全金鑰，並在系統重新啟動之後輸入。"
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "已選擇在安裝時啟用第三方軟體；對本電腦來說，包括顯示卡及/或 Wi-Fi 的硬體驅"
-#~ "動程式。您的電腦也啟用了 UEFI Secure Boot。UEFI Secure Boot 與此等第三方軟"
-#~ "體不相容。"

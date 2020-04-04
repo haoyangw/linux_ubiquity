@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2019-09-30 12:45+0000\n"
+"PO-Revision-Date: 2020-03-29 15:55+0000\n"
 "Last-Translator: Danial Behzadi <dani.behzi@gmail.com>\n"
 "Language-Team: <fa@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:48+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -96,7 +96,7 @@ msgstr ""
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
 #: ../ubiquity.templates:11001
 msgid "Try ${RELEASE}"
-msgstr "${RELEASE} را امتحان کنید"
+msgstr "${RELEASE} را بیازمایید"
 
 #. Type: text
 #. Description
@@ -112,21 +112,20 @@ msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
 msgstr ""
-"شما ممکن است بخواهید <a href=\"release-notes\">نکات انتشار</a> را بخوانید یا "
-"<a href=\"update\"> نصب کننده را ارتقا دهید</a>."
+"شاید بخواهید <a href=\"release-notes\">نکات انتشار</a> را خوانده یا <a href="
+"\"update\"> نصب کننده را ارتقا دهید</a>."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:14001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
-msgstr ""
-"شما ممکن است بخواهید <a href=\"release-notes\">نکات انتشار</a> را بخوانید."
+msgstr "شاید بخواهید <a href=\"release-notes\">نکات انتشار</a> را بخوانید."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:15001
 msgid "You may wish to <a href=\"update\">update this installer</a>."
-msgstr "شما ممکن است بخواهید <a href=\"update\"> نصب کننده را ارتقا دهید</a>."
+msgstr "شاید بخواهید <a href=\"update\"> نصب کننده را ارتقا دهید</a>."
 
 #. Type: text
 #. Description
@@ -144,25 +143,25 @@ msgstr "چیدمان صفحه‌کلید"
 #. Description
 #: ../ubiquity.templates:18001
 msgid "Choose your keyboard layout:"
-msgstr "چینش صفحه‌کلیدتان را انتخاب کنید:"
+msgstr "گزینش چیدمان صفحه‌کلیدتان:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:19001
 msgid "Type here to test your keyboard"
-msgstr "برای آزمایش صفحه کلیدتان، این‌جا تایپ کنید"
+msgstr "برای آزمایش صفحه کلیدتان، این‌جا بنویسید"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:20001
 msgid "Detect Keyboard Layout"
-msgstr "تشخیص چینش صفحه‌کلید"
+msgstr "تشخیص چیدمان صفحه‌کلید"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:21001
 msgid "Detect Keyboard Layout..."
-msgstr "تشخیص چینش صفحه‌کلید…"
+msgstr "تشخیص چیدمان صفحه‌کلید…"
 
 #. Type: text
 #. Description
@@ -451,7 +450,7 @@ msgstr "چگونه مایل به ادامه هستید ؟"
 #. Description
 #: ../ubiquity.templates:66001
 msgid "_Skip"
-msgstr ""
+msgstr "_پرش"
 
 #. Type: title
 #. Description
@@ -1432,8 +1431,8 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%Id افراز کوچک‌تر پنهان شده‌اند، برای واپایش بیش‌تر از <a href="
-"\"\">ابزار افرازش پیش‌رفته</a> استفاده کنید</small>"
+"<small>%d افراز کوچک‌تر پنهان شده‌اند، برای واپایش بیش‌تر از <a href=\"\">ابزار "
+"افرازش پیش‌رفته</a> استفاده کنید</small>"
 
 #. Type: text
 #. Description
@@ -1453,7 +1452,7 @@ msgid ""
 "%d partitions will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"%Id افراز حذف خواهند شد، برای واپایش بیش‌تر از <a href=\"\">ابزار افرازش "
+"%d افراز حذف خواهند شد، برای واپایش بیش‌تر از <a href=\"\">ابزار افرازش "
 "پیش‌رفته</a> استفاده کنید"
 
 #. Type: text
@@ -1613,6 +1612,8 @@ msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
 msgstr ""
+"نصب راه‌اندازهای سوم‌شخص نیاز به پیکربندی راه‌اندازی امن دارد. برای این کار، "
+"اکنون باید کلید امنیتی‌ای گزیده و هنگام شروع دوبارهٔ سامانه واردش کنید."
 
 #. Type: text
 #. Description
@@ -1728,7 +1729,7 @@ msgid ""
 "You can create or resize partitions yourself, or choose multiple partitions "
 "for ${DISTRO}."
 msgstr ""
-"می‌توانید خودتام افرازها را ساخته یا تغییر اندازه دهید یا چند افراز را برای "
+"می‌توانید خودتان افرازها را ساخته یا تغییر اندازه دهید یا چند افراز را برای "
 "${DISTRO} برگزینید."
 
 #. Type: text
@@ -1883,7 +1884,7 @@ msgstr "پس:"
 #. Description
 #: ../ubiquity.templates:271001
 msgid "Encrypt the new ${RELEASE} installation for security"
-msgstr "رمزنگاری تصب جدید ${RELEASE} برای امنیت"
+msgstr "رمزنگاری نصب جدید ${RELEASE} برای امنیت"
 
 #. Type: text
 #. Description
@@ -1911,7 +1912,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:275001
 msgid "EXPERIMENTAL: Erase disk and use ZFS"
-msgstr ""
+msgstr "آزمایشی: پاک کردن دیسک و استفاده از ZFS"
 
 #. Type: text
 #. Description
@@ -1921,52 +1922,53 @@ msgid ""
 "on all operating systems. This is experimental and may cause data loss. Do "
 "not use on production systems."
 msgstr ""
+"<span foreground=\"darkred\">هشدار:</span> این کار تمامی پرونده‌هایتان روی "
+"تمام سیستم‌عامل‌ها را جذف می‌کند. این حالت آزمایشی بوده و ممکن است باعث از دست "
+"رفتن داده‌هایتان شود. روی سامانه‌های در کار کار استفاده نشود."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Advanced Features"
-msgstr ""
+msgstr "ویژگی‌های پیش‌رفته"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:279001
 msgid "None"
-msgstr ""
+msgstr "هیچ‌کدام"
 
 #. Type: text
 #. Description
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "وصل شد."
+msgstr "هیچ‌کدام گزیده نشدند"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:281001
 msgid "Advanced features..."
-msgstr ""
+msgstr "ویژگی‌های پیش‌رفته…"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:283001
 msgid "LVM selected"
-msgstr ""
+msgstr "استفاده از LVM گزیده شد"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:284001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "استفاده از LVM و رمزنگاری گزیده شد"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "ZFS selected"
-msgstr ""
+msgstr "استفاده از ZFS گزیده شد"
 
 #. Type: text
 #. Description
@@ -2099,6 +2101,10 @@ msgid ""
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
+"برگزیدید که نرم‌افزارهای سوم‌شخص را به عنوان بخشی از نصبتان به کار بیندازید که "
+"برای این سامانه شامل راه‌اندازی سخت‌افزاری برای گرافیک و/یا وای‌فای می‌شود. "
+"هم‌چنین راه‌اندازی امن UEFI سامانه‌تان به کار افتاده است. راه‌اندازی امن UEFI "
+"نیاز به پیکربندی برای دادن اجازهٔ استفاده از این راه‌اندازهای سوم‌شخص دارد."
 
 #. Type: text
 #. Description
@@ -2109,6 +2115,10 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
+"پس از پایان نصب، اوبونتو به شما در پیکربندی راه‌اندازی امن UEFI یاری خواهد "
+"رساند. برای اطمینان از این که این تغییر به دست شما، به عنوان یک کاربر "
+"تأییدشده و نه یک نفوذگر انجام می‌شود، باید اکنون گذرواژه‌ای برگزیده و پس از "
+"راه‌اندازی دوباره، برای تأیید تغییر، از همان گذرواژه استفاده کنید."
 
 #. Type: text
 #. Description
@@ -2119,6 +2129,10 @@ msgid ""
 "reboot, Ubuntu will still be able to boot on your system but these third-"
 "party drivers will not be available for your hardware."
 msgstr ""
+"<span foreground=\"darkred\">هشدار</span>: اگر برگزینید که این راه‌اندازها را "
+"نصب نکنید یا اگر ادامه داده ولی پس از راه‌اندازی دوباره، گذرواژه را تأ‌یید "
+"نکنید، اوبونتو باز هم قادر به راه‌اندازی سامانه‌تان خواهد بود؛ ولی این "
+"راه‌اندازهای سوم‌شخص در دسترس سخت‌افزارتان نخواهند بود."
 
 #. Type: password
 #. Description
@@ -2131,7 +2145,7 @@ msgstr "کلید را‌ه‌اندازی امن برای MokPW"
 #: ../ubiquity.templates:307001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "موقعیت #%(partid)s به شکل %(parttype)s برای %(partusage)s استفاده شد"
 
 #. Type: title
 #. Description
@@ -2195,17 +2209,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "در حال برداشتن بسته‌ها"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "رمزگذاری پوشه‌ی خانگی من"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "نصب راه‌اندازهای خارحی نیازمند خاموش کردن راه‌اندازی امن است. برای این کار "
-#~ "باید اکنون کلید امنیتی‌ای گزیده و هنگام شروع دوبارهٔ سامانه، واردش کنید."
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "ارتقای ${CURDISTRO} به ${VER}"

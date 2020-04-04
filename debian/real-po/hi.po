@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2019-02-11 05:45+0000\n"
+"PO-Revision-Date: 2019-11-21 05:23+0000\n"
 "Last-Translator: Ritwik Raghav <ritwikraghav14@gmail.com>\n"
 "Language-Team: Hindi <debian-in-workers@lists.alioth.debian.org>\n"
 "Language: hi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:48+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -1931,10 +1931,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "संबद्ध"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2191,39 +2189,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "पैकेज हटा रहा है"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "मेरे गृह फोल्डर का गूढीकरण करें"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "Upgrade ${CURDISTRO} का उन्नयन ${VER} में करें"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "अन्य-पक्षों के चालकों के संस्थापन हेतु सुरक्षित शुरुआत को बंद करना आवश्यक है। ऐसा करने के "
-#~ "लिए अब आपको एक सुरक्षा कुंजी चुननी होगी जिसे यंत्र के पुनः प्रारम्भ होने पर डालें।"
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "आपने इस संस्थापन के साथ अन्य पक्षों के सॉफ्टवेयर चलाने की छूट दी है जिनमें इस यंत्र के लिए "
-#~ "चित्रों और/या वाई-फाई हार्डवेयरों के यांत्रिक चालक भी शामिल हैं। साथ ही आपके यंत्र पर "
-#~ "यूईएफआई सुरक्षित शुरुआत चयनित है। यूईएफआई सुरक्षित शुरुआत अन्य पक्षों के चालकों के साथ "
-#~ "उपयुक्त नहीं है।"
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "संस्थापन पूर्ण होने के बाद उबंटू यूईएफआई सुरक्षित शुरुआत को अक्षम करने में आपकी सहायता "
-#~ "करेगा। यह सुनिश्चित करने के लिए कि यह बदलाव एक आक्रांता द्वारा नहीं है, बल्कि आपके "
-#~ "द्वारा एक अधिकृत उपयोगकर्ता की तरह किया जा रहा है, एक कूटशब्द चुनना अनिवार्य है "
-#~ "जिसका उपयोग आप यंत्र के पुनः प्रारम्भ होने के बाद बदलाव को स्वीकृति देने के लिए कर सकेंगे।"

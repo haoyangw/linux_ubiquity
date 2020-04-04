@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2019-10-10 22:56+0000\n"
-"Last-Translator: Gunnar Hjalmarsson <Unknown>\n"
+"PO-Revision-Date: 2019-11-21 05:23+0000\n"
+"Last-Translator: Kristoffer Grundström <hamnisdude@gmail.com>\n"
 "Language-Team: Swedish <debian-l10n-swedish@lists.debian.org>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:48+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -1967,10 +1967,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "Ansluten."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2229,42 +2227,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "Tar bort paket"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "Kryptera min hemmapp"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "Uppgradera ${CURDISTRO} till ${VER}"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "Att installera drivrutiner från tredjepart kräver att Secure Boot är "
-#~ "avstängt. För att göra detta så behöver du välja en säkerhetsnyckel nu "
-#~ "och fylla i den när systemet startar om."
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "Du har valt att aktivera mjukvara från tredjepart som en del av din "
-#~ "installation vilket för det här systemet inkluderar hårdvarudrivrutiner "
-#~ "för grafikkort och/eller Wi-Fi-hårdvara. Ditt system har också Secure "
-#~ "Boot för UEFI aktiverat. Secure Boot för UEFI är inte kompatibelt med "
-#~ "användning av dessa drivrutiner från tredjepart."
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "Efter att installationen färdigställts så kommer Ubuntu att assistera dig "
-#~ "för att inaktivera Secure Boot för UEFI. För att försäkra om att denna "
-#~ "ändring görs av dig som en autentiserad användare och inte av en "
-#~ "angripare så måste du nu välja ett lösenord och sedan använda samma "
-#~ "lösenord efter omstart för att bekräfta ändringen."

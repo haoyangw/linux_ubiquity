@@ -9,15 +9,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2018-04-15 11:56+0000\n"
-"Last-Translator: Launchpad Translations Administrators <Unknown>\n"
+"PO-Revision-Date: 2019-11-21 05:23+0000\n"
+"Last-Translator: YunQiang Su <wzssyqa@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:49+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -1890,10 +1890,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "已连接"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2142,36 +2140,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "正在删除软件包"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "加密我的主目录"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "升级 ${CURDISTRO} 到 ${VER}"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "安装第三方驱动需关闭安全引导。为此，你现在需要选择一个安全钥匙，并在系统重"
-#~ "启时输入。"
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "您选择了启用安装时安装第三方软件，包含硬件驱动以及图形或 wifi 硬件，同时您"
-#~ "的系统也启用了 UEFI 安装启动。UEFI 安全启动与这些第三方驱动不兼容。"
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "安装结束后，Ubuntu 全协助你禁用UEFI安全引导。为确认该变更系由授权的用户，"
-#~ "而非攻击者实施，你必须现在选择一个口令并在系统重启之后使用同一个口令确认变"
-#~ "更。"

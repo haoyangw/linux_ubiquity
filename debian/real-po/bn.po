@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2018-08-17 00:17+0000\n"
-"Last-Translator: Jamal Uddin <Unknown>\n"
+"PO-Revision-Date: 2019-11-21 05:24+0000\n"
+"Last-Translator: Pavlushka <pavelsayekat@gmail.com>\n"
 "Language-Team: Bengali <ankur-bd-l10n@googlegroups.com>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:37+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:49+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 "X-Language: bn_BD\n"
 
 #. Type: text
@@ -1943,10 +1943,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "সংযুক্ত হয়েছে"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2202,40 +2200,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "প্যাকেজসমূহ অপসারণ করা হচ্ছে"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "${CURDISTRO} থেকে ${VER} এ আপগ্রেড"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "আমার হোম ফোল্ডার এনক্রিপ্ট করা হোক"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "থার্ড-পার্টি ড্রাইভার ইন্সটল করতে সিকিউর বুট অপশনটি বন্ধ করতে হবে। এটি করতে "
-#~ "আপনাকে সিকিউরিটি কী নির্বাচন করতে হবে এবং সিস্টেম রিস্টার্ট নেবার পর পুনরায় "
-#~ "সিস্টেমে প্রবেশ করতে এই সিকিউরিটি কী ব্যবহার করতে হবে।"
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "আপনি যদি ইনস্টলের সময় থার্ড-পার্টি সফট্ওয়্যার নির্বাচন করেন যার কারণে সিস্টেম "
-#~ "থার্ড-পার্টি গ্রাফিক্স ও ওয়াইফাই হার্ডওয়্যার ড্রাইভার সংযুক্ত করে এবং যদি একি সাথে "
-#~ "UEFI সিকিউর বুট অপশন নির্বাচন করা থাকে তাহলে UEFI সিকিউর বুট এর সাথে থার্ড-"
-#~ "পার্টি ড্রাইভারের ব্যবহার কমপ্যাটিবল হবে না।"
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "ইনস্টলেশন সম্পূর্ণ হবার পর উবুন্টু আপনাকে UEFI সিকিউর বুট বন্ধ করতে নির্দেশনা দিবে। "
-#~ "তবে এই ধরণের পরিবর্তন একজন অবৈধ ব্যবহারকারী নয় বরং একজন বৈধ ব্যবহারকারী "
-#~ "দ্বারা করা হয়েছে, তা নিশ্চিত করতে আপনাকে অবশ্যই একটি পাসওয়ার্ড নির্বাচন করতে "
-#~ "হবে এবং সেই পাসওয়ার্ড সিস্টেম রিস্টার্টের পর ব্যবহার করতে হবে।"

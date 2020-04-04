@@ -9,15 +9,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2018-05-15 15:47+0000\n"
-"Last-Translator: Cédric VALMARY (Tot en òc) <cvalmary@yahoo.fr>\n"
+"PO-Revision-Date: 2020-03-07 21:16+0000\n"
+"Last-Translator: Quentin PAGÈS <Unknown>\n"
 "Language-Team: Tot En Òc\n"
 "Language: oci\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:48+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -462,7 +462,7 @@ msgstr "Cossí volètz procedir ?"
 #. Description
 #: ../ubiquity.templates:66001
 msgid "_Skip"
-msgstr ""
+msgstr "_Ometre"
 
 #. Type: title
 #. Description
@@ -1644,6 +1644,9 @@ msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
 msgstr ""
+"L’installacion de pilòts de periferics tèrces necessita la configuracion de "
+"l'aviada securizada. Per aquò far, vos cal causir una clau de seguretat ara, "
+"e vos la cal picar l'aviada del sistèma."
 
 #. Type: text
 #. Description
@@ -1951,7 +1954,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:275001
 msgid "EXPERIMENTAL: Erase disk and use ZFS"
-msgstr ""
+msgstr "EXPERIMENTAL : escafar lo disc e utilizar ZFS"
 
 #. Type: text
 #. Description
@@ -1961,52 +1964,54 @@ msgid ""
 "on all operating systems. This is experimental and may cause data loss. Do "
 "not use on production systems."
 msgstr ""
+"<span foreground=\"darkred\">Atencion :</span> Aquesta operacion escafarà "
+"totes vòstres fichièrs sus totes los sistèmas operatius. Aquesta opcion es "
+"experimentala e poiriá entrainar una pèrda de donadas. L'utilizetz pas sus "
+"de sistèmas en produccion."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Advanced Features"
-msgstr ""
+msgstr "Foncionalitats avançadas"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:279001
 msgid "None"
-msgstr ""
+msgstr "Pas cap"
 
 #. Type: text
 #. Description
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "Connectat."
+msgstr "Cap pas seleccionat"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:281001
 msgid "Advanced features..."
-msgstr ""
+msgstr "Fonctionalitats avançadas..."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:283001
 msgid "LVM selected"
-msgstr ""
+msgstr "LVM seleccionat"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:284001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "LVM e chiframant seleccionats"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "ZFS selected"
-msgstr ""
+msgstr "ZFS seleccionat"
 
 #. Type: text
 #. Description
@@ -2140,6 +2145,11 @@ msgid ""
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
+"Avètz causit d’activar los logicials tèrces coma part de vòstra "
+"installacion, çò que per aqueste sistèma inclutz de pilòts materials pel "
+"grafic e/o wi-fi. Vòstre sistèma a tanben UEFI Secure Boot activat. UEFI "
+"Secure Boot activat requerís una configuracion per permetre l’utilizacion de "
+"pilòts tèrces."
 
 #. Type: text
 #. Description
@@ -2150,6 +2160,11 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
+"Un còp l’installacion acabada, Ubuntu vos ajudarà per configurar UEFI Secure "
+"Boot. Per èsser segur qu’aquesta modificacion es realizada per vos coma "
+"utilizaire autorizat, non pas un atacaire, vos cal causir un senhal ara puèi "
+"utilizar aqueste meteis senhal aprèp la reaviada per confirmar la "
+"modificacion."
 
 #. Type: text
 #. Description
@@ -2176,7 +2191,7 @@ msgstr "Clau SecureBoot per MokPW"
 #: ../ubiquity.templates:307001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "particion #%(partid)s coma %(parttype)s utilizada per %(partusage)s"
 
 #. Type: title
 #. Description
@@ -2242,41 +2257,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "Supression dels paquets"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "Chifrar mon dorsièr personal"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "Metre ${CURDISTRO} a nivèl cap a ${VER}"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "Installar de pilòts tèrces requesís de desactivar lo Secure Boot. Per "
-#~ "aquò, vos cal causir ara una clau de seguretat, puèi l'utilizar quand lo "
-#~ "sistèma reavia."
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "Avètz causit d'activar l'installacion de logicials tèrces, aquò inclutz "
-#~ "per aqueste sistèma de pilòts per cartas graficas e/o Wi-Fi. Lo Secure "
-#~ "Boot UEFI de vòstre sistèma es tanben activat. Lo Secure Boot UEFI es pas "
-#~ "compatible amb l'utilizacion d'aqueles pilòts tèrces."
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "Aprèp la fin de l'installacion, Ubuntu vos assistirà per desactivar lo "
-#~ "Secure Boot UEFI. Per fin de garantir qu'aquesta modificacion es plan "
-#~ "realizada per vos meteis en tant qu'utilizaire autorizat, e pas par un "
-#~ "intrús, vos cal causir ara un senhal e utilizar lo meteis senhal aprèp "
-#~ "reaviada per confirmar la modificacion."

@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2019-10-10 22:28+0000\n"
+"PO-Revision-Date: 2020-02-19 22:12+0000\n"
 "Last-Translator: AsciiWolf <mail@asciiwolf.com>\n"
 "Language-Team: Czech <provoz@debian.cz>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:37+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:49+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -756,7 +756,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:111001
 msgid "Verifying the installation configuration..."
-msgstr "Ověřuje se nastavení instalace..."
+msgstr "Ověřování nastavení instalace…"
 
 #. Type: title
 #. Description
@@ -768,7 +768,7 @@ msgstr "Instalace systému"
 #. Description
 #: ../ubiquity.templates:113001
 msgid "Finding the distribution to copy..."
-msgstr "Hledá se distribuce ke kopírování..."
+msgstr "Hledání distribuce ke kopírování…"
 
 #. Type: text
 #. Description
@@ -842,9 +842,11 @@ msgid ""
 "hard disk is old and in need of replacement, or to move the system to a "
 "cooler environment."
 msgstr ""
-"Toto je často způsobenou selháním pevného disku. Zkontrolujte jej, zda není "
-"starý a nepotřebuje vyměnit, případně přesuňte počítač do chladnějšího "
-"prostředí."
+"Toto často bývá kvůli vadnému disku. Zkontrolujte proto, zda z jeho "
+"diagnostiky (SMART) nevyplývá potřeba ho nahradit. Také může být problém s "
+"příliš vysokou teplotou okolí a nebo nedostatečnou ventilací vnitřku stroje. "
+"Může pomoci přenést ho do chladnějšího prostředí a nebo jeho (odborné) "
+"vyčištění."
 
 #. Type: error
 #. Description
@@ -878,13 +880,13 @@ msgstr "Následující soubor neodpovídá zdrojové kopii na CD/DVD:"
 #. Description
 #: ../ubiquity.templates:122001
 msgid "Copying installation logs..."
-msgstr "Kopírují se instalační záznamy..."
+msgstr "Kopírování záznamů o instalaci…"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:123001
 msgid "Configuring target system..."
-msgstr "Nastavuje se cílový systém..."
+msgstr "Nastavování cílového systému…"
 
 #. Type: text
 #. Description
@@ -896,19 +898,19 @@ msgstr "Nastavuje se místní nastavení systému..."
 #. Description
 #: ../ubiquity.templates:125001
 msgid "Configuring apt..."
-msgstr "Nastavuje se apt..."
+msgstr "Nastavování apt…"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:126001
 msgid "Configuring time zone..."
-msgstr "Nastavuje se časové pásmo..."
+msgstr "Nastavování časového pásma…"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:127001
 msgid "Configuring keyboard..."
-msgstr "Nastavuje se klávesnice..."
+msgstr "Nastavování klávesnice…"
 
 #. Type: text
 #. Description
@@ -920,13 +922,13 @@ msgstr "Vytváření uživatelského účtu…"
 #. Description
 #: ../ubiquity.templates:129001
 msgid "Configuring hardware..."
-msgstr "Nastavuje se hardware..."
+msgstr "Nastavování zařízení…"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:130001
 msgid "Installing third-party software..."
-msgstr "Instalace softwaru třetích stran..."
+msgstr "Instalace softwaru třetích stran…"
 
 #. Type: text
 #. Description
@@ -944,7 +946,7 @@ msgstr "Nastavuje se zavaděč..."
 #. Description
 #: ../ubiquity.templates:133001
 msgid "Saving installed packages..."
-msgstr "Ukládání nainstalovaných balíků..."
+msgstr "Ukládání nainstalovaných balíčků…"
 
 #. Type: text
 #. Description
@@ -1024,7 +1026,7 @@ msgstr "Nastala chyba při instalování balíků:"
 #. Description
 #: ../ubiquity.templates:145001 ../ubiquity.templates:146001
 msgid "The following packages are in a broken state:"
-msgstr "Následující balíky jsou v poškozeném stavu:"
+msgstr "Následující balíčky jsou v poškozeném stavu:"
 
 #. Type: error
 #. Description
@@ -1052,7 +1054,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:146001
 msgid "Error while removing packages"
-msgstr "Chyba při odstraňování balíků"
+msgstr "Chyba při odstraňování balíčků"
 
 #. Type: error
 #. Description
@@ -1116,7 +1118,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Calculating files to skip copying..."
-msgstr "Počítání souborů pro přeskočení kopírování..."
+msgstr "Počítání souborů pro přeskočení kopírování…"
 
 #. Type: title
 #. Description
@@ -1128,13 +1130,13 @@ msgstr "Instalují se jazykové balíky"
 #. Description
 #: ../ubiquity.templates:155001
 msgid "Downloading language packs (${TIME} remaining)..."
-msgstr "Stahují se jazykové balíky (zbývá ${TIME})..."
+msgstr "Stahování jazykových balíčků (zbývá ${TIME})…"
 
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:164001
 msgid "Failed to unmount partitions"
-msgstr "Odpojování oddílů selhalo"
+msgstr "Odpojování odílů se nezdařilo"
 
 #. Type: boolean
 #. Description
@@ -1942,47 +1944,45 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Advanced Features"
-msgstr ""
+msgstr "Pokročilé funkce"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:279001
 msgid "None"
-msgstr ""
+msgstr "Žádné"
 
 #. Type: text
 #. Description
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "Připojeno."
+msgstr "Nic nevybráno"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:281001
 msgid "Advanced features..."
-msgstr ""
+msgstr "Pokročilé funkce..."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:283001
 msgid "LVM selected"
-msgstr ""
+msgstr "LVM vybráno"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:284001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "LVM a šifrování vybráno"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "ZFS selected"
-msgstr ""
+msgstr "ZFS vybráno"
 
 #. Type: text
 #. Description
@@ -2020,9 +2020,9 @@ msgid ""
 "all data will be lost. If you need to, write down your key and keep it in a "
 "safe place elsewhere."
 msgstr ""
-"<span foreground=\"darked\">Varování</span>Zapomenete-li heslo, všechna data "
-"budou nenávratně ztracena. Chcete-li, napište si heslo na nějaké bezpečné "
-"místo."
+"<span foreground=\"darkred\">Varování:</span> Zapomenete-li heslo, všechna "
+"data budou nenávratně ztracena. Chcete-li, napište si heslo na nějaké "
+"bezpečné místo."
 
 #. Type: text
 #. Description
@@ -2158,7 +2158,7 @@ msgstr "Klíč SecureBoot pro MokPW"
 #: ../ubiquity.templates:307001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "oddíl #%(partid)s jako %(parttype)s použit pro %(partusage)s"
 
 #. Type: title
 #. Description
@@ -2213,47 +2213,12 @@ msgid ""
 "prepare'. This will cause the system to delete the temporary 'oem' user and "
 "ask the end user various configuration questions the next time it boots."
 msgstr ""
-"Jakmile je systém nastaven podle vašich požadavků, spusťte příkaz 'oem-"
-"config-prepare'. Vymaže se tak dočasný uživatel 'oem' a koncový uživatel "
+"Jakmile je systém nastaven podle vašich požadavků, spusťte příkaz „oem-"
+"config-prepare“. Vymaže se tak dočasný uživatel „oem“ a koncový uživatel "
 "bude při příštím spuštění systému vyzván k nastavení svého účtu."
 
 #. Type: text
 #. Description
 #: ../oem-config.templates:3001
 msgid "Removing packages"
-msgstr "Odstraňování balíků"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "Šifrovat mou domovskou složku"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "Přejít z vydání ${CURDISTRO} na ${VER}"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "Instalace ovladačů třetích stran vyžaduje vypnutý Secure Boot. Nyní je "
-#~ "třeba si vybrat klíč a zadat ho při restartu systému."
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "Po instalaci vám Ubuntu pomůže se zakázáním Secure Boot. Kvůli ověření, "
-#~ "že vypnutí provádíte vy, a ne útočník, si nyní vymyslete heslo a zadejte "
-#~ "ho znovu po restartu pro potvrzení změn."
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "Při instalaci jste povolili instalaci ovladačů třetích stran, například "
-#~ "grafické karty nebo Wi-Fi hardware. Váš počítač má také zapnutou ochranu "
-#~ "Secure Boot. Použití těchto ovladačů třetích stran není kompatibilní s "
-#~ "UEFI Secure Boot."
+msgstr "Odstraňování balíčků"

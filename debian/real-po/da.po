@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2019-10-12 13:48+0000\n"
+"PO-Revision-Date: 2020-03-29 12:07+0000\n"
 "Last-Translator: Alan Mortensen <alanmortensen.am@gmail.com>\n"
 "Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:37+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:49+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 "X-Poedit-Language: Danish\n"
 
 #. Type: text
@@ -1958,47 +1958,45 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Advanced Features"
-msgstr ""
+msgstr "Avancerede funktioner"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:279001
 msgid "None"
-msgstr ""
+msgstr "Ingen"
 
 #. Type: text
 #. Description
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "Tilsluttet."
+msgstr "Ingen valgt"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:281001
 msgid "Advanced features..."
-msgstr ""
+msgstr "Avancerede funktioner ..."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:283001
 msgid "LVM selected"
-msgstr ""
+msgstr "LVM valgt"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:284001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "LVM og kryptering valgt"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "ZFS selected"
-msgstr ""
+msgstr "ZFS valgt"
 
 #. Type: text
 #. Description
@@ -2177,7 +2175,7 @@ msgstr "SecureBoot-nøgle til MokPW"
 #: ../ubiquity.templates:307001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "partition nr. %(partid)s som %(parttype)s brugt til %(partusage)s"
 
 #. Type: title
 #. Description
@@ -2241,42 +2239,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "Fjerner pakker"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "Opgrader ${CURDISTRO} til ${VER}"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "Installation af drivere fra tredjepart kræver at Secure Boot slås fra. "
-#~ "For at gøre dette, så er det et krav, at du vælger sikkerhedsnøgle nu, og "
-#~ "angiver denne når systemet genstarter."
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "Når installationen er fuldført, så vil Ubuntu hjælpe dig med at frakoble "
-#~ "UEFI Secure Boot. For at sikre, at denne ændring foretages af dig som "
-#~ "godkendt bruger, og ikke af en ondsindet person, så skal du nu vælge et "
-#~ "kodeord, og dernæst benytte det samme kodeord efter genstart for at "
-#~ "bekræfte ændringen."
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "Kryptér min hjemmemappe"
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "Du har valgt at benytte programmer fra tredjepart som en del af din "
-#~ "installation, hvilket for dette system omfatter hardwaredrivere til "
-#~ "grafik- og/eller wi-fi-hardware. Dit system anvender også UEFI Secure "
-#~ "Boot. UEFI Secure Boot er ikke kompatibel med brugen af disse drivere fra "
-#~ "tredjepart."

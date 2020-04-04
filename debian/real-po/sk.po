@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2018-02-06 13:33+0000\n"
+"PO-Revision-Date: 2019-11-21 05:24+0000\n"
 "Last-Translator: helix84 <Unknown>\n"
 "Language-Team: Slovak <sk-i18n@lists.linux.sk>\n"
 "Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:48+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -1949,10 +1949,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "Spojenie nadviazané."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2209,40 +2207,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "Odstraňujú sa balíky"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "Zašifrovať môj domovský priečinok"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "Aktualizovať ${CURDISTRO} na ${VER}"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "Inštalovanie ovládačov od tretích strán vyžaduje vypnutie Secure Boot. To "
-#~ "urobíte tak, že si teraz zvolíte bezpečnostný kľúč a zadáte ho po "
-#~ "reštarte systému."
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "Zvolili ste v rámci vašej inštalácie povoliť softvér od tretích strán, "
-#~ "ktorý na tomto systéme predstavuje ovládače grafiky alebo hardvéru Wi-Fi. "
-#~ "Váš systém má zároveň zapnutý UEFI Secure Boot. Použitie UEFI Secure Boot "
-#~ "nie je kompatibilné s týmito ovládačmi od tretích strán."
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "Po dokončení inštalácie vám Ubuntu pomôže vypnúť UEFI Secure Boot. Kvôli "
-#~ "zaisteniu, že túto zmenu vykonávate vy ako autorizovaný používateľ a nie "
-#~ "útočník, musíte si teraz zvoliť heslo a následne po reštarte použiť "
-#~ "rovnaké heslo na potvrdenie zmien."

@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2018-03-31 13:11+0000\n"
-"Last-Translator: minwook shin <Unknown>\n"
+"PO-Revision-Date: 2020-01-30 08:58+0000\n"
+"Last-Translator: Gunwoo Kim <Unknown>\n"
 "Language-Team: Korean <debian-l10n-korean@lists.debian.org>\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:48+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -450,7 +450,7 @@ msgstr "어떻게 할까요?"
 #. Description
 #: ../ubiquity.templates:66001
 msgid "_Skip"
-msgstr ""
+msgstr "_건너뛰기"
 
 #. Type: title
 #. Description
@@ -1612,6 +1612,9 @@ msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
 msgstr ""
+"써드파티 드라이버를 설치하려면 시큐어 부트를 설정이 필요합니다. 그러기 위해서"
+"는 지금 시큐리티 키를 선택하고, 시스템이 재시작되었을 때 이 키를 입력하면 됩"
+"니다."
 
 #. Type: text
 #. Description
@@ -1910,7 +1913,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:275001
 msgid "EXPERIMENTAL: Erase disk and use ZFS"
-msgstr ""
+msgstr "실험적: 디스크를 지우고 ZFS를 사용하세요"
 
 #. Type: text
 #. Description
@@ -1920,52 +1923,53 @@ msgid ""
 "on all operating systems. This is experimental and may cause data loss. Do "
 "not use on production systems."
 msgstr ""
+"<span foreground=\"darkred\">경고:</span> 모든 운영체제 내의 모든 파일을 삭제"
+"할 것입니다. 이것은 실험적이며 데이터 유실을 야기할 수 있습니다. 프로덕션 시"
+"스템에서는 사용하지 마세요."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Advanced Features"
-msgstr ""
+msgstr "고급 기능"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:279001
 msgid "None"
-msgstr ""
+msgstr "선택 안 함"
 
 #. Type: text
 #. Description
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "연결했습니다."
+msgstr "선택 안 함"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:281001
 msgid "Advanced features..."
-msgstr ""
+msgstr "고급 기능"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:283001
 msgid "LVM selected"
-msgstr ""
+msgstr "LVM 선택"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:284001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "LVM과 암호화 선택"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "ZFS selected"
-msgstr ""
+msgstr "ZFS 선택"
 
 #. Type: text
 #. Description
@@ -2197,38 +2201,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "패키지 제거 중"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "${CURDISTRO}(을)를 ${VER}(으)로 업그레이드"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "추가 소프트웨어를 설치하려면 보안 부트를 해제해야 합니다. 이 작업을 실행하"
-#~ "려면 지금 보안 키를 선택한 후 시스템을 다시 시작하면 입력해주십시오."
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "UEFI 보안 부트를 사용하고 있지만 이 시스템에 설치 중 그래픽이나 와이파이 "
-#~ "하드웨어 등을 사용하는데 필요한 추가 소프트웨어를 설치하도록 선택하였습니"
-#~ "다. 추가 소프트웨어와 UEFI 보안 부트는 호환되지 않습니다."
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "설치가 끝난 후 우분투가 UEFI 보안 부트 기능을 해제하는 것을 돕습니다. 시스"
-#~ "템의 중요한 기능을 바꾸는 이 작업은 당신의 허가 하에 진행하는 것이지 외부 "
-#~ "공걱자가 작업을 하는 것이 아니라는 것을 유념해주십시오. 이제 암호를 선택"
-#~ "한 후 이 암호를 시스템을 다시 시작한 후 사용하여 이 작업을 확정해주십시오."
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "홈 폴더 암호화"

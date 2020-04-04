@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2018-04-17 11:32+0000\n"
+"PO-Revision-Date: 2020-03-30 13:40+0000\n"
 "Last-Translator: Vilson Gjeci <vilsongjeci@gmail.com>\n"
 "Language-Team: Debian L10n Albanian <debian-l10n-albanian@lists.debian.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:49+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -183,7 +183,7 @@ msgstr "A është butoni që vijon i pranishëm në tastierën tuaj?"
 #. Description
 #: ../ubiquity.templates:24001
 msgid "Who are you?"
-msgstr "Kush jeni?"
+msgstr "Kush jeni ju?"
 
 #. Type: text
 #. Description
@@ -224,7 +224,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:30001
 msgid "Skip"
-msgstr "Kapërce"
+msgstr "Anashkaloje"
 
 #. Type: text
 #. Description
@@ -459,7 +459,7 @@ msgstr "Si do të dëshironit të vazhdonit?"
 #. Description
 #: ../ubiquity.templates:66001
 msgid "_Skip"
-msgstr ""
+msgstr "_Kapërce"
 
 #. Type: title
 #. Description
@@ -1637,6 +1637,9 @@ msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
 msgstr ""
+"Instalimi i drajvare te paleve te treta kerkon konfigurimin e Ndezjes se "
+"Sigurt. Per te bere kete ju duhet te zgjdhni nje celes sigurie dhe futeni "
+"ate kur sistemi te ndizet."
 
 #. Type: text
 #. Description
@@ -1944,7 +1947,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:275001
 msgid "EXPERIMENTAL: Erase disk and use ZFS"
-msgstr ""
+msgstr "EKSPERIMENTAL: Fshije diskun dhe perdor ZFS"
 
 #. Type: text
 #. Description
@@ -1954,52 +1957,53 @@ msgid ""
 "on all operating systems. This is experimental and may cause data loss. Do "
 "not use on production systems."
 msgstr ""
+"<span toke e huaje=\"erresuare\">Kujdes\"</span>Kjo do te fshije te gjitha "
+"dosjet ne te gjitha sistemet e operimit. Kjo eshte eksperimentale dhe mund "
+"te shkaktoje humbje te te dhenave. Mos e perdoreni ne nje sistem prodhues."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Advanced Features"
-msgstr ""
+msgstr "Opsionet e perparuara"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:279001
 msgid "None"
-msgstr ""
+msgstr "Asnjë"
 
 #. Type: text
 #. Description
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "U lidh."
+msgstr "Asnje e selektuare"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:281001
 msgid "Advanced features..."
-msgstr ""
+msgstr "Opsionet e perpapruara..."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:283001
 msgid "LVM selected"
-msgstr ""
+msgstr "LVM e selektuare"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:284001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "LMV dhe kodimi i selektuare"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "ZFS selected"
-msgstr ""
+msgstr "ZfS e selektuare"
 
 #. Type: text
 #. Description
@@ -2132,6 +2136,11 @@ msgid ""
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
+"Ju keni zgjedhur te mundesoni programin e paleve te treta si pjese e "
+"instalimit tuaje, i cili per kete sistem perfshine hardware per progamet e "
+"grafikes dhe/ose wi-fi. Sistemi juaje ka te mundesuare UEFI Ndezjen e "
+"Sigurt. UEFI Ndezja e Sigurt ka nevoje te konfigurohet qe te lejoje "
+"perdorimin e programeve te paleve te treta."
 
 #. Type: text
 #. Description
@@ -2142,6 +2151,11 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
+"Pasi instalimi eshte kompletuare, Ubuntu do t'ju ndihmoje te konfiguroni "
+"UEFI Ndezjen e Sigurte. Per tu siguruar qe keto ndryshime po behen nga ju si "
+"nje perdorues i autorizuare dhe jo nga nje sulmues ju duhet te zgjidhni nje "
+"fjalekalim tani dhe me pas perdorni te njejten fjalekalimvpasi te "
+"rindizetvper te konfirmuaar ndryshimet."
 
 #. Type: text
 #. Description
@@ -2169,7 +2183,7 @@ msgstr "Çelësi i SecureBoot për MokPW"
 #: ../ubiquity.templates:307001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "pjesa #%(partid)s as %(parttype)s perdorur per %(partusage)s"
 
 #. Type: title
 #. Description
@@ -2233,42 +2247,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "Duke hequr paketat"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "Kripto dosjen time shtëpi"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "Përditëso ${CURDISTRO} në ${VER}"
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "Instalimi i draiverave të palëve të treta ju kërkon të fikni Secure Boot. "
-#~ "Për ta bërë këtë, ju duhet të zgjidhni një çelës sigurie tani, dhe "
-#~ "tavendosni atë kur sistemi të rindizet."
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "Ju keni zgjedhur që të aktivizoni programe të palëve të treta si pjesë të "
-#~ "instalimit tuaj, të cilat për këtë sistem përfshijnë draivera për "
-#~ "harduerët e grafikëve dhe/ose harduer për wi-fi. Sistem juaj gjithashtu "
-#~ "ka UEFI Secure Boot të aktivizuar. UEFI Secure Boot nuk është kompatibël "
-#~ "me përdorimin e këtare draiverave të palëve të treta."
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "Pasi instalimi të përfundojë, Ubuntu do t'iu ndihmojë në çaktivizimin e "
-#~ "UEFI Sevure Boot. Për tu siguruar që ky ndryshim është bërë prej jush si "
-#~ "një përdorues i autorizuar, e jo nga ndonjë dashakeq, ju duhet të "
-#~ "zgjidhni një fjalëkalim tani dhe pastaj të përdorni të njëjtin fjalëkalim "
-#~ "par rindezjes për të konfirmuar ndryshimin."

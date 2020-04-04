@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2020-03-30 09:37+0100\n"
-"PO-Revision-Date: 2018-04-10 11:24+0000\n"
+"PO-Revision-Date: 2020-02-27 17:41+0000\n"
 "Last-Translator: gogo <trebelnik2@gmail.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
 "Language: hr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2019-10-16 13:36+0000\n"
-"X-Generator: Launchpad (build 186023fa645d8be19d403a76064f0643f510db2f)\n"
+"X-Launchpad-Export-Date: 2020-04-04 15:48+0000\n"
+"X-Generator: Launchpad (build a296f04231dee355be5db73cc878b9e21689a253)\n"
 
 #. Type: text
 #. Description
@@ -455,7 +455,7 @@ msgstr "Kako biste htjeli nastaviti?"
 #. Description
 #: ../ubiquity.templates:66001
 msgid "_Skip"
-msgstr ""
+msgstr "_Preskoči"
 
 #. Type: title
 #. Description
@@ -1632,6 +1632,9 @@ msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
 msgstr ""
+"Instalacija upravljačkih programa treće strane zahtijeva Secure Boot "
+"podešavanje. Kako bi ovo učinili, morate odmah odabrati sigurnosni ključ i "
+"upisati ga kada se sustav ponovno pokrene."
 
 #. Type: text
 #. Description
@@ -1935,7 +1938,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:275001
 msgid "EXPERIMENTAL: Erase disk and use ZFS"
-msgstr ""
+msgstr "EKSPERIMENTALNO: Obriši disk i koristi ZFS"
 
 #. Type: text
 #. Description
@@ -1945,52 +1948,53 @@ msgid ""
 "on all operating systems. This is experimental and may cause data loss. Do "
 "not use on production systems."
 msgstr ""
+"<span foreground=\"darkred\">Upozorenje:</span> Ovo će obrisati sve vaše "
+"datoteke i sve operativne sustave. Ovo je eksperimentalna značajka i može "
+"prouzročiti gubitak podataka. Ovo nemojte koristiti na proizvodnim sustavima."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Advanced Features"
-msgstr ""
+msgstr "Napredne značajke"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:279001
 msgid "None"
-msgstr ""
+msgstr "Nijedna"
 
 #. Type: text
 #. Description
 #. Type: text
 #. Description
 #: ../ubiquity.templates:280001 ../ubiquity.templates:282001
-#, fuzzy
-#| msgid "Connected."
 msgid "None selected"
-msgstr "Povezano."
+msgstr "Ništa odabrano"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:281001
 msgid "Advanced features..."
-msgstr ""
+msgstr "Napredne značajke..."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:283001
 msgid "LVM selected"
-msgstr ""
+msgstr "ULU odabran"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:284001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "ULU i šifriranje odabrano"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "ZFS selected"
-msgstr ""
+msgstr "ZFS odabran"
 
 #. Type: text
 #. Description
@@ -2011,7 +2015,7 @@ msgid ""
 "Disk encryption protects your files in case you lose your computer. It "
 "requires you to enter a security key each time the computer starts up."
 msgstr ""
-"ŠIfriranje diska štiti vaše datoteke u slučaju gubitka računala. Morate "
+"Šifriranje diska štiti vaše datoteke u slučaju gubitka računala. Morate "
 "upisati sigurnosni ključ svaki puta kada pokrenete računalo."
 
 #. Type: text
@@ -2029,7 +2033,7 @@ msgid ""
 "safe place elsewhere."
 msgstr ""
 "<span foreground=\"darkred\">Upozorenje:</span> Ako izgubite ovaj sigurnosni "
-"ključ, svi podaci će biti izgubljeni. Ako je potrebno, zapišite vaš "
+"ključ, svi podaci će biti izgubljeni. Ako je potrebno, zapišite svoj "
 "sigurnosni ključ i držite ga drugdje na sigurnom mjestu."
 
 #. Type: text
@@ -2123,6 +2127,11 @@ msgid ""
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
+"Odabrali ste omogućavanje softvera treće strane kao dijela vaše instalacije, "
+"što za ovaj sustav uključuje upravljačke programe za hardver i/ili grafiku. "
+"Vaš sustav isto tako ima UEFI Secure Boot omogućen. UEFI Secure Boot mora "
+"biti podešen kako bi se ti UEFI Secure Boot upravljački programi treće "
+"strane mogli koristiti."
 
 #. Type: text
 #. Description
@@ -2133,6 +2142,11 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
+"Nakon završetka instalacije, Ubuntu će vam pomoći pri UEFI Secure Boot "
+"podešavanju. Kako bi se osigurali da ste ovu promjenu učinili vi kao "
+"ovlašteni korisnik, a nije učinjena od strane napadača, morate odmah "
+"odabrati lozinku i zatim koristiti istu lozinku nakon ponovnog pokretanja "
+"kako bi potvrdili promjenu."
 
 #. Type: text
 #. Description
@@ -2159,7 +2173,7 @@ msgstr "SecureBoot ključ za MokPW"
 #: ../ubiquity.templates:307001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "particija #%(partid)s kao %(parttype)s koristi se za %(partusage)s"
 
 #. Type: title
 #. Description
@@ -2223,42 +2237,3 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "Uklanjanje paketa"
-
-#~ msgid "Upgrade ${CURDISTRO} to ${VER}"
-#~ msgstr "Nadogradi ${CURDISTRO} na ${VER}"
-
-#~ msgid "Encrypt my home folder"
-#~ msgstr "Šifriraj moju osobnu mapu"
-
-#~ msgid ""
-#~ "After installation completes, Ubuntu will assist you in disabling UEFI "
-#~ "Secure Boot. To ensure that this change is being made by you as an "
-#~ "authorized user, and not by an attacker, you must choose a password now "
-#~ "and then use the same password after reboot to confirm the change."
-#~ msgstr ""
-#~ "Nakon završetka instalacije, Ubuntu će vam pomoći onemogućiti UEFI Secure "
-#~ "Boot. Kako bi bili sigurni da ste tu promjenu učinili vi kao ovlašteni "
-#~ "korisnik, a ne kao napadač, morate odabrati lozinku sada i zatim "
-#~ "upotrijebiti istu lozinku nakon ponovnog pokretanja kako bi potvrdili "
-#~ "promjenu."
-
-#~ msgid ""
-#~ "Installing third-party drivers requires turning off Secure Boot. To do "
-#~ "this, you need to choose a security key now, and enter it when the system "
-#~ "restarts."
-#~ msgstr ""
-#~ "Instalacija upravljačkih programa treće strane zahtijeva isključivanje "
-#~ "Secure Boota. Kako bi to učinili, morate odmah odabrati sigurnosni ključ, "
-#~ "i upisati ga kada se sustav ponovno pokrene."
-
-#~ msgid ""
-#~ "You have chosen to enable third-party software as part of your install, "
-#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
-#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#~ "is not compatible with the use of these third-party drivers."
-#~ msgstr ""
-#~ "Odabrali ste omogućavanje softvera treće strane kao dijela vaše "
-#~ "instalacije, koji za ovaj sustav uključuje upravljačke programe hardvera "
-#~ "za grafiku i/ili bežičnu mrežu. Vaš sustav isto tako ima omogućen UEFI "
-#~ "Secure Boot. UEFI Secure Boot nije kompatibilan s tim upravljačkim "
-#~ "programima treće strane."
