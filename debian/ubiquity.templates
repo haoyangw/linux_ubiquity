@@ -1156,6 +1156,14 @@ Template: ubiquity/text/label_using_rst
 Type: text
 _Description: This computer uses Intel RST (Rapid Storage Technology). You need to turn off RST before installing Ubuntu. For instructions, open this page on a phone or other device: <a href="https://help.ubuntu.com/rst">help.ubuntu.com/rst</a>
 
+Template: ubiquity/text/bitlocker_header
+Type: text
+_Description: Turn off BitLocker
+
+Template: ubiquity/text/label_using_bitlocker
+Type: text
+_Description: This computer uses Windows BitLocker encryption. You need to turn off BitLocker in Windows before installing Ubuntu. For instructions, open this page on a phone or other device: <a href="https://help.ubuntu.com/bitlocker">help.ubuntu.com/bitlocker</a>
+
 Template: ubiquity/text/required_space
 Type: text
 # SIZE is a variable substituted into this string, and may be '3.7 GB'

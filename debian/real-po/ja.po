@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
-"POT-Creation-Date: 2020-04-07 11:35+0100\n"
+"POT-Creation-Date: 2020-04-08 09:24+0100\n"
 "PO-Revision-Date: 2020-03-01 03:06+0000\n"
 "Last-Translator: Shinichirou Yamada <yamada_strong_yamada_nice_64bit@yahoo."
 "co.jp>\n"
@@ -580,7 +580,7 @@ msgstr "削除"
 #. An action, displayed on a button or as a menu item.
 #. Type: text
 #. Description
-#: ../ubiquity.templates:84001 ../ubiquity.templates:301001
+#: ../ubiquity.templates:84001 ../ubiquity.templates:303001
 msgid "Revert"
 msgstr "元に戻す"
 
@@ -1215,7 +1215,7 @@ msgstr "システム設定"
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:174001 ../ubiquity.templates:255001
+#: ../ubiquity.templates:174001 ../ubiquity.templates:257001
 msgid "Welcome"
 msgstr "ようこそ"
 
@@ -1526,9 +1526,25 @@ msgstr ""
 
 #. Type: text
 #. Description
+#: ../ubiquity.templates:226001
+msgid "Turn off BitLocker"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:227001
+msgid ""
+"This computer uses Windows BitLocker encryption. You need to turn off "
+"BitLocker in Windows before installing Ubuntu. For instructions, open this "
+"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
+"\">help.ubuntu.com/bitlocker</a>"
+msgstr ""
+
+#. Type: text
+#. Description
 #. SIZE is a variable substituted into this string, and may be '3.7 GB'
 #. RELEASE is a variable substituted into this string, the Ubuntu flavor'
-#: ../ubiquity.templates:226001
+#: ../ubiquity.templates:228001
 msgid "You need at least ${SIZE} disk space to install ${RELEASE}."
 msgstr ""
 "${RELEASE} のインストールには少なくとも ${SIZE} のディスク容量が必要です。"
@@ -1536,25 +1552,25 @@ msgstr ""
 #. Type: text
 #. Description
 #. SIZE is a variable substituted into this string, and may be '3.7 GB'
-#: ../ubiquity.templates:227001
+#: ../ubiquity.templates:229001
 msgid "This computer has only ${SIZE}."
 msgstr "このコンピューターには ${SIZE} しかありません。"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:228001
+#: ../ubiquity.templates:230001
 msgid "is plugged in to a power source"
 msgstr "電源に接続されていること"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:229001
+#: ../ubiquity.templates:231001
 msgid "is connected to the Internet"
 msgstr "インターネットに接続されていること"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:230001
+#: ../ubiquity.templates:232001
 msgid ""
 "This software is subject to license terms included with its documentation. "
 "Some is proprietary."
@@ -1564,7 +1580,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:231001
+#: ../ubiquity.templates:233001
 msgid ""
 "Install third-party software for graphics and Wi-Fi hardware and additional "
 "media formats"
@@ -1574,61 +1590,61 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:232001
+#: ../ubiquity.templates:234001
 msgid "Download updates while installing ${RELEASE}"
 msgstr "${RELEASE} のインストール中にアップデートをダウンロードする"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:233001
+#: ../ubiquity.templates:235001
 msgid "This saves time after installation."
 msgstr "これにより、インストール後の処理を短縮することができます。"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:234001
+#: ../ubiquity.templates:236001
 msgid "Not available because there is no Internet connection."
 msgstr "インターネットに接続されていないため利用できません。"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:235001
+#: ../ubiquity.templates:237001
 msgid "What apps would you like to install to start with?"
 msgstr "あらかじめどのアプリケーションをインストールしますか？"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:236001
+#: ../ubiquity.templates:238001
 msgid "Which applications would you like to start with?"
 msgstr "あらかじめどちらのアプリケーションを選択しますか？"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:237001
+#: ../ubiquity.templates:239001
 msgid "Minimal installation"
 msgstr "最小インストール"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:238001
+#: ../ubiquity.templates:240001
 msgid "Web browser and basic utilities."
 msgstr "ウェブブラウザーと基本的なユーティリティ"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:239001
+#: ../ubiquity.templates:241001
 msgid "Web browser plus basic utilities and applications."
 msgstr "ウェブブラウザーに基本的なユーティリティとアプリケーション"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:240001
+#: ../ubiquity.templates:242001
 msgid "Normal installation"
 msgstr "通常のインストール"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:241001
+#: ../ubiquity.templates:243001
 msgid "Web browser, utilities, office software, games, and media players."
 msgstr ""
 "ウェブブラウザー、ユーティリティ、オフィスソフトウェア、ゲームにメディアプレ"
@@ -1636,7 +1652,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:242001
+#: ../ubiquity.templates:244001
 msgid ""
 "Web browser, utilities, office software, KDE PIM suite plus additional "
 "internet applications and media players."
@@ -1646,13 +1662,13 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:243001
+#: ../ubiquity.templates:245001
 msgid "Other options"
 msgstr "その他のオプション"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:244001
+#: ../ubiquity.templates:246001
 msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
@@ -1663,25 +1679,25 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:248001
+#: ../ubiquity.templates:250001
 msgid "Layout:"
 msgstr "レイアウト:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:249001
+#: ../ubiquity.templates:251001
 msgid "Variant:"
 msgstr "変種:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:250001
+#: ../ubiquity.templates:252001
 msgid "Below is an image of your current layout:"
 msgstr "以下は現在のレイアウトの画像です:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:251001
+#: ../ubiquity.templates:253001
 msgid ""
 "Select your location, so that the system can use appropriate display "
 "conventions for your country, fetch updates from sites close to you, and set "
@@ -1693,19 +1709,19 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:252001
+#: ../ubiquity.templates:254001
 msgid "Time Zone:"
 msgstr "タイムゾーン:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:253001
+#: ../ubiquity.templates:255001
 msgid "Region:"
 msgstr "地域："
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:254001
+#: ../ubiquity.templates:256001
 msgid "[type here to change]"
 msgstr "[変更するにはここに入力]"
 
@@ -1713,14 +1729,14 @@ msgstr "[変更するにはここに入力]"
 #. Description
 #. OS is a variable substituted into this string, and may be 'Windows 7'
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:257001
+#: ../ubiquity.templates:259001
 msgid "Replace ${OS} with ${DISTRO}"
 msgstr "${OS}を${DISTRO}で置き換える"
 
 #. Type: text
 #. Description
 #. OS is a variable substituted into this string, and may be 'Windows 7'
-#: ../ubiquity.templates:257001
+#: ../ubiquity.templates:259001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all of your "
 "${OS} programs, documents, photos, music, and any other files."
@@ -1732,7 +1748,7 @@ msgstr ""
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
 #. OS is a variable substituted into this string, and may be 'Windows 7'
-#: ../ubiquity.templates:258001
+#: ../ubiquity.templates:260001
 msgid "Install ${DISTRO} alongside ${OS}"
 msgstr "${DISTRO} を ${OS} とは別にインストール"
 
@@ -1744,8 +1760,8 @@ msgstr "${DISTRO} を ${OS} とは別にインストール"
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:258001 ../ubiquity.templates:259001
-#: ../ubiquity.templates:262001 ../ubiquity.templates:267001
+#: ../ubiquity.templates:260001 ../ubiquity.templates:261001
+#: ../ubiquity.templates:264001 ../ubiquity.templates:269001
 msgid ""
 "Documents, music, and other personal files will be kept. You can choose "
 "which operating system you want each time the computer starts up."
@@ -1757,20 +1773,20 @@ msgstr ""
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
 #. OS is a variable substituted into this string, and may be 'Windows 7'
-#: ../ubiquity.templates:259001
+#: ../ubiquity.templates:261001
 msgid "Install ${DISTRO} inside ${OS}"
 msgstr "${DISTRO} を ${OS} の一部としてインストール"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:260001
+#: ../ubiquity.templates:262001
 msgid "Something else"
 msgstr "それ以外"
 
 #. Type: text
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:260001
+#: ../ubiquity.templates:262001
 msgid ""
 "You can create or resize partitions yourself, or choose multiple partitions "
 "for ${DISTRO}."
@@ -1781,14 +1797,14 @@ msgstr ""
 #. Type: text
 #. Description
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:261001
+#: ../ubiquity.templates:263001
 msgid "Erase ${CURDISTRO} and reinstall"
 msgstr "${CURDISTRO}を削除して再インストール"
 
 #. Type: text
 #. Description
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:261001
+#: ../ubiquity.templates:263001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your "
 "${CURDISTRO} programs, documents, photos, music, and any other files."
@@ -1801,7 +1817,7 @@ msgstr ""
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
 #. VER is a variable substituted into this string, and may be '11.04'
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:262001
+#: ../ubiquity.templates:264001
 msgid "Install ${DISTRO} ${VER} alongside ${CURDISTRO}"
 msgstr "${DISTRO} ${VER} を ${CURDISTRO} と併用可能な形でインストール"
 
@@ -1811,13 +1827,13 @@ msgstr "${DISTRO} ${VER} を ${CURDISTRO} と併用可能な形でインスト�
 #. Type: text
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:263001 ../ubiquity.templates:266001
+#: ../ubiquity.templates:265001 ../ubiquity.templates:268001
 msgid "Erase disk and install ${DISTRO}"
 msgstr "ディスクを削除して${DISTRO}をインストール"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:263001
+#: ../ubiquity.templates:265001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete any files on "
 "the disk."
@@ -1827,7 +1843,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:264001
+#: ../ubiquity.templates:266001
 msgid "Erase everything and reinstall"
 msgstr "完全に削除して再インストール"
 
@@ -1835,7 +1851,7 @@ msgstr "完全に削除して再インストール"
 #. Description
 #. OS is a variable substituted into this string, and may be 'Windows 7'
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:264001
+#: ../ubiquity.templates:266001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your "
 "programs, documents, photos, music, and other files in both ${OS} and "
@@ -1847,13 +1863,13 @@ msgstr ""
 #. Type: text
 #. Description
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:265001
+#: ../ubiquity.templates:267001
 msgid "Reinstall ${CURDISTRO}"
 msgstr "${CURDISTRO}の再インストール"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:265001
+#: ../ubiquity.templates:267001
 msgid ""
 "Documents, music, and other personal files will be kept. Installed software "
 "will be kept where possible. System-wide settings will be cleared."
@@ -1863,7 +1879,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:266001
+#: ../ubiquity.templates:268001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your "
 "programs, documents, photos, music, and any other files in all operating "
@@ -1875,14 +1891,14 @@ msgstr ""
 #. Type: text
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:267001
+#: ../ubiquity.templates:269001
 msgid "Install ${DISTRO} alongside them"
 msgstr "${DISTRO} をこれらと併用可能な形でインストール"
 
 #. Type: text
 #. Description
 #. OS is a variable substituted into this string, and may be 'Windows 7'
-#: ../ubiquity.templates:268001
+#: ../ubiquity.templates:270001
 msgid "This computer currently has ${OS} on it. What would you like to do?"
 msgstr ""
 "コンピューターには ${OS} がインストールされています。どのようにしますか？"
@@ -1891,7 +1907,7 @@ msgstr ""
 #. Description
 #. OS1 is a variable substituted into this string, and may be 'Windows 7'
 #. OS2 is a variable substituted into this string, and may be 'Mac OS X'
-#: ../ubiquity.templates:269001
+#: ../ubiquity.templates:271001
 msgid ""
 "This computer currently has ${OS1} and ${OS2} on it. What would you like to "
 "do?"
@@ -1901,7 +1917,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:270001
+#: ../ubiquity.templates:272001
 msgid ""
 "This computer currently has multiple operating systems on it. What would you "
 "like to do?"
@@ -1910,7 +1926,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:271001
+#: ../ubiquity.templates:273001
 msgid ""
 "This computer currently has no detected operating systems. What would you "
 "like to do?"
@@ -1920,37 +1936,37 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:272001
+#: ../ubiquity.templates:274001
 msgid "Before:"
 msgstr "前 :"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:273001
+#: ../ubiquity.templates:275001
 msgid "After:"
 msgstr "後 :"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:274001
+#: ../ubiquity.templates:276001
 msgid "Encrypt the new ${RELEASE} installation for security"
 msgstr "安全のため新しい${RELEASE}のインストールを暗号化する"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:275001
+#: ../ubiquity.templates:277001
 msgid "You will choose a security key in the next step."
 msgstr "セキュリティキーは次のステップで選択します。"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:276001
+#: ../ubiquity.templates:278001
 msgid "Use LVM with the new ${RELEASE} installation"
 msgstr "新しい${RELEASE}のインストールにLVMを使用する"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:277001
+#: ../ubiquity.templates:279001
 msgid ""
 "This will set up Logical Volume Management. It allows taking snapshots and "
 "easier partition resizing."
@@ -1960,13 +1976,13 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:278001
+#: ../ubiquity.templates:280001
 msgid "EXPERIMENTAL: Erase disk and use ZFS"
 msgstr "実験的機能: ディスクを消去してZFSを使用する"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:279001
+#: ../ubiquity.templates:281001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your files "
 "on all operating systems. This is experimental and may cause data loss. Do "
@@ -1978,13 +1994,13 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:281001
+#: ../ubiquity.templates:283001
 msgid "Advanced Features"
 msgstr "高度な機能"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:282001
+#: ../ubiquity.templates:284001
 msgid "None"
 msgstr "なし"
 
@@ -1992,49 +2008,49 @@ msgstr "なし"
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:283001 ../ubiquity.templates:285001
+#: ../ubiquity.templates:285001 ../ubiquity.templates:287001
 msgid "None selected"
 msgstr "何も選択していません"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:284001
+#: ../ubiquity.templates:286001
 msgid "Advanced features..."
 msgstr "高度な機能..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:286001
+#: ../ubiquity.templates:288001
 msgid "LVM selected"
 msgstr "LVMを選択しました"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:287001
+#: ../ubiquity.templates:289001
 msgid "LVM and encryption selected"
 msgstr "LVMと暗号化を選択しました"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:288001
+#: ../ubiquity.templates:290001
 msgid "ZFS selected"
 msgstr "ZFSを選択しました"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:289001
+#: ../ubiquity.templates:291001
 msgid "Confirm the security key:"
 msgstr "セキュリティキーを確認する:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:290001
+#: ../ubiquity.templates:292001
 msgid "Choose a security key:"
 msgstr "セキュリティキーの選択:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:291001
+#: ../ubiquity.templates:293001
 msgid ""
 "Disk encryption protects your files in case you lose your computer. It "
 "requires you to enter a security key each time the computer starts up."
@@ -2044,13 +2060,13 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:292001
+#: ../ubiquity.templates:294001
 msgid "Any files outside of ${RELEASE} will not be encrypted."
 msgstr "${RELEASE}以外のファイルはどれも暗号化されません。"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:293001
+#: ../ubiquity.templates:295001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> If you lose this security key, "
 "all data will be lost. If you need to, write down your key and keep it in a "
@@ -2062,61 +2078,61 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:294001
+#: ../ubiquity.templates:296001
 msgid "For more security:"
 msgstr "より安全にするには:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:295001
+#: ../ubiquity.templates:297001
 msgid "Overwrite empty disk space"
 msgstr "空きディスクスペースを上書きする"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:296001
+#: ../ubiquity.templates:298001
 msgid "The installation may take much longer."
 msgstr "このインストールは時間がかかるかもしれません。"
 
 #. Type: text
 #. description
-#: ../ubiquity.templates:297001
+#: ../ubiquity.templates:299001
 msgid "LVM..."
 msgstr "LVM..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:298001
+#: ../ubiquity.templates:300001
 msgid "Volume groups:"
 msgstr "ボリュームグループ:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:299001
+#: ../ubiquity.templates:301001
 msgid "Encryption Options"
 msgstr "暗号化オプション"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:300001
+#: ../ubiquity.templates:302001
 msgid "Physical volumes:"
 msgstr "物理ボリューム:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:302001
+#: ../ubiquity.templates:304001
 msgid "Encrypt this partition (LUKS)"
 msgstr "このパーティションを暗号化(LUKS)"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:303001
+#: ../ubiquity.templates:305001
 msgid "MB"
 msgstr "MB"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:304001
+#: ../ubiquity.templates:306001
 msgid ""
 "Logical Volume Management (LVM) lets ${RELEASE} treat multiple physical "
 "volumes as a single volume."
@@ -2126,25 +2142,25 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:305001
+#: ../ubiquity.templates:307001
 msgid "Logical Volume Management"
 msgstr "論理ボリューム管理"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:306001
+#: ../ubiquity.templates:308001
 msgid "Encryption options..."
 msgstr "暗号化オプション..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:307001
+#: ../ubiquity.templates:309001
 msgid "UEFI Secure Boot"
 msgstr "UEFI セキュアブート"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:308001
+#: ../ubiquity.templates:310001
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or wi-fi "
@@ -2158,7 +2174,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:308001
+#: ../ubiquity.templates:310001
 msgid ""
 "After installation completes, Ubuntu will assist you in configuring UEFI "
 "Secure Boot. To ensure that this change is being made by you as an "
@@ -2171,7 +2187,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:308001
+#: ../ubiquity.templates:310001
 msgid ""
 "<span foreground=\"darkred\">Warning</span>: If you choose not to install "
 "these drivers, or if you proceed but do not confirm the password upon "
@@ -2185,13 +2201,13 @@ msgstr ""
 
 #. Type: password
 #. Description
-#: ../ubiquity.templates:309001
+#: ../ubiquity.templates:311001
 msgid "SecureBoot key for MokPW"
 msgstr "MokPWのセキュアブートキー"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:310001
+#: ../ubiquity.templates:312001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
 msgstr ""
