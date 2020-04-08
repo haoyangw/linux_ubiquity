@@ -6,7 +6,18 @@ ubiquity (20.04.10) UNRELEASED; urgency=medium
   [ Jean-Baptiste Lallement ]
   * zsys-setup: Make /boot/grub world-readable.
 
- -- Jean-Baptiste Lallement <jean-baptiste.lallement@ubuntu.com>  Sun, 05 Apr 2020 09:50:29 +0200
+  [ Iain Lane ]
+  * The following two changes are *not* exposed. They are mainly to extract
+    the strings for translators to work on. A followup upload will expose the
+    UI when necessary.
+  * Add the UI for a "Turn off RST" page.
+    It's not hooked up yet - this is waiting for another change, but we can
+    get on with translating it.
+  * Add the UI for a "you need to disable Bitlocker" page.
+    As in the previous commit, this is disabled unless a special environment
+    variable is set.
+
+ -- Iain Lane <iain.lane@canonical.com>  Wed, 08 Apr 2020 17:19:04 +0100
 
 ubiquity (20.04.9) focal; urgency=medium
 
