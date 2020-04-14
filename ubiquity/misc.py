@@ -311,6 +311,7 @@ def partition_to_disk(partition):
     udevadm_disk = udevadm_info(['-p', disk_syspath])
     return udevadm_disk.get('DEVNAME', partition)
 
+
 @raise_privileges
 def is_bitlocker_partition_encrypted(devpath):
     """Check if partition is BitLocker encryption."""
@@ -327,6 +328,7 @@ def is_bitlocker_partition_encrypted(devpath):
             if 'TYPE' in name and 'BitLocker' in value[1:-1]:
                 return True
     return False
+
 
 def is_boot_device_removable(boot=None):
     if boot:
