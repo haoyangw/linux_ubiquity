@@ -436,7 +436,9 @@ class PageGtk(PageBase):
         return False
 
     def plugin_on_back_clicked(self):
-        if self.current_page in [self.page_auto, self.page_crypto]:
+        if self.current_page in [self.page_auto,
+                                 self.page_bitlocker,
+                                 self.page_crypto]:
             title = self.controller.get_string(self.plugin_title)
             self.controller._wizard.page_title.set_markup(
                 '<span size="xx-large">%s</span>' % title)
