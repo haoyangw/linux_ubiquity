@@ -467,8 +467,6 @@ class Page(plugin.Plugin):
             self.db.subst(template, 'RELEASE', release.name)
 
     def should_show_rst_page(self):
-        # XXX: replace this with proper detection logic; refer to
-        # setup_sufficient_space()
         search = '/sys/module/ahci/drivers/pci:ahci/*/remapped_nvme'
         for remapped_nvme in glob.glob(search):
             with open(remapped_nvme, 'r') as f:
