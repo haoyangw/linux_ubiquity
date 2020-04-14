@@ -43,6 +43,7 @@ OEM = False
 class PreparePageBase(plugin.PluginUI):
     plugin_title = 'ubiquity/text/prepare_heading_label'
     download_updates = True
+    download_updates_enabled = True
 
     def __init__(self, *args, **kwargs):
         plugin.PluginUI.__init__(self)
@@ -54,6 +55,7 @@ class PreparePageBase(plugin.PluginUI):
             self.download_updates = self.get_download_updates()
         self.prepare_network_connection.set_state(state)
         self.enable_download_updates(state)
+        self.download_updates_enabled = state
         if not state:
             self.set_download_updates(False)
         else:
@@ -439,6 +441,8 @@ class Page(plugin.Plugin):
                 self.ui.set_using_secureboot(True)
 
         self.ui.download_updates = self.db.get('ubiquity/download_updates') == 'true'
+        if self.ui.download_updates_enabled:
+            self.ui.set_download_updates(self.ui.download_updates)
         minimal_install = self.db.get('ubiquity/minimal_install') == 'true'
         self.ui.set_minimal_install(minimal_install)
         self.apply_debconf_branding()
