@@ -1,8 +1,16 @@
 ubiquity (20.04.11) UNRELEASED; urgency=medium
 
+  [ Shih-Yuan Lee (FourDollars) ]
   * Add the detection logic for Intel RST RAID.
 
- -- Shih-Yuan Lee (FourDollars) <sylee@canonical.com>  Fri, 10 Apr 2020 17:44:15 +0800
+  [ Iain Lane ]
+  * ubi-partman: Make 'back' work from the RST page.  Previously it went back
+    to the prepare page. We actually want to go back to the partitioning page.
+  * Implement bitlocker UI. Check if a partition has type 'BitLocker', and
+    show the error page if it does and we're trying to resize.  Thanks to
+    Woodrow Shen and Shih-Yuan Lee for their work here too.
+
+ -- Iain Lane <iain.lane@canonical.com>  Tue, 14 Apr 2020 13:35:53 +0100
 
 ubiquity (20.04.10) focal; urgency=medium
 
