@@ -1,3 +1,74 @@
+base-installer (1.158ubuntu7) focal; urgency=medium
+
+  * Fix testsuite.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 15 Apr 2020 13:26:55 +0100
+
+base-installer (1.158ubuntu6) focal; urgency=medium
+
+  * Update kernel flavours to the ones currently offered. Filter out
+    non-existent flavours. Filter out transitional 18.04 flavours. Filter
+    out single ABI kernels. LP: #1871523
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 14 Apr 2020 23:47:21 +0100
+
+base-installer (1.158ubuntu5) eoan; urgency=medium
+
+  * Use link_in_boot true on all Ubuntu arches.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 23 Apr 2019 12:29:54 +0100
+
+base-installer (1.158ubuntu4) yakkety; urgency=medium
+
+  * Use the generic kernel for the powerpc64 flavor (LP: #1625368)
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Mon, 19 Sep 2016 15:44:51 -0600
+
+base-installer (1.158ubuntu3) yakkety; urgency=medium
+
+  * Tolerate omission of leading "deb " in apt-setup/local0/repository
+    (based on patch by Lars Kollstedt; LP: #1512347).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 04 May 2016 00:43:55 +0100
+
+base-installer (1.158ubuntu2) xenial; urgency=high
+
+  * Fix s390x kernels.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Mon, 25 Jan 2016 17:33:27 +0000
+
+base-installer (1.158ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host and apt-setup/security_path) as
+      well as the unadorned suite; also -proposed if apt-setup/proposed is
+      true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armhf/keystone, armhf/omap, and armhf/omap4 subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+    - Move some kernel installation support code from bootstrap-base to
+      base-installer, and allow live-installer to override the title
+      template used by that.
+    - Add powerpc/e500 and powerpc/e500mc subarchitectures.
+    - Add overlay archive support.
+  * Fix up architecture tests to still pass with less delta from Debian.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Tue, 08 Dec 2015 10:25:44 -0500
+
 base-installer (1.158) unstable; urgency=medium
 
   [ Cyril Brulebois ]
@@ -108,6 +179,49 @@ base-installer (1.145) unstable; urgency=medium
 
  -- Cyril Brulebois <kibi@debian.org>  Fri, 14 Mar 2014 14:12:18 +0100
 
+base-installer (1.144ubuntu2) wily; urgency=medium
+
+  * library.sh: Properly handle the case where there is no
+    overlay_early_apt_pkg_install.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Fri, 03 Jul 2015 22:15:26 -0400
+
+base-installer (1.144ubuntu1) trusty; urgency=medium
+
+  [ Colin Watson ]
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host and apt-setup/security_path) as
+      well as the unadorned suite; also -proposed if apt-setup/proposed is
+      true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armhf/keystone, armhf/omap, and armhf/omap4 subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+    - Move some kernel installation support code from bootstrap-base to
+      base-installer, and allow live-installer to override the title
+      template used by that.
+    - Add powerpc/e500 and powerpc/e500mc subarchitectures.
+    - Add overlay archive support.
+    - Add arm64 and ppc64el architectures.
+
+  [ dann frazier ]
+  * Add arm64 kernel selection tests (LP: #1284712).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 Feb 2014 14:01:50 +0000
+
 base-installer (1.144) unstable; urgency=medium
 
   [ Colin Watson ]
@@ -125,6 +239,52 @@ base-installer (1.144) unstable; urgency=medium
   * Add POWER7+ and POWER8 support to powerpc64.
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 27 Feb 2014 10:15:15 +0000
+
+base-installer (1.143ubuntu2) trusty; urgency=medium
+
+  * Cherry-pick POWER7+ and POWER8 support from Debian for powerpc64.
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Tue, 25 Feb 2014 17:53:44 -0700
+
+base-installer (1.143ubuntu1) trusty; urgency=medium
+
+  [ Colin Watson ]
+  * Reverse lots of our delta against Debian relating to architectures no
+    longer supported in Ubuntu (armel, hppa, ia64, sparc), to make merging
+    from Debian less painful.
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host and apt-setup/security_path) as
+      well as the unadorned suite; also -proposed if apt-setup/proposed is
+      true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armhf/keystone, armhf/omap, and armhf/omap4 subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+    - Move some kernel installation support code from bootstrap-base to
+      base-installer, and allow live-installer to override the title
+      template used by that.
+    - Add powerpc/e500 and powerpc/e500mc subarchitectures.
+    - Add overlay archive support.
+    - Add ppc64el architecture.
+  * Remove code for some old Ubuntu i386 kernel names that no longer exist.
+
+  [ dann frazier ]
+  * Add arm64 kernel detection (LP: #1263756).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 14 Feb 2014 14:55:53 +0000
 
 base-installer (1.143) unstable; urgency=medium
 
@@ -317,6 +477,162 @@ base-installer (1.123) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Tue, 03 Apr 2012 19:36:14 -0300
 
+base-installer (1.122ubuntu21) trusty; urgency=medium
+
+  * Cherry-pick from trunk:
+    - pkgdetails.c: Only interpret percentages following whitespace, to cope
+      with GNU wget outputting the local file name (which may contain "%"
+      due to URL-encoding) after it finishes the download (LP: #1172101).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 07 Feb 2014 16:38:27 +0000
+
+base-installer (1.122ubuntu20) trusty; urgency=medium
+
+  * Add ppc64el support.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 31 Jan 2014 10:06:42 +0000
+
+base-installer (1.122ubuntu19) trusty; urgency=low
+
+  * Merge in overlay archive support (LP: #1250930)
+  * Merge in Dann Frazier's local0 overloading patch  (LP: #1250930)
+  * Add keystone to allowed kernels list for armhf
+  
+ -- Michael Casadevall <mcasadevall@ubuntu.com>  Thu, 02 Jan 2014 06:07:21 -0500
+
+base-installer (1.122ubuntu17) saucy; urgency=low
+
+  * Add generic-lpae the the allowed list of subarches in armhf/armel.
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Tue, 10 Sep 2013 15:15:59 -0400
+
+base-installer (1.122ubuntu16) saucy; urgency=low
+
+  * Install the signed kernels on any 64bit UEFI machine. (LP: #1184297)
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Fri, 19 Jul 2013 11:30:15 -0400
+
+base-installer (1.122ubuntu15) raring; urgency=low
+
+  * Replace "highbank" flavor with "generic" (LP: #1166597)
+
+ -- dann frazier <dann.frazier@canonical.com>  Tue, 09 Apr 2013 00:01:08 -0600
+
+base-installer (1.122ubuntu14) raring; urgency=low
+
+  [ Ben Collins ]
+  * Add powerpc e500 and e500mc kernel detection.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 16 Nov 2012 16:02:12 +0000
+
+base-installer (1.122ubuntu13) quantal; urgency=low
+
+  * Consider signed images in kernel_update_list and install_kernel_linux
+    (LP: #1067250).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 16 Oct 2012 10:38:12 +0100
+
+base-installer (1.122ubuntu12) quantal; urgency=low
+
+  * On amd64/efi, install a signed kernel if the SecureBoot variable is set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 09 Oct 2012 13:52:30 +0100
+
+base-installer (1.122ubuntu11) quantal; urgency=low
+
+  * Move debconf templates relating to kernel installation from
+    bootstrap-base to base-installer (LP: #1049011).
+  * Allow live-installer to override the title template used by kernel
+    installation code.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 11 Sep 2012 10:30:40 +0100
+
+base-installer (1.122ubuntu10) quantal; urgency=low
+
+  * Move /usr/lib/base-installer/kernel.sh from bootstrap-base to
+    base-installer (LP: #1028453).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 09 Sep 2012 13:13:49 +0100
+
+base-installer (1.122ubuntu9) quantal; urgency=low
+
+  * Cherry-pick from upstream (Ben Hutchings):
+    - base-installer/kernel/tests: Fix regex syntax error in runtests.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 07 Sep 2012 12:15:22 +0100
+
+base-installer (1.122ubuntu8) quantal; urgency=low
+
+  * Add highbank support
+
+ -- Michael Casadevall <mcasadevall@ubuntu.com>  Wed, 16 May 2012 11:25:53 -0400
+
+base-installer (1.122ubuntu7) precise; urgency=low
+
+  * Backport from upstream (Joey Hess):
+    - Add missing semicolon to /etc/apt/apt.conf.d/00CDMountPoint.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 08 Apr 2012 09:54:41 +0100
+
+base-installer (1.122ubuntu6) precise; urgency=low
+
+  * Use -smp for both powerpc and powerpc64 variants in Ubuntu.
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Tue, 20 Mar 2012 11:02:40 -0600
+
+base-installer (1.122ubuntu5) precise; urgency=low
+
+  * Correct test-suite to actually pass
+
+ -- Michael Casadevall <mcasadevall@ubuntu.com>  Fri, 17 Feb 2012 12:53:41 -0800
+
+base-installer (1.122ubuntu4) precise; urgency=low
+
+  * Add armadaxp to base-installer (LP: #934451)
+
+ -- Michael Casadevall <mcasadevall@ubuntu.com>  Fri, 17 Feb 2012 11:49:03 -0800
+
+base-installer (1.122ubuntu3) precise; urgency=low
+
+  * "Fix" mx5 test results to pass (we don't actually use this
+    subarch in Ubuntu's d-i right now, so the test is meaningless).
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Thu, 15 Dec 2011 10:28:43 -0700
+
+base-installer (1.122ubuntu2) precise; urgency=low
+
+  * Move kernel/tests/armhf/* to armel/, and symlink armhf to armel.
+  * Symlink kernel/armhf.sh to kernel/armel.sh, to match above change.
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Thu, 15 Dec 2011 10:08:57 -0700
+
+base-installer (1.122ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host and apt-setup/security_path) as
+      well as the unadorned suite; also -proposed if apt-setup/proposed is
+      true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51, armel/dove, armel/omap, and armel/omap4
+      subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 21 Nov 2011 13:45:55 +0000
+
 base-installer (1.122) unstable; urgency=low
 
   [ Joey Hess ]
@@ -350,6 +666,33 @@ base-installer (1.122) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Mon, 21 Nov 2011 13:32:00 +0000
 
+base-installer (1.121ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host and apt-setup/security_path) as
+      well as the unadorned suite; also -proposed if apt-setup/proposed is
+      true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51, armel/dove, armel/omap, and armel/omap4
+      subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 25 Oct 2011 01:19:23 +0100
+
 base-installer (1.121) unstable; urgency=low
 
   [ Colin Watson ]
@@ -382,6 +725,53 @@ base-installer (1.120) unstable; urgency=low
     trying reading from it.
 
  -- Otavio Salvador <otavio@debian.org>  Sun, 24 Jul 2011 00:20:08 +0200
+
+base-installer (1.119ubuntu4) oneiric; urgency=low
+
+  * Honour apt-setup/security_path when constructing initial security
+    entries in sources.list (LP: #820306).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 16 Aug 2011 10:53:17 +0100
+
+base-installer (1.119ubuntu3) oneiric; urgency=low
+
+  * Adjust for Linux 3.0.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 16 Jun 2011 20:54:48 +0100
+
+base-installer (1.119ubuntu2) oneiric; urgency=low
+
+  * Added omap4 subarchitecture
+
+ -- Michael Casadevall <mcasadevall@ubuntu.com>  Thu, 16 Jun 2011 19:19:27 +0000
+
+base-installer (1.119ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51, armel/dove, and armel/omap subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+    - Run dpkg with --force-unsafe-io during installation.
+  * Explicitly drop code supporting -386 kernels, which were dropped from
+    Ubuntu some time ago.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 26 May 2011 15:54:12 +0100
 
 base-installer (1.119) unstable; urgency=low
 
@@ -438,6 +828,39 @@ base-installer (1.117) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 24 Apr 2011 08:43:29 +0200
 
+base-installer (1.116ubuntu2) natty; urgency=low
+
+  [ Hsin-Yi, Chen ]
+  * Support AMD CPU family 18 (LP: #760490).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 14 Apr 2011 18:07:46 +0100
+
+base-installer (1.116ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian (LP: #724822).  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51, armel/dove, and armel/omap subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+    - Run dpkg with --force-unsafe-io during installation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 25 Feb 2011 10:22:02 +0000
+
 base-installer (1.116) unstable; urgency=low
 
   [ Colin Watson ]
@@ -448,6 +871,33 @@ base-installer (1.116) unstable; urgency=low
     DEBOOTSTRAP_CHECKSUM_FIELD environment variable.
 
  -- Joey Hess <joeyh@debian.org>  Mon, 21 Feb 2011 20:26:59 -0400
+
+base-installer (1.115ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51, armel/dove, and armel/omap subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+    - Support AMD CPU family 20.
+    - Run dpkg with --force-unsafe-io during installation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 31 Jan 2011 14:38:47 +0000
 
 base-installer (1.115) unstable; urgency=low
 
@@ -465,6 +915,44 @@ base-installer (1.115) unstable; urgency=low
   * Telugu (te.po) by Arjuna Rao Chavala
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 24 Dec 2010 19:08:53 -0200
+
+base-installer (1.114ubuntu3) natty; urgency=low
+
+  * Run dpkg with --force-unsafe-io during installation; syncing is
+    unnecessary in this context and can slow things down quite a bit.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Jan 2011 12:39:20 -0600
+
+base-installer (1.114ubuntu2) natty; urgency=low
+
+  * Support AMD CPU family 20 (thanks, Keng-Yü Lin; LP: #676838).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 06 Jan 2011 22:24:50 +0000
+
+base-installer (1.114ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51, armel/dove, and armel/omap subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Nov 2010 10:07:26 +0000
 
 base-installer (1.114) unstable; urgency=low
 
@@ -486,6 +974,31 @@ base-installer (1.114) unstable; urgency=low
   * Kazakh (kk.po) by Baurzhan Muftakhidinov
 
  -- Otavio Salvador <otavio@ossystems.com.br>  Sat, 13 Nov 2010 08:58:32 -0200
+
+base-installer (1.113ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51, armel/dove, and armel/omap subarchitectures.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 21 Oct 2010 16:29:45 +0100
 
 base-installer (1.113) unstable; urgency=low
 
@@ -572,6 +1085,51 @@ base-installer (1.108) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 10 Jul 2010 20:23:41 +0200
 
+base-installer (1.107ubuntu3) maverick; urgency=low
+
+  * Backport from trunk:
+    - Move base-installer/install-recommends from bootstrap-base.templates
+      to base-installer.templates.
+
+ -- Cody A.W. Somerville <cody.somerville@canonical.com>  Wed, 29 Sep 2010 11:20:54 +0100
+
+base-installer (1.107ubuntu2) maverick; urgency=low
+
+  * Backport from trunk:
+    - Set Dir::Media::MountPath to /media/cdrom as well as
+      Acquire::cdrom::mount, as otherwise apt doesn't consistently read from
+      the right one.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 22 Sep 2010 13:28:28 +0100
+
+base-installer (1.107ubuntu1) maverick; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51, armel/dove, and armel/omap subarchitectures.
+    - Prefer PAE kernels on machines with >3GB of RAM.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+    - Add base-installer/kernel/backports-modules template, which may be
+      preseeded to install selected linux-backports-modules-* packages.
+  * Drop patch to ignore Recommends while installing the kernel, superseded
+    by a more general change upstream.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 19 May 2010 12:06:04 +0100
+
 base-installer (1.107) unstable; urgency=low
 
   [ Frans Pop ]
@@ -649,6 +1207,74 @@ base-installer (1.104) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed, 23 Dec 2009 00:20:24 +0100
 
+base-installer (1.103ubuntu7) lucid; urgency=low
+
+  * Add armel/omap subarchitecture.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 13 Apr 2010 14:28:26 +0100
+
+base-installer (1.103ubuntu6) lucid; urgency=low
+
+  * Handle armel metapackages in ordering hack (imx51, dove, and omap).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 30 Mar 2010 10:21:10 +0100
+
+base-installer (1.103ubuntu5) lucid; urgency=low
+
+  * Add support for preempt kernel flavour on amd64 (LP: #541625).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 19 Mar 2010 10:06:10 +0000
+
+base-installer (1.103ubuntu4) lucid; urgency=low
+
+  * Add base-installer/kernel/backports-modules template, which may be
+    preseeded to install selected linux-backports-modules-* packages
+    (LP: #526422).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 23 Feb 2010 17:45:53 +0000
+
+base-installer (1.103ubuntu3) lucid; urgency=low
+
+  * Backport from trunk:
+    - Ensure that Acquire::cdrom::AutoDetect is disabled when running
+      apt-cdrom.  We bind-mount /target/cdrom, so apt's new libudev-based
+      autodetection isn't needed during installation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 04 Feb 2010 12:51:40 -0800
+
+base-installer (1.103ubuntu2) lucid; urgency=low
+
+  * Explicitly ignore Recommends while installing the kernel. We don't want
+    to install bootloaders at this point.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 04 Dec 2009 15:04:25 +0000
+
+base-installer (1.103ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51 and armel/dove subarchitectures.
+    - Prefer PAE kernels on machines with >3GB of RAM.
+    - Install kernel headers to match the kernel. This may be overridden by
+      setting base-installer/kernel/headers to false.
+  * Remove all traces of lpia, which is being decommissioned (see
+    https://blueprints.launchpad.net/ubuntu/+spec/mobile-lucid-lpia-future).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 03 Dec 2009 12:21:27 +0000
+
 base-installer (1.103) unstable; urgency=low
 
   [ Aurelien Jarno ]
@@ -696,6 +1322,36 @@ base-installer (1.103) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Mon, 16 Nov 2009 14:05:24 +0100
 
+base-installer (1.102ubuntu2) karmic; urgency=low
+
+  * Install kernel headers to match the kernel (LP: #413135). This may be
+    overridden by setting base-installer/kernel/headers to false.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 13 Oct 2009 20:47:08 +0100
+
+base-installer (1.102ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian (STANZAS addition fixes LP: #435376).
+    Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51 and armel/dove subarchitectures.
+    - Prefer PAE kernels on machines with >3GB of RAM.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 23 Sep 2009 16:47:35 +0100
+
 base-installer (1.102) unstable; urgency=low
 
   [ Frans Pop ]
@@ -715,6 +1371,51 @@ base-installer (1.102) unstable; urgency=low
   * Italian (it.po) by Milo Casagrande
 
  -- Frans Pop <fjp@debian.org>  Tue, 04 Aug 2009 20:13:45 +0200
+
+base-installer (1.101ubuntu5) karmic; urgency=low
+
+  * Use DMI information if possible to determine memory size (LP: #413135).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 23 Sep 2009 16:24:16 +0100
+
+base-installer (1.101ubuntu4) karmic; urgency=low
+
+  * Prefer PAE kernels on machines with >3GB of RAM (LP: #413135).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 24 Aug 2009 13:26:20 +0100
+
+base-installer (1.101ubuntu3) karmic; urgency=low
+
+  * Added support for the Marvell dove SoC (LP: #409238)
+
+ -- Michael Casadevall <mcasadevall@ubuntu.com>  Mon, 24 Aug 2009 12:30:29 +0100
+
+base-installer (1.101ubuntu2) karmic; urgency=low
+
+  * Adjust for new PAE kernel package naming on i386.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 25 Jun 2009 16:25:00 +0100
+
+base-installer (1.101ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51 subarchitecture.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Jun 2009 17:25:16 +0100
 
 base-installer (1.101) unstable; urgency=low
 
@@ -741,6 +1442,36 @@ base-installer (1.100) unstable; urgency=low
   * Slovak (sk.po) by Ivan Masár
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 02 Jun 2009 13:56:52 +0100
+
+base-installer (1.99ubuntu2) karmic; urgency=low
+
+  * Use block-attr from di-utils 1.68.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 12 May 2009 17:31:26 +0100
+
+base-installer (1.99ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Write out the resume partition as a UUID if possible.
+    - Install busybox-initramfs rather than busybox.
+    - Revert Joey's patch to call base-installer.d hooks after running
+      debootstrap, which broke console-setup's expectation of being able to
+      insert its configuration file into /target before console-setup is
+      installed by debootstrap.
+    - Add armel/imx51 subarchitecture.
+    - Silently skip non-existent devices in /proc/swaps.
+  * Use -ia64 kernel across the board on ia64.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 29 Apr 2009 16:51:19 +0100
 
 base-installer (1.99) unstable; urgency=low
 
@@ -785,6 +1516,77 @@ base-installer (1.99) unstable; urgency=low
   * Wolof (wo.po) by Mouhamadou Mamoune Mbacke
 
  -- Martin Michlmayr <tbm@cyrius.com>  Fri, 27 Mar 2009 18:00:30 +0100
+
+base-installer (1.98ubuntu7) jaunty; urgency=low
+
+  * Add linux-lpia to kernel_update_list metapackage ordering hack
+    (LP: #359174).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 Apr 2009 12:22:12 +0100
+
+base-installer (1.98ubuntu6) jaunty; urgency=low
+
+  * Silently skip non-existent devices in /proc/swaps (LP: #290947).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 09 Apr 2009 02:00:26 +0100
+
+base-installer (1.98ubuntu5) jaunty; urgency=low
+
+  [ Emmet Hikory ]
+  * Add lpia kernel selection and tests (LP: #291670)
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 31 Mar 2009 15:55:20 +0100
+
+base-installer (1.98ubuntu4) jaunty; urgency=low
+
+  [ Michael Casadevall ]
+  * Fixed armel arch_get_kernel() call for Ubuntu/armel
+  * Updated the test suite for Ubuntu/armel
+  * Added imx51 to armel as a new sub-architecture and added its 
+    test suite (LP: #345534)
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Mar 2009 11:41:54 +0000
+
+base-installer (1.98ubuntu3) jaunty; urgency=low
+
+  * Revert Joey's patch to call base-installer.d hooks after running
+    debootstrap, which broke console-setup's expectation of being able to
+    insert its configuration file into /target before console-setup is
+    installed by debootstrap (LP: #340308).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 10 Mar 2009 09:47:12 +0000
+
+base-installer (1.98ubuntu2) jaunty; urgency=low
+
+  * Check dmraid's exit code as well as parsing its output, the latter for
+    backward compatibility with dmraid << 1.0.0.rc15-1~exp4 only
+    (LP: #325947).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 12 Feb 2009 12:36:32 +0000
+
+base-installer (1.98ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default, unless
+      apt-setup/restricted is preseeded to false.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite;
+      also -proposed if apt-setup/proposed is true.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Write out the resume partition as a UUID if possible.
+    - Install busybox-initramfs rather than busybox.
+    - If base-installer/use_unclean_target is asked, emit a warning to the
+      logs so that we know about it when diagnosing problems.
+    - Never select /dev/ramzswap* as a hibernation target.
+  * Backport from trunk (Ian Campbell, Frans Pop):
+    - Use -686 kernels for CentaurHauls processors again (effectively
+      undoing r55059) . According to 464962 the kernel has been fixed since
+      2.6.26-8. Closes: #504095
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 29 Jan 2009 22:14:20 +0000
 
 base-installer (1.98) unstable; urgency=low
 
@@ -1104,6 +1906,93 @@ base-installer (1.87) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed, 06 Feb 2008 17:31:00 +0100
 
+base-installer (1.86ubuntu9) jaunty; urgency=low
+
+  * Use the correct mirror for -security in the event of
+    apt-setup/security_host being preseeded (LP: #306356).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Dec 2008 12:05:18 +0000
+
+base-installer (1.86ubuntu8) jaunty; urgency=low
+
+  * 'dmraid -c -s' changed its output format; cope with both old and new.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 21 Nov 2008 21:06:12 +0000
+
+base-installer (1.86ubuntu7) intrepid; urgency=low
+
+  * Add support for virtual kernel flavour on amd64 (LP: #283368).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 Oct 2008 17:25:53 +0100
+
+base-installer (1.86ubuntu6) intrepid; urgency=low
+
+  * Add support for AMD family 17 on i386.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 16 Sep 2008 00:50:13 +0100
+
+base-installer (1.86ubuntu5) intrepid; urgency=low
+
+  * Never select /dev/ramzswap* as a hibernation target.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 10 Sep 2008 15:11:19 +0100
+
+base-installer (1.86ubuntu4) intrepid; urgency=low
+
+  * Merge from hardy-proposed:
+    - Fix exclusion of restricted in CD installations (LP: #220805).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 20 Aug 2008 00:46:31 +0100
+
+base-installer (1.86ubuntu3) intrepid; urgency=low
+
+  * Use powerpc64-smp kernel on PS3/Cell (LP: #221647).
+  * Don't include restricted in the base sources.list if
+    apt-setup/restricted is preseeded to false (LP: #220805).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 20 May 2008 22:37:07 +0200
+
+base-installer (1.86ubuntu2.2) hardy-proposed; urgency=low
+
+  * Fix exclusion of restricted in CD installations (LP: #220805).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 16 Jun 2008 11:38:05 +0100
+
+base-installer (1.86ubuntu2.1) hardy-proposed; urgency=low
+
+  * Don't include restricted in the base sources.list if
+    apt-setup/restricted is preseeded to false (LP: #220805).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 20 May 2008 22:40:15 +0200
+
+base-installer (1.86ubuntu2) hardy; urgency=low
+
+  [ Colin Watson ]
+  * If apt-setup/proposed is true, set up the default sources.list to look
+    in -proposed as well (LP: #181776).
+  * If base-installer/use_unclean_target is asked, emit a warning to the
+    logs so that we know about it when diagnosing problems.
+
+  [ Soren Hansen ]
+  * Add support for AMD CPU family 16 on i386 (LP: #187869).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 19 Feb 2008 10:25:10 +0000
+
+base-installer (1.86ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Write out the resume partition as a UUID if possible.
+    - Install busybox-initramfs rather than busybox.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Dec 2007 17:46:16 +0000
+
 base-installer (1.86) unstable; urgency=low
 
   [ Martin Michlmayr ]
@@ -1113,6 +2002,34 @@ base-installer (1.86) unstable; urgency=low
   * Slovak (sk.po) by Ivan Masár
 
  -- Martin Michlmayr <tbm@cyrius.com>  Thu, 29 Nov 2007 09:15:41 +0100
+
+base-installer (1.85ubuntu3) hardy; urgency=low
+
+  * Fix construction of sources.list when installing from the network (">"
+    used in place of ">>"). Thanks to Timo Aaltonen for the report.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 30 Nov 2007 10:06:16 +0000
+
+base-installer (1.85ubuntu2) hardy; urgency=low
+
+  * Install busybox-initramfs rather than busybox.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 29 Nov 2007 14:34:33 +0000
+
+base-installer (1.85ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Write out the resume partition as a UUID if possible.
+  * Set the Vcs-Bzr field to the Ubuntu branch.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Tue, 27 Nov 2007 15:50:44 -0500
 
 base-installer (1.85) unstable; urgency=low
 
@@ -1205,6 +2122,41 @@ base-installer (1.82) unstable; urgency=low
 
  -- Otavio Salvador <otavio@ossystems.com.br>  Fri, 29 Jun 2007 15:10:49 -0300
 
+base-installer (1.81ubuntu4) gutsy; urgency=low
+
+  * Add support for virtual, rt, and xen kernel flavours (LP: #144111).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 01 Oct 2007 13:45:37 +0100
+
+base-installer (1.81ubuntu3) gutsy; urgency=low
+
+  * Support powerpc/cell subarchitecture.
+  * Use cell kernel flavour on powerpc/ps3 and powerpc/cell.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 23 Sep 2007 21:48:42 +0100
+
+base-installer (1.81ubuntu2) gutsy; urgency=low
+
+  * Treat pre-Nehemiah Via C3s as 586, so they use the -generic kernel
+    (LP: #137340).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 05 Sep 2007 13:40:06 +0100
+
+base-installer (1.81ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Write out the resume partition as a UUID if possible.
+    - Install smp kernel by default on sun4v (Niagara based sparc).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 01 Aug 2007 19:06:43 +0100
+
 base-installer (1.81) unstable; urgency=low
 
   [ Otavio Salvador ]
@@ -1212,6 +2164,30 @@ base-installer (1.81) unstable; urgency=low
     ways of installing Debian.
 
  -- Joey Hess <joeyh@debian.org>  Mon, 18 Jun 2007 22:16:24 +0100
+
+base-installer (1.80ubuntu2) gutsy; urgency=low
+  
+  * Install smp kernel by default on sun4v (Niagara based sparc).
+    With the new LDOM support on the way, adding/removing CPU's
+    from control/service/guest nodes is easy as drinking a glass
+    of water. With this change we will guarantee that the user
+    will always get the best setup.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Tue, 03 Jul 2007 09:58:53 +0200
+
+base-installer (1.80ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use and depend on the Ubuntu keyring.
+    - Enable the restricted component by default.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Write out the resume partition as a UUID if possible.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Fri, 15 Jun 2007 15:52:38 -0400
 
 base-installer (1.80) unstable; urgency=low
 
@@ -1228,6 +2204,22 @@ base-installer (1.80) unstable; urgency=low
   * Romanian (ro.po) by Eddy Petrișor
 
  -- Frans Pop <fjp@debian.org>  Mon, 21 May 2007 16:33:20 +0200
+
+base-installer (1.79ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use the Ubuntu keyring.
+    - Enable the restricted component by default.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Write out the resume partition as a UUID if possible.
+  * Remove some old cruft from Ubuntu kernel selection code.
+  * i386 -server* kernels require 686 processors.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 26 Apr 2007 14:31:55 +0100
 
 base-installer (1.79) unstable; urgency=low
 
@@ -1357,6 +2349,62 @@ base-installer (1.71) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Sat,  6 Jan 2007 20:15:26 +0100
 
+base-installer (1.70ubuntu7) feisty; urgency=low
+
+  * Use powerpc64 kernels on PS3 systems; the separate ps3 kernels have gone
+    away.
+  * Add PS3 tests.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Apr 2007 15:07:05 +0100
+
+base-installer (1.70ubuntu6) feisty; urgency=low
+
+  * Add linux-generic and linux-ps3 to crazy kernel_update_list metapackage
+    ordering hack.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 21 Mar 2007 16:45:16 +0000
+
+base-installer (1.70ubuntu5) feisty; urgency=low
+
+  * Install linux-ps3 on PS3 systems.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 27 Feb 2007 19:23:48 +0000
+
+base-installer (1.70ubuntu4) feisty; urgency=low
+
+  * Fix VIA CPU family detection (LP: #86270).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 19 Feb 2007 14:05:02 +0000
+
+base-installer (1.70ubuntu3) feisty; urgency=low
+
+  * Set Maintainer to ubuntu-installer@lists.ubuntu.com.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 16 Feb 2007 09:28:35 +0000
+
+base-installer (1.70ubuntu2) feisty; urgency=low
+
+  * Backport from trunk:
+    - Fix processor detection on SMP i386 and amd64 systems if booting with
+      an SMP-capable kernel (LP: #79109; test case taken from that bug).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 17 Jan 2007 17:02:42 +0000
+
+base-installer (1.70ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use the Ubuntu keyring.
+    - Enable the restricted component by default.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Write out the resume partition as a UUID if possible.
+    - Strip comments from debian/templates-arch in output templates file.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 12 Dec 2006 11:28:05 +0000
+
 base-installer (1.70) unstable; urgency=low
 
   * Add support for selecting prep kernels (powerpc). Closes: #386265.
@@ -1400,6 +2448,21 @@ base-installer (1.69) unstable; urgency=low
   * Romanian (ro.po) by Eddy Petrișor
 
  -- Frans Pop <fjp@debian.org>  Wed, 22 Nov 2006 15:04:49 +0100
+
+base-installer (1.68ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Use the Ubuntu keyring.
+    - Enable the restricted component by default.
+    - Set up the default sources.list to look in -updates and -security (the
+      latter from apt-setup/security_host) as well as the unadorned suite.
+    - Use Ubuntu kernel image names.
+    - Allow preseeding base-installer/kernel/override-image to force a given
+      kernel to be used.
+    - Write out the resume partition as a UUID if possible.
+    - Strip comments from debian/templates-arch in output templates file.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  8 Nov 2006 14:27:23 -0800
 
 base-installer (1.68) unstable; urgency=low
 
@@ -1539,6 +2602,55 @@ base-installer (1.64) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Sun, 30 Jul 2006 02:38:59 +0200
 
+base-installer (1.63ubuntu6) edgy; urgency=low
+
+  * Backport from trunk:
+    - AMD CPU family 15 systems (i.e. K8) should be allowed to install K7
+      kernels.
+  * Backport from trunk (Sven Luther):
+    - [powerpc] Added support for IBM Power5+ cpus.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 12 Oct 2006 02:55:27 +0100
+
+base-installer (1.63ubuntu5) edgy; urgency=low
+
+  * Stop installing usplash along with initramfs-tools. We now rely on the
+    desktop installation step to do this.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  6 Oct 2006 13:07:11 +0100
+
+base-installer (1.63ubuntu4) edgy; urgency=low
+
+  * Track changes in kernel targets in linux-source-2.6.17 2.6.17-7.19:
+    - amd64: amd64-generic -> generic, amd64-server -> server, amd64-k8 and
+      amd64-xeon removed;
+    - i386: (686, k7) -> generic;
+    - hppa, ia64: -smp targets removed (all kernels for these architectures
+      are SMP-capable now).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  8 Sep 2006 01:49:54 +0100
+
+base-installer (1.63ubuntu3) edgy; urgency=low
+
+  * Backport from trunk:
+    - Fix quoting so that LVM (but not crypto) installs don't break due to
+      the lack of dmsetup-udeb.
+  * Write out the resume partition as a UUID if possible.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 25 Jul 2006 12:01:17 +0100
+
+base-installer (1.63ubuntu2) edgy; urgency=low
+
+  * Fix handling of new initramfs-tools configuration directory.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 13 Jul 2006 09:50:45 +0100
+
+base-installer (1.63ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 12 Jul 2006 20:47:10 +0100
+
 base-installer (1.63) unstable; urgency=low
 
   * Set meta package as default kernel for S/390.
@@ -1561,6 +2673,12 @@ base-installer (1.62) unstable; urgency=low
   * Add empty binary-indep target in debian/rules, per policy.
 
  -- Martin Michlmayr <tbm@cyrius.com>  Mon, 03 Jul 2006 17:40:31 +0200
+
+base-installer (1.61ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  3 Jul 2006 11:20:06 +0100
 
 base-installer (1.61) unstable; urgency=low
 
@@ -1896,6 +3014,89 @@ base-installer (1.43) unstable; urgency=low
 
  -- Steve Langasek <vorlon@debian.org>  Sat, 21 Jan 2006 21:55:53 -0800
 
+base-installer (1.42ubuntu11) dapper; urgency=low
+
+  * Backport from trunk (needed for netboot installs on clock-skewed
+    machines):
+    - Move 00IgnoreTimeConflict creation so it happens for any type of apt
+      source. Other settings of --ignore-time-conflict should be removed
+      from the rest of d-i eventually.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 25 Apr 2006 17:34:59 +0100
+
+base-installer (1.42ubuntu10) dapper; urgency=low
+
+  * Run kernel_update_list before checking kernel overrides.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 20 Apr 2006 08:52:22 +0100
+
+base-installer (1.42ubuntu9) dapper; urgency=low
+
+  * Update the kernel_update_list regex to match linux-server and
+    linux-server-bigiron.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 19 Apr 2006 18:54:45 +0100
+
+base-installer (1.42ubuntu8) dapper; urgency=low
+
+  * Strip comments from debian/templates-arch in output templates file.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 13 Apr 2006 23:12:14 +0100
+
+base-installer (1.42ubuntu7) dapper; urgency=low
+
+  * Allow preseeding base-installer/kernel/override-image to force a given
+    kernel to be used (closes: Malone #31474).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 12 Apr 2006 23:32:39 +0100
+
+base-installer (1.42ubuntu6) dapper; urgency=low
+
+  * Backport from trunk:
+    - Add PPC970MP (actually PPC970*) and POWER5 to the list of powerpc64
+      systems (closes: #339283, http://launchpad.net/bugs/35116).
+    - Don't consider powerpc64 kernels usable on powerpc.
+  * Fix trailing backslashes in a couple of tests.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 16 Mar 2006 10:01:17 +0000
+
+base-installer (1.42ubuntu5) dapper; urgency=low
+
+  * Write resume partition to /target/etc/mkinitramfs/conf.d/resume, rather
+    than editing a conffile. Requires initramfs-tools 0.40ubuntu23.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 Feb 2006 10:25:27 +0000
+
+base-installer (1.42ubuntu4) dapper; urgency=low
+
+  * Add support for -amd64-server kernels on amd64 and -server and
+    -server-bigiron kernels on i386.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 15 Feb 2006 09:37:11 +0000
+
+base-installer (1.42ubuntu3) dapper; urgency=low
+
+  * Backport from trunk (closes: Malone #30048):
+    - Make apt-cdrom ignore time conflicts while verifying Release
+      signatures (for those creating signed CDs).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 14 Feb 2006 13:58:48 +0000
+
+base-installer (1.42ubuntu2) dapper; urgency=low
+
+  * Set up the default sources.list to look in -updates and -security (the
+    latter from apt-setup/security_host) as well as the unadorned suite.
+  * Look for linux-image-* as well as linux-* to make installs without
+    restricted work better.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  9 Feb 2006 10:54:34 +0000
+
+base-installer (1.42ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 17 Jan 2006 20:37:23 +0000
+
 base-installer (1.42) unstable; urgency=low
 
   [ Frans Pop ]
@@ -1930,6 +3131,14 @@ base-installer (1.42) unstable; urgency=low
   * Swedish (sv.po) by Daniel Nylander
 
  -- Frans Pop <fjp@debian.org>  Sat,  7 Jan 2006 23:13:53 +0100
+
+base-installer (1.41ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Set base-installer/kernel/linux/initramfs-generators default to
+    initramfs-tools for all architectures.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  2 Jan 2006 00:44:18 +0000
 
 base-installer (1.41) unstable; urgency=low
 
@@ -2020,6 +3229,22 @@ base-installer (1.40) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by Ming Hua
 
  -- Joey Hess <joeyh@debian.org>  Mon, 19 Dec 2005 22:40:25 -0500
+
+base-installer (1.39ubuntu2) dapper; urgency=low
+
+  * Restore usplash as base-installer/kernel/linux/extra-packages-2.6
+    default.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 12 Dec 2005 19:59:57 +0000
+
+base-installer (1.39ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Drop Provides: target-base-system, since nothing depends on that any
+    more.
+  * Update some kernel versions in test suite.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 30 Nov 2005 18:58:51 +0000
 
 base-installer (1.39) unstable; urgency=low
 
@@ -2393,6 +3618,54 @@ base-installer (1.21) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Tue,  5 Jul 2005 21:36:26 +0300
 
+base-installer (1.20ubuntu7) breezy; urgency=low
+
+  * Drop back to initrd-tools on hppa and ia64, where initramfs-tools
+    doesn't quite work yet.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  4 Oct 2005 00:13:36 +0100
+
+base-installer (1.20ubuntu6) breezy; urgency=low
+
+  * Update fuzzy and missing translations from Rosetta (with some strings
+    from Debian where available): Greek, Spanish, Finnish, French,
+    Hungarian, Dutch, Brazilian Portuguese, Swedish.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 30 Sep 2005 21:13:40 +0100
+
+base-installer (1.20ubuntu5) breezy; urgency=low
+
+  * Control usplash installation by a template
+    (base-installer/kernel/linux/extra-packages-2.6) so that it can be
+    disabled for server installations.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 12 Sep 2005 15:49:00 +0100
+
+base-installer (1.20ubuntu4) breezy; urgency=low
+
+  * Don't fall over if usplash doesn't exist (e.g. on powerpc).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  7 Sep 2005 11:02:07 +0100
+
+base-installer (1.20ubuntu3) breezy; urgency=low
+
+  * Install usplash along with initramfs-tools.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  5 Sep 2005 14:45:35 +0100
+
+base-installer (1.20ubuntu2) breezy; urgency=low
+
+  * Support configuring initramfs-tools rather than initrd-tools, and make
+    that the default.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 10 Aug 2005 20:56:19 +0100
+
+base-installer (1.20ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 27 Jun 2005 12:33:47 +0100
+
 base-installer (1.20) unstable; urgency=low
 
   * dann frazier
@@ -2447,6 +3720,19 @@ base-installer (1.20) unstable; urgency=low
     - Albanian (sq.po) by Elian Myftiu
 
  -- Joey Hess <joeyh@debian.org>  Mon, 27 Jun 2005 02:35:36 -0400
+
+base-installer (1.19ubuntu2) breezy; urgency=low
+
+  * Install powerpc64-smp kernels instead of power3/power4.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 23 Jun 2005 13:04:43 +0100
+
+base-installer (1.19ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+  * Fix kernel selection on single-processor sparc systems.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  7 Jun 2005 14:26:42 +0100
 
 base-installer (1.19) unstable; urgency=low
 
@@ -2599,6 +3885,132 @@ base-installer (1.16) experimental; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Sun, 30 Jan 2005 13:44:27 +0000
 
+base-installer (1.15ubuntu17) hoary; urgency=low
+
+  * Update Danish translation (thanks, Frederik Dannemare).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  6 Apr 2005 00:43:49 +0100
+
+base-installer (1.15ubuntu16) hoary; urgency=low
+
+  * Make apt-get use gpgv --ignore-time-conflict to avoid validation errors
+    due to clock problems (Ubuntu #8496).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  5 Apr 2005 18:49:42 +0100
+
+base-installer (1.15ubuntu15) hoary; urgency=low
+
+  * Update Greek translation (thanks, Giorgos Logiotatidis).
+  * Update Norwegian Bokmål translation (thanks, Terance Edward Sola).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  5 Apr 2005 17:22:53 +0100
+
+base-installer (1.15ubuntu14) hoary; urgency=low
+
+  * Add a post-base-installation hook: scripts in
+    /usr/lib/post-base-installer.d/ will be run after the base system
+    installation is complete.
+  * Update Romanian translation (thanks, Ovidiu Damian).
+  * Update Spanish translation (thanks, Enrique Matías Sánchez).
+  * Update Xhosa translation (thanks, Adi Attar).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 31 Mar 2005 15:46:10 +0100
+
+base-installer (1.15ubuntu13) hoary; urgency=low
+
+  * Update Brazilian Portuguese translation (thanks, Carlos Eduardo Pedroza
+    Santiviago).
+  * Update Hungarian translation (thanks, Gabor Burjan).
+  * Update Indonesian translation (thanks, Yoppy Hidayanto).
+  * Update Polish translation (thanks, Dominik Zabłotny).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 28 Mar 2005 20:19:03 +0100
+
+base-installer (1.15ubuntu12) hoary; urgency=low
+
+  * Update Brazilian Portuguese translation (thanks, Carlos Eduardo Pedroza
+    Santiviago).
+  * Update French translation (thanks, Sebastien Bacher).
+  * Update German translation (thanks, Herbert Straub).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 26 Mar 2005 01:04:14 +0000
+
+base-installer (1.15ubuntu11) hoary; urgency=low
+
+  * Add draft Xhosa translation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 22 Mar 2005 14:21:01 +0000
+
+base-installer (1.15ubuntu10) hoary; urgency=low
+
+  * Don't install mkvmlinuz on Pegasos, since that has yaboot support with
+    Open Firmware version 2005.03.10-beta or later.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 16 Mar 2005 11:16:22 +0000
+
+base-installer (1.15ubuntu9) hoary; urgency=low
+
+  * Provide target-base-system (i.e. base system installed in /target, also
+    provided by casper).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 15 Mar 2005 13:00:18 +0000
+
+base-installer (1.15ubuntu8) hoary; urgency=low
+
+  * Better version of get_resume_partition that protects against using swap
+    files for RESUME= (thanks, Jeff Bailey; closes: Ubuntu #7474).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 11 Mar 2005 17:27:59 +0000
+
+base-installer (1.15ubuntu7) hoary; urgency=low
+
+  * Work out the largest swap partition, if any, and use its devfs-mapped
+    name as the value of RESUME= in /etc/mkinitrd/mkinitrd.conf.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  9 Mar 2005 05:19:23 +0000
+
+base-installer (1.15ubuntu6) hoary; urgency=low
+
+  * Fix syntax error in configure_apt.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  8 Mar 2005 14:37:29 +0000
+
+base-installer (1.15ubuntu5) hoary; urgency=low
+
+  * Tweak kernel_update_list to list more general metapackages first, and
+    stop listing kernel-image-*.
+  * If the ideal kernel isn't available, just pick the first on the list
+    rather than trying to match up kernel versions.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  7 Mar 2005 13:11:31 +0000
+
+base-installer (1.15ubuntu4) hoary; urgency=low
+
+  * Update Polish branding (thanks, Piotr Szotkowski).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 14 Feb 2005 11:56:32 +0000
+
+base-installer (1.15ubuntu3) hoary; urgency=low
+
+  * Use linux-* kernels on hppa.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 24 Jan 2005 15:26:58 +0000
+
+base-installer (1.15ubuntu2) hoary; urgency=low
+
+  * Enable debootstrap Release.gpg checking. Add matching
+    base-installer/debootstrap/section/downrelsig template.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 17 Jan 2005 18:18:26 +0000
+
+base-installer (1.15ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+  * Fixed amd64-xeon kernel selection.
+  * Fixed tests to pass for Ubuntu on all but sparc (no sparc64 tests yet).
+
+ -- Colin Watson <cjwatson@canonical.com>  Sun, 16 Jan 2005 21:01:45 +0000
+
 base-installer (1.15) experimental; urgency=low
 
   NOTE: not for sarge, needs rootskel 1.11
@@ -2612,6 +4024,19 @@ base-installer (1.15) experimental; urgency=low
       distributions like Ubuntu that use a different stem.
 
  -- Colin Watson <cjwatson@debian.org>  Sun, 16 Jan 2005 15:41:53 +0000
+
+base-installer (1.14ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+    - Note that the kernel selection test suite currently fails with our
+      changes. This needs work upstream to support different kernel-image
+      stems more easily.
+  * Remove all the per-architecture defaults from
+    base-installer/kernel/image-2.6, since they should no longer be needed.
+  * Adapt kernel selection for supported architectures to use linux-*
+    kernels.
+
+ -- Colin Watson <cjwatson@canonical.com>  Thu, 23 Dec 2004 22:56:14 +0000
 
 base-installer (1.14) experimental; urgency=low
 
@@ -2651,6 +4076,27 @@ base-installer (1.14) experimental; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 22 Dec 2004 17:52:20 +0000
 
+base-installer (1.13ubuntu3) hoary; urgency=low
+
+  * Recognise linux-itanium*, linux-mckinley*, and linux-sparc* as
+    installable kernels.
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue, 21 Dec 2004 10:40:46 +0000
+
+base-installer (1.13ubuntu2) hoary; urgency=low
+
+  * Use linux-* kernels on ia64 and sparc.
+  * Remove sparc32 support, since we don't build kernels for it.
+
+ -- Colin Watson <cjwatson@canonical.com>  Wed,  8 Dec 2004 23:31:16 +0100
+
+base-installer (1.13ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+  * Update Finnish branding.
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue,  9 Nov 2004 23:28:10 +0000
+
 base-installer (1.13) unstable; urgency=low
 
   * Bdale Garbee
@@ -2669,6 +4115,13 @@ base-installer (1.13) unstable; urgency=low
     - Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 28 Oct 2004 18:23:34 +0100
+
+base-installer (1.12ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian (thanks, Scott James Remnant).
+  * Update Ubuntu branding.
+
+ -- Colin Watson <cjwatson@canonical.com>  Thu, 28 Oct 2004 18:22:20 +0100
 
 base-installer (1.12) unstable; urgency=low
 
@@ -2965,6 +4418,114 @@ base-installer (0.088) unstable; urgency=low
     - Ukrainian (uk.po) by Eugeniy Meshcheryakov
 
  -- Colin Watson <cjwatson@debian.org>  Mon,  5 Jul 2004 18:05:46 +0100
+
+base-installer (0.087ubuntu13) warty; urgency=low
+
+  * Updated translations:
+    - Catalan (ca.po) by Jordi Mallach
+    - German (de.po) by Martin Pitt
+    - Greek (el.po) by Logiotatidis George
+    - French (fr.po) by VETSEL Patrice
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue, 12 Oct 2004 12:43:32 +0100
+
+base-installer (0.087ubuntu12) warty; urgency=low
+
+  * Install kernel metapackages from the linux-meta source package (closes:
+    Ubuntu #2136).
+  * Remove install_restricted_modules, no longer necessary due to the above.
+  * Fix syntax error in install_base_system.
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue, 12 Oct 2004 12:26:26 +0100
+
+base-installer (0.087ubuntu11) warty; urgency=low
+
+  * Fix sed syntax error while fiddling with mkinitrd.conf.
+  * Clarify and expand base-installer/debootstrap/error/couldntdl text
+    (closes: Warty #1350).
+
+ -- Colin Watson <cjwatson@canonical.com>  Mon, 20 Sep 2004 15:21:07 +0100
+
+base-installer (0.087ubuntu10) warty; urgency=low
+
+  * Properly comma-separate component list to fix non-CD installs (closes:
+    Warty #1224).
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue, 14 Sep 2004 20:22:17 +0100
+
+base-installer (0.087ubuntu9) warty; urgency=low
+
+  * Try to install an appropriate linux-restricted-modules package (closes:
+    Warty #1210).
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue, 14 Sep 2004 15:19:01 +0100
+
+base-installer (0.087ubuntu8) warty; urgency=low
+
+  * Add base-installer/debootstrap/info/unpackbase and
+    base-installer/debootstrap/info/confbase templates, to get rid of ugly
+    things like "Configuring required packages: Unpacking the base
+    system...".
+
+ -- Colin Watson <cjwatson@canonical.com>  Sun, 12 Sep 2004 22:49:49 +0100
+
+base-installer (0.087ubuntu7) warty; urgency=low
+
+  * Fix kernel_update_list not to fail if there are no kernel-image
+    packages.
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue,  7 Sep 2004 13:06:12 +0100
+
+base-installer (0.087ubuntu6) warty; urgency=low
+
+  * Move powerpc to linux-image-*. Simplify, given that the only
+    linux-image-* kernels for powerpc have no subarchitecture stuff in their
+    names, only CPU families.
+  * Add amd64 kernel selection support.
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue,  7 Sep 2004 02:22:12 +0100
+
+base-installer (0.087ubuntu5) warty; urgency=low
+
+  * Support linux-image-* kernel packages as well as kernel-image-*.
+  * Fix i386 kernel selection; 586tsc and k6 kernels no longer exist (Debian
+    bug #257411).
+  * Move i386 to linux-image-* (Ubuntu-only, won't work with Debian).
+
+ -- Colin Watson <cjwatson@canonical.com>  Mon,  6 Sep 2004 12:38:08 +0100
+
+base-installer (0.087ubuntu4) warty; urgency=low
+
+  * Colin Watson
+    - Adapt waypoints and templates for new, more granular debootstrap.
+    - Guard against overlong progress bars.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Fri, 20 Aug 2004 15:41:13 +0100
+
+base-installer (0.087ubuntu3) warty; urgency=low
+
+  * Colin Watson
+    - Fixed Lithuanian translation of "Ubuntu", per Steve Alexander.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Mon, 16 Aug 2004 17:07:33 +0100
+
+base-installer (0.087ubuntu2) warty; urgency=low
+
+  * Tollef Fog Heen
+    - Ubuntu branding.
+  * Colin Watson
+    - Unfuzzy and/or update most translations.
+    - Get the location of the CD-ROM archive from a debconf question rather
+      than just using /cdrom; this is a little hacky, but provides a hook
+      for archive-copier.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Thu, 12 Aug 2004 17:16:27 +0100
+
+base-installer (0.087ubuntu1) warty; urgency=low
+
+  * Create ubd devices in create_devices() if installing under UML
+
+ -- Matt Zimmerman <mdz@debian.org>  Thu,  8 Jul 2004 11:28:32 -0700
 
 base-installer (0.087) unstable; urgency=low
 

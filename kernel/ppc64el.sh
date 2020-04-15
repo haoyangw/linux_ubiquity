@@ -1,5 +1,5 @@
 arch_get_kernel_flavour () {
-	echo powerpc64le
+	echo generic
 	return 0
 }
 
@@ -8,5 +8,17 @@ arch_check_usable_kernel () {
 }
 
 arch_get_kernel () {
-	echo "linux-image-powerpc64le"
+	echo "linux-generic"
+	echo "linux-image-generic"
+
+	echo "linux-generic-hwe-20.04"
+	echo "linux-image-generic-hwe-20.04"
+
+	echo "linux-virtual"
+	echo "linux-image-virtual"
+	echo "linux-image-extra-virtual"
+
+	echo "linux-virtual-hwe-20.04"
+	echo "linux-image-virtual-hwe-20.04"
+	echo "linux-image-extra-virtual-hwe-20.04"
 }

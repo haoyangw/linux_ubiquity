@@ -3,8 +3,15 @@ cpuinfo iic.cpuinfo
 flavour s390x
 majors 2.6
 kernel-2.6 \
-  linux-image-s390x
+  linux-generic \
+  linux-image-generic \
+  linux-generic-hwe-20.04 \
+  linux-image-generic-hwe-20.04 \
+  linux-virtual \
+  linux-image-virtual \
+  linux-image-extra-virtual \
+  linux-virtual-hwe-20.04 \
+  linux-image-virtual-hwe-20.04 \
+  linux-image-extra-virtual-hwe-20.04
 usable \
-  linux-image-s390x
-unusable \
-  linux-image-s390x-tape
+  linux-image-generic

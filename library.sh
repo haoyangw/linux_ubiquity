@@ -40,6 +40,8 @@ IFS_ORIG="$IFS"
 NL="
 "
 
+TITLE_TEMPLATE=debian-installer/bootstrap-base/title
+
 log() {
 	logger -t base-installer "$@"
 }
@@ -307,7 +309,11 @@ get_mirror_info () {
 		MIRROR=""
 		DIRECTORY="/cdrom/"
 		if [ -s /cdrom/.disk/base_components ]; then
-			COMPONENTS=`grep -v '^#' /cdrom/.disk/base_components | tr '\n' , | sed 's/,$//'`
+			if db_get apt-setup/restricted && [ "$RET" = false ]; then
+				COMPONENTS=`grep -v '^#' /cdrom/.disk/base_components | egrep -v '^(restricted|multiverse)$' | tr '\n' , | sed 's/,$//'`
+			else
+				COMPONENTS=`grep -v '^#' /cdrom/.disk/base_components | tr '\n' , | sed 's/,$//'`
+			fi
 		else
 			COMPONENTS="*"
 		fi
@@ -335,7 +341,11 @@ get_mirror_info () {
 		db_get mirror/$PROTOCOL/directory || mirror_error=1
 		DIRECTORY="$RET"
 
-		COMPONENTS="main"
+		if db_get apt-setup/restricted && [ "$RET" = false ]; then
+			COMPONENTS="main"
+		else
+			COMPONENTS="main,restricted"
+		fi
 
 		if [ "$mirror_error" = 1 ] || [ -z "$PROTOCOL" ] || [ -z "$MIRROR" ]; then
 			exit_error base-installer/cannot_install
@@ -345,9 +355,15 @@ get_mirror_info () {
 
 kernel_update_list () {
 	# Use 'uniq' to avoid listing the same kernel more then once
-	chroot /target apt-cache search "^(kernel|$KERNEL_NAME)-image" | \
-	cut -d" " -f1 | grep -v "linux-image-2.6" | uniq > "$KERNEL_LIST.unfiltered"
-	kernels=`sort -r "$KERNEL_LIST.unfiltered" | tr '\n' ' ' | sed -e 's/ $//'`
+	(set +e;
+	# Hack to get the metapackages in the right order; should be
+	# replaced by something better at some point.
+	chroot /target apt-cache search ^linux- | grep '^linux-\(amd64\|686\|k7\|generic\|lowlatency\|server\|virtual\|preempt\|rt\|xen\|oem-20.04\|power\|cell\|omap\|omap4\|keystone\)';
+	chroot /target apt-cache search ^linux-image- | grep -v '^linux-image-[2-9]\.';
+	chroot /target apt-cache search ^kfreebsd-image;
+	chroot /target apt-cache search ^gnumach-image) | \
+	cut -d" " -f1 | uniq > "$KERNEL_LIST.unfiltered"
+	kernels=`< "$KERNEL_LIST.unfiltered" tr '\n' ' ' | sed -e 's/ $//'`
 	for candidate in $kernels; do
 		if [ -n "$FLAVOUR" ]; then
 			if arch_check_usable_kernel "$candidate" "$FLAVOUR"; then
@@ -370,13 +386,25 @@ kernel_present () {
 pick_kernel () {
 	kernel_update_list
 	
-	db_settitle debian-installer/bootstrap-base/title
+	db_settitle "$TITLE_TEMPLATE"
+
+	# Check for overrides
+	if db_get base-installer/kernel/override-image && [ "$RET" ]; then
+		if kernel_present "$RET"; then
+			KERNEL="$RET"
+			info "Using kernel '$KERNEL'"
+			db_set base-installer/kernel/image "$KERNEL"
+			return
+		else
+			warning "Kernel override '$RET' not present"
+		fi
+	fi
 
 	# For now, only present kernels we believe to be usable. We may have
 	# to rethink this later, but if there are no usable kernels it
 	# should be accompanied by an error message. The default must still
 	# be usable if possible.
-	kernels=$(sort "$KERNEL_LIST" | tr '\n' ',' | sed -e 's/,$//')
+	kernels=`< "$KERNEL_LIST" tr '\n' ',' | sed -e 's/,$//'`
 
 	info "Found kernels '$kernels'"
 
@@ -442,18 +470,10 @@ pick_kernel () {
 		# No recommendations available; try to guess.
 		kernels="$(echo "$kernels" | sed 's/,/\n/g')"
 
-		# Try to default to running kernel version.
-		KVERS=$(uname -r | cut -d'-' -f 1)
-		KERNEL="$(echo "$kernels" | grep -- "-$KVERS" | head -n 1)"
-		if [ -z "$KERNEL" ]; then
-			# If possible, find one with at least the same major number
-			# as the currently running kernel.
-			KERNEL="$(echo "$kernels" | grep -- "-$KERNEL_MAJOR" | head -n 1)"
-			if [ -z "$KERNEL" ]; then
-				# Take the first on the list.
-				KERNEL=$(echo "$kernels" | head -n 1)
-			fi
-		fi
+		# Take the first on the list. kernel_update_list orders the
+		# list in such a way that the metapackages always come
+		# first, in the right order.
+		KERNEL=$(echo "$kernels" | head -n 1)
 	fi
 
 	if [ "$KERNEL" ]; then
@@ -480,7 +500,7 @@ install_kernel_linux () {
 		return
 	fi
 
-	target_kernel_major="$(echo "$KERNEL" | sed 's/^kernel-image-//; s/^linux-image-//; s/-.*//' | cut -d . -f 1,2)"
+	target_kernel_major="$(echo "$KERNEL" | sed 's/^kernel-image-//; s/^linux-\(\|signed-\)image-//; s/-.*//' | cut -d . -f 1,2)"
 	case $target_kernel_major in
 		2.?)	;;
 		[3-9].*)
@@ -518,7 +538,7 @@ install_kernel_linux () {
 		fi
 	else
 		warning "Failed to get debconf answer 'base-installer/kernel/linux/link_in_boot'."
-		link_in_boot=no
+		link_in_boot=yes
 	fi
 
 	# Create configuration file for kernel-package
@@ -542,10 +562,10 @@ EOF
 	if [ "$do_initrd" = yes ]; then
 		rd_generator=initramfs-tools
 
-		# initramfs-tools needs busybox pre-installed (and only
-		# recommends it)
-		if ! log-output -t base-installer apt-install busybox; then
-			db_subst base-installer/kernel/failed-package-install PACKAGE busybox
+		# initramfs-tools needs busybox-initramfs pre-installed (and
+		# only recommends it)
+		if ! log-output -t base-installer apt-install busybox-initramfs; then
+			db_subst base-installer/kernel/failed-package-install PACKAGE busybox-initramfs
 			exit_error base-installer/kernel/failed-package-install
 		fi
 
@@ -575,7 +595,7 @@ EOF
 			db_get base-installer/kernel/linux/initramfs-tools/driver-policy
 			db_set base-installer/initramfs-tools/driver-policy "$RET"
 		fi
-		db_settitle debian-installer/bootstrap-base/title
+		db_settitle "$TITLE_TEMPLATE"
 		db_input medium base-installer/initramfs-tools/driver-policy || true
 		if ! db_go; then
 			db_progress stop
@@ -665,7 +685,35 @@ EOF
 	db_progress INFO base-installer/section/install_kernel_package
 	log-output -t base-installer apt-install "$KERNEL" || kernel_install_failed=$?
 
-	# Advance progress bar to 90% of allocated space for install_kernel_linux
+	db_get base-installer/kernel/headers
+	if [ "$RET" = true ]; then
+		# Advance progress bar to 80% of allocated space for install_kernel_linux
+		update_progress 80 100
+
+		# Install kernel headers if possible
+		HEADERS="$(echo "$KERNEL" | sed 's/linux\(-image\|\)/linux-headers/')"
+		db_subst base-installer/section/install_kernel_package SUBST0 "$HEADERS"
+		db_progress INFO base-installer/section/install_kernel_package
+		log-output -t base-installer apt-install "$HEADERS" || true
+	fi
+
+	db_get base-installer/kernel/backports-modules
+	if [ "$RET" ]; then
+		BACKPORTS_MODULES="$RET"
+
+		# Advance progress bar to 85% of allocated space for install_kernel_linux
+		update_progress 85 100
+
+		# Install kernel backports modules if possible
+		for backports_module in $BACKPORTS_MODULES; do
+			LBM="$(echo "$KERNEL" | sed "s/linux\\(-image\\|\\)/linux-backports-modules-$backports_module-$DISTRIBUTION/")"
+			db_subst base-installer/section/install_kernel_package SUBST0 "$LBM"
+			db_progress INFO base-installer/section/install_kernel_package
+			log-output -t base-installer apt-install "$LBM" || true
+		done
+	fi
+
+	# Advance progress bar to 90% of allocated space for install_linux
 	update_progress 90 100
 
 	if [ -f /target/etc/kernel-img.conf.$$ ]; then
@@ -867,15 +915,83 @@ EOT
 		     chroot /target apt-cdrom add </dev/null; then
 			error "error while running apt-cdrom"
 		fi
+		if db_get apt-setup/restricted && [ "$RET" = false ]; then
+			sed -i 's/ \(restricted\|multiverse\)//g' $APT_SOURCES
+		fi
 	else
 		# sources.list uses space to separate the components, not comma
 		COMPONENTS=$(echo $COMPONENTS | tr , " ")
 		APTSOURCE="$PROTOCOL://$MIRROR$DIRECTORY"
 
 		echo "deb $APTSOURCE $DISTRIBUTION $COMPONENTS" > $APT_SOURCES
+		echo "deb $APTSOURCE $DISTRIBUTION-updates $COMPONENTS" >> $APT_SOURCES
+		if db_get apt-setup/security_host; then
+			SECMIRROR="$RET"
+		else
+			SECMIRROR="$MIRROR"
+		fi
+		if db_get apt-setup/security_path; then
+			SECDIRECTORY="$RET"
+		else
+			SECDIRECTORY=/ubuntu
+		fi
+		
+		if [ "$MIRROR" = ports.ubuntu.com ]; then
+			# Awful Ubuntu-specific hack. *-security suites for ports
+			# architectures aren't available on security.ubuntu.com, only on
+			# ports.ubuntu.com.
+			SECMIRROR="$MIRROR"
+			SECDIRECTORY="$DIRECTORY"
+		fi
+		
+		echo "deb $PROTOCOL://$SECMIRROR$SECDIRECTORY $DISTRIBUTION-security $COMPONENTS" >> $APT_SOURCES
+		if db_get apt-setup/proposed && [ "$RET" = true ]; then
+			echo "deb $APTSOURCE $DISTRIBUTION-proposed $COMPONENTS" >> $APT_SOURCES
+		fi
+	    	if db_get apt-setup/overlay && [ "$RET" = true ]; then
+			db_get apt-setup/overlay_host
+			overlay_host="$RET"
+			db_get apt-setup/overlay_directory
+			overlay_directory="$RET"
+			db_get apt-setup/overlay_components
+			overlay_components="$RET"
+
+			echo "deb $PROTOCOL://$overlay_host$overlay_directory $DISTRIBUTION $overlay_components" >> $APT_SOURCES
+		fi
+		if db_get apt-setup/local0/repository; then
+			repository="${RET#deb }"
+			echo "deb $repository" >> $APT_SOURCES
+		fi
 	fi
 }
 
 cleanup () {
 	rm -f "$KERNEL_LIST" "$KERNEL_LIST.unfiltered"
+}
+
+configure_apt_overlay () {
+    	if db_get apt-setup/overlay && [ "$RET" = true ]; then
+		if db_get apt-setup/overlay_early_apt_pkg_install && [ "$RET" ]; then
+			early_pkg_list=$RET 
+
+			# We need to run apt-get update to get the PPA's package list
+			# Don't check error codes here; we will have a GPG error
+			log-output -t base-installer chroot /target apt-get update
+
+			# Install our packages
+			#
+			# We force GPG checks and assume the packages we install
+			# will give us our keyring. At this pount, we've already
+			# run debootstrap, and haven't checked its GPG key
+			# so its sane to force this through.
+			#
+			# apt_update will check all the keys it has for all releases
+			log-output -t base-installer chroot /target \
+				apt-get -o APT::Get::AllowUnauthenticated=true install $early_pkg_list || apt_overlay_install_failed=$?
+
+			if [ "$apt_overlay_install_failed" ]; then
+				warning "apt overlay install failed: $apt_overlay_install_failed"
+			fi
+		fi
+	fi
 }

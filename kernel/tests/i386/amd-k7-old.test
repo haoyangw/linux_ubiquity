@@ -2,9 +2,10 @@ cpuinfo amd-k7-old.cpuinfo
 majors 2.6
 flavour 686-pae 686 586
 kernel-2.6 \
-  linux-image-686-pae \
-  linux-image-686 \
-  linux-image-586
+  linux-generic \
+  linux-image-generic \
+  linux-virtual \
+  linux-image-virtual
 usable \
   linux-image-586 \
   linux-image-686 \

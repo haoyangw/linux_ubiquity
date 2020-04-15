@@ -7,7 +7,7 @@ db_capb backup
 . /usr/lib/base-installer/library.sh
 
 ETCDIR=/target/etc
-KEYRING=/usr/share/keyrings/archive.gpg
+KEYRING=/usr/share/keyrings/ubuntu-archive-keyring.gpg
 
 # Architecture and OS detection
 ARCH=`udpkg --print-architecture`
@@ -162,11 +162,12 @@ install_base_system () {
 
 waypoint 1	check_target
 waypoint 1	get_mirror_info
-waypoint 100	install_base_system
 waypoint 1	pre_install_hooks
+waypoint 100	install_base_system
 waypoint 1	setup_dev
 waypoint 1	configure_apt_preferences
 waypoint 1	configure_apt
+waypoint 1	configure_apt_overlay
 waypoint 3	apt_update
 waypoint 5	post_install_hooks
 waypoint 1	pick_kernel

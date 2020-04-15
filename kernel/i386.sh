@@ -18,7 +18,7 @@ arch_check_usable_kernel () {
 
 	set -- $2
 	while [ $# -ge 1 ]; do
-		case "$NAME" in
+		case "$1:$NAME" in
 		    *-dbg)
 			return 1
 			;;
@@ -26,8 +26,14 @@ arch_check_usable_kernel () {
 			# Don't allow -pae suffix, as this requires an
 			# extra CPU feature
 			;;
-		    *-"$1" | *-"$1"-*)
+		    *:*-"$1" | *:*-"$1"-*)
 			# Allow any other hyphenated suffix
+			return 0
+			;;
+		    686-*:*-generic | 686-*:*-generic-*)
+			return 0
+			;;
+		    686-*:*-virtual | 686-*:*-virtual-*)
 			return 0
 			;;
 		esac
@@ -41,7 +47,15 @@ arch_get_kernel () {
 
 	set -- $1
 	while [ $# -ge 1 ]; do
-		echo "$imgbase-$1"
+		case $1 in
+		    686-*)
+			echo "linux-generic"
+			echo "linux-image-generic"
+			echo "linux-virtual"
+			echo "linux-image-virtual"
+			break
+			;;
+		esac
 		shift
 	done
 }

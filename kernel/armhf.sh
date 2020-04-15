@@ -8,7 +8,7 @@ arch_has_lpae () {
 
 arch_get_kernel_flavour () {
 	case "$SUBARCH" in
-	    omap|mx5|vexpress)
+	    keystone|omap|omap4|mx5|vexpress)
 		echo "$SUBARCH armmp"
 		return 0 ;;
 	    generic)
@@ -33,20 +33,29 @@ arch_check_usable_kernel () {
         set -- $2
         while [ $# -ge 1 ]; do
                 TRY="$1"
-                case "$NAME" in
-		    *-dbg)
+                case "$TRY:$NAME" in
+		    *:*-dbg)
 			return 1
 			;;
-		    *-"$TRY"-lpae | *-"$TRY"-lpae-*)
+		    *:*-"$TRY"-lpae | *:*-"$TRY"-lpae-*)
                         # Allow any other hyphenated suffix
 			if test `arch_has_lpae` = y ; then
 				return 0
 			fi
 			;;
-                    *-"$TRY" | *-"$TRY"-*)
+                    *:*-"$TRY" | *:*-"$TRY"-*)
                         # Allow any other hyphenated suffix
                         return 0
                         ;;
+		    armmp-lpae:*-generic-lpae | armmp-lpae:*-generic-lpae-*)
+			return 0
+			;;
+		    armmp:*-generic-lpae | armmp:*-generic-lpae-*)
+			# Don't allow -generic-lpae for non-lpae
+			;;
+		    armmp:*-generic | armmp:*-generic-*)
+			return 0
+			;;
                 esac
                 shift
         done
@@ -55,12 +64,25 @@ arch_check_usable_kernel () {
 
 arch_get_kernel () {
 	case "$KERNEL_MAJOR" in
-	    2.6|3.*|4.*)
+	    2.6|3.*|4.*|5.*)
 		imgbase="linux-image"
 
 		set -- $1
 		while [ $# -ge 1 ]; do
-			echo "$imgbase-$1"
+			case $1 in
+			    armmp)
+				echo "linux-generic"
+				echo "linux-image-generic"
+				;;
+			    armmp-lpae)
+				echo "linux-generic-lpae"
+				echo "linux-image-generic-lpae"
+				;;
+			    *)
+				echo "linux-$1"
+				echo "linux-image-$1"
+				;;
+			esac
 			shift
 		done
 		;;
