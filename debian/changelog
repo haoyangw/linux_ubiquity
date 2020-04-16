@@ -9,6 +9,13 @@ ubiquity (20.04.13) UNRELEASED; urgency=medium
     (LP: #1873146)
   * plugininstall: Don't bother calling do_install() if there's no packages
 
+  [ Dimitri John Ledkov ]
+  * Correctly install oem kernel flavour, when desired.
+  * When validating new kernel, allow kernel version higher than 2.x
+  * When keeping existing kernel, do not mark kernel image as manually
+    instally, only the meta.
+  * When removing a kernel, remove modules and meta.
+
  -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 16 Apr 2020 22:33:33 +0100
 
 ubiquity (20.04.12) focal; urgency=medium
