@@ -1196,7 +1196,7 @@ class Install(install_misc.InstallBase):
                 # upgrade them to their versions in the OEM archive.
                 with open('/run/ubuntu-drivers-oem.autoinstall', 'r') as f:
                     oem_pkgs = set(f.read().splitlines())
-                    for oem_pkg in oem_pkgs:
+                    for oem_pkg in oem_pkgs.copy():
                         target_sources_list = self.target_file("etc/apt/sources.list.d/{}.list".format(oem_pkg))
                         if not os.path.exists(target_sources_list):
                             continue
@@ -1207,7 +1207,8 @@ class Install(install_misc.InstallBase):
                         except FetchFailedException:
                             syslog.syslog("Failed to apt update {}".format(target_sources_list))
                             oem_pkgs.discard(oem_pkg)
-                    self.do_install(oem_pkgs)
+                    if oem_pkgs:
+                        self.do_install(oem_pkgs)
             except FileNotFoundError:
                 pass
 
