@@ -1207,7 +1207,8 @@ class Install(install_misc.InstallBase):
                         except FetchFailedException:
                             syslog.syslog("Failed to apt update {}".format(target_sources_list))
                             oem_pkgs.discard(oem_pkg)
-                    self.do_install(oem_pkgs)
+                    if oem_pkgs:
+                        self.do_install(oem_pkgs)
             except FileNotFoundError:
                 pass
 
