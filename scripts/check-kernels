@@ -150,10 +150,10 @@ if wants_oem_kernel; then
         incompatible="${incompatible:+$incompatible }$compatible"
         compatible=""
     fi
-    if [ "$nvidia_stem" ]; then
-        OEM_KERNEL="${OEM_KERNEL} linux-modules-${nvidia_stem}-${OEM_KERNEL#linux-}"
-    fi
     install_new="${install_new:+$install_new }${OEM_KERNEL}"
+    if [ "$nvidia_stem" ]; then
+        install_new="${install_new} linux-modules-${nvidia_stem}-${OEM_KERNEL#linux-}"
+    fi
 fi
 
 kernel_to_headers () {
@@ -174,8 +174,8 @@ if [ -z "$compatible" ] && [ -z "$install_new" ]; then
 	echo 'No usable kernel found; assuming foreign package naming' >&2
 else
 	mkdir -p /var/lib/ubiquity
-	for kernel in $install_new; do
-		echo "$kernel" >>/var/lib/ubiquity/install-kernels
+	for meta in $install_new; do
+		echo "$meta" >>/var/lib/ubiquity/install-kernels
 	done
 	for kernel in $compatible; do
 		apt-install "$(kernel_image_to_meta "$kernel")"
