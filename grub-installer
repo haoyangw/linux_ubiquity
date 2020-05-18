@@ -8,9 +8,14 @@ set -e
 if [ "$1" ]; then
 	ROOT="$1"
 	chroot=chroot
+	shift
 else
 	ROOT=
 	chroot=
+fi
+
+if [ "$1" ]; then
+	ARCH="$1"
 fi
 
 . /usr/share/grub-installer/functions.sh
@@ -37,7 +42,7 @@ debug () {
 	[ -z "${DEBCONF_DEBUG}" ] || log "debug: $@"
 }
 
-ARCH="$(archdetect)"
+ARCH="${ARCH:-$(archdetect)}"
 info "architecture: $ARCH"
 
 umount_dirs=
