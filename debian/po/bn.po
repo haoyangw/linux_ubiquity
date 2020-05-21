@@ -96,7 +96,6 @@ msgstr "# সিরিলিক - নন-স্লাভিক ল্যাং�
 #. :sl3:
 #: ../console-setup.templates:5001
 #, fuzzy
-#| msgid "# Cyrillic - non-Slavic languages"
 msgid ". Cyrillic - non-Slavic languages (for blind users)"
 msgstr "# সিরিলিক - নন-স্লাভিক ল্যাংগুয়েজ"
 
@@ -112,7 +111,6 @@ msgstr "# সিরিলিক - স্লাভিক ল্যাংগুয়
 #. :sl3:
 #: ../console-setup.templates:5001
 #, fuzzy
-#| msgid "# Cyrillic - Slavic languages (also Bosnian and Serbian Latin)"
 msgid ". Cyrillic - Slavic languages (for blind users)"
 msgstr "# সিরিলিক - স্লাভিক ল্যাংগুয়েজ (বসনিয়া এবং সার্বীয় ল্যাটিনও)"
 
@@ -1515,3 +1513,42 @@ msgstr "ভিয়েতনামী"
 #: ../keyboard-configuration.templates:16002
 msgid "Keymap to use:"
 msgstr "যে কি-ম্যাপ ব্যবহার করা হবে:"
+
+#. Type: boolean
+#. Description
+#: ../keyboard-configuration.templates:22001
+#, fuzzy
+msgid "Detect keyboard layout?"
+msgstr "কীবোর্ড লেআউট"
+
+#. Type: boolean
+#. Description
+#: ../keyboard-configuration.templates:22001
+msgid ""
+"You can try to have your keyboard layout detected by pressing a series of "
+"keys. If you do not want to do this, you will be able to select your "
+"keyboard layout from a list."
+msgstr ""
+
+#. Type: detect-keyboard
+#. Description
+#: ../keyboard-configuration.templates:23001
+#, fuzzy
+msgid "Detecting your keyboard layout"
+msgstr "কীবোর্ডের জন্য ডিফল্ট লেআউট"
+
+#. Type: note
+#. Description
+#: ../keyboard-configuration.templates:24001
+#, fuzzy
+msgid "Keyboard layout detection complete"
+msgstr "কীবোর্ড লেআউট"
+
+#. Type: note
+#. Description
+#: ../keyboard-configuration.templates:24001
+msgid ""
+"Based on the keys you pressed, your keyboard layout appears to be "
+"\"${LAYOUT}\". If this is not correct, you can go back and select your "
+"layout from the full list instead."
+msgstr ""

@@ -1,13 +1,15 @@
 Source: console-setup
 Section: utils
 Priority: optional
-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+XSBC-Original-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
 Uploaders: Anton Zinoviev <zinoviev@debian.org>
-Build-Depends-Indep: xkb-data (>= 1.6), locales-all, sharutils
+Build-Depends-Indep: xkb-data (>= 1.6), locales-all, sharutils, keymapper
 Build-Depends: perl, debhelper (>= 9), po-debconf, libxml-parser-perl, bdfresize, liblocale-gettext-perl, dh-systemd
 Standards-Version: 3.9.1
-Vcs-Browser: https://salsa.debian.org/installer-team/console-setup
-Vcs-Git: https://salsa.debian.org/installer-team/console-setup.git
+XS-Debian-Vcs-Browser: https://salsa.debian.org/installer-team/console-setup
+XS-Debian-Vcs-Git: https://salsa.debian.org/installer-team/console-setup.git
+Vcs-Bzr: http://bazaar.launchpad.net/~ubuntu-core-dev/console-setup/ubuntu
 
 Package: keyboard-configuration
 Section: utils
@@ -81,19 +83,6 @@ Description: Linux specific part of console-setup
  This package includes fonts in psf format and definitions of various
  8-bit charmaps.
 
-Package: console-setup-freebsd
-Section: utils
-Priority: optional
-Architecture: all
-Multi-Arch: foreign
-Depends: vidcontrol, kbdcontrol, keyboard-configuration (= ${source:Version}), ${misc:Depends}, init-system-helpers (>= 1.29~) | initscripts
-Suggests: console-setup
-Conflicts: console-setup-linux
-Breaks: console-setup (<< 1.71)
-Replaces: console-setup (<< 1.71)
-Description: FreeBSD specific part of console-setup
- This package includes raw, uuencoded fonts and various screen maps.
-
 Package: bdf2psf
 Section: utils
 Priority: optional
@@ -121,7 +110,7 @@ Description: font converter to generate console fonts from BDF source fonts
 Package: console-setup-udeb
 Section: debian-installer
 Priority: optional
-Depends: archdetect, cdebconf-udeb, kbd-udeb | kbdcontrol-udeb | hurd-udeb, ${misc:Depends}
+Depends: archdetect, cdebconf-udeb, kbd-udeb | kbdcontrol-udeb | hurd-udeb, cdebconf-newt-detect-keys, ${misc:Depends}
 Provides: keyboard-setup
 Architecture: all
 Description: Configure the keyboard
@@ -200,26 +189,10 @@ Architecture: all
 Description: Linux console fonts for Debian Installer
 Package-Type: udeb
 
-Package: console-setup-freebsd-fonts-udeb
-Section: debian-installer
-Priority: optional
-Depends: ${misc:Depends}
-Architecture: all
-Description: FreeBSD console fonts for Debian Installer
-Package-Type: udeb
-
 Package: console-setup-linux-charmaps-udeb
 Section: debian-installer
 Priority: optional
 Depends: ${misc:Depends}
 Architecture: all
 Description: Linux 8-bit charmaps for console-setup-udeb
-Package-Type: udeb
-
-Package: console-setup-freebsd-charmaps-udeb
-Section: debian-installer
-Priority: optional
-Depends: ${misc:Depends}
-Architecture: all
-Description: FreeBSD 8-bit charmaps for console-setup-udeb
 Package-Type: udeb
