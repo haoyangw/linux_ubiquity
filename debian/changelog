@@ -1,3 +1,11 @@
+console-setup (1.195ubuntu2) groovy; urgency=medium
+
+  * Do not set default FONTFACE or FONTSIZE for Lat15, kernel has built-in
+    Terminus font, at multitiple sizes, and it correctly selects low/high
+    dpi font size, based on screen resolution. LP: #1880266
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Sat, 23 May 2020 04:58:43 +0100
+
 console-setup (1.195ubuntu1) groovy; urgency=low
 
   * Merge from Debian unstable.  Remaining changes:
