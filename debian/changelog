@@ -1,8 +1,13 @@
 ubiquity (20.10.2) UNRELEASED; urgency=medium
 
+  [ Jean-Baptiste Lallement ]
   * zsys-setup: Use persistent device name for vdevs (LP: #1880869)
   * Only export pools created during installation and containing dataset
     mounted under /target (LP: #1875045)
+
+  [ Dimitri John Ledkov ]
+  * Automatic update of included source packages: partman-partitioning
+    120ubuntu3. LP: #1796260
 
  -- Jean-Baptiste Lallement <jean-baptiste.lallement@ubuntu.com>  Wed, 27 May 2020 13:49:15 +0200
 
