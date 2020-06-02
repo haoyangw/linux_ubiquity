@@ -47,7 +47,8 @@ ZSYSTMP="/tmp/$(basename $0)"
 INIT_FLAG="${ZSYSTMP}/init.done"
 FSTAB_PARTMAN="${ZSYSTMP}/fstab.partman"
 PARTITION_LAYOUT="${ZSYSTMP}/layout"
-
+KEYSTORE_ROOT="/keystore"
+KEYSTORE_SYSTEM_FILE="${KEYSTORE_ROOT}/system.key"
 mkdir -p "${ZSYSTMP}"
 
 usage() {
@@ -308,6 +309,19 @@ EOF
 	partx --show "${disk}"
 }
 
+init_keystore() {
+	partkstore="$1"
+	echo "I: Initializing Key Store"
+
+	mkdir -p "${KEYSTORE_ROOT}"
+	printf "u" | cryptsetup luksFormat ${partkstore} -
+	printf "u" | cryptsetup luksOpen ${partkstore} keystore -
+	mke2fs -t ext4 /dev/mapper/keystore -L keystore
+	mount /dev/mapper/keystore "${KEYSTORE_ROOT}"
+
+	head -c 32 /dev/urandom > "${KEYSTORE_SYSTEM_FILE}"
+}
+
 init_zfs() {
 	target="$1"
 	partbpool="$2"
@@ -330,6 +344,7 @@ init_zfs() {
 	zpool create -f \
 		-o ashift=12 \
 		-o autotrim=on \
+		-O encryption=on \
 		-O compression=lz4 \
 		-O acltype=posixacl \
 		-O xattr=sa \
@@ -339,6 +354,7 @@ init_zfs() {
 		-O canmount=off \
 		-O dnodesize=auto \
 		-O sync=disabled \
+		-O keylocation=file://"${KEYSTORE_SYSTEM_FILE}" -O keyformat=raw \
 		-O mountpoint=/ -R "${target}" rpool "${partrpool}"
 
 	# bpool
@@ -517,6 +533,7 @@ EOF
 
 	prepare_target "${TARGET}"
 	format_disk "${DISK}" "${PARTBASE}" "${PARTESP}" "${PARTBPOOL}" "${PARTRPOOL}" "${SWAPVOLSIZE}"
+	init_keystore "${DISK}${PARTBASE}${PARTKSTORE}"
 	init_zfs "${TARGET}" "${DISK}${PARTBASE}${PARTBPOOL}" "${DISK}${PARTBASE}${PARTRPOOL}"
 	init_system_partitions "${TARGET}" "${DISK}${PARTBASE}1" "${DISK}${PARTBASE}${PARTESP}"
 
