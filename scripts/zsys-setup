@@ -24,6 +24,7 @@
 # rpool/ROOT/ubuntu_${UUID}/usr/local
 # rpool/USERDATA/$user_$UUID2
 # rpool/USERDATA/root_$UUID2
+# rpool/keystore
 #
 # Steps:
 # - Verify that /target is mounted
@@ -47,8 +48,9 @@ ZSYSTMP="/tmp/$(basename $0)"
 INIT_FLAG="${ZSYSTMP}/init.done"
 FSTAB_PARTMAN="${ZSYSTMP}/fstab.partman"
 PARTITION_LAYOUT="${ZSYSTMP}/layout"
-KEYSTORE_ROOT="/keystore"
-KEYSTORE_SYSTEM_FILE="${KEYSTORE_ROOT}/system.key"
+KEYSTORE_ROOT="/keystore/rpool"
+KEYSTORE_SIZE="500M"
+
 mkdir -p "${ZSYSTMP}"
 
 usage() {
@@ -210,30 +212,26 @@ get_layout() {
 		# No extended partition on EFI + GPT
 		# The layout is
 		# 1: ESP
-		# 2: key store
-		# 3: swap
-		# 4: bpool
-		# 5: rpool
-		partkstore=2
-		partswap=3
-		partbpool=4
-		partrpool=5
+		# 2: swap
+		# 3: bpool
+		# 4: rpool
+		partswap=2
+		partbpool=3
+		partrpool=4
 	else
 		# MBR pools are on extended partition
 		# The layout is:
 		# 1: ESP
 		# 2: Extended
-		# 5: key store
-		# 6: swap
-		# 7: bpool
-		# 8: rpool
-		partkstore=5
-		partswap=6
-		partbpool=7
-		partrpool=8
+		# 5: swap
+		# 6: bpool
+		# 7: rpool
+		partswap=5
+		partbpool=6
+		partrpool=7
 	fi
 
-	echo "OK|${disk}|${partbase}|${partesp}|${partkstore}|${partswap}|${partbpool}|${partrpool}"
+	echo "OK|${disk}|${partbase}|${partesp}|${partswap}|${partbpool}|${partrpool}"
 }
 
 format_disk() {
@@ -243,7 +241,6 @@ format_disk() {
 	partbpool="$4"
 	partrpool="$5"
 	ss="$6"
-	partkstore=$(( partbpool - 2 ))
 	partswap=$(( partbpool - 1 ))
 	partext=$(( partesp + 1 ))
 	partprefix="${disk}${partbase}"
@@ -251,10 +248,7 @@ format_disk() {
 	sfdisktmp="${ZSYSTMP}/sfdisk.cfg"
 	rm -f "${sfdisktmp}"
 
-	echo "I: Formatting disk $disk with partitions ESP:${partesp} ext:${partext} keystore:${partkstore} swap:${partswap} bpool:${partbpool} rpool:${partrpool}"
-
-	# Size of the key store partition
-	ks=100
+	echo "I: Formatting disk $disk with partitions ESP:${partesp} ext:${partext} swap:${partswap} bpool:${partbpool} rpool:${partrpool}"
 
 	# bpool size: 500M < 5% of ZFS allocated space < 2G
 	# srcpath is the system partition on initial layout.
@@ -278,7 +272,6 @@ EOF
 		fi
 
 		cat >> "${sfdisktmp}" <<EOF
-${partprefix}${partkstore}  :   size= ${ks}M
 ${partprefix}${partswap}  :   size= ${ss}M,         type=0657FD6D-A4AB-43C4-84E5-0933C84B4F4F
 ${partprefix}${partbpool} :   size= ${bpool_size}M, type=6A82CB45-1DD2-11B2-99A6-080020736631
 ${partprefix}${partrpool} :                         type=6A85CF4D-1DD2-11B2-99A6-080020736631
@@ -294,7 +287,6 @@ EOF
 		fi
 
 		cat >> "${sfdisktmp}" <<EOF
-${partprefix}${partkstore} :			   size= ${ks}M
 ${partprefix}${partswap}  :                size= ${ss}M,         type=82
 ${partprefix}${partbpool} :                size= ${bpool_size}M, type=a5
 ${partprefix}${partrpool} :                                      type=a5
@@ -310,16 +302,14 @@ EOF
 }
 
 init_keystore() {
-	partkstore="$1"
+	keystore_dev="$1"
 	echo "I: Initializing Key Store"
 
 	mkdir -p "${KEYSTORE_ROOT}"
-	printf "u" | cryptsetup luksFormat ${partkstore} -
-	printf "u" | cryptsetup luksOpen ${partkstore} keystore -
-	mke2fs -t ext4 /dev/mapper/keystore -L keystore
-	mount /dev/mapper/keystore "${KEYSTORE_ROOT}"
-
-	head -c 32 /dev/urandom > "${KEYSTORE_SYSTEM_FILE}"
+	printf "u" | cryptsetup luksFormat /dev/zvol/${keystore_dev} -
+	printf "u" | cryptsetup luksOpen /dev/zvol/${keystore_dev} keystore-rpool -
+	mke2fs -t ext4 /dev/mapper/keystore-rpool -L keystore-rpool
+	mount /dev/mapper/keystore-rpool "${KEYSTORE_ROOT}"
 }
 
 init_zfs() {
@@ -340,6 +330,11 @@ init_zfs() {
     [ -n "$rpooluuid" -a -e "/dev/disk/by-partuuid/$rpooluuid" ] && partrpool=/dev/disk/by-partuuid/$rpooluuid
 
 	# Pools
+	# Creation of the encryption key
+	local ks_system_key="${KEYSTORE_ROOT}/system.key"
+	local ks_system_key_tmp="${ZSYSTMP}/$(basename "${ks_system_key}")"
+	head -c 32 /dev/urandom > "${ks_system_key_tmp}"
+
 	# rpool
 	zpool create -f \
 		-o ashift=12 \
@@ -354,7 +349,7 @@ init_zfs() {
 		-O canmount=off \
 		-O dnodesize=auto \
 		-O sync=disabled \
-		-O keylocation=file://"${KEYSTORE_SYSTEM_FILE}" -O keyformat=raw \
+		-O keylocation=file://"${ks_system_key_tmp}" -O keyformat=raw \
 		-O mountpoint=/ -R "${target}" rpool "${partrpool}"
 
 	# bpool
@@ -383,6 +378,15 @@ init_zfs() {
 		-O canmount=off \
 		-O devices=off \
 		-O mountpoint=/boot -R "${target}" bpool "${partbpool}"
+
+	# Creation of the encryption keystore on the pool directly
+	# and point to the system ZFS decryption key path
+	local keystore_dev="rpool/keystore"
+	zfs create -o encryption=off -V ${KEYSTORE_SIZE} "${keystore_dev}"
+	init_keystore "${keystore_dev}"
+	mv "${ks_system_key_tmp}" "${ks_system_key}"
+	chmod 600 "${ks_system_key}"
+	zfs set keylocation=file://"${ks_system_key}" rpool
 
 	# Root and boot dataset
 	zfs create rpool/ROOT -o canmount=off -o mountpoint=none
@@ -476,7 +480,7 @@ if [ -z "${COMMAND}" ]; then
 elif [ "${COMMAND}" = "layout" ]; then
 	# Just displays de layout that will be created without any change to the disk.
 	# At this stage we don't now yet the size of the partition that will be created.
-	IFS="|" read ERR DISK PARTBASE PARTESP PARTKSTORE PARTSWAP PARTBPOOL PARTRPOOL<<EOF
+	IFS="|" read ERR DISK PARTBASE PARTESP PARTSWAP PARTBPOOL PARTRPOOL<<EOF
 $(get_layout ${TARGET} "${EXTRAARG}")
 EOF
 
@@ -495,7 +499,6 @@ EOF
 	fi
 
 	cat >> "${PARTITION_LAYOUT}" <<EOF
-part:crypt:keystore:${DISK}${PARTBASE}${PARTKSTORE}
 part:swap:swap:${DISK}${PARTBASE}${PARTSWAP}
 part:zfs:bpool:${DISK}${PARTBASE}${PARTBPOOL}
 part:zfs:rpool:${DISK}${PARTBASE}${PARTRPOOL}
@@ -504,7 +507,7 @@ EOF
 elif [ "${COMMAND}" = "init" ]; then
 	rm -f "${INIT_FLAG}"
 
-	IFS="|" read ERR DISK PARTBASE PARTESP PARTKSTORE PARTSWAP PARTBPOOL PARTRPOOL<<EOF
+	IFS="|" read ERR DISK PARTBASE PARTESP PARTSWAP PARTBPOOL PARTRPOOL<<EOF
 $(get_layout ${TARGET} "")
 EOF
 
@@ -533,7 +536,6 @@ EOF
 
 	prepare_target "${TARGET}"
 	format_disk "${DISK}" "${PARTBASE}" "${PARTESP}" "${PARTBPOOL}" "${PARTRPOOL}" "${SWAPVOLSIZE}"
-	init_keystore "${DISK}${PARTBASE}${PARTKSTORE}"
 	init_zfs "${TARGET}" "${DISK}${PARTBASE}${PARTBPOOL}" "${DISK}${PARTBASE}${PARTRPOOL}"
 	init_system_partitions "${TARGET}" "${DISK}${PARTBASE}1" "${DISK}${PARTBASE}${PARTESP}"
 
@@ -568,6 +570,8 @@ EOF
 	apt-install zfsutils-linux 2>/dev/null
 	apt-install zfs-initramfs 2>/dev/null
 	apt-install zsys 2>/dev/null
+	apt-install cryptsetup 2>/dev/null
+	apt-install cryptsetup-initramfs 2>/dev/null
 
 	touch "$INIT_FLAG"
 elif [ "${COMMAND}" = "finalize" ]; then
@@ -600,6 +604,10 @@ elif [ "${COMMAND}" = "finalize" ]; then
 	done
 
 	move_user "${TARGET}" root /root "${UUID_ORIG}"
+
+	## TODO: in ubiquity where we export the pools
+	umount "${KEYSTORE_ROOT}"
+	cryptsetup luksClose /dev/mapper/keystore-rpool
 
 	echo "I: Changing sync mode of rpool to standard"
 	zfs set sync=standard rpool
