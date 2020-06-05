@@ -568,11 +568,26 @@ EOF
 	echo "/boot/efi/grub\t/boot/grub\tnone\tdefaults,bind\t0\t0" >> "${TARGET}/etc/fstab"
 
 	if [ -n "${SWAPFILE}" ]; then
-		SWAPDEVICE="${DISK}${PARTBASE}${PARTSWAP}"
-		mkswap -f "${SWAPDEVICE}"
-		SWAPID=$(blkid -s UUID -o value "${SWAPDEVICE}")
-		printf "UUID=${SWAPID}\tnone\tswap\tdiscard\t0\t0\n" >> "${TARGET}/etc/fstab"
-		swapon -v "${SWAPDEVICE}"
+		swap_device="${DISK}${PARTBASE}${PARTSWAP}"
+		if [ ${ENCRYPTION} -eq 0 ]; then
+			swap_dev_fstab="UUID=$(blkid -s UUID -o value "${swap_device}")"
+		else
+			# Format swap as Luks
+			swap_name="cryptoswap"
+			touch ${ZSYSTMP}/swap.keyfile
+			cryptsetup -q --key-file=${ZSYSTMP}/swap.keyfile luksFormat "${swap_device}"
+			cryptsetup -q --key-file=${ZSYSTMP}/swap.keyfile luksOpen "${swap_device}" "${swap_name}"
+			udevadm settle
+			orig_swap_device="${swap_device}"
+			swap_device="/dev/mapper/${swap_name}"
+
+			# Update crypttab
+			printf "${swap_name}\t${orig_swap_device}\t/dev/urandom\tswap,initramfs" >> "${TARGET}/etc/crypttab"
+			swap_dev_fstab="${swap_device}"
+		fi
+		mkswap -f "${swap_device}"
+		printf "${swap_dev_fstab}\tnone\tswap\tsw\t0\t0\n" >> "${TARGET}/etc/fstab"
+		swapon -v "${swap_device}"
 	fi
 	# Make /boot/{grub,efi} world readable
 	sed -i 's#\(.*boot/efi.*\)umask=0077\(.*\)#\1umask=0022,fmask=0022,dmask=0022\2#' "${TARGET}/etc/fstab"
@@ -624,6 +639,13 @@ elif [ "${COMMAND}" = "finalize" ]; then
 
 	echo "I: Changing sync mode of rpool to standard"
 	zfs set sync=standard rpool
+
+	# Disable resumable device
+	if [ -b /dev/mapper/cryptoswap ]; then
+		mkdir -p "${TARGET}/etc/initramfs-tools/conf.d"
+		echo "RESUME=none" > "${TARGET}/etc/initramfs-tools/conf.d/resume"
+		chroot "${TARGET}" update-initramfs -u
+	fi
 
 	echo "I: ZFS setup complete"
 else
