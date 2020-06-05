@@ -51,6 +51,8 @@ PARTITION_LAYOUT="${ZSYSTMP}/layout"
 KEYSTORE_ROOT="/keystore/rpool"
 KEYSTORE_SIZE="500M"
 
+ENCRYPTION=0
+
 mkdir -p "${ZSYSTMP}"
 
 usage() {
@@ -70,8 +72,8 @@ EOF
     exit
 }
 
-SHORTOPTS="hd"
-LONGOPTS="help,debug"
+SHORTOPTS="hde"
+LONGOPTS="help,debug,encrypt"
 
 TEMP=$(getopt -o $SHORTOPTS --long $LONGOPTS -- "$@")
 eval set -- "$TEMP"
@@ -83,6 +85,9 @@ while true ; do
         -d|--debug)
             set -x
             shift;;
+		-e|--encrypt)
+			ENCRYPTION=1
+			shift;;
         --)
             shift;
             break;;
@@ -330,10 +335,14 @@ init_zfs() {
     [ -n "$rpooluuid" -a -e "/dev/disk/by-partuuid/$rpooluuid" ] && partrpool=/dev/disk/by-partuuid/$rpooluuid
 
 	# Pools
-	# Creation of the encryption key
-	local ks_system_key="${KEYSTORE_ROOT}/system.key"
-	local ks_system_key_tmp="${ZSYSTMP}/$(basename "${ks_system_key}")"
-	head -c 32 /dev/urandom > "${ks_system_key_tmp}"
+	encrypt_args=""
+	if [ ${ENCRYPTION} -eq 1 ]; then
+		# Creation of the encryption key
+		local ks_system_key="${KEYSTORE_ROOT}/system.key"
+		local ks_system_key_tmp="${ZSYSTMP}/$(basename "${ks_system_key}")"
+		head -c 32 /dev/urandom > "${ks_system_key_tmp}"
+		encrypt_args="-O keylocation=file://${ks_system_key_tmp} -O keyformat=raw"
+	fi
 
 	# rpool
 	zpool create -f \
@@ -349,7 +358,7 @@ init_zfs() {
 		-O canmount=off \
 		-O dnodesize=auto \
 		-O sync=disabled \
-		-O keylocation=file://"${ks_system_key_tmp}" -O keyformat=raw \
+		${encrypt_args} \
 		-O mountpoint=/ -R "${target}" rpool "${partrpool}"
 
 	# bpool
@@ -379,14 +388,16 @@ init_zfs() {
 		-O devices=off \
 		-O mountpoint=/boot -R "${target}" bpool "${partbpool}"
 
-	# Creation of the encryption keystore on the pool directly
-	# and point to the system ZFS decryption key path
-	local keystore_dev="rpool/keystore"
-	zfs create -o encryption=off -V ${KEYSTORE_SIZE} "${keystore_dev}"
-	init_keystore "${keystore_dev}"
-	mv "${ks_system_key_tmp}" "${ks_system_key}"
-	chmod 600 "${ks_system_key}"
-	zfs set keylocation=file://"${ks_system_key}" rpool
+	if [ ${ENCRYPTION} -eq 1 ]; then
+		# Creation of the encryption keystore on the pool directly
+		# and point to the system ZFS decryption key path
+		local keystore_dev="rpool/keystore"
+		zfs create -o encryption=off -V ${KEYSTORE_SIZE} "${keystore_dev}"
+		init_keystore "${keystore_dev}"
+		mv "${ks_system_key_tmp}" "${ks_system_key}"
+		chmod 600 "${ks_system_key}"
+		zfs set keylocation=file://"${ks_system_key}" rpool
+	fi
 
 	# Root and boot dataset
 	zfs create rpool/ROOT -o canmount=off -o mountpoint=none
@@ -520,7 +531,7 @@ EOF
 	partx --show "${DISK}"
 
 	# Swap files are not supported on ZFS, we use a swap partition instead:
-	SWAPFILE="$(grep "^${TARGET}" /proc/swaps |awk '{print $1}')"
+	SWAPFILE="$(grep "^${TARGET}" /proc/swaps | awk '{print $1}')"
 	# Give us a minimum swap partition size of 4MB in case we decide on
 	# no swap, just to keep the partition layout stable:
 	SWAPSIZE=4194304
@@ -606,8 +617,10 @@ elif [ "${COMMAND}" = "finalize" ]; then
 	move_user "${TARGET}" root /root "${UUID_ORIG}"
 
 	## TODO: in ubiquity where we export the pools
-	umount "${KEYSTORE_ROOT}"
-	cryptsetup luksClose /dev/mapper/keystore-rpool
+	if [ -b /dev/mapper/keystore-rpool ]; then
+		umount "${KEYSTORE_ROOT}"
+		cryptsetup luksClose /dev/mapper/keystore-rpool
+	fi
 
 	echo "I: Changing sync mode of rpool to standard"
 	zfs set sync=standard rpool

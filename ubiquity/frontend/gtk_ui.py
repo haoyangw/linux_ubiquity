@@ -1702,7 +1702,7 @@ class Wizard(BaseFrontend):
         # Setup zfs layout
         use_zfs = self.db.get('ubiquity/use_zfs')
         if use_zfs == 'true':
-            misc.execute_root('/usr/share/ubiquity/zsys-setup', 'init')
+            misc.execute_root('/usr/share/ubiquity/zsys-setup', 'init', '--encrypt')
 
         syslog.syslog('Starting the installation')
 
