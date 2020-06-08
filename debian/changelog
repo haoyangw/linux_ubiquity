@@ -1,8 +1,13 @@
 ubiquity (20.10.3) UNRELEASED; urgency=medium
 
+  [ Jean-Baptiste ]
   * zsys-setup: Fixed partition type of EFI partition Partman has been updated
     to use 'ef' instead of 'b' as partition type of the EFI partition on MBR
     system.  This breaks zsys installation script and this patch fixes it.
+
+  [ Dimitri John Ledkov ]
+  * Automatic update of included source packages: apt-setup
+    1:0.157ubuntu2, partman-swapfile 2.
 
  -- Jean-Baptiste <j-lallement@boedic>  Tue, 02 Jun 2020 10:37:50 +0200
 
