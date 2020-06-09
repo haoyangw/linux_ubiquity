@@ -348,14 +348,13 @@ init_zfs() {
 		local ks_system_key="${KEYSTORE_ROOT}/system.key"
 		local ks_system_key_tmp="${ZSYSTMP}/$(basename "${ks_system_key}")"
 		head -c 32 /dev/urandom > "${ks_system_key_tmp}"
-		encrypt_args="-O keylocation=file://${ks_system_key_tmp} -O keyformat=raw"
+		encrypt_args="-O encryption=on -O keylocation=file://${ks_system_key_tmp} -O keyformat=raw"
 	fi
 
 	# rpool
 	zpool create -f \
 		-o ashift=12 \
 		-o autotrim=on \
-		-O encryption=on \
 		-O compression=lz4 \
 		-O acltype=posixacl \
 		-O xattr=sa \
