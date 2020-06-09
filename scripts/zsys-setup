@@ -91,7 +91,7 @@ while true ; do
     esac
 done
 
-COMMAND=$( echo $1| tr '[:upper:]' '[:lower:]' )
+COMMAND=$( echo $1 | tr '[:upper:]' '[:lower:]' )
 EXTRAARG=""
 if [ $# -gt 1 ]; then
     EXTRAARG="${2}"
@@ -467,7 +467,7 @@ if [ -z "${COMMAND}" ]; then
 	exit 1
 elif [ "${COMMAND}" = "layout" ]; then
 	# Just displays de layout that will be created without any change to the disk.
-	# At this stage we don't now yet the size of the partition that will be created.
+	# At this stage we don't know yet the size of the partition that will be created.
 	IFS="|" read ERR DISK PARTBASE PARTESP PARTSWAP PARTBPOOL PARTRPOOL<<EOF
 $(get_layout ${TARGET} "${EXTRAARG}")
 EOF
