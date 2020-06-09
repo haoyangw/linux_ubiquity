@@ -51,8 +51,6 @@ PARTITION_LAYOUT="${ZSYSTMP}/layout"
 KEYSTORE_ROOT="/keystore/rpool"
 KEYSTORE_SIZE="500M"
 
-ENCRYPTION=0
-
 mkdir -p "${ZSYSTMP}"
 
 usage() {
@@ -72,8 +70,8 @@ EOF
     exit
 }
 
-SHORTOPTS="hde"
-LONGOPTS="help,debug,encrypt"
+SHORTOPTS="hd"
+LONGOPTS="help,debug"
 
 TEMP=$(getopt -o $SHORTOPTS --long $LONGOPTS -- "$@")
 eval set -- "$TEMP"
@@ -85,9 +83,6 @@ while true ; do
         -d|--debug)
             set -x
             shift;;
-		-e|--encrypt)
-			ENCRYPTION=1
-			shift;;
         --)
             shift;
             break;;
@@ -100,6 +95,12 @@ COMMAND=$( echo $1| tr '[:upper:]' '[:lower:]' )
 EXTRAARG=""
 if [ $# -gt 1 ]; then
     EXTRAARG="${2}"
+fi
+
+ENCRYPTION=0
+ZFS_KS_KEY=${ZFS_KS_KEY:-}
+if [ -n "${ZFS_KS_KEY}" ]; then
+	ENCRYPTION=1
 fi
 
 check_prerequisites() {
@@ -310,11 +311,13 @@ init_keystore() {
 	keystore_dev="$1"
 	echo "I: Initializing Key Store"
 
-	mkdir -p "${KEYSTORE_ROOT}"
-	printf "u" | cryptsetup luksFormat /dev/zvol/${keystore_dev} -
-	printf "u" | cryptsetup luksOpen /dev/zvol/${keystore_dev} keystore-rpool -
-	mke2fs -t ext4 /dev/mapper/keystore-rpool -L keystore-rpool
-	mount /dev/mapper/keystore-rpool "${KEYSTORE_ROOT}"
+	if [ -n "${ZFS_KS_KEY}" ]; then
+		mkdir -p "${KEYSTORE_ROOT}"
+		printf "%s" "${ZFS_KS_KEY}" | cryptsetup luksFormat /dev/zvol/${keystore_dev} -
+		printf "%s" "${ZFS_KS_KEY}" | cryptsetup luksOpen /dev/zvol/${keystore_dev} keystore-rpool -
+		mke2fs -t ext4 /dev/mapper/keystore-rpool -L keystore-rpool
+		mount /dev/mapper/keystore-rpool "${KEYSTORE_ROOT}"
+	fi
 }
 
 init_zfs() {
