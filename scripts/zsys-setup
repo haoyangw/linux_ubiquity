@@ -248,13 +248,17 @@ format_disk() {
 	partrpool="$5"
 	ss="$6"
 	partswap=$(( partbpool - 1 ))
-	partext=$(( partesp + 1 ))
 	partprefix="${disk}${partbase}"
 
 	sfdisktmp="${ZSYSTMP}/sfdisk.cfg"
 	rm -f "${sfdisktmp}"
 
-	echo "I: Formatting disk $disk with partitions ESP:${partesp} ext:${partext} swap:${partswap} bpool:${partbpool} rpool:${partrpool}"
+	if is_gpt "${disk}"; then
+		echo "I: Formatting disk $disk with partitions ESP:${partesp} swap:${partswap} bpool:${partbpool} rpool:${partrpool}"
+	else
+		partext=$(( partesp + 1 ))
+		echo "I: Formatting disk $disk with partitions ESP:${partesp} ext:${partext} swap:${partswap} bpool:${partbpool} rpool:${partrpool}"
+	fi
 
 	# bpool size: 500M < 5% of ZFS allocated space < 2G
 	# srcpath is the system partition on initial layout.
