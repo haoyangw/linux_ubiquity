@@ -48,7 +48,7 @@ ZSYSTMP="/tmp/$(basename $0)"
 INIT_FLAG="${ZSYSTMP}/init.done"
 FSTAB_PARTMAN="${ZSYSTMP}/fstab.partman"
 PARTITION_LAYOUT="${ZSYSTMP}/layout"
-KEYSTORE_ROOT="/keystore/rpool"
+KEYSTORE_ROOT="/run/keystore/rpool"
 KEYSTORE_SIZE="500M"
 
 mkdir -p "${ZSYSTMP}"
