@@ -283,7 +283,7 @@ ${partprefix}${partbpool} :   size= ${bpool_size}M, type=6A82CB45-1DD2-11B2-99A6
 ${partprefix}${partrpool} :                         type=6A85CF4D-1DD2-11B2-99A6-080020736631
 EOF
 
-	cat "${sfdisktmp}" | sfdisk --append "${disk}"
+	cat "${sfdisktmp}" | sfdisk --append --no-reread "${disk}"
 
 	# Force a re-read of the partition table
 	echo "I: Re-reading partition table"
@@ -295,7 +295,7 @@ init_keystore() {
 	keystore_dev="$1"
 	echo "I: Initializing Key Store"
 
-	if [ -n "${ZFS_KS_KEY}" ]; then
+	if [ ${ENCRYPTION} -eq 1 ]; then
 		mkdir -p "${KEYSTORE_ROOT}"
 		printf "%s" "${ZFS_KS_KEY}" | cryptsetup luksFormat /dev/zvol/${keystore_dev} -
 		printf "%s" "${ZFS_KS_KEY}" | cryptsetup luksOpen /dev/zvol/${keystore_dev} keystore-rpool -
@@ -440,7 +440,6 @@ move_user () {
 init_system_partitions() {
 	target="$1"
 	partefi="$2"
-	partgrub="$3"
 
 	# ESP
 	mkdir -p "${target}/boot/efi"
@@ -525,7 +524,7 @@ EOF
 	prepare_target "${TARGET}"
 	format_disk "${DISK}" "${PARTBASE}" "${PARTESP}" "${PARTBPOOL}" "${PARTRPOOL}" "${SWAPVOLSIZE}"
 	init_zfs "${TARGET}" "${DISK}${PARTBASE}${PARTBPOOL}" "${DISK}${PARTBASE}${PARTRPOOL}"
-	init_system_partitions "${TARGET}" "${DISK}${PARTBASE}1" "${DISK}${PARTBASE}${PARTESP}"
+	init_system_partitions "${TARGET}" "${DISK}${PARTBASE}${PARTESP}"
 
 	# Generate fstab
 	# $TARGET/etc has been destroyed by the creation of the zfs partitition
@@ -607,12 +606,6 @@ elif [ "${COMMAND}" = "finalize" ]; then
 	done
 
 	move_user "${TARGET}" root /root "${UUID_ORIG}"
-
-	## TODO: in ubiquity where we export the pools
-	if [ -b /dev/mapper/keystore-rpool ]; then
-		umount "${KEYSTORE_ROOT}"
-		cryptsetup luksClose /dev/mapper/keystore-rpool
-	fi
 
 	echo "I: Changing sync mode of rpool to standard"
 	zfs set sync=standard rpool
