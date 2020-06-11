@@ -622,3 +622,46 @@ msgstr "Saír deste menú"
 #: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "Particionar os discos"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid "Unmount partitions that are in use?"
+msgstr "Desmontar as particións que se están usando?"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"The installer has detected that the following disks have mounted partitions:"
+msgstr ""
+"O instalador detectou que os discos seguintes teñen particións montadas:"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"Do you want the installer to try to unmount the partitions on these disks "
+"before continuing?  If you leave them mounted, you will not be able to "
+"create, delete, or resize partitions on these disks, but you may be able to "
+"install to existing partitions there."
+msgstr ""
+"Quere que o instalador intente desmontar as particións neses discos antes de "
+"continuar? Se os deixa montados, non será quen de crear, borrar ou "
+"redimensionar as particións neles, pero debe ser quen de instalar nas "
+"particións existentes."
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid "Installation medium on ${PARTITION}"
+msgstr ""
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid ""
+"Your installation medium is on ${PARTITION}. You will not be able to create, "
+"delete, or resize partitions on this disk, but you may be able to install to "
+"existing partitions there."
+msgstr ""

@@ -620,3 +620,48 @@ msgstr "Avbryt den här menyn"
 #: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "Partitionera hårddiskar"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid "Unmount partitions that are in use?"
+msgstr "Avmontera partitioner som används?"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"The installer has detected that the following disks have mounted partitions:"
+msgstr ""
+"Installationsprogrammet har upptäckt att följande diskar har monterade "
+"partitioner:"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"Do you want the installer to try to unmount the partitions on these disks "
+"before continuing?  If you leave them mounted, you will not be able to "
+"create, delete, or resize partitions on these disks, but you may be able to "
+"install to existing partitions there."
+msgstr ""
+"Vill du att installationsprogrammet ska försöka att avmontera partitionerna "
+"på dessa diskar innan det fortsätter?  Om du lämnar dem monterade så kommer "
+"du inte att kunna skapa, ta bort eller ändra storlek på partitionerna på "
+"dessa diskar, men du kommer att kunna installera på befintliga partitioner "
+"där."
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid "Installation medium on ${PARTITION}"
+msgstr ""
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid ""
+"Your installation medium is on ${PARTITION}. You will not be able to create, "
+"delete, or resize partitions on this disk, but you may be able to install to "
+"existing partitions there."
+msgstr ""

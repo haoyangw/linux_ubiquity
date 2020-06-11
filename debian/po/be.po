@@ -621,3 +621,46 @@ msgstr "Адмовіцца ад гэтага меню"
 #: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "Падзяліць дыскі"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid "Unmount partitions that are in use?"
+msgstr "Размантаваць партыцыі, што знаходзяцца ва ўжываньні?"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"The installer has detected that the following disks have mounted partitions:"
+msgstr ""
+"Усталёўшчык вызначыў, што на наступных дысках ёсьць прымантаваныя партыцыі:"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"Do you want the installer to try to unmount the partitions on these disks "
+"before continuing?  If you leave them mounted, you will not be able to "
+"create, delete, or resize partitions on these disks, but you may be able to "
+"install to existing partitions there."
+msgstr ""
+"Ці жадаеце вы, каб інсталятар паспрабаваў алмантаваць падзелы на гэтых "
+"дасках перад працягам? Калі вы пакінеце іх прымантаванымі, вы не зможаце "
+"ствараць, выдаляць, альбо зьмяняць падзелы на гэтых дысках, але зможаце "
+"выконваць усталёўку на існуючыя падзелы."
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid "Installation medium on ${PARTITION}"
+msgstr ""
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid ""
+"Your installation medium is on ${PARTITION}. You will not be able to create, "
+"delete, or resize partitions on this disk, but you may be able to install to "
+"existing partitions there."
+msgstr ""

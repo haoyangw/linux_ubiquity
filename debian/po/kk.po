@@ -615,3 +615,46 @@ msgstr "Бұл мәзірден бас тарту"
 #: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "Дисктерді бөлу"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid "Unmount partitions that are in use?"
+msgstr "Қазір қолданыстағы диск бөлімдерін босатайын ба?"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"The installer has detected that the following disks have mounted partitions:"
+msgstr "Орнатушы бағдарлама келесі косылған диск бөлімдерді байқады:"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"Do you want the installer to try to unmount the partitions on these disks "
+"before continuing?  If you leave them mounted, you will not be able to "
+"create, delete, or resize partitions on these disks, but you may be able to "
+"install to existing partitions there."
+msgstr ""
+"Әрі қарай жалғастыру кезінде, орнатушы бағдарламасы қосылған диск бөлімдерін "
+"босату амалын орындасын ба? Егер де сіз оларды қосылған түрінде сақтап, әрі "
+"қарай жалғастырамын десеңіз, онда сіз бұл дискілерде диск бөлімдерін құру, "
+"жою және өзгерту амалдарынан айырыласыз. Сонда да сіз операциялық жүйені бар "
+"диск бөлімдеріне орната аласыз."
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid "Installation medium on ${PARTITION}"
+msgstr ""
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid ""
+"Your installation medium is on ${PARTITION}. You will not be able to create, "
+"delete, or resize partitions on this disk, but you may be able to install to "
+"existing partitions there."
+msgstr ""

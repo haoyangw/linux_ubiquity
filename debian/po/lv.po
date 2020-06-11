@@ -622,3 +622,45 @@ msgstr "Atcelt šo izvēlni"
 #: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "Sadalīt diskus"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid "Unmount partitions that are in use?"
+msgstr "Atmontēt pašlaik izmantotās sadaļas?"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"The installer has detected that the following disks have mounted partitions:"
+msgstr "Instalators ir sekojošajiem diskiem atradis piemontētas sadaļas:"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"Do you want the installer to try to unmount the partitions on these disks "
+"before continuing?  If you leave them mounted, you will not be able to "
+"create, delete, or resize partitions on these disks, but you may be able to "
+"install to existing partitions there."
+msgstr ""
+"Vai jūs vēlaties, lai instalators pirms turpināšanas šiem diskiem atmontē "
+"sadaļas? Ja tās tiks atstātas neatmontētas, jūs nevarēsiet uz šiem diskiem "
+"izveidot, dzēst vai mainīt izmēru sadaļām, bet varēsiet instalēt uz jau tur "
+"jau esošajām sadaļām."
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid "Installation medium on ${PARTITION}"
+msgstr ""
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid ""
+"Your installation medium is on ${PARTITION}. You will not be able to create, "
+"delete, or resize partitions on this disk, but you may be able to install to "
+"existing partitions there."
+msgstr ""

@@ -635,3 +635,45 @@ msgstr "Anulează acest meniu"
 #: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "Partiționează discuri"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid "Unmount partitions that are in use?"
+msgstr "Demontează partițiile nefolosite?"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"The installer has detected that the following disks have mounted partitions:"
+msgstr "Instalatorul a detectat că următoarele discuri au partiții montate:"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"Do you want the installer to try to unmount the partitions on these disks "
+"before continuing?  If you leave them mounted, you will not be able to "
+"create, delete, or resize partitions on these disks, but you may be able to "
+"install to existing partitions there."
+msgstr ""
+"Înainte de a continua, doriți ca programul de instalare să încerce "
+"demontarea partiților de pe acest disc? În cazul în care le lăsați montate, "
+"nu veți putea crea, șterge sau redimensiona partiții pe aceste discuri, dar "
+"probabil veți putea instala pe partițiile deja existente."
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid "Installation medium on ${PARTITION}"
+msgstr ""
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid ""
+"Your installation medium is on ${PARTITION}. You will not be able to create, "
+"delete, or resize partitions on this disk, but you may be able to install to "
+"existing partitions there."
+msgstr ""

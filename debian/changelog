@@ -1,3 +1,73 @@
+partman-base (206ubuntu6) eoan; urgency=medium
+
+  * init.d/parted: even if parsing partitions fails, ensure that the block
+    device that has /cdrom mounted is marked as
+    installation_medium. Unless of course partman/filter_mounted is
+    preseeded to false. Currently our isos are built such that partman
+    fails to detect partititions, but blkid/sfdisk/kernel can. LP:
+    #1847944
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Mon, 14 Oct 2019 12:26:06 +0100
+
+partman-base (206ubuntu5) eoan; urgency=medium
+
+  * Move superblock wiping code from command_new_label to command_commit, as
+    the disk is not supposed to be written to until the latter is called.
+
+ -- Michael Hudson-Doyle <michael.hudson@ubuntu.com>  Tue, 06 Aug 2019 12:04:16 +1200
+
+partman-base (206ubuntu4) eoan; urgency=medium
+
+  * parted_server.c: Wipe all known superblocks from device in
+    command_new_label. (LP: #1828558)
+
+ -- Michael Hudson-Doyle <michael.hudson@ubuntu.com>  Fri, 02 Aug 2019 12:31:05 +1200
+
+partman-base (206ubuntu3) eoan; urgency=medium
+
+  * Revert previous upload, it is intentional to use non-part names, to
+    match parted.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Fri, 21 Jun 2019 02:01:18 +0100
+
+partman-base (206ubuntu2) eoan; urgency=medium
+
+  * Multipath support:
+    - lib/base.sh: is_multipath_part(): Use '-part' as multipath
+    disk-partition separator. As otherwise there are differences in
+    devices naming between d-i and the installed systems. LP: #1825189
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Mon, 17 Jun 2019 15:47:54 +0100
+
+partman-base (206ubuntu1) disco; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - debian/control: replace harddrive-detection Depends with the specific
+      disk-detect version needed (>= 1.95ubuntu4) to support multipath-tools
+      0.5.0. There are no other harddrive-detection providers yet anyway.
+    - Multipath support:
+      - lib/base.sh: is_multipath_part(): Use 'p' (not '-part') as multipath
+        disk-partition separator.
+      - lib/base.sh: humandev(): Accept spaces in multipath WWID.
+      - init.d/parted: part_of_multipath(): Update grep expression for more
+        recent output of 'multipath -l'.
+      - lib/base.sh: drop the p separator for multipath partitions
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 05 Mar 2019 08:51:58 +0000
+
 partman-base (206) unstable; urgency=medium
 
   [ Iain Lane ]
@@ -134,6 +204,35 @@ partman-base (193) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 18 Sep 2017 06:49:43 +0200
 
+partman-base (192ubuntu1) bionic; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - debian/control: replace harddrive-detection Depends with the specific
+      disk-detect version needed (>= 1.95ubuntu4) to support multipath-tools
+      0.5.0. There are no other harddrive-detection providers yet anyway.
+    - Multipath support:
+      - lib/base.sh: is_multipath_part(): Use 'p' (not '-part') as multipath
+        disk-partition separator.
+      - lib/base.sh: humandev(): Accept spaces in multipath WWID.
+      - init.d/parted: part_of_multipath(): Update grep expression for more
+        recent output of 'multipath -l'.
+      - lib/base.sh: drop the p separator for multipath partitions
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 27 Jul 2017 08:10:29 +0100
+
 partman-base (192) unstable; urgency=medium
 
   [ Aurelien Jarno ]
@@ -189,6 +288,53 @@ partman-base (188) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 02 Oct 2015 12:31:01 +0200
 
+partman-base (187ubuntu3) yakkety; urgency=medium
+
+  * On s390[x], Prevent using extended partitions on DASD drives that can
+    only hold 3 partitions. Parted doesn't have special knowledge about
+    that and claims that msdos partition table on DASD drives can hold
+    usual maximum number of partitions types. LP: #1595495.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 23 Jun 2016 12:06:00 +0100
+
+partman-base (187ubuntu2) xenial; urgency=medium
+
+  [ Viktor Mihajlovski ]
+  * Add disk label type to device directory, such that
+    e.g. partman-partitioning can elect dasd partitioning table for dasd
+    drives. LP: #1548411.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Mon, 29 Feb 2016 14:47:30 +0000
+
+partman-base (187ubuntu1) wily; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - debian/control: replace harddrive-detection Depends with the specific
+      disk-detect version needed (>= 1.95ubuntu4) to support multipath-tools
+      0.5.0. There are no other harddrive-detection providers yet anyway.
+    - Multipath support:
+      - lib/base.sh: is_multipath_part(): Use 'p' (not '-part') as multipath
+        disk-partition separator.
+      - lib/base.sh: humandev(): Accept spaces in multipath WWID.
+      - init.d/parted: part_of_multipath(): Update grep expression for more
+        recent output of 'multipath -l'.
+      - lib/base.sh: drop the p separator for multipath partitions
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Mon, 10 Aug 2015 11:23:02 -0400
+
 partman-base (187) unstable; urgency=medium
 
   [ Philip Hands ]
@@ -238,6 +384,59 @@ partman-base (182) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 08 Mar 2015 11:59:54 +0100
 
+partman-base (181ubuntu4) wily; urgency=medium
+
+  * lib/base.sh: drop the p separator for multipath partitions: since
+    multipath-tools 0.5.0, there is no separator, devices are of the format
+    mpath[a-z]+[0-9]+, where [0-9]+ is the partition number.
+  * debian/control: replace harddrive-detection Depends with the specific
+    disk-detect version needed (>= 1.95ubuntu4) to support multipath-tools
+    0.5.0. There are no other harddrive-detection providers yet anyway.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Mon, 06 Jul 2015 11:42:55 -0400
+
+partman-base (181ubuntu3) vivid; urgency=medium
+
+  [ Mauricio Faria de Oliveira ]
+  * init.d/parted: part_of_multipath(): Update grep expression for more
+    spaces between disk and major:minor (happens when sd[a-z][a-z] exist)
+    (LP: #1436020)
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Fri, 10 Apr 2015 16:40:29 -0400
+
+partman-base (181ubuntu2) vivid; urgency=medium
+
+  [ Mauricio Faria de Oliveira ]
+  * Fix multipath support: (LP: #1430074)
+    - lib/base.sh: is_multipath_part(): Use 'p' (not '-part') as multipath
+      disk-partition separator.
+    - lib/base.sh: humandev(): Use 'p' (not '-part') as multipath
+      disk-partition separator.
+    - lib/base.sh: humandev(): Accept spaces in multipath WWID.
+    - init.d/parted: part_of_multipath(): Update grep expression for more
+      recent output of 'multipath -l'.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Tue, 17 Mar 2015 00:06:34 -0400
+
+partman-base (181ubuntu1) vivid; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 08 Mar 2015 09:35:52 +0000
+
 partman-base (181) unstable; urgency=high
 
   * Fix command_get_file_system() to correctly look at fstype and not at
@@ -247,6 +446,25 @@ partman-base (181) unstable; urgency=high
 
  -- Cyril Brulebois <kibi@debian.org>  Wed, 04 Mar 2015 17:30:29 +0100
 
+partman-base (180ubuntu1) vivid; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 Nov 2014 10:28:33 +0000
+
 partman-base (180) unstable; urgency=low
 
   * Avoid overwriting the bootloader area on more platforms: detect
@@ -255,6 +473,25 @@ partman-base (180) unstable; urgency=low
     (Closes: #770666). With many thanks to Vagrant Cascadian!
 
  -- Cyril Brulebois <kibi@debian.org>  Sun, 23 Nov 2014 12:38:26 +0100
+
+partman-base (179ubuntu1) vivid; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 11 Nov 2014 13:48:44 +0000
 
 partman-base (179) unstable; urgency=medium
 
@@ -293,12 +530,60 @@ partman-base (176) unstable; urgency=medium
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 28 Aug 2014 19:42:48 +0100
 
+partman-base (175ubuntu1) utopic; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use the device's logical sector size throughout rather than
+      PED_SECTOR_SIZE_DEFAULT.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 11 Aug 2014 17:09:57 +0100
+
 partman-base (175) unstable; urgency=medium
 
   * Make tests cope with parted 3.2 automatically creating a partition when
     creating a fresh loop label (closes: #757662).
 
  -- Colin Watson <cjwatson@debian.org>  Sun, 10 Aug 2014 16:34:36 +0100
+
+partman-base (174ubuntu2) utopic; urgency=medium
+
+  * Rebuild against libparted2.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 21 Jul 2014 21:44:51 +0100
+
+partman-base (174ubuntu1) utopic; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use the device's logical sector size throughout rather than
+      PED_SECTOR_SIZE_DEFAULT.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 14 Jul 2014 16:48:22 +0100
 
 partman-base (174) unstable; urgency=low
 
@@ -322,6 +607,27 @@ partman-base (173) unstable; urgency=medium
 
  -- Cyril Brulebois <kibi@debian.org>  Fri, 14 Mar 2014 17:58:15 +0100
 
+partman-base (172ubuntu1) trusty; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use the device's logical sector size throughout rather than
+      PED_SECTOR_SIZE_DEFAULT.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 05 Feb 2014 14:51:11 +0000
+
 partman-base (172) unstable; urgency=low
 
   [ Updated translations ]
@@ -344,6 +650,27 @@ partman-base (170) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 09 Nov 2013 19:50:01 +0100
 
+partman-base (169ubuntu1) trusty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use the device's logical sector size throughout rather than
+      PED_SECTOR_SIZE_DEFAULT.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 30 Oct 2013 07:39:57 -0700
+
 partman-base (169) unstable; urgency=low
 
   [ Updated translations ]
@@ -358,6 +685,27 @@ partman-base (168) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 17 Aug 2013 07:39:49 +0200
 
+partman-base (167ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use the device's logical sector size throughout rather than
+      PED_SECTOR_SIZE_DEFAULT.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 22 Jul 2013 23:50:14 +0100
+
 partman-base (167) unstable; urgency=low
 
   [ Dmitrijs Ledkovs ]
@@ -366,6 +714,27 @@ partman-base (167) unstable; urgency=low
   * Set Vcs-* to canonical format.
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 13 Jul 2013 12:14:38 +0200
+
+partman-base (166ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use the device's logical sector size throughout rather than
+      PED_SECTOR_SIZE_DEFAULT.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 03 Jun 2013 12:45:44 +0100
 
 partman-base (166) unstable; urgency=low
 
@@ -376,6 +745,27 @@ partman-base (166) unstable; urgency=low
   * Croatian (hr.po) by Tomislav Krznar
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 15 May 2013 19:10:25 +0200
+
+partman-base (165ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use the device's logical sector size throughout rather than
+      PED_SECTOR_SIZE_DEFAULT.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 30 Apr 2013 01:18:40 +0100
 
 partman-base (165) unstable; urgency=low
 
@@ -396,11 +786,56 @@ partman-base (164) unstable; urgency=low
 
  -- Cyril Brulebois <kibi@debian.org>  Tue, 05 Mar 2013 22:05:41 +0100
 
+partman-base (163ubuntu2) raring; urgency=low
+
+  * Use the device's logical sector size throughout rather than
+    PED_SECTOR_SIZE_DEFAULT (LP: #1065281).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 28 Mar 2013 18:31:11 +0000
+
+partman-base (163ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 08 Jan 2013 10:11:56 +0000
+
 partman-base (163) unstable; urgency=low
 
   * Revert "add debhelper token to postinst"
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 21 Dec 2012 14:49:25 +0100
+
+partman-base (162ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 20 Dec 2012 13:36:56 +0000
 
 partman-base (162) unstable; urgency=low
 
@@ -408,6 +843,25 @@ partman-base (162) unstable; urgency=low
   * Hungarian (hu.po) by Dr. Nagy Elemér Károly
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 12 Dec 2012 07:14:39 +0100
+
+partman-base (161ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 29 Oct 2012 12:53:03 +0000
 
 partman-base (161) unstable; urgency=low
 
@@ -432,6 +886,25 @@ partman-base (159) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 23 Sep 2012 08:24:34 +0200
 
+partman-base (158ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 02 Jul 2012 14:42:31 +0100
+
 partman-base (158) unstable; urgency=low
 
   * Permit non-cylinder alignment again on GPT (closes: #674894,
@@ -448,6 +921,25 @@ partman-base (157) unstable; urgency=low
   * Portuguese (Brazil) (pt_BR.po) by Felipe Augusto van de Wiel (faw)
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 24 Jun 2012 08:08:42 +0200
+
+partman-base (156ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 21 Jun 2012 10:58:00 +0100
 
 partman-base (156) unstable; urgency=low
 
@@ -510,6 +1002,49 @@ partman-base (154) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 15 Jun 2012 12:01:48 +0200
 
+partman-base (153ubuntu4) precise; urgency=low
+
+  * Be more careful about printing translated visuals, in case a translation
+    starts with "-" (which the zh_TW translation of "FREE SPACE" does).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 18 Apr 2012 12:34:37 +0100
+
+partman-base (153ubuntu3) precise; urgency=low
+
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Apr 2012 12:38:01 +0100
+
+partman-base (153ubuntu2) precise; urgency=low
+
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 07 Mar 2012 23:47:53 +0000
+
+partman-base (153ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Handle /dev/zram* the same way as /dev/ramzswap* (exclude from
+      partitioning, and don't disable swap devices there).
+  * Revert to -Os on powerpc.  Whatever toolchain bug was suspected here may
+    well have gone away, and if it's still present then we should find out
+    what it is and get it fixed.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 03 Jan 2012 15:57:06 +0000
+
 partman-base (153) unstable; urgency=low
 
   [ Robert Millan ]
@@ -550,6 +1085,40 @@ partman-base (153) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 26 Dec 2011 18:50:05 +0100
 
+partman-base (151ubuntu3) precise; urgency=low
+
+  * choose_partition/partition_tree/do_option: 'local' is not legal outside
+    a function (and current dash rejects this; LP: #885654).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 25 Nov 2011 17:46:39 +0000
+
+partman-base (151ubuntu2) oneiric; urgency=low
+
+  * Handle /dev/zram* the same way as /dev/ramzswap* (exclude from
+    partitioning, and don't disable swap devices there).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 23 Sep 2011 15:32:39 +0100
+
+partman-base (151ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 08 Sep 2011 18:51:05 +0100
+
 partman-base (151) unstable; urgency=low
 
   [ Otavio Salvador ]
@@ -578,6 +1147,26 @@ partman-base (151) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by YunQiang Su
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 08 Sep 2011 18:36:48 +0100
+
+partman-base (150ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 03 May 2011 12:48:28 +0100
 
 partman-base (150) unstable; urgency=low
 
@@ -624,6 +1213,27 @@ partman-base (148) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 11 Feb 2011 19:45:59 +0100
 
+partman-base (147ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 05 Jan 2011 13:40:57 +0000
+
 partman-base (147) unstable; urgency=low
 
   [ Colin Watson ]
@@ -639,12 +1249,60 @@ partman-base (147) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 24 Dec 2010 19:17:25 -0200
 
+partman-base (146ubuntu2) natty; urgency=low
+
+  * Fix link line ordering to avoid breaking with 'ld --as-needed'.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Nov 2010 11:53:41 +0000
+
+partman-base (146ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Nov 2010 10:56:16 +0000
+
 partman-base (146) unstable; urgency=low
 
   [ Updated translations ]
   * Bengali (bn.po) by Israt Jahan
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 12 Nov 2010 16:20:32 -0200
+
+partman-base (145ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 03 Nov 2010 15:30:35 +0000
 
 partman-base (145) unstable; urgency=low
 
@@ -657,6 +1315,32 @@ partman-base (145) unstable; urgency=low
       1048576 bytes (LP: #569900).
 
  -- Otavio Salvador <otavio@debian.org>  Tue, 02 Nov 2010 22:40:12 -0200
+
+partman-base (144ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+    - Expand the small gap we leave at the end of the disk to avoid MD
+      superblock ambiguity so that it correctly covers the region where
+      ambiguity might arise.  The previous gap was insufficient on disks
+      that were between 512 and 65535 bytes larger than a multiple of
+      1048576 bytes.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 12 Oct 2010 12:07:22 +0100
 
 partman-base (144) unstable; urgency=low
 
@@ -716,6 +1400,39 @@ partman-base (142) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 11 Jul 2010 18:56:12 +0200
 
+partman-base (141ubuntu2) maverick; urgency=low
+
+  * Expand the small gap we leave at the end of the disk to avoid MD
+    superblock ambiguity so that it correctly covers the region where
+    ambiguity might arise.  The previous gap was insufficient on disks that
+    were between 512 and 65535 bytes larger than a multiple of 1048576 bytes
+    (LP: #569900).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 28 Sep 2010 21:17:07 +0100
+
+partman-base (141ubuntu1) maverick; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+  * Remove cleanup trap in partman-commit, whose only effect is to break
+    repeated runs of partman-commit (LP: #536673).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 08 May 2010 15:14:55 +0200
+
 partman-base (141) unstable; urgency=low
 
   * parted 2.1 changed the semantics of ped_disk_clobber: it now zeroes out
@@ -762,6 +1479,79 @@ partman-base (140) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Sun, 21 Mar 2010 23:47:56 +0000
 
+partman-base (139ubuntu6) lucid; urgency=low
+
+  * Don't apply optimal alignment to extended partitions (LP: #558382).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 20 Apr 2010 15:46:47 +0100
+
+partman-base (139ubuntu5) lucid; urgency=low
+
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 15 Apr 2010 00:43:54 +0100
+
+partman-base (139ubuntu4) lucid; urgency=low
+
+  * Ignore free space smaller than the grain size of the partition creation
+    constraint, rather than only free space smaller than a cylinder.
+  * Allow preseeding partman/alignment to "cylinder", "minimal", or
+    "optimal"; "cylinder" restores old alignment behaviour for the benefit
+    of those with crotchety BIOSes, while "optimal" is the default.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 12 Apr 2010 11:42:58 +0100
+
+partman-base (139ubuntu3) lucid; urgency=low
+
+  * parted 2.1 changed the semantics of ped_disk_clobber: it now zeroes out
+    the first few and last few sectors of the disk, regardless of whether
+    there appears to be a valid partition table on it.  Unfortunately, this
+    means that creating a filesystem on a whole disk device and then calling
+    ped_disk_commit_to_dev zeroes the filesystem header we just created.  To
+    avoid this, call ped_disk_commit_to_dev only if the partition doesn't
+    start at sector zero (LP: #539324, #549260).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 29 Mar 2010 21:55:02 +0100
+
+partman-base (139ubuntu2) lucid; urgency=low
+
+  * Always leave a small gap at the end of the disk (except on device-mapper
+    devices), to avoid confusing mdadm by leaving the MD 0.90 superblock at
+    the end of the disk as well as the end of a partition (LP: #527401).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 26 Mar 2010 11:32:01 +0000
+
+partman-base (139ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+    - Use linux-swap(v1) instead of linux-swap(new) to reflect changes to
+      parted.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+    - Build against parted 2.2.
+    - Apply optimal alignment constraints to new partitions, or when
+      maximising an extended partition.  Tell libparted not to use cylinder
+      alignment.
+    - Add an ALIGNMENT_OFFSET command which can be used to detect whether a
+      partition is misaligned.
+  * Don't warn about data loss on formatted/removed partitions when there
+    are no such partitions (LP: #151266).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 19 Mar 2010 15:13:27 +0000
+
 partman-base (139) unstable; urgency=low
 
   * base.sh: consistently use 'disk' as variable in humandev().
@@ -772,6 +1562,54 @@ partman-base (139) unstable; urgency=low
   * Slovenian (sl.po) by Vanja Cvelbar
 
  -- Frans Pop <fjp@debian.org>  Sun, 07 Mar 2010 22:16:33 +0100
+
+partman-base (138ubuntu4) lucid; urgency=low
+
+  * Don't source /usr/share/debconf/confmodule in init.d/parted;
+    /lib/partman/lib/base.sh will always source it for us.
+  * Tell libparted not to use cylinder alignment (LP: #539456).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 17 Mar 2010 00:21:07 +0000
+
+partman-base (138ubuntu3) lucid; urgency=low
+
+  * Apply optimal alignment constraints to new partitions, or when
+    maximising an extended partition (LP: #530071).
+  * Add an ALIGNMENT_OFFSET command which can be used to detect whether a
+    partition is misaligned.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 11 Mar 2010 20:59:25 +0000
+
+partman-base (138ubuntu2) lucid; urgency=low
+
+  * Build against parted 2.2.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 09 Mar 2010 00:39:55 +0000
+
+partman-base (138ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set; check for per-menu 'no_show_choices' file in
+      ask_user and don't reshow the menu if it exists.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+    - Use linux-swap(v1) instead of linux-swap(new) to reflect changes to
+      parted.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+  * Build against parted 2.1.  We don't use its improved alignment features
+    yet, but we plan to do so by Lucid.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 26 Feb 2010 14:44:22 +0000
 
 partman-base (138) unstable; urgency=low
 
@@ -865,6 +1703,61 @@ partman-base (136) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 06 Jan 2010 22:38:01 +0100
 
+partman-base (135ubuntu4) lucid; urgency=low
+
+  * Fix regression from calling sed outside debconf_select's inner loop:
+    remove empty choices, which confused cdebconf.  This notably happened
+    when asking partman-auto/choose_recipe with a trailing newline on the
+    choices list (LP: #507059).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 14 Jan 2010 01:39:30 +0000
+
+partman-base (135ubuntu3) lucid; urgency=low
+
+  * Check for a per-menu 'no_show_choices' file in ask_user. If it exists,
+    don't reshow the menu. This is intended for use in Ubiquity, where it's
+    useful to drive partman back and forward through menus without
+    necessarily needing to recalculate the menu choices every time.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 21 Dec 2009 16:55:36 +0000
+
+partman-base (135ubuntu2) lucid; urgency=low
+
+  * Avoid some unnecessary work in debconf_select when PARTMAN_SNOOP is not
+    set.
+  * Call sed outside debconf_select's inner loop. In my benchmarks using two
+    disks with eight partitions each, this reduces debconf_select's runtime
+    on partman/choose_partition from 0.69 seconds to 0.07 seconds.
+  * Cache the output of partition_tree_choices for each disk, invalidating
+    the cache whenever we update a partition on the disk. In the above
+    benchmark, this saves on the order of half a second every time we
+    redisplay the partition tree when nothing has changed (e.g. on backing
+    up from a partition).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 15 Dec 2009 23:32:31 +0000
+
+partman-base (135ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+    - Use linux-swap(v1) instead of linux-swap(new) to reflect changes to
+      parted.
+    - Build with -O2 on powerpc to avoid a suspected toolchain bug.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 10 Nov 2009 12:31:13 +0000
+
 partman-base (135) unstable; urgency=low
 
   [ Aurelien Jarno ]
@@ -884,6 +1777,45 @@ partman-base (134) unstable; urgency=low
 
  -- Max Vozeler <xam@debian.org>  Thu, 06 Aug 2009 17:29:48 +0200
 
+partman-base (133ubuntu4) karmic; urgency=low
+
+  * Build with -O2 on powerpc to avoid a suspected toolchain bug
+    (LP: #450214).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 23 Oct 2009 15:13:52 +0100
+
+partman-base (133ubuntu3) karmic; urgency=low
+
+  * Use linux-swap(v1) instead of linux-swap(new) to reflect changes to
+    parted.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Tue, 06 Oct 2009 22:28:58 +0100
+
+partman-base (133ubuntu2) karmic; urgency=low
+
+  * Update translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 01 Sep 2009 13:20:59 +0100
+
+partman-base (133ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 04 Aug 2009 12:33:00 +0100
+
 partman-base (133) unstable; urgency=low
 
   [ Max Vozeler ]
@@ -894,6 +1826,25 @@ partman-base (133) unstable; urgency=low
   * Italian (it.po) by Milo Casagrande
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 04 Aug 2009 12:09:00 +0100
+
+partman-base (132ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 16 Jul 2009 20:57:07 +0100
 
 partman-base (132) unstable; urgency=low
 
@@ -907,6 +1858,25 @@ partman-base (132) unstable; urgency=low
   * Hindi (hi.po)
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 16 Jul 2009 17:14:42 +0100
+
+partman-base (131ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+    - If the only thing mounted on a disk is the installation medium and it
+      uses more or less the whole disk, then silently exclude that disk; if
+      the installation medium is mounted but doesn't use the whole disk,
+      issue a warning that partitioning may be difficult; if anything else
+      is mounted, offer to unmount it. partman/filter_mounted=false disables
+      this.
+    - Use ext4 as the default filesystem for new partitions.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 25 Jun 2009 19:54:16 +0100
 
 partman-base (131) unstable; urgency=low
 
@@ -933,6 +1903,83 @@ partman-base (130) unstable; urgency=low
   * Kazakh (kk.po) by Dauren Sarsenov
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 15 Jun 2009 23:02:10 +0200
+
+partman-base (129ubuntu8) karmic; urgency=low
+
+  * Use ext4 as the default filesystem for new partitions.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Mon, 01 Jun 2009 13:34:59 +0100
+
+partman-base (129ubuntu7) jaunty; urgency=low
+
+  * Update Ubuntu-specific strings from Launchpad.
+  * Ignore non-zero exit statuses from mapdevfs (LP: #357725).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 09 Apr 2009 02:15:30 +0100
+
+partman-base (129ubuntu6) jaunty; urgency=low
+
+  * Support partman/filter_mounted preseeding again, for some special cases
+    that know they can get away with modifying partitions after the one
+    containing the installation medium (LP: #354573).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 03 Apr 2009 23:28:17 +0100
+
+partman-base (129ubuntu5) jaunty; urgency=low
+
+  * init.d/parted: Use more concise syntax for building up lists.
+  * Rewrite handling of mounted partitions. If the only thing mounted on a
+    disk is the installation medium and it uses more or less the whole disk,
+    then silently exclude that disk (LP: #347916); if the installation
+    medium is mounted but doesn't use the whole disk, issue a warning that
+    partitioning may be difficult; if anything else is mounted, offer to
+    unmount it.
+  * Note that partman/filter_mounted preseeding is no longer supported, as
+    its main use was to cope with the case of the installation medium being
+    mounted and that's now handled explicitly. If you need to stop questions
+    being asked, preseed partman/unmount_active and/or
+    partman/installation_medium_mounted as appropriate.
+  * I had to break the string freeze. Sorry.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 02 Apr 2009 18:59:02 +0100
+
+partman-base (129ubuntu4) jaunty; urgency=low
+
+  * Handle filtering of mounted partitions on /dev/mmcblk* (LP: #348411).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Mar 2009 11:56:59 +0000
+
+partman-base (129ubuntu3) jaunty; urgency=low
+
+  [ Colin Watson ]
+  * Tweak partman/unmount_active substitution handling to cope with more
+    than two disks.
+
+  [ Evan Dandrea ]
+  * Fix the unmount_active code to work in d-i.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Wed, 18 Mar 2009 18:06:39 +0000
+
+partman-base (129ubuntu2) jaunty; urgency=low
+
+  * Ask to unmount mounted partitions before continuing
+    (LP: #335376, #290415).
+
+ -- Evan Dandrea <evand@ubuntu.com>  Mon, 16 Mar 2009 15:54:58 +0000
+
+partman-base (129ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Don't disable /dev/ramzswap* swap devices.
+    - Exclude devices that have mounted partitions.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 04 Mar 2009 11:50:50 +0000
 
 partman-base (129) unstable; urgency=low
 
@@ -986,6 +2033,98 @@ partman-base (129) unstable; urgency=low
   * Tagalog (tl.po) by Eric Pareja
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 04 Mar 2009 11:11:31 +0000
+
+partman-base (128ubuntu9) jaunty; urgency=low
+
+  * Deal with leading newlines while reading exception options and partition
+    flags passed to SET_FLAGS; regression introduced in partman-base
+    128ubuntu4 (LP: #317435).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 24 Feb 2009 12:58:31 +0000
+
+partman-base (128ubuntu8) jaunty; urgency=low
+
+  * Don't display the Back button when asking for confirmation, since it's
+    already a boolean "do you want to continue?" question and we ignore
+    backup anyway (LP: #9244).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 21 Feb 2009 10:26:23 +0000
+
+partman-base (128ubuntu7) jaunty; urgency=low
+
+  * Check dmraid's exit code as well as parsing its output, the latter for
+    backward compatibility with dmraid << 1.0.0.rc15-1~exp4 only
+    (LP: #325947).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 12 Feb 2009 13:09:28 +0000
+
+partman-base (128ubuntu6) jaunty; urgency=low
+
+  [ Colin Watson ]
+  * Only mark the partition table as changed due to CHANGE_FILE_SYSTEM if it
+    actually makes a change (i.e. the partition wasn't already using that
+    filesystem or didn't have that flag set). This avoids the partition
+    table being rewritten even if partman did nothing more than autousing
+    swap (LP: #287660).
+  * Add partman/default_filesystem template so that we can remove hardcoding
+    of ext3 from elsewhere in partman, and make the default filesystem
+    preseedable.
+
+  [ Evan Dandrea ]
+  * Filter out disks that have mounted partitions again.  This was
+    accidentally lost in the last Debian merge.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 06 Feb 2009 16:06:45 +0100
+
+partman-base (128ubuntu5) jaunty; urgency=low
+
+  * Resynchronise partman-commit with partman, fixing harmless warning about
+    stralign.
+  * Fix disabling of backup while displaying device/partition locked errors
+    to avoid clobbering the align capability.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 30 Jan 2009 21:31:30 +0000
+
+partman-base (128ubuntu4) jaunty; urgency=low
+
+  * Cope with exception options, partition flags passed to SET_FLAGS, and
+    the partition name passed to SET_NAME being empty (LP: #7928).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 06 Jan 2009 17:33:28 +0000
+
+partman-base (128ubuntu3) jaunty; urgency=low
+
+  * Write to the snoop file in the new debconf_select function as well.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Mon, 24 Nov 2008 16:22:19 +0000
+
+partman-base (128ubuntu2) jaunty; urgency=low
+
+  * 'dmraid -c -s' changed its output format; cope with both old and new.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 21 Nov 2008 21:13:06 +0000
+
+partman-base (128ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Skip /dev/ccache* devices.
+    - Add a small test suite for longint2human and human2longint.
+    - Add support for explicit 'b' or 'B' suffixes on partition sizes to force
+      interpretation as bytes.
+    - Add partman/early_command hook to run arbitrary commands immediately
+      before partitioning.
+    - Exclude devices that have mounted partitions.
+    - Record that CHANGE_FILE_SYSTEM changes the partition table
+    - Disable backup while displaying device/partition locked errors.
+    - Exit straight away if a called script is killed by a signal.
+    - Don't skip over dmraid devices if the user chooses not to activate
+      them.
+
+ -- Luke Yelavich <themuso@ubuntu.com>  Wed, 05 Nov 2008 11:52:23 +1100
 
 partman-base (128) unstable; urgency=low
 
@@ -1110,6 +2249,80 @@ partman-base (122) unstable; urgency=low
 
  -- Martin Michlmayr <tbm@cyrius.com>  Sun, 06 Jul 2008 15:51:35 +0300
 
+partman-base (121ubuntu8) intrepid; urgency=low
+
+  * init.d/parted: Don't skip over dmraid devices if the user chooses not to
+    activate them. (LP: #279288)
+
+ -- Luke Yelavich <themuso@ubuntu.com>  Wed, 15 Oct 2008 09:36:24 +1100
+
+partman-base (121ubuntu7) intrepid; urgency=low
+
+  [ Colin Watson ]
+  * Exit straight away if a called script is killed by a signal.
+  * Disable backup while displaying device/partition locked errors; it makes
+    no sense and it can cause us to exit without closing the FIFO to
+    parted_server (LP: #274219).
+  * Record that CHANGE_FILE_SYSTEM changes the partition table
+    (LP: #149832).
+
+  [ Evan Dandrea ]
+  * Exclude devices that have mounted partitions.  Useful for when installing
+    from a disk (LP: #276656).  This can be disabled by preseeding
+    partman/filter_mounted to false.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Sun, 12 Oct 2008 02:32:41 -0400
+
+partman-base (121ubuntu6) intrepid; urgency=low
+
+  * Merge some updated dmraid partitioning changes, thanks to Frans Pop
+    <fjp@debian.org>.
+    - base.sh: new function is_multipath_dev.
+    - commit.sh: display correct dmraid partition info when confirming
+      changes.
+
+ -- Luke Yelavich <themuso@ubuntu.com>  Fri, 19 Sep 2008 13:52:35 +1000
+
+partman-base (121ubuntu5) intrepid; urgency=low
+
+  * init.d/parted: Set the sataraid flag for dmraid arrays. This code was
+    originally in partman-dmraid, which is being retired.
+
+ -- Luke Yelavich <themuso@ubuntu.com>  Wed, 27 Aug 2008 21:44:21 +1000
+
+partman-base (121ubuntu4) UNRELEASED; urgency=low
+
+  * Add partman/early_command hook to run arbitrary commands immediately
+    before partitioning (LP: #239348).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 11 Jul 2008 17:47:55 +0100
+
+partman-base (121ubuntu3) intrepid; urgency=low
+
+  * Add support for explicit 'b' or 'B' suffixes on partition sizes to force
+    interpretation as bytes.
+  * Add a small test suite for longint2human and human2longint.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 10 Jul 2008 21:00:12 +0100
+
+partman-base (121ubuntu2) intrepid; urgency=low
+
+  * Don't disable /dev/ramzswap* swap devices (thanks, John McCabe-Dansted;
+    LP: #193552).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 01 Jul 2008 12:49:48 +0100
+
+partman-base (121ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Skip /dev/ccache* and /dev/ramzswap* devices.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 24 Jun 2008 23:32:32 +0100
+
 partman-base (121) unstable; urgency=low
 
   [ Frans Pop ]
@@ -1128,6 +2341,17 @@ partman-base (121) unstable; urgency=low
   * Turkish (tr.po) by Mert Dirik
 
  -- Otavio Salvador <otavio@debian.org>  Sat, 21 Jun 2008 17:02:06 -0300
+
+partman-base (120ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Skip /dev/ccache* and /dev/ramzswap* devices.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 27 May 2008 10:06:48 +0100
 
 partman-base (120) unstable; urgency=high
 
@@ -1210,6 +2434,25 @@ partman-base (118) unstable; urgency=low
   * Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Frans Pop <fjp@debian.org>  Mon, 05 May 2008 13:09:21 +0200
+
+partman-base (117ubuntu2) intrepid; urgency=low
+
+  * Skip /dev/ramzswap* as well as /dev/ccache*.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 21 May 2008 14:27:09 +0200
+
+partman-base (117ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Skip /dev/ccache* devices.
+    - Disable swap on all the swap partitions for the device being changed,
+      rather than just the ones that will exist after partitioning.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 03 May 2008 13:09:52 +0100
 
 partman-base (117) unstable; urgency=low
 
@@ -1301,6 +2544,53 @@ partman-base (115) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Sat, 29 Dec 2007 22:11:36 +0100
 
+partman-base (114ubuntu5) hardy; urgency=low
+
+  * Disable swap on all the swap partitions for the device being
+    changed, rather than just the ones that will exist after
+    partitioning (LP: #218394).
+
+ -- Evan Dandrea <evand@ubuntu.com>  Wed, 16 Apr 2008 22:37:00 -0400
+
+partman-base (114ubuntu4) hardy; urgency=low
+
+  * Backport from trunk:
+    - Don't emit confusing log messages if partman-lvm or partman-crypto are
+      already loaded.
+    - Allow disable_swap to take a device argument, in which case it only
+      disables swap on that device rather than on all devices.
+    - Only disable swap on devices that are being changed (LP: #199048).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 21 Mar 2008 00:24:24 +0000
+
+partman-base (114ubuntu3) hardy; urgency=low
+
+  * Backport from trunk:
+    - Fix parted_devices check for floppy devices, broken by me in
+      partman-base 100 (sorry!).
+  * Skip /dev/ccache* devices (LP: #193267).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 03 Mar 2008 15:16:07 +0000
+
+partman-base (114ubuntu2) hardy; urgency=low
+
+  * Backport from trunk (LP: #181296):
+    - Support preseeding questions asked through ask_user using the name of
+      the plugin responsible for the answer you want (e.g.
+      partman-auto/init_automatically_partition=biggest_free).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 29 Feb 2008 12:08:28 +0000
+
+partman-base (114ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 12 Dec 2007 10:51:32 +0000
+
 partman-base (114) unstable; urgency=low
 
   * Move definitions.sh to ./lib/base.sh. Temporarily provide a symlink to the
@@ -1323,6 +2613,17 @@ partman-base (114) unstable; urgency=low
   * Malayalam (ml.po) by Praveen|പ്രവീണ്‍ A|എ
 
  -- Frans Pop <fjp@debian.org>  Tue, 11 Dec 2007 13:45:43 +0100
+
+partman-base (113ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+  * Set Vcs-Bzr for Ubuntu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 06 Dec 2007 13:29:43 +0000
 
 partman-base (113) unstable; urgency=low
 
@@ -1348,6 +2649,16 @@ partman-base (112) unstable; urgency=low
 
  -- Martin Michlmayr <tbm@cyrius.com>  Thu, 29 Nov 2007 09:19:46 +0100
 
+partman-base (111ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 21 Nov 2007 17:10:39 +0000
+
 partman-base (111) unstable; urgency=low
 
   * init.d/umount-target: also unmount /dev/.static/dev/ which may have
@@ -1362,6 +2673,16 @@ partman-base (111) unstable; urgency=low
   * Romanian (ro.po) by Eddy Petrișor
 
  -- Frans Pop <fjp@debian.org>  Mon, 19 Nov 2007 11:44:31 +0100
+
+partman-base (110ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 23 Oct 2007 15:38:01 +0100
 
 partman-base (110) unstable; urgency=low
 
@@ -1471,6 +2792,41 @@ partman-base (108) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Mon, 21 May 2007 16:48:21 +0200
 
+partman-base (107ubuntu4) gutsy; urgency=low
+
+  * Use MS-DOS label by default on Cell systems.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 Sep 2007 13:49:49 +0100
+
+partman-base (107ubuntu3) gutsy; urgency=low
+
+  * Use expr rather than shell arithmetic in human2longint, since dash
+    doesn't support 64-bit arithmetic (LP: #137878).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 17 Sep 2007 17:23:45 +0100
+
+partman-base (107ubuntu2) gutsy; urgency=low
+
+  * Backport from trunk (LP: #126328):
+    - Resolve symlinks before looking up devices in /proc/swaps.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 16 Jul 2007 17:56:30 +0100
+
+partman-base (107ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Use GPT label by default on Intel Macs.
+    - Use MS-DOS label by default on PS3 systems.
+  * Drop the old PARTMAN_UPDATE_BEFORE_COMMIT hack for Ubiquity; this was
+    only needed for the old advanced partitioner, which won't be supported
+    in Gutsy.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 26 Apr 2007 23:31:44 +0100
+
 partman-base (107) unstable; urgency=low
 
   * Multiply menu-item-numbers by 100
@@ -1502,6 +2858,38 @@ partman-base (106) unstable; urgency=low
   * Tamil (ta.po) by Dr.T.Vasudevan
 
  -- Colin Watson <cjwatson@debian.org>  Mon, 09 Apr 2007 22:11:43 +0100
+
+partman-base (105ubuntu3) feisty; urgency=low
+
+  * partman-commit: If PARTMAN_ALREADY_CHECKED is set, don't run check.d
+    scripts again (LP: #100009).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  3 Apr 2007 13:44:56 +0100
+
+partman-base (105ubuntu2) feisty; urgency=low
+
+  * definitions.sh (humandev): Handle /dev/md* as well as /dev/md/*.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 27 Mar 2007 13:30:36 +0100
+
+partman-base (105ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Close all file descriptors other than 0, 1, and 2 on startup, so that
+      we don't hold a pipe to debconf open.
+    - Use GPT label by default on Intel Macs.
+    - Add support for /lib/partman/check.d scripts, intended to contain
+      sanity checks run before changes are committed. (These checks were
+      formerly typically in /lib/partman/finish.d.)
+    - Use MS-DOS label by default on PS3 systems.
+    - Add an IS_BUSY command to check whether a partition is busy (i.e.
+      mounted).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 14 Mar 2007 11:58:22 +0000
 
 partman-base (105) unstable; urgency=low
 
@@ -1571,6 +2959,66 @@ partman-base (101) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Mon,  8 Jan 2007 17:59:08 +0100
 
+partman-base (100ubuntu7) feisty; urgency=low
+
+  * Add an IS_BUSY command to check whether a partition is busy (i.e.
+    mounted).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  7 Mar 2007 15:13:25 +0000
+
+partman-base (100ubuntu6) feisty; urgency=low
+
+  * Prevent an infinite loop if (for some reason) check.d fails immediately
+    after autopartitioning (LP: #89004).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  2 Mar 2007 13:46:42 +0000
+
+partman-base (100ubuntu5) feisty; urgency=low
+
+  * Use MS-DOS label by default on PS3 systems.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 27 Feb 2007 19:18:34 +0000
+
+partman-base (100ubuntu4) feisty; urgency=low
+
+  * Add support for /lib/partman/check.d scripts, intended to contain sanity
+    checks run before changes are committed. (These checks were formerly
+    typically in /lib/partman/finish.d.)
+  * Set Maintainer to ubuntu-installer@lists.ubuntu.com.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 20 Feb 2007 18:21:12 +0000
+
+partman-base (100ubuntu3) feisty; urgency=low
+
+  * Use GPT label by default on Intel Macs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 19 Jan 2007 10:53:56 +0000
+
+partman-base (100ubuntu2) feisty; urgency=low
+
+  [Fabio M. Di Nitto]  
+  * parted_server.c: make sure to clear sigaction structs to fix a runtime
+    Illegal Instruction as see on Niagara machines.
+    From David S. Miller:
+    "You need to clear out the sig_action structure, otherwise
+     you leave crap in sa->sa_flags, in particular what can happen
+     is that SA_ONSTACK gets set which is what causes the program
+     to crash since the default signal stack value is zero."
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Thu, 11 Jan 2007 07:04:03 +0100
+
+partman-base (100ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Close all file descriptors other than 0, 1, and 2 on startup, so that
+      we don't hold a pipe to debconf open.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 15 Dec 2006 10:13:25 +0000
+
 partman-base (100) unstable; urgency=low
 
   * parted_devices: Consider /dev/fd* as floppy devices too.
@@ -1584,6 +3032,18 @@ partman-base (100) unstable; urgency=low
   * Thai (th.po) by Theppitak Karoonboonyanan
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 13 Dec 2006 17:20:01 +0000
+
+partman-base (99ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - Close all file descriptors other than 0, 1, and 2 on startup, so that
+      we don't hold a pipe to debconf open.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 12 Dec 2006 14:07:07 +0000
 
 partman-base (99) unstable; urgency=low
 
@@ -1640,6 +3100,30 @@ partman-base (98) unstable; urgency=low
   * Slovenian (sl.po) by Matej Kovačič
 
  -- Frans Pop <fjp@debian.org>  Wed, 22 Nov 2006 15:14:13 +0100
+
+partman-base (97ubuntu2) feisty; urgency=low
+
+  * choose_partition/finish/do_option: Remove no-longer-used Ubiquity
+    integration; this has moved elsewhere.
+  * partman: Back up to the main menu on exit code 255 from auto.d.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  6 Dec 2006 10:10:39 +0000
+
+partman-base (97ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Ubiquity integration: If PARTMAN_NO_COMMIT is set, then exit rather
+      than running commit.d and finish.d scripts; add a partman-commit
+      script; dump extra information to /var/lib/partman/snoop if
+      PARTMAN_SNOOP is set.
+    - definitions.sh: Initialise formatted_previously at the right time.
+    - init.d/update_partitions, partman-commit: Restore IFS even if a disk
+      has no partitions.
+    - Close all file descriptors other than 0, 1, and 2 on startup, so that
+      we don't hold a pipe to debconf open.
+    - partman: Move autopartitioning scripts to an auto.d directory.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 12 Nov 2006 12:37:24 -0800
 
 partman-base (97) unstable; urgency=low
 
@@ -1803,6 +3287,88 @@ partman-base (91) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Thu, 13 Jul 2006 17:22:16 +0200
 
+partman-base (90ubuntu9) edgy; urgency=low
+
+  * definitions.sh: Initialise formatted_previously at the right time
+    (closes: Malone #66895).
+  * init.d/update_partitions, partman-commit: Restore IFS even if a disk has
+    no partitions. Fixes missing substitution into confirmation question.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 20 Oct 2006 12:31:22 +0100
+
+partman-base (90ubuntu8) edgy; urgency=low
+
+  * Backport from trunk:
+    - init.d/parted: Don't process /dev/md*; partman-md will take care of
+      that later, and doing it here means that we sometimes end up with
+      duplicate /dev/md0 versus /dev/md/0 entries in the partition tree.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 10 Oct 2006 12:40:35 +0100
+
+partman-base (90ubuntu7) edgy; urgency=low
+
+  * Set the priority of partman*/confirm_nochanges questions back to
+    critical; having it at medium breaks LVM and RAID configuration (closes:
+    Malone #63721).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 10 Oct 2006 11:43:28 +0100
+
+partman-base (90ubuntu6) edgy; urgency=low
+
+  * Ask the confirmation question on the PARTMAN_UPDATE_BEFORE_COMMIT path,
+    to allow Ubiquity to display a summary of manual partitioning (see
+    Malone #61572).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  9 Oct 2006 15:20:14 +0100
+
+partman-base (90ubuntu5) edgy; urgency=low
+
+  * Don't shut down parted_server in PARTMAN_NO_COMMIT mode: it has
+    uncommitted changes in memory, so needs to stay running.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  4 Sep 2006 15:08:42 +0100
+
+partman-base (90ubuntu4) edgy; urgency=low
+
+  * Backport from trunk:
+    - Don't lose backup capability when finding out current capabilities.
+  * If PARTMAN_NO_COMMIT is set, then stop parted_server and exit rather
+    than running commit.d and finish.d scripts. Add a new partman-commit
+    script which starts up parted_server again and runs these separately
+    (this also honours PARTMAN_UPDATE_BEFORE_COMMIT rather than
+    PARTMAN_UPDATE_BEFORE_CONFIRM; see changelog entry for 78ubuntu4). This
+    allows Ubiquity to defer the commit stage until after displaying an
+    installation summary to the user without having to leave partman
+    running.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  4 Sep 2006 14:42:42 +0100
+
+partman-base (90ubuntu3) edgy; urgency=low
+
+  * If PARTMAN_SNOOP is set, then debconf_select dumps out its
+    key-to-displayed-text mapping to /var/lib/partman/snoop. This allows a
+    debconf-filtering agent such as Ubiquity to parse the list of choices
+    reliably. (This is, of course, a hack, and will be removed once debconf
+    is enhanced so that partman can simply substitute each key as an
+    untranslated choice.)
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  3 Aug 2006 00:22:34 +0100
+
+partman-base (90ubuntu2) edgy; urgency=low
+
+  * definitions.sh (debconf_select): Drop leading newline from constructed
+    choices list, and restore IFS in a few more places.
+  * definitions.sh (error_handler, confirm_changes): Use debconf's escape
+    capability if available to escape multi-line SUBST commands.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 24 Jul 2006 15:02:43 +0100
+
+partman-base (90ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Jul 2006 12:37:16 +0100
+
 partman-base (90) unstable; urgency=low
 
   * Don't use partman on RiscPC since it uses 4 different disk labels, and
@@ -1833,6 +3399,12 @@ partman-base (88) unstable; urgency=low
   * Macedonian (mk.po) by Georgi Stanojevski
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 28 Jun 2006 13:57:44 +0100
+
+partman-base (87ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 29 Jun 2006 12:45:02 +0100
 
 partman-base (87) unstable; urgency=low
 
@@ -2060,6 +3632,38 @@ partman-base (79) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Fri, 17 Mar 2006 12:56:11 +0000
 
+partman-base (78ubuntu4) dapper; urgency=low
+
+  * If PARTMAN_UPDATE_BEFORE_CONFIRM is set, run update.d scripts before
+    finishing choose_partition. This allows Ubiquity to feed information
+    into /var/lib/partman/devices/ and have it work correctly (see Malone
+    #37872).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  5 May 2006 14:41:47 +0100
+
+partman-base (78ubuntu3) dapper; urgency=low
+
+  * Close all file descriptors other than 0, 1, and 2 on startup, so that we
+    don't hold a pipe to debconf open.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 25 Apr 2006 00:03:55 +0100
+
+partman-base (78ubuntu2) dapper; urgency=low
+
+  * Backport from trunk (Anton Zinoviev):
+    - Raise the Debconf priority of the messages of libparted -- give the
+      errors critical priority (was high), warnings with high (was medium)
+      and information with medium (was low).  Thanks to Joey Hess,
+      closes: #290929.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 16 Apr 2006 12:07:35 +0100
+
+partman-base (78ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 23 Jan 2006 15:44:01 +0000
+
 partman-base (78) unstable; urgency=low
 
   [ Martin Michlmayr ]
@@ -2080,6 +3684,18 @@ partman-base (77) unstable; urgency=low
   * Add a definition for arm/nslu2 and armeb/nslu2 (msdos).
 
  -- Martin Michlmayr <tbm@cyrius.com>  Sat, 14 Jan 2006 23:01:07 +0000
+
+partman-base (76ubuntu2) dapper; urgency=low
+
+  * definitions.sh (humandev): Handle /dev/hd* and /dev/sd*.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  6 Jan 2006 12:05:14 +0000
+
+partman-base (76ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 30 Nov 2005 21:29:13 +0000
 
 partman-base (76) unstable; urgency=low
 
@@ -2132,6 +3748,19 @@ partman-base (75) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by Ming Hua
 
  -- Colin Watson <cjwatson@debian.org>  Sun, 20 Nov 2005 12:23:19 +0000
+
+partman-base (74ubuntu2) dapper; urgency=low
+
+  * Backport from trunk (closes: Ubuntu #19635):
+    - Exclude CD/DVD drives from the output of parted_devices.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 17 Nov 2005 20:06:31 +0000
+
+partman-base (74ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 Oct 2005 14:45:56 +0100
 
 partman-base (74) unstable; urgency=low
 
@@ -2199,11 +3828,40 @@ partman-base (71) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Mon, 22 Aug 2005 11:09:58 -0300
 
+partman-base (70ubuntu3) breezy; urgency=low
+
+  * Backport from trunk:
+    - Stop USES_EXTENDED command from segfaulting if called on a device
+      without a partition table (e.g. a DVD-RW).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun,  2 Oct 2005 20:38:56 +0100
+
+partman-base (70ubuntu2) breezy; urgency=low
+
+  * ped_disk_get_max_partition_geometry returns NULL if the partition's
+    current geometry is invalid in some way. Deal with this in
+    GET_RESIZE_RANGE and GET_VIRTUAL_RESIZE_RANGE by just claiming that the
+    partition cannot be enlarged (closes: Ubuntu #13250).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 30 Sep 2005 15:22:17 +0100
+
+partman-base (70ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian to pick up POTFILES.in fix.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  1 Sep 2005 22:56:04 +0100
+
 partman-base (70) unstable; urgency=low
 
   * All ADS arm boards use msdos partition tables by default.
 
  -- Joey Hess <joeyh@debian.org>  Wed, 17 Aug 2005 09:53:09 -0400
+
+partman-base (69ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 10 Aug 2005 15:25:43 +0100
 
 partman-base (69) unstable; urgency=low
 
@@ -2217,6 +3875,12 @@ partman-base (69) unstable; urgency=low
   * Add myself to Uploaders.
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 10 Aug 2005 15:16:15 +0100
+
+partman (68ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 20 Jul 2005 17:03:24 +0100
 
 partman (68) unstable; urgency=low
 
@@ -2251,6 +3915,19 @@ partman (67) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Wed, 22 Jun 2005 10:40:40 -0400
 
+partman (66ubuntu2) breezy; urgency=low
+
+  * Ensure that the udev queue is flushed before attempting any format
+    operation.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Fri, 08 Jul 2005 10:33:02 +0200
+
+partman (66ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 May 2005 14:11:58 +0100
+
 partman (66) unstable; urgency=low
 
   * Colin Watson
@@ -2263,6 +3940,12 @@ partman (66) unstable; urgency=low
     - Russian (ru.po) by Yuri Kozlov
 
  -- Colin Watson <cjwatson@debian.org>  Fri, 27 May 2005 12:41:34 +0100
+
+partman (65ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 May 2005 09:56:52 +0100
 
 partman (65) unstable; urgency=low
 
@@ -2282,6 +3965,13 @@ partman (65) unstable; urgency=low
     - Ukrainian (uk.po) by Eugeniy Meshcheryakov
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 11 May 2005 09:48:56 +0100
+
+partman (64ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+  * Add draft Xhosa translation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 21 Apr 2005 17:50:31 +1000
 
 partman (64) unstable; urgency=low
 
@@ -2338,12 +4028,52 @@ partman (62) unstable; urgency=medium
 
  -- Colin Watson <cjwatson@debian.org>  Sat, 29 Jan 2005 21:04:52 +0000
 
+partman (61ubuntu2) hoary; urgency=low
+
+  * Drop priority of partman/confirm_nochanges question to medium.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sat,  1 Jan 2005 23:57:03 +0000
+
+partman (61ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@canonical.com>  Mon, 13 Dec 2004 10:16:51 +0100
+
 partman (61) unstable; urgency=low
 
   * Joey Hess
     - Restore pwd in enable_swap. Closes: #262868
 
  -- Joey Hess <joeyh@debian.org>  Thu,  9 Dec 2004 14:00:50 -0500
+
+partman (60ubuntu4) hoary; urgency=low
+
+  * Explicitly exclude read-only devices from the output of parted_devices.
+    As of parted 1.6.19, parted doesn't do this for us.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sat,  4 Dec 2004 11:41:12 +0000
+
+partman (60ubuntu3) hoary; urgency=low
+
+  * Update for libparted API changes: get sectors, cylinders, and heads from
+    PedDevice->bios_geom rather than PedDevice.
+
+ -- Colin Watson <cjwatson@canonical.com>  Fri,  3 Dec 2004 10:22:42 +0000
+
+partman (60ubuntu2) hoary; urgency=low
+
+  * Build with new libparted ABI.
+
+ -- Colin Watson <cjwatson@canonical.com>  Thu,  2 Dec 2004 19:55:18 +0000
+
+partman (60ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+  * Set skip_choose_partition=no if the user doesn't confirm changes, to
+    avoid looping ineffectually.
+
+ -- Colin Watson <cjwatson@canonical.com>  Fri, 29 Oct 2004 16:43:58 +0100
 
 partman (60) unstable; urgency=low
 
@@ -2726,6 +4456,25 @@ partman (41) unstable; urgency=low
     - Ukrainian (uk.po) by Eugeniy Meshcheryakov
 
  -- Joey Hess <joeyh@debian.org>  Sun, 18 Jul 2004 16:56:53 -0400
+
+partman (40ubuntu2) warty; urgency=low
+
+  * Merge from Debian (closes: Warty #1071, Debian #254814):
+    - parted_server.c (resize_partition): allow resizing of file system
+      which boundaries are not equal with the boundaries of the partition
+      provided the file system is completely inside the partition.  Thanks
+      to David Rasch.
+
+ -- Colin Watson <cjwatson@canonical.com>  Wed,  8 Sep 2004 00:38:50 +0100
+
+partman (40ubuntu1) warty; urgency=low
+
+  * Colin Watson
+    - partman: Support an auto.d directory, which is run between init.d and
+      choose_partition and which skips choose_partition if any script exits
+      with an exit code greater than 100.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Wed, 18 Aug 2004 22:45:58 +0100
 
 partman (40) unstable; urgency=low
 

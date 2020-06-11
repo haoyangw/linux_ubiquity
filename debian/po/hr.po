@@ -619,3 +619,47 @@ msgstr "Otkaži ovaj izbornik"
 #: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "Particioniraj diskove"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid "Unmount partitions that are in use?"
+msgstr "Odmontirati particije koje su u upotrebi?"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"The installer has detected that the following disks have mounted partitions:"
+msgstr ""
+"Instalacijska procedura je ustanovila da sljedeći diskovi imaju pridružene "
+"particije:"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"Do you want the installer to try to unmount the partitions on these disks "
+"before continuing?  If you leave them mounted, you will not be able to "
+"create, delete, or resize partitions on these disks, but you may be able to "
+"install to existing partitions there."
+msgstr ""
+"Želite li da instalacijska procedura prije nastavka pokuša odmontirati "
+"particije na tim diskovima? Ako ih ostavite montiranima, nećete moći "
+"stvoriti, obrisati ili promijeniti veličinu particija na tim diskovima, no "
+"možda ćete moći instalirati sustav na postojećim particijama."
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid "Installation medium on ${PARTITION}"
+msgstr ""
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid ""
+"Your installation medium is on ${PARTITION}. You will not be able to create, "
+"delete, or resize partitions on this disk, but you may be able to install to "
+"existing partitions there."
+msgstr ""

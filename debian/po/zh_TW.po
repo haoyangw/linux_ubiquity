@@ -623,3 +623,43 @@ msgstr "取消此選單"
 #: ../partman-base.templates:67001
 msgid "Partition disks"
 msgstr "磁碟分割"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid "Unmount partitions that are in use?"
+msgstr "卸載正使用的分割區嗎？"
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"The installer has detected that the following disks have mounted partitions:"
+msgstr "安裝程式偵測出以下磁碟有已掛載的分割區："
+
+#. Type: boolean
+#. Description
+#: ../partman-base.templates:65001
+msgid ""
+"Do you want the installer to try to unmount the partitions on these disks "
+"before continuing?  If you leave them mounted, you will not be able to "
+"create, delete, or resize partitions on these disks, but you may be able to "
+"install to existing partitions there."
+msgstr ""
+"在繼續之前，是否要讓安裝程式卸載以下磁區？如果讓其處於掛載狀態，將不能在這些"
+"磁碟新建、刪除或調整磁區的大小，不過您還是可以在現有磁區進行安裝。"
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid "Installation medium on ${PARTITION}"
+msgstr ""
+
+#. Type: note
+#. Description
+#: ../partman-base.templates:66001
+msgid ""
+"Your installation medium is on ${PARTITION}. You will not be able to create, "
+"delete, or resize partitions on this disk, but you may be able to install to "
+"existing partitions there."
+msgstr ""
