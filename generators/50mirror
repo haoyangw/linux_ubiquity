@@ -47,7 +47,7 @@ fi
 # Ask if a mirror should be used if the base system can be installed from CD
 # Default value and priority vary with the CD type used and number of CDs
 # that has been scanned in 41cdset
-if [ -e /cdrom/.disk/base_installable ]; then
+if [ -e /cdrom/.disk/base_installable ] || [ "$OVERRIDE_BASE_INSTALLABLE" ]; then
 	if ! search-path choose-mirror; then
 		warning "choose-mirror is not available; cannot offer network mirror"
 		exit 1

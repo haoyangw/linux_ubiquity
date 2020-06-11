@@ -2,6 +2,8 @@
 # verify and optionally save out the file
 set -e
 
+ASV_TIMEOUT="${ASV_TIMEOUT:--o Acquire::http::Timeout=30}"
+
 NL="
 "
 
@@ -65,6 +67,11 @@ valid () {
 
 	[ "${line%%:*}" != "deb cdrom" ] || return 0
 
+	# Ubuntu change: network sources are always valid; apt will cope
+	# gracefully later, even though the network may not be available
+	# now.
+	return 0
+
 	tmp=$($chroot $ROOT tempfile)
 	echo "$line" > $ROOT$tmp
 	code=0
@@ -80,6 +87,20 @@ valid () {
 		false
 	fi
 }
+
+# Ubuntu change: need to run apt-get update for everything in one go here,
+# since we've disabled the run in the valid function above. Doing everything
+# in one go also allows apt-get to cache resolver failures and connection
+# timeouts and so be significantly faster when the network is unavailable.
+tmp=$($chroot $ROOT tempfile)
+cat "$file" > $ROOT$tmp
+if [ "$PROGRESS" ]; then
+	DAP_OPTS="--dlwaypoint 100 --from $PROGRESS_FROM --to $PROGRESS_TO"
+fi
+$logoutput $intarget debconf-apt-progress --logstderr $DAP_OPTS -- \
+	apt-get -o APT::Get::List-Cleanup=false \
+		-o Dir::Etc::sourcelist=$tmp $ASV_TIMEOUT update || true
+rm -f $ROOT$tmp
 
 if [ "$PROGRESS" ]; then
 	tot_items=$(grep -Ev "^(#.*|)[[:space:]]*$" $file | wc -l)

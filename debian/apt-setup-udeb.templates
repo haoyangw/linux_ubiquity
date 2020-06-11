@@ -61,9 +61,15 @@ _Description: Downloading local repository key failed:
 
 Template: apt-setup/security_host
 Type: string
-Default: security.debian.org
+Default: @SECURITYHOST@
 Description: for internal use; can be preseeded
  Host to use for security updates
+
+Template: apt-setup/security_path
+Type: string
+Default: @SECURITYPATH@
+Description: for internal use; can be preseeded
+ Path to use for security updates
 
 Template: apt-setup/service-failed
 Type: error
@@ -108,13 +114,38 @@ _Description: Services to use:
 
 Template: apt-setup/enable-source-repositories
 Type: boolean
-Default: true
+Default: false
 # :sl3:
 _Description: Enable source repositories in APT?
  By default source repositories are listed in /etc/apt/sources.list (with
  appropriate "deb-src" lines) so that "apt-get source" works. However, if
  you don't need this feature, you can disable those entries and save some
  bandwidth during "apt-get update" operations.
+
+# All services except partner are enabled by default to allow
+# preseeding; partner will be automatically disabled if non-free
+# software is disabled.  For convenience, preseeding apt-setup/partner
+# will automatically enable the respective service.
+Template: apt-setup/services-select-ubuntu
+Type: multiselect
+Choices-C: security, partner
+# SEC_HOST, and PARTNER_HOST are host names (e.g.
+# security.ubuntu.com)
+# Translators: the *entire* string should be under 55 columns
+# including host name. In short, KEEP THIS SHORT and, yes, that's tricky
+# :sl2:
+__Choices: security updates (from ${SEC_HOST}), partner archive (from ${PARTNER_HOST}))
+Default: security
+# :sl2:
+_Description: Services to use:
+ Ubuntu has some additional services that provide updates to releases and
+ add-on packages.
+ .
+ Security updates help to keep your system secured against attacks. Enabling
+ this service is strongly recommended.
+ .
+ The partner archive contains software provided by Canonical's partners as a
+ service to Ubuntu users.
 
 Template: apt-setup/multiarch
 Type: string

@@ -51,7 +51,7 @@ _Description: Use software from the "partner" repository?
 
 Template: apt-setup/backports
 Type: boolean
-Default: false
+Default: true
 # This template is used by the Ubuntu version of d-i.
 # :sl2:
 _Description: Use backported software?
@@ -71,3 +71,31 @@ Description: Use proposed updates?
  Preseed this question to 'true' to test proposed updates during
  installation. Most users should leave this at 'false' unless otherwise
  recommended by a developer.
+
+Template: apt-setup/overlay
+Type: boolean
+Default: false
+# This template is used by the Ubuntu version of d-i. It is never asked and
+# is therefore not translated.
+Description: Use an overlay archive?
+ This adds an overlay archive for pulling udebs from a third-party source, and
+ is normally only used for post-release hardware support. Do not enable this
+ option unless instructed to by a developer.
+
+Template: apt-setup/overlay_host
+Type: string
+Default: ppa.launchpad.net
+Description: for internal use; can be preseeded
+ Overlay archive location
+
+Template: apt-setup/overlay_directory
+Type: string
+Default: /
+Description: for internal use; can be preseeded
+ Overlay archive path
+
+Template: apt-setup/overlay_components
+Type: string
+Default: main
+Description: for internal use; can be preseeded
+ Overlay archive components

@@ -33,7 +33,7 @@ fi
 
 file="$1"
 
-if [ ! -e /cdrom/.disk/base_installable ]; then
+if [ ! -e /cdrom/.disk/base_installable ] && [ -z "$OVERRIDE_BASE_INSTALLABLE" ]; then
 	exit 0
 fi
 if [ ! -s /cdrom/.disk/info ]; then
@@ -50,6 +50,16 @@ else
 		cd_mountable=""
 	fi
 fi
+
+if [ "$OVERRIDE_LEAVE_CD_MOUNTED" ]; then
+	cd_mountable=""
+fi
+cd_type=$(cat /cdrom/.disk/cd_type)
+case $cd_type in
+    */single)
+	cd_mountable=""
+	;;
+esac
 
 remount_cd() {
 	if [ "$ROOT" ] && [ "$cd_mountable" ]; then
