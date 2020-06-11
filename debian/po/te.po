@@ -15,14 +15,13 @@
 # Y Giridhar Appaji Nag <appaji@debian.org>, 2008, 2009.
 # Krishna Babu K <kkrothap@redhat.com>, 2009.
 # Arjuna Rao Chavala <arjunaraoc@googlemail.com>, 2011, 2012.
-# Praveen Illa <mail2ipn@gmail.com>, 2018.
 msgid ""
 msgstr ""
 "Project-Id-Version: te\n"
-"Report-Msgid-Bugs-To: user-setup@packages.debian.org\n"
-"POT-Creation-Date: 2012-02-16 22:49+0000\n"
-"PO-Revision-Date: 2018-07-23 06:44+0000\n"
-"Last-Translator: Praveen Illa <mail2ipn@gmail.com>\n"
+"Report-Msgid-Bugs-To: tzsetup@packages.debian.org\n"
+"POT-Creation-Date: 2015-10-30 22:01+0000\n"
+"PO-Revision-Date: 2012-03-08 22:29+0530\n"
+"Last-Translator: Arjuna Rao Chavala <arjunaraoc@googlemail.com>\n"
 "Language-Team: d-i <kde-i18n-doc@kde.org>\n"
 "Language: te\n"
 "MIME-Version: 1.0\n"
@@ -30,293 +29,905 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#. Type: boolean
+#. Type: select
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:5001
-msgid "Allow login as root?"
-msgstr "rootగా ప్రవేశించడాన్ని అనుమతించాలా?"
-
-#. Type: boolean
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:5001
+#. :sl3:
+#: ../common.templates.in:1001
 msgid ""
-"If you choose not to allow root to log in, then a user account will be "
-"created and given the power to become root using the 'sudo' command."
+"If the desired time zone is not listed, then please go back to the step "
+"\"Choose language\" and select a country that uses the desired time zone "
+"(the country where you live or are located)."
 msgstr ""
-"root లాగ్ ఇన్ అనుమతించనట్లయితే, వాడుకరి ఖాతా సృష్టించి,'sudo' కమాండ్ ద్వారా దానికి  root వలే "
-"పనిచేయటానికి  అధికారము ఇవ్వబడుతుంది. "
+"మీకు కావలసిన  ప్రామాణిక కాలముజాబితాలో లేనట్లయితే, వెనుక అంకం \"భాష ఎంపిక\"  కివెళ్లి , మీకుకావలసిన "
+"ప్రామాణిక కాలము వాడే దేశమును ఎంచుకోండి (సాధారణంగా మీరు ఆ దేశంలో  వున్నారు లేక నివసిస్తున్నారు"
 
-#. Type: password
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid "Root password:"
-msgstr "Root సంకేతపదం:"
+#. :sl3:
+#: ../common.templates.in:2001
+msgid "Coordinated Universal Time (UTC)"
+msgstr "సమన్వయపరచిన  సార్వత్రిక కాలం(UTC)"
 
-#. Type: password
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid ""
-"You need to set a password for 'root', the system administrative account. A "
-"malicious or unqualified user with root access can have disastrous results, "
-"so you should take care to choose a root password that is not easy to guess. "
-"It should not be a word found in dictionaries, or a word that could be "
-"easily associated with you."
+#. :sl3:
+#: ../common.templates.in:3001
+msgid "Select your time zone:"
+msgstr "మీ  ప్రామాణిక కాలాన్ని  ఎంచుకో:"
+
+#. Type: text
+#. Description
+#. :sl3:
+#: ../common.templates.in:4001
+msgid "Select a location in your time zone:"
+msgstr "మీ ప్రామాణిక  కాలములో ఒక ప్రదేశము ఎంచుకో:"
+
+#. Type: text
+#. Description
+#. :sl3:
+#: ../common.templates.in:5001
+msgid "Select a city in your time zone:"
+msgstr "మీ సమయ ప్రాంతం లో ఒక పట్నము ఎంచుకో:"
+
+#. Type: text
+#. Description
+#. :sl3:
+#: ../common.templates.in:6001
+msgid "Select the state or province to set your time zone:"
+msgstr "మీ ప్రామాణిక  కాలములో ఒక ప్రదేశము ఎంచుకో:"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "McMurdo"
+msgstr "మెక్ముర్డొ "
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Rothera"
+msgstr "రోథెరా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Palmer"
+msgstr "పామర్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Mawson"
+msgstr "మాసన్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Davis"
+msgstr "డేవిస్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Casey"
+msgstr "క్యాసీ "
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Vostok"
+msgstr "వోస్టొక్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Dumont-d'Urville"
+msgstr "డూమొ-దుర్విల్ల్  "
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Syowa"
+msgstr "స్యోవా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Australian Capital Territory"
+msgstr "ఆస్ట్రేలియన్ కేపిటల్ టెరిటరీ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "New South Wales"
+msgstr "న్యూ సౌత్ వేల్స్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Victoria"
+msgstr "విక్టోరియా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Northern Territory"
+msgstr "ఉత్తర టెరిటరీ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Queensland"
+msgstr "క్వీన్స్లాండ్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "South Australia"
+msgstr "దక్షిణ ఆస్ట్రేలియా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Tasmania"
+msgstr "టాస్మానియా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Western Australia"
+msgstr "పశ్చిమ అస్ట్రేలియా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Eyre Highway"
+msgstr "ఐర్ హైవే"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Yancowinna County"
+msgstr "యాంకోవిన్నా కౌంటీ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Lord Howe Island"
+msgstr "లార్డ్ హోవ్ దీవులు "
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Acre"
+msgstr "ఎకరా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Alagoas"
+msgstr "అలగోవాస్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Amazonas"
+msgstr "అమెజోనాస్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Amapá"
+msgstr "అమాప"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Bahia"
+msgstr "బాహియా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Ceará"
+msgstr "సియారా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Distrito Federal"
+msgstr "డిస్ట్రిటో ఫెడరల్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Espírito Santo"
+msgstr "ఎస్పిరిటో శాంటో"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Fernando de Noronha"
+msgstr "ఫెర్నాండ్ డి నొరొన్హా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Goiás"
+msgstr "గోయియాస్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Maranhão"
+msgstr "మారన్హావో"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Minas Gerais"
+msgstr "మినాస్ గెరాయిస్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Mato Grosso do Sul"
+msgstr "మాటో గ్రోసో డొ సుల్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Mato Grosso"
+msgstr "మాటో గ్రోసో"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Pará"
+msgstr "పారా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Paraíba"
+msgstr "పరాయిబా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Pernambuco"
+msgstr "పెర్నాంబుకో"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Piauí"
+msgstr "పియాయి"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Paraná"
+msgstr "పరానా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Rio de Janeiro"
+msgstr "రియో డి జనేరియో"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Rio Grande do Norte"
+msgstr "రియో గ్రాండ డో నార్టె"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Rondônia"
+msgstr "రోండోనియా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Roraima"
+msgstr "రోరయిమా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Rio Grande do Sul"
+msgstr "రియో గ్రాండ డో సుల్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Santa Catarina"
+msgstr "శాంతా కతరీనా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Sergipe"
+msgstr "సెర్గిపె"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "São Paulo"
+msgstr "సావోపోలో"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Tocantins"
+msgstr "టాకాంటిన్స్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001
+msgid "Newfoundland"
+msgstr "న్యూఫౌండ్లాండ్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001
+msgid "Atlantic"
+msgstr "అట్లాంటిక్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001 ../common.templates.in:28001
+msgid "Eastern"
+msgstr "ఈస్టర్న్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001 ../common.templates.in:22001
+#: ../common.templates.in:28001
+msgid "Central"
+msgstr "సెంట్రల్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001
+msgid "East Saskatchewan"
+msgstr "ఈస్ట్ సస్కతచేవన్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001
+msgid "Saskatchewan"
+msgstr "సస్కతచేవన్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001 ../common.templates.in:28001
+msgid "Mountain"
+msgstr "మౌంటెన్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001 ../common.templates.in:22001
+#: ../common.templates.in:28001
+msgid "Pacific"
+msgstr "పసిఫిక్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:12001
+msgid "Kinshasa"
+msgstr "కిన్షాస"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:12001
+msgid "Lubumbashi"
+msgstr "లుబుంబాషి"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:13001
+msgid "Santiago"
+msgstr "సాంటియాగొ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:13001
+msgid "Easter Island"
+msgstr "ఈస్టర్ దీవి"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:14001
+msgid "Guayaquil"
+msgstr "గువాక్విల్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:14001
+msgid "Galapagos"
+msgstr "గలాపగోస్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:15001
+msgid "Madrid"
+msgstr "మాడ్రిడ్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:15001
+msgid "Ceuta"
+msgstr "చ్యూటా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:15001
+msgid "Canary Islands"
+msgstr "కేనరి దీవులు"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:16001
+msgid "Yap"
+msgstr "యాప్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:16001
+msgid "Truk"
+msgstr "ట్రక్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:16001
+msgid "Pohnpei"
+msgstr "పొన్పేయి"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:16001
+msgid "Kosrae"
+msgstr "కొస్రాయె"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:17001
+msgid "Godthab"
+msgstr "గోద్తబ్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:17001
+msgid "Danmarkshavn"
+msgstr "డాన్మర్కషవ్న్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:17001
+msgid "Scoresbysund"
+msgstr "స్కోర్స్ బైసండ్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:17001
+msgid "Thule"
+msgstr "థులె"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:18001
+msgid "Western (Sumatra, Jakarta, Java, West and Central Kalimantan)"
+msgstr "పడమర (సుమత్రా, జకర్తా, జావా, పశ్చిమ మరియు మధ్య కాలిమంటన్)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:18001
+msgid "Central (Sulawesi, Bali, Nusa Tenggara, East and South Kalimantan)"
+msgstr "మధ్య (సులవేశీ, బాలీ, నూసా టెంగ్గారా, తూర్పు మరియు దక్షిణ కాలిమంటన్)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:18001
+msgid "Eastern (Maluku, Papua)"
+msgstr "తూర్పు(మలుకు, పాపువా)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:19001
+msgid "Tarawa (Gilbert Islands)"
+msgstr "టారవ(గిల్బర్ట్ దీవులు)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:19001
+msgid "Enderbury (Phoenix Islands)"
+msgstr "ఎండెర్బరీ(ఫీనిక్స్ దీవులు)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:19001
+msgid "Kiritimati (Line Islands)"
+msgstr "కిరిటిమటి (లైన్ దీవులు)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Almaty"
+msgstr "ఆల్మటీ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Qyzylorda"
+msgstr "క్విజిలొర్డా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Aqtobe"
+msgstr "అక్టోబె"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Atyrau"
+msgstr "అటిరావు"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Oral"
+msgstr "ఒరల్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:21001
+msgid "Ulaanbaatar"
+msgstr "ఉలాన్బాటర్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:21001
+msgid "Hovd"
+msgstr "హోవ్డ్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:21001
+msgid "Choibalsan"
+msgstr "చోయిబల్సాన్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:22001
+msgid "North-West"
 msgstr ""
-"సిస్టమ్ నిర్వహణ ఖాతా   'root' కి సంకేతపదం చేర్చాలి. దురుద్దేశపూరిత లేకఆర్హత లేని వాడుకరికి  root "
-"అధికారం వుంటే, వినాశకర ఫలితాలు సంభవించవచ్చు. అందుకని సులభంగా ఊహకు వీలులేకుండా వుండే root "
-"సంకేతపదంఎంపికలో జాగ్రత్త వహించాలి. మీకు సంబంధించినది కాని, పదకోశంలో వుండే పదం కాకూడదు."
 
-#. Type: password
-#. Description
-#. :sl1:
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001 ../user-setup-udeb.templates:13001
-msgid ""
-"A good password will contain a mixture of letters, numbers and punctuation "
-"and should be changed at regular intervals."
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:22001
+msgid "Sonora"
 msgstr ""
-"మంచి సంకేత పదంలో అక్షరాలు, అంకెలు, సంఙ్ఞలు మిళితమై వుంటాయి, దానిని క్రమం తప్పక కొంత  సమయం తర్వాత "
-"మార్పుచేస్తుండాలి."
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid ""
-"The root user should not have an empty password. If you leave this empty, "
-"the root account will be disabled and the system's initial user account will "
-"be given the power to become root using the \"sudo\" command."
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:22001
+msgid "South-East"
 msgstr ""
-"root  వాడుకరి  సంకేతపదం ఖాళీ గా వుండకూడదు. ఖాళీగా వుంచినట్లయితే, root ఖాతా అచేతనము "
-"చేయబడుతుంది. సిస్టమ్ యొక్క మొదటి వాడుకరి ఖాతా కి  \"sudo\" కమాండ్ ద్వారా  root అవటానికి  అధికారం  "
-"ఇవ్వబడతుంది."
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid "Note that you will not be able to see the password as you type it."
-msgstr "మీరు టైపు చేస్తున్నప్పుడు, మీ సంకేత పదం కనపడదని గుర్తుంచుకోండి."
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:23001
+msgid "Auckland"
+msgstr "ఆక్లాండ్"
 
-#. Type: password
-#. Description
-#. :sl1:
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:7001 ../user-setup-udeb.templates:14001
-msgid "Re-enter password to verify:"
-msgstr "ధృవీకరణకు సంకేత పదాన్ని మరల  టైప్ చేయండి:"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:23001
+msgid "Chatham Islands"
+msgstr "చాథమ్ దీవులు"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:7001
-msgid ""
-"Please enter the same root password again to verify that you have typed it "
-"correctly."
-msgstr "సరిగా టైపు చేసినట్లు ధృవీకరణకు  అదే  సంకేత పదాన్ని మరల  టైప్ చేయండి"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:24001
+msgid "Tahiti (Society Islands)"
+msgstr "తహితి (సొసైటి దీవులు)"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid "Create a normal user account now?"
-msgstr "ఒక మామూలు వాడుకదారి ఖాతా ఇప్పుడు సృష్టించు?"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:24001
+msgid "Marquesas Islands"
+msgstr "మార్కెసాస్ దీవులు"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid ""
-"It's a bad idea to use the root account for normal day-to-day activities, "
-"such as the reading of electronic mail, because even a small mistake can "
-"result in disaster. You should create a normal user account to use for those "
-"day-to-day tasks."
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:24001
+msgid "Gambier Islands"
+msgstr "గాంబియర్ దీవులు"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:25001
+msgid "Lisbon"
+msgstr "లిస్బన్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:25001
+msgid "Madeira Islands"
+msgstr "మదేరా దీవులు"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:25001
+msgid "Azores"
+msgstr "అజొరెస్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow-01 - Kaliningrad"
+msgstr "మాస్కో-౦1 - కలినిన్గ్రాడ్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+00 - Moscow"
+msgstr "మాస్కో+00  - మాస్కో"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+01 - Samara"
+msgstr "మాస్కో+01 - సమర"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+02 - Yekaterinburg"
+msgstr "మాస్కో+02 - యేకటెరిన్బర్గ్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+03 - Omsk"
+msgstr "మాస్కో+03  - ఓమ్స్క్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+04 - Krasnoyarsk"
+msgstr "మాస్కో+04  - క్రాస్నోయార్స్క్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+05 - Irkutsk"
+msgstr "మాస్కో+05  - ఇర్కట్స్క్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+06 - Yakutsk"
+msgstr "మాస్కో+06  - యాకుట్స్క్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+07 - Vladivostok"
+msgstr "మాస్కో+07 - వ్లాడివస్తోక్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+08 - Magadan"
+msgstr "మాస్కో+08 - మగడన్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:27001
+msgid "Johnston Atoll"
+msgstr "జాన్స్ టన్ అటాల్"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:27001
+msgid "Midway Islands"
+msgstr "మిడ్వే  దీవులు"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:27001
+msgid "Wake Island"
+msgstr "వేక్ దీవి"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "Alaska"
+msgstr "అలస్కా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "Hawaii"
+msgstr "హవాయి"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "Arizona"
+msgstr "ఆరిజోనా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "East Indiana"
+msgstr "తూర్పు ఇండియానా"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "Samoa"
+msgstr "సమోవా"
+
+#. Type: select
+#. Choices
+#. Time zone for Papua New Guinea
+#. :sl3:
+#: ../common.templates.in:29001
+msgid "Port Moresby"
 msgstr ""
-"రూట్ ఖాతా ని ఎలెక్ట్రానిక్ మెయిల్ చదవడం లాంటి రోజువారి పనులకు వాడటం మంచి ఆలోచన కాదు ఎందుకంటే, చిన్న "
-"తప్పు,పెద్ద వినాశానికి దారితీయవచ్చు.  రోజువారి పనులకు సాధారణ వాడుకరి ఖాతా సృష్టించుకోండి."
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid ""
-"Note that you may create it later (as well as any additional account) by "
-"typing 'adduser <username>' as root, where <username> is an username, like "
-"'imurdock' or 'rms'."
+#. Type: select
+#. Choices
+#. Time zone for Papua New Guinea
+#. :sl3:
+#: ../common.templates.in:29001
+msgid "Bougainville"
 msgstr ""
-" రూట్  గా    'adduser <username>'అనే కమాండ్ ద్వారా  దానిని  (మరియు అదనపు ఖాతాలను)తరువాత "
-"సృష్టించవచ్చని  తెలుసుకోండి. (<username> అనేది వాడుకరి పేరు  'imurdock' లేక 'rms' లాగా)"
-
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid "Full name for the new user:"
-msgstr "కొత్త వాడుకరి యొక్క పూర్తి  పేరు:"
-
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid ""
-"A user account will be created for you to use instead of the root account "
-"for non-administrative activities."
-msgstr "నిర్వహణేతర పనులకు, root ఖాతా కాక, ఒక వాడుకరి ఖాతా  మీ కొరకు సృష్టించబడుతుంది."
-
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid ""
-"Please enter the real name of this user. This information will be used for "
-"instance as default origin for emails sent by this user as well as any "
-"program which displays or uses the user's real name. Your full name is a "
-"reasonable choice."
-msgstr ""
-"వాడుకరి అసలు పేరు ప్రవేశపెట్టండి. ఈ వివరము, ఈ వాడుకరి పంపించే ఈ-మెయిళ్లుకి మూలం గా, ఏదైనా వాడుకరి "
-"అసలు పేరుని చూపించే లేక వాడే ప్రోగ్రామ్ లో వాడబడుతుంది. మీ పూర్తి పేరు మీ  ఇష్టానుసారంగా ఎంచుకోవచ్చు."
-
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:10001
-msgid "Username for your account:"
-msgstr "ఖాతాకి వాడుకరి పేరు:"
-
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:10001
-msgid ""
-"Select a username for the new account. Your first name is a reasonable "
-"choice. The username should start with a lower-case letter, which can be "
-"followed by any combination of numbers and more lower-case letters."
-msgstr ""
-"కొత్త ఖాతా కి వాడుకరి పేరుని ఎంచుకో. మీ పూర్తి పేరు మీ  ఇష్టానుసారంగా ఎంచుకోవచ్చు.వాడుకరి పేరు ఆంగ్ల "
-"చిన్న అక్షరాలతో మొదలు పెట్టి, ఇంకొన్ని  అంకెలు, ఏక్కువ చిన్ని అక్షరాల మిళితమై వుండవచ్చు."
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:11001
-msgid "Invalid username"
-msgstr "చెల్లని వాడుకరి పేరు"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:11001
-msgid ""
-"The username you entered is invalid. Note that usernames must start with a "
-"lower-case letter, which can be followed by any combination of numbers and "
-"more lower-case letters, and must be no more than 32 characters long."
-msgstr ""
-"మీరు ప్రవేశపెట్టిన వాడుకరిపేరు సరిగాలేదు. వాడుకరిపేరులు చిన్న అక్షరాలతో మొదలై, తరువాత అంకెలు లేక "
-"ఇంకొన్ని చిన్న అక్షరాల కలగలుపుగా వుంటాయి మరియు 32 అక్షరాలకు మించకూడదు."
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:12001
-msgid "Reserved username"
-msgstr "వాడుకరిపేరు  కేటాయించబడినది"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:12001
-msgid ""
-"The username you entered (${USERNAME}) is reserved for use by the system. "
-"Please select a different one."
-msgstr ""
-"మీరు ప్రవేశపెట్టిన వాడుకరిపేరు   (${USERNAME})  వ్యవస్థకు  కేటాయించబడినది. దయచేసి వేరొకటి ఎంచుకో"
-
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:13001
-msgid "Choose a password for the new user:"
-msgstr "కొత్త వాడుకరికి  సంకేతపదం  ఎంచుకో :"
-
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:14001
-msgid ""
-"Please enter the same user password again to verify you have typed it "
-"correctly."
-msgstr "సరిగా టైపు చేసినట్లు ధృవీకరణకు  అదే  వాడుకరి  సంకేత పదాన్ని మరల  టైప్ చేయండి"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:15001
-msgid "Password input error"
-msgstr "సంకేత పదం ప్రవేశపెట్టటంలో తప్పు"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:15001
-msgid "The two passwords you entered were not the same. Please try again."
-msgstr "మీరు ప్రవేశపెట్టిన  రెండు సంకేతపదాలు ఒకేలాగా లేవు. మరల ప్రయత్నించండి."
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:16001
-msgid "Empty password"
-msgstr "ఖాళీ సంకేతపదం"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:16001
-msgid ""
-"You entered an empty password, which is not allowed. Please choose a non-"
-"empty password."
-msgstr "మీరు ప్రవేశపెట్టిన   సంకేతపదం ఖాళీ గా వుంది.దీనికి అనుమతి లేదు. ఖాళీకాని సంకేతపదం ఎంచుకోండి."
-
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:17001
-msgid "Enable shadow passwords?"
-msgstr "షాడో సంకేతపదాలని చేతనం చెయ్యి?"
-
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:17001
-msgid ""
-"Shadow passwords make your system more secure because nobody is able to view "
-"even encrypted passwords. The passwords are stored in a separate file that "
-"can only be read by special programs. The use of shadow passwords is "
-"strongly recommended, except in a few cases such as NIS environments."
-msgstr ""
-"షాడో  సంకేతపదాలు, మీ సిస్టమ్ కు ఎక్కువ రక్షణ కలిగిస్తాయి, ఎవరైనా  ఎన్క్రిప్టెడ్ సంకేతపదాలను చూడటానికి "
-"వీలుండదు. సంకేతపదాలు, ఒక ప్రత్యేక ఫైలులో  నిల్వచేస్తారు. దీనిని చదవడానికి ప్రత్యేక ప్రోగ్రాములు కావాలి. "
-"NIS పరిస్థితులలో తప్ప,షాడో  సంకేతపదాలు గట్టిగా సిఫారస్ చేయబడినవి."
-
-#. Type: title
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:18001
-msgid "Set up users and passwords"
-msgstr "వాడుకరులను మరియ సంకేతపదాలను   సృష్టించు"
 
 #. Type: text
 #. Description
 #. finish-install progress bar item
 #. :sl1:
-#: ../user-setup-udeb.templates:19001
-msgid "Setting users and passwords..."
-msgstr "వాడుకరులను మరియు సంకేతపదాలను అమరుస్తున్నాం..."
+#: ../tzsetup-udeb.templates:1001
+msgid "Saving the time zone..."
+msgstr "ప్రామాణిక కాలమును భద్ర పరుస్తున్నాము"

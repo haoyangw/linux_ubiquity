@@ -25,320 +25,941 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: user-setup@packages.debian.org\n"
-"POT-Creation-Date: 2012-02-16 22:49+0000\n"
-"PO-Revision-Date: 2012-11-27 16:57+0900\n"
+"Report-Msgid-Bugs-To: tzsetup@packages.debian.org\n"
+"POT-Creation-Date: 2015-10-30 22:01+0000\n"
+"PO-Revision-Date: 2016-01-09 18:53+0900\n"
 "Last-Translator:  Kenshi Muto <kmuto@debian.org>\n"
 "Language-Team: Debian L10n Japanese <debian-japanese@lists.debian.org>\n"
-"Language: \n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#. Type: boolean
+#. Type: select
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:5001
-msgid "Allow login as root?"
-msgstr "root でのログインを許可しますか?"
-
-#. Type: boolean
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:5001
+#. :sl3:
+#: ../common.templates.in:1001
 msgid ""
-"If you choose not to allow root to log in, then a user account will be "
-"created and given the power to become root using the 'sudo' command."
+"If the desired time zone is not listed, then please go back to the step "
+"\"Choose language\" and select a country that uses the desired time zone "
+"(the country where you live or are located)."
 msgstr ""
-"ここで root のログインを許可しない場合、ユーザアカウントが作成され、'sudo' コ"
-"マンドを使って root になる権限が与えられます。"
+"希望の時間帯が一覧にない場合は、\"Choose language\" の手順に戻り、その時間帯"
+"を使用する国を選択してください (あなたが住んでいるかこの機器が置かれている"
+"国)。"
 
-#. Type: password
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid "Root password:"
-msgstr "root のパスワード:"
+#. :sl3:
+#: ../common.templates.in:2001
+msgid "Coordinated Universal Time (UTC)"
+msgstr "協定世界時 (UTC)"
 
-#. Type: password
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid ""
-"You need to set a password for 'root', the system administrative account. A "
-"malicious or unqualified user with root access can have disastrous results, "
-"so you should take care to choose a root password that is not easy to guess. "
-"It should not be a word found in dictionaries, or a word that could be "
-"easily associated with you."
-msgstr ""
-"'root' (システム管理者アカウント) のパスワードをここで設定する必要がありま"
-"す。悪意のある、あるいは資格のないユーザが root 権限を得てしまうことは大損害"
-"につながるので、root のパスワードは簡単に推測できるものにならないよう注意を払"
-"うべきです。辞書に載っている単語や、あなたのミドルネームのようにあなたに関連"
-"する語であってはなりません。"
+#. :sl3:
+#: ../common.templates.in:3001
+msgid "Select your time zone:"
+msgstr "時間帯を選択してください:"
 
-#. Type: password
+#. Type: text
 #. Description
-#. :sl1:
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001 ../user-setup-udeb.templates:13001
-msgid ""
-"A good password will contain a mixture of letters, numbers and punctuation "
-"and should be changed at regular intervals."
-msgstr ""
-"良いパスワードは、アルファベット・数字・記号で構成されます。また、定期的にパ"
-"スワードは変更されるべきです。"
+#. :sl3:
+#: ../common.templates.in:4001
+msgid "Select a location in your time zone:"
+msgstr "時間帯の場所を選択してください:"
 
-#. Type: password
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid ""
-"The root user should not have an empty password. If you leave this empty, "
-"the root account will be disabled and the system's initial user account will "
-"be given the power to become root using the \"sudo\" command."
-msgstr ""
-"root ユーザのパスワードを空にすべきではありません。空のままにすると、root ア"
-"カウントは無効にされ、システムの初期ユーザアカウントに \"sudo\" コマンドを"
-"使って root になる権限が与えられます。"
+#. :sl3:
+#: ../common.templates.in:5001
+msgid "Select a city in your time zone:"
+msgstr "時間帯の都市を選択してください:"
 
-#. Type: password
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid "Note that you will not be able to see the password as you type it."
-msgstr "パスワードの入力時はパスワードが表示されないことに注意してください。"
+#. :sl3:
+#: ../common.templates.in:6001
+msgid "Select the state or province to set your time zone:"
+msgstr "時間帯を設定するために、州または省を選んでください:"
 
-#. Type: password
-#. Description
-#. :sl1:
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:7001 ../user-setup-udeb.templates:14001
-msgid "Re-enter password to verify:"
-msgstr "確認のため、再度パスワードを入力してください:"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "McMurdo"
+msgstr "McMurdo"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:7001
-msgid ""
-"Please enter the same root password again to verify that you have typed it "
-"correctly."
-msgstr ""
-"確認のために、先ほど入力した同じ root のパスワードを再度入力してください。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Rothera"
+msgstr "Rothera"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid "Create a normal user account now?"
-msgstr "ここで一般ユーザアカウントを作成しますか?"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Palmer"
+msgstr "パーマー"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid ""
-"It's a bad idea to use the root account for normal day-to-day activities, "
-"such as the reading of electronic mail, because even a small mistake can "
-"result in disaster. You should create a normal user account to use for those "
-"day-to-day tasks."
-msgstr ""
-"root アカウントで電子メールのやりとりなどの日常業務を行うべきではありません。"
-"なぜなら、どんな小さなミスでも取り返しのつかない結果を招くからです。ここで、"
-"このような日常業務を行うための一般ユーザアカウントを作成しましょう。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Mawson"
+msgstr "モーソン"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid ""
-"Note that you may create it later (as well as any additional account) by "
-"typing 'adduser <username>' as root, where <username> is an username, like "
-"'imurdock' or 'rms'."
-msgstr ""
-"Debian システムのインストール後でも、(追加ユーザアカウントの作成と同様に) あ"
-"なたのユーザアカウントを作成することができます。root アカウントで 'adduser <"
-"ユーザ名>' と入力してください。<ユーザ名> は 'imurdock' や 'rms' のようなアカ"
-"ウントの名称です。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Davis"
+msgstr "デーヴィス"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid "Full name for the new user:"
-msgstr "新しいユーザの本名 (フルネーム):"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Casey"
+msgstr "ケーシー"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid ""
-"A user account will be created for you to use instead of the root account "
-"for non-administrative activities."
-msgstr ""
-"ユーザアカウントは非管理者権限で、root アカウントの代わりとして使うために作成"
-"されます。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Vostok"
+msgstr "ヴォストーク"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid ""
-"Please enter the real name of this user. This information will be used for "
-"instance as default origin for emails sent by this user as well as any "
-"program which displays or uses the user's real name. Your full name is a "
-"reasonable choice."
-msgstr ""
-"このユーザの本名を入力してください。この情報は、ユーザの本名を表示あるいは利"
-"用するプログラムのほか、このユーザから送られるメールのデフォルトの発信元と"
-"いった形で使われます。あなたのフルネームを入力するのが妥当な選択でしょう。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Dumont-d'Urville"
+msgstr "デュモンデュルヴィル"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:10001
-msgid "Username for your account:"
-msgstr "あなたのアカウントのユーザ名:"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:8001
+msgid "Syowa"
+msgstr "昭和"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:10001
-msgid ""
-"Select a username for the new account. Your first name is a reasonable "
-"choice. The username should start with a lower-case letter, which can be "
-"followed by any combination of numbers and more lower-case letters."
-msgstr ""
-"新しいアカウントのユーザ名を選んでください。あなたのファーストネームを使うの"
-"は妥当な選択です。ユーザ名の先頭は小文字アルファベットでなければならず、数"
-"字・小文字アルファベットの任意の組合わせで構成されます。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Australian Capital Territory"
+msgstr "オーストラリアキャピタルテリトリー"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:11001
-msgid "Invalid username"
-msgstr "無効なユーザ名"
+# オーストラリア
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "New South Wales"
+msgstr "ニューサウスウェールズ"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:11001
-msgid ""
-"The username you entered is invalid. Note that usernames must start with a "
-"lower-case letter, which can be followed by any combination of numbers and "
-"more lower-case letters, and must be no more than 32 characters long."
-msgstr ""
-"入力されたユーザ名は無効です。 ユーザ名は数字・小文字アルファベットの任意の組"
-"合わせで構成されますが、ユーザ名の先頭はアルファベットの小文字でなければなら"
-"ず、32 文字以内の長さでなければなりません。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Victoria"
+msgstr "ビクトリア"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:12001
-msgid "Reserved username"
-msgstr "予約されたユーザ名"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Northern Territory"
+msgstr "ノーザンテリトリー"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:12001
-msgid ""
-"The username you entered (${USERNAME}) is reserved for use by the system. "
-"Please select a different one."
-msgstr ""
-"入力したユーザ名 (${USERNAME}) は、システムでの利用のために予約されています。"
-"異なるものを選択してください。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Queensland"
+msgstr "クインズランド"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:13001
-msgid "Choose a password for the new user:"
-msgstr "新しいユーザのパスワードを選んでください:"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "South Australia"
+msgstr "サウスオーストラリア"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:14001
-msgid ""
-"Please enter the same user password again to verify you have typed it "
-"correctly."
-msgstr ""
-"確認のため、先ほど入力したのと同じユーザパスワードを再度正確に入力してくださ"
-"い。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Tasmania"
+msgstr "タスマニア"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:15001
-msgid "Password input error"
-msgstr "パスワード入力エラー"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Western Australia"
+msgstr "ウェスタンオーストラリア"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:15001
-msgid "The two passwords you entered were not the same. Please try again."
-msgstr "2回入力されたパスワードは同じではありません。再度入力してください。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Eyre Highway"
+msgstr "エアーハイウェイ"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:16001
-msgid "Empty password"
-msgstr "空のパスワード"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Yancowinna County"
+msgstr "ヤンコウィナ郡"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:16001
-msgid ""
-"You entered an empty password, which is not allowed. Please choose a non-"
-"empty password."
-msgstr ""
-"許可されていない、空のパスワードが入力されました。空ではないパスワードを選ん"
-"でください。"
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:9001
+msgid "Lord Howe Island"
+msgstr "Load Howe島"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:17001
-msgid "Enable shadow passwords?"
-msgstr "シャドーパスワードを有効にしますか?"
+# ブラジル連邦
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Acre"
+msgstr "アクレ"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:17001
-msgid ""
-"Shadow passwords make your system more secure because nobody is able to view "
-"even encrypted passwords. The passwords are stored in a separate file that "
-"can only be read by special programs. The use of shadow passwords is "
-"strongly recommended, except in a few cases such as NIS environments."
-msgstr ""
-"シャドーパスワードを使うと、暗号化されたパスワード情報さえ誰も見ることができ"
-"なくなり、システムがより安全になります。パスワード情報は、特別なプログラムし"
-"か参照できない別ファイルに保存されます。NIS 環境などのごく限られた場合を除"
-"き、シャドーパスワードの導入を強く推奨します。"
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Alagoas"
+msgstr "アラゴアス"
 
-#. Type: title
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:18001
-msgid "Set up users and passwords"
-msgstr "ユーザとパスワードのセットアップ"
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Amazonas"
+msgstr "アマゾナス"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Amapá"
+msgstr "アマパ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Bahia"
+msgstr "バイア"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Ceará"
+msgstr "セアラ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Distrito Federal"
+msgstr "ディストリトフェデラル"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Espírito Santo"
+msgstr "エスピリトサント"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Fernando de Noronha"
+msgstr "フェルダンドデノローニャ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Goiás"
+msgstr "ゴイアス"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Maranhão"
+msgstr "マラニョン"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Minas Gerais"
+msgstr "ミナスジェライス"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Mato Grosso do Sul"
+msgstr "マトグロッソドスル"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Mato Grosso"
+msgstr "マトグロッソ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Pará"
+msgstr "パラ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Paraíba"
+msgstr "パライバ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Pernambuco"
+msgstr "ペルナンブコ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Piauí"
+msgstr "ピアウイ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Paraná"
+msgstr "パラナ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Rio de Janeiro"
+msgstr "リオデジャネイロ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Rio Grande do Norte"
+msgstr "リオグランデドノルテ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Rondônia"
+msgstr "ロンドニア"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Roraima"
+msgstr "ロライマ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Rio Grande do Sul"
+msgstr "リオグランデドスル"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Santa Catarina"
+msgstr "サンタカタリナ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Sergipe"
+msgstr "セルジッペ"
+
+# 地図帳
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "São Paulo"
+msgstr "サンパウロ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:10001
+msgid "Tocantins"
+msgstr "トカンティンス"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001
+msgid "Newfoundland"
+msgstr "ニューファンドランド"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001
+msgid "Atlantic"
+msgstr "アトラス"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001 ../common.templates.in:28001
+msgid "Eastern"
+msgstr "東部"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001 ../common.templates.in:22001
+#: ../common.templates.in:28001
+msgid "Central"
+msgstr "中央部"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001
+msgid "East Saskatchewan"
+msgstr "東サスカチュワン"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001
+msgid "Saskatchewan"
+msgstr "サスカチュワン"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001 ../common.templates.in:28001
+msgid "Mountain"
+msgstr "山岳部"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:11001 ../common.templates.in:22001
+#: ../common.templates.in:28001
+msgid "Pacific"
+msgstr "太平洋"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:12001
+msgid "Kinshasa"
+msgstr "キンシャサ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:12001
+msgid "Lubumbashi"
+msgstr "ルブンバシ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:13001
+msgid "Santiago"
+msgstr "サンチアゴ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:13001
+msgid "Easter Island"
+msgstr "イースター島"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:14001
+msgid "Guayaquil"
+msgstr "グアヤキル"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:14001
+msgid "Galapagos"
+msgstr "ガラパゴス"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:15001
+msgid "Madrid"
+msgstr "マドリード"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:15001
+msgid "Ceuta"
+msgstr "セウタ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:15001
+msgid "Canary Islands"
+msgstr "カナリヤ諸島"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:16001
+msgid "Yap"
+msgstr "ヤップ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:16001
+msgid "Truk"
+msgstr "トラック"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:16001
+msgid "Pohnpei"
+msgstr "ポンペイ島"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:16001
+msgid "Kosrae"
+msgstr "コスラエ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:17001
+msgid "Godthab"
+msgstr "Godthab"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:17001
+msgid "Danmarkshavn"
+msgstr "Danmarkshavn"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:17001
+msgid "Scoresbysund"
+msgstr "Scoresbysund"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:17001
+msgid "Thule"
+msgstr "テューレ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:18001
+msgid "Western (Sumatra, Jakarta, Java, West and Central Kalimantan)"
+msgstr "西部 (スマトラ, ジャカルタ, ジャワ, 西および中央カリマンタン)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:18001
+msgid "Central (Sulawesi, Bali, Nusa Tenggara, East and South Kalimantan)"
+msgstr "中央部 (スラウェシ, バリ, ヌサテンガラ, 東および南カリマンタン)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:18001
+msgid "Eastern (Maluku, Papua)"
+msgstr "東部 (マルク, パプア)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:19001
+msgid "Tarawa (Gilbert Islands)"
+msgstr "タラワ (ギルバート諸島)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:19001
+msgid "Enderbury (Phoenix Islands)"
+msgstr "エンダーベリー (フェニックス諸島)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:19001
+msgid "Kiritimati (Line Islands)"
+msgstr "キリティマティ (ライン諸島)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Almaty"
+msgstr "アルマトゥイ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Qyzylorda"
+msgstr "Qyzylorda"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Aqtobe"
+msgstr "Aqtobe"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Atyrau"
+msgstr "Aqtau"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:20001
+msgid "Oral"
+msgstr "ウラル"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:21001
+msgid "Ulaanbaatar"
+msgstr "ウランバートル"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:21001
+msgid "Hovd"
+msgstr "Hovd"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:21001
+msgid "Choibalsan"
+msgstr "チョイバルサン"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:22001
+msgid "North-West"
+msgstr "北西"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:22001
+msgid "Sonora"
+msgstr "ソノーラ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:22001
+msgid "South-East"
+msgstr "南東"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:23001
+msgid "Auckland"
+msgstr "オークランド"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:23001
+msgid "Chatham Islands"
+msgstr "チャタム島"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:24001
+msgid "Tahiti (Society Islands)"
+msgstr "タヒチ (ソサエティ諸島)"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:24001
+msgid "Marquesas Islands"
+msgstr "Marquesas 諸島"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:24001
+msgid "Gambier Islands"
+msgstr "ガンビア 諸島"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:25001
+msgid "Lisbon"
+msgstr "リスボン"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:25001
+msgid "Madeira Islands"
+msgstr "マデイラ諸島"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:25001
+msgid "Azores"
+msgstr "アゾレス"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow-01 - Kaliningrad"
+msgstr "モスクワ-01 - カリーニングラード"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+00 - Moscow"
+msgstr "モスクワ+00 - モスクワ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+01 - Samara"
+msgstr "モスクワ+01 - サマーラ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+02 - Yekaterinburg"
+msgstr "モスクワ+02 - エカテリンブルク"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+03 - Omsk"
+msgstr "モスクワ+03 - オムスク"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+04 - Krasnoyarsk"
+msgstr "モスクワ+04 - クラスノヤルスク"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+05 - Irkutsk"
+msgstr "モスクワ+05 - イルクーツク"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+06 - Yakutsk"
+msgstr "モスクワ+06 - ヤクーツク"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+07 - Vladivostok"
+msgstr "モスクワ+07 - ウラジヴォストーク"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:26001
+msgid "Moscow+08 - Magadan"
+msgstr "モスクワ+08 - マガダン"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:27001
+msgid "Johnston Atoll"
+msgstr "ジョンストン"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:27001
+msgid "Midway Islands"
+msgstr "ミッドウェー島"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:27001
+msgid "Wake Island"
+msgstr "ウェーク島"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "Alaska"
+msgstr "アラスカ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "Hawaii"
+msgstr "ハワイ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "Arizona"
+msgstr "アリゾナ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "East Indiana"
+msgstr "東インディアナ"
+
+#. Type: select
+#. Choices
+#. :sl3:
+#: ../common.templates.in:28001
+msgid "Samoa"
+msgstr "サモア"
+
+#. Type: select
+#. Choices
+#. Time zone for Papua New Guinea
+#. :sl3:
+#: ../common.templates.in:29001
+msgid "Port Moresby"
+msgstr "ポートモレスビー"
+
+#. Type: select
+#. Choices
+#. Time zone for Papua New Guinea
+#. :sl3:
+#: ../common.templates.in:29001
+msgid "Bougainville"
+msgstr "ブーゲンヴィル"
 
 #. Type: text
 #. Description
 #. finish-install progress bar item
 #. :sl1:
-#: ../user-setup-udeb.templates:19001
-msgid "Setting users and passwords..."
-msgstr "ユーザとパスワードをセットアップ中..."
+#: ../tzsetup-udeb.templates:1001
+msgid "Saving the time zone..."
+msgstr "時間帯を保存しています..."

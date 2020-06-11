@@ -19,333 +19,917 @@
 # Gediminas Paulauskas <menesis@delfi.lt>, 2000-2001.
 # Alastair McKinstry <mckinstry@computer.org>, 2001,2002.
 # Kęstutis Biliūnas <kebil@kaunas.init.lt>, 2004, 2006, 2008, 2009, 2010.
-# Rimas Kudelis <rq@akl.lt>, 2012, 2017.
+# Rimas Kudelis <rq@akl.lt>, 2012.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
-"Report-Msgid-Bugs-To: user-setup@packages.debian.org\n"
-"POT-Creation-Date: 2012-02-16 22:49+0000\n"
-"PO-Revision-Date: 2017-11-26 20:23+0000\n"
+"Report-Msgid-Bugs-To: tzsetup@packages.debian.org\n"
+"POT-Creation-Date: 2014-04-12 22:00+0000\n"
+"PO-Revision-Date: 2012-08-26 02:00+0300\n"
 "Last-Translator: Rimas Kudelis <rq@akl.lt>\n"
 "Language-Team: Lithuanian <komp_lt@konferencijos.lt>\n"
 "Language: lt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=n==1 ? 0 : n%10>=2 && (n%100<10 || n"
-"%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3;\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n"
+"%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#. Type: boolean
+#. Type: select
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:5001
-msgid "Allow login as root?"
-msgstr "Ar leisti prisijungti (login) prie sistemos naudotojui root?"
-
-#. Type: boolean
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:5001
+#. :sl3:
+#: ../common.templates:1001
 msgid ""
-"If you choose not to allow root to log in, then a user account will be "
-"created and given the power to become root using the 'sudo' command."
+"If the desired time zone is not listed, then please go back to the step "
+"\"Choose language\" and select a country that uses the desired time zone "
+"(the country where you live or are located)."
 msgstr ""
-"Jei pasirinksite neleisti supernaudotojui „root“ prisijungti prie sistemos, "
-"bus sukurta paprasto naudotojo paskyra su galimybe įgyti „root“ teises, "
-"pasinaudojus „sudo“ komanda."
+"Jei norima laiko zona nenurodyta, grįžkite į diegimo žingsnį „Pasirinkite "
+"kalbą“ ir pasirinkite šalį, kurioje naudojama norima laiko zona (šalį, "
+"kurioje gyvenate arba šiuo metu esate)."
 
-#. Type: password
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid "Root password:"
-msgstr "Administratoriaus (root) slaptažodis:"
+#. :sl3:
+#: ../common.templates:2001
+msgid "Coordinated Universal Time (UTC)"
+msgstr "Suderintasis pasaulinis laikas (UTC)"
 
-#. Type: password
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid ""
-"You need to set a password for 'root', the system administrative account. A "
-"malicious or unqualified user with root access can have disastrous results, "
-"so you should take care to choose a root password that is not easy to guess. "
-"It should not be a word found in dictionaries, or a word that could be "
-"easily associated with you."
+#. :sl3:
+#: ../common.templates:3001
+msgid "Select your time zone:"
+msgstr "Pasirinkite laiko zoną:"
+
+#. Type: text
+#. Description
+#. :sl3:
+#: ../common.templates:4001
+msgid "Select a location in your time zone:"
+msgstr "Pasirinkite vietovę Jūsų laiko zonoje:"
+
+#. Type: text
+#. Description
+#. :sl3:
+#: ../common.templates:5001
+msgid "Select a city in your time zone:"
+msgstr "Pasirinkite miestą Jūsų laiko zonoje:"
+
+#. Type: text
+#. Description
+#. :sl3:
+#: ../common.templates:6001
+msgid "Select the state or province to set your time zone:"
+msgstr "Pasirinkite valstiją ar regioną laiko zonai nustatyti:"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "McMurdo"
+msgstr "McMurdo"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Rothera"
+msgstr "Rothera"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Palmer"
+msgstr "Palmer"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Mawson"
+msgstr "Mawson"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Davis"
+msgstr "Davis"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Casey"
+msgstr "Casey"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Vostok"
+msgstr "Vostok"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Dumont-d'Urville"
+msgstr "Dumont-d'Urville"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Syowa"
+msgstr "Syowa"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Australian Capital Territory"
+msgstr "Australijos sostinės teritorija"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "New South Wales"
+msgstr "Naujasis Pietų Velsas"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Victoria"
+msgstr "Viktorija"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Northern Territory"
+msgstr "Šiaurinė Teritorija"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Queensland"
+msgstr "Kvinslandas"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "South Australia"
+msgstr "Pietų Australija"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Tasmania"
+msgstr "Tasmanija"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Western Australia"
+msgstr "Vakarų Australija"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Eyre Highway"
+msgstr "Eyre Highway"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Yancowinna County"
+msgstr "Jankovinos apygarda"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Lord Howe Island"
+msgstr "Lord Howe sala"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Acre"
+msgstr "Akrė"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Alagoas"
+msgstr "Alagoasas"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Amazonas"
+msgstr "Amazonija"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Amapá"
+msgstr "Amapa"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Bahia"
+msgstr "Bahia"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Ceará"
+msgstr "Seara"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Distrito Federal"
+msgstr "Brazilijos federalinė teritorija"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Espírito Santo"
+msgstr "Espirito Santas"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Fernando de Noronha"
+msgstr "Fernando de Noronija"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Goiás"
+msgstr "Gojasas"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Maranhão"
+msgstr "Maranjanas"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Minas Gerais"
+msgstr "Minas Žeraisas"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Mato Grosso do Sul"
+msgstr "Pietų Mato Grosas"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Mato Grosso"
+msgstr "Mato Grosas"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Pará"
+msgstr "Para"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Paraíba"
+msgstr "Paraiba"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Pernambuco"
+msgstr "Pernambukas"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Piauí"
+msgstr "Piaujis"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Paraná"
+msgstr "Parana"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Rio de Janeiro"
+msgstr "Rio de Žaneiras"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Rio Grande do Norte"
+msgstr "Šiaurės Rio Grandė"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Rondônia"
+msgstr "Rondonija"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Roraima"
+msgstr "Roraima"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Rio Grande do Sul"
+msgstr "Pietų Rio Grandė"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Santa Catarina"
+msgstr "Santa Katarina"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Sergipe"
+msgstr "Seržipė"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "São Paulo"
+msgstr "San Paulas"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Tocantins"
+msgstr "Tokantinsas"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#: ../common.templates:11001
+msgid "Newfoundland"
+msgstr "Niufaundlendo"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#: ../common.templates:11001
+msgid "Atlantic"
+msgstr "Atlanto"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:11001 ../common.templates:29001
+msgid "Eastern"
+msgstr "Rytinė"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#. Type: select
+#. Choices
+#. Time zone for Mexico
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:11001 ../common.templates:23001
+#: ../common.templates:29001
+msgid "Central"
+msgstr "Centrinė"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#: ../common.templates:11001
+msgid "East Saskatchewan"
+msgstr "Rytinė Saskvehana"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#: ../common.templates:11001
+msgid "Saskatchewan"
+msgstr "Saskvehana"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#. Type: select
+#. Choices
+#. Time zone for Mexico
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:11001 ../common.templates:23001
+#: ../common.templates:29001
+msgid "Mountain"
+msgstr "Kalnų"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#. Type: select
+#. Choices
+#. Time zone for Mexico
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:11001 ../common.templates:23001
+#: ../common.templates:29001
+msgid "Pacific"
+msgstr "Ramiojo vandenyno"
+
+#. Type: select
+#. Choices
+#. Time zone for Congo, The Democratic Republic of the
+#: ../common.templates:12001
+msgid "Kinshasa"
+msgstr "Kinshasa"
+
+#. Type: select
+#. Choices
+#. Time zone for Congo, The Democratic Republic of the
+#: ../common.templates:12001
+msgid "Lubumbashi"
+msgstr "Lubumbashi"
+
+#. Type: select
+#. Choices
+#. Time zone for Chile
+#: ../common.templates:13001
+msgid "Santiago"
+msgstr "Santjago"
+
+#. Type: select
+#. Choices
+#. Time zone for Chile
+#: ../common.templates:13001
+msgid "Easter Island"
+msgstr "Velykų sala"
+
+#. Type: select
+#. Choices
+#. Time zone for Germany
+#: ../common.templates:14001
+msgid "Berlin"
+msgstr "Berlynas"
+
+#. Type: select
+#. Choices
+#. Time zone for Germany
+#: ../common.templates:14001
+msgid "Busingen"
 msgstr ""
-"Turite nurodyti naudotojo „root“ (sistemos administravimo paskyros) "
-"slaptažodį. Piktavalis ar nekvalifikuotas naudotojas, turintis „root“ "
-"teises, gali sugadinti sistemą, todėl turėtumėte pasirinkti slaptažodį, kurį "
-"būtų sunku atspėti. Tai neturėtų būti žodis, randamas žodyne ar lengvai "
-"susiejamas su jumis. Geras slaptažodis turėtų būti sudarytas iš raidžių, "
-"skaitmenų ir skyrybos ženklų, ir turėtų būti reguliariai keičiamas. "
-"Slaptažodis keičiamas programa „passwd“."
 
-#. Type: password
-#. Description
-#. :sl1:
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001 ../user-setup-udeb.templates:13001
-msgid ""
-"A good password will contain a mixture of letters, numbers and punctuation "
-"and should be changed at regular intervals."
-msgstr ""
-"Saugus slaptažodis turėtų būti sudarytas iš raidžių, skaitmenų bei skyrybos "
-"ženklų, ir turėtų būti reguliariai keičiamas."
+#. Type: select
+#. Choices
+#. Time zone for Ecuador
+#: ../common.templates:15001
+msgid "Guayaquil"
+msgstr "Guayaquil"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid ""
-"The root user should not have an empty password. If you leave this empty, "
-"the root account will be disabled and the system's initial user account will "
-"be given the power to become root using the \"sudo\" command."
-msgstr ""
-"Naudotojas root negali neturėti slaptažodžio. Jei Jūs paliksite jį tuščią, "
-"„root“ (administratoriaus) paskyra bus uždrausta, ir pirmajai kuriamai "
-"naudotojo paskyrai bus suteikta galimybė įgyti „root“ teises, pasinaudojus "
-"„sudo“ komanda."
+#. Type: select
+#. Choices
+#. Time zone for Ecuador
+#: ../common.templates:15001
+msgid "Galapagos"
+msgstr "Galapagos"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid "Note that you will not be able to see the password as you type it."
-msgstr "Įvesdami slaptažodį, įvedamų simbolių ekrane nematysite."
+#. Type: select
+#. Choices
+#. Time zone for Spain
+#: ../common.templates:16001
+msgid "Madrid"
+msgstr "Madridas"
 
-#. Type: password
-#. Description
-#. :sl1:
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:7001 ../user-setup-udeb.templates:14001
-msgid "Re-enter password to verify:"
-msgstr "Dar kartą įveskite slaptažodį patikrinimui:"
+#. Type: select
+#. Choices
+#. Time zone for Spain
+#: ../common.templates:16001
+msgid "Ceuta"
+msgstr "Ceuta"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:7001
-msgid ""
-"Please enter the same root password again to verify that you have typed it "
-"correctly."
-msgstr ""
-"Pakartokite įvestą „root“ slaptažodį – taip įsitikinsite, jog jį teisingai "
-"įvedėte."
+#. Type: select
+#. Choices
+#. Time zone for Spain
+#: ../common.templates:16001
+msgid "Canary Islands"
+msgstr "Kanarų salos"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid "Create a normal user account now?"
-msgstr "Ar norite dabar sukurti paprasto naudotojo paskyrą?"
+#. Type: select
+#. Choices
+#. Time zone for Micronesia, Federated States of
+#: ../common.templates:17001
+msgid "Yap"
+msgstr "Yap"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid ""
-"It's a bad idea to use the root account for normal day-to-day activities, "
-"such as the reading of electronic mail, because even a small mistake can "
-"result in disaster. You should create a normal user account to use for those "
-"day-to-day tasks."
-msgstr ""
-"Naudoti administratoriaus (root) paskyrą kasdieniniams darbams, pavyzdžiui, "
-"elektroninio pašto skaitymui, yra pavojinga, nes net menka klaida gali "
-"pridaryti daug žalos. Dabar galite sukurti paprasto naudotojo paskyrą, kurią "
-"naudosite kasdieniam darbui."
+#. Type: select
+#. Choices
+#. Time zone for Micronesia, Federated States of
+#: ../common.templates:17001
+msgid "Truk"
+msgstr "Truk"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid ""
-"Note that you may create it later (as well as any additional account) by "
-"typing 'adduser <username>' as root, where <username> is an username, like "
-"'imurdock' or 'rms'."
-msgstr ""
-"Atkreipkite dėmesį, kad šią paskyrą (account) galite sukurti ir vėliau (kaip "
-"ir bet kokią papildomą paskyrą), pasinaudodami komanda 'adduser "
-"<username>' (dirbant 'root' teisėmis), kur <username> - naudotojo vardas, "
-"pvz., 'imurdock' ar 'rms'."
+#. Type: select
+#. Choices
+#. Time zone for Micronesia, Federated States of
+#: ../common.templates:17001
+msgid "Pohnpei"
+msgstr "Ponapė"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid "Full name for the new user:"
-msgstr "Naudotojo vardas, pavardė:"
+#. Type: select
+#. Choices
+#. Time zone for Micronesia, Federated States of
+#: ../common.templates:17001
+msgid "Kosrae"
+msgstr "Kosrae"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid ""
-"A user account will be created for you to use instead of the root account "
-"for non-administrative activities."
-msgstr ""
-"Jums bus sukurta naudotojo paskyra, kurią galėsite naudoti vietoje „root“ "
-"paskyros ne administravimo darbams atlikti."
+#. Type: select
+#. Choices
+#. Time zone for Greenland
+#: ../common.templates:18001
+msgid "Godthab"
+msgstr "Godthab"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid ""
-"Please enter the real name of this user. This information will be used for "
-"instance as default origin for emails sent by this user as well as any "
-"program which displays or uses the user's real name. Your full name is a "
-"reasonable choice."
-msgstr ""
-"Įveskite naudotojo tikrą vardą. Ši informacija bus naudojama šio naudotojo "
-"siunčiamų el. laiškų siuntėjui įvardinti bei kitose programose, kurios rodo "
-"ar naudoja naudotojo vardą. Paprastai čia įvedamas Jūsų vardas ir pavardė."
+#. Type: select
+#. Choices
+#. Time zone for Greenland
+#: ../common.templates:18001
+msgid "Danmarkshavn"
+msgstr "Danmarkshavn"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:10001
-msgid "Username for your account:"
-msgstr "Naudotojo vardas Jūsų paskyrai:"
+#. Type: select
+#. Choices
+#. Time zone for Greenland
+#: ../common.templates:18001
+msgid "Scoresbysund"
+msgstr "Scoresbysund"
 
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:10001
-msgid ""
-"Select a username for the new account. Your first name is a reasonable "
-"choice. The username should start with a lower-case letter, which can be "
-"followed by any combination of numbers and more lower-case letters."
-msgstr ""
-"Pasirinkite naudotojo vardą naujajai paskyrai. Jūsų vardas yra tinkamas "
-"pasirinkimas. Naudotojo vardas turėtų prasidėti iš mažosios raidės, po "
-"kurios gali būti mažųjų raidžių ir skaitmenų kombinacija."
+#. Type: select
+#. Choices
+#. Time zone for Greenland
+#: ../common.templates:18001
+msgid "Thule"
+msgstr "Thule"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:11001
-msgid "Invalid username"
-msgstr "Netaisyklingas naudotojo vardas"
+#. Type: select
+#. Choices
+#. Time zone for Indonesia
+#: ../common.templates:19001
+msgid "Western (Sumatra, Jakarta, Java, West and Central Kalimantan)"
+msgstr "Vakarų (Sumatra, Džakarta, Java, Vakarų ir Centrinis Kalimantanas)"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:11001
-msgid ""
-"The username you entered is invalid. Note that usernames must start with a "
-"lower-case letter, which can be followed by any combination of numbers and "
-"more lower-case letters, and must be no more than 32 characters long."
-msgstr ""
-"Įvestas naudotojo vardas netaisyklingas. Atkreipkite dėmesį, kad naudotojo "
-"vardas turi prasidėti mažąja raide, po kurios gali būti mažųjų raidžių ir "
-"skaitmenų kombinacija, o jo ilgis negali viršyti 32 simbolių."
+#. Type: select
+#. Choices
+#. Time zone for Indonesia
+#: ../common.templates:19001
+msgid "Central (Sulawesi, Bali, Nusa Tenggara, East and South Kalimantan)"
+msgstr "Centrinė (Sulavesis, Balis, Nusa Tengara, Rytų ir Pietų Kalimantanas)"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:12001
-msgid "Reserved username"
-msgstr "Rezervuotas naudotojo vardas"
+#. Type: select
+#. Choices
+#. Time zone for Indonesia
+#: ../common.templates:19001
+msgid "Eastern (Maluku, Papua)"
+msgstr "Rytų (Maluku, Papua)"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:12001
-msgid ""
-"The username you entered (${USERNAME}) is reserved for use by the system. "
-"Please select a different one."
-msgstr ""
-"Jūsų įvestas vardas (${USERNAME}) yra rezervuotas sisteminiam naudojimui."
-"Įveskite kitą vardą."
+#. Type: select
+#. Choices
+#. Time zone for Kiribati
+#: ../common.templates:20001
+msgid "Tarawa (Gilbert Islands)"
+msgstr "Tarava (Gilberto salos)"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:13001
-msgid "Choose a password for the new user:"
-msgstr "Įveskite naujojo naudotojo slaptažodį:"
+#. Type: select
+#. Choices
+#. Time zone for Kiribati
+#: ../common.templates:20001
+msgid "Enderbury (Phoenix Islands)"
+msgstr "Enderbury (Fenikso salos)"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:14001
-msgid ""
-"Please enter the same user password again to verify you have typed it "
-"correctly."
-msgstr ""
-"Pakartokite įvestą naudotojo slaptažodį – taip įsitikinsite, jog jį "
-"teisingai įvedėte."
+#. Type: select
+#. Choices
+#. Time zone for Kiribati
+#: ../common.templates:20001
+msgid "Kiritimati (Line Islands)"
+msgstr "Kiritimati (Line Islands)"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:15001
-msgid "Password input error"
-msgstr "Slaptažodžio įvedimo klaida"
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Almaty"
+msgstr "Almaty"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:15001
-msgid "The two passwords you entered were not the same. Please try again."
-msgstr "Jūsų įvesti slaptažodžiai nesutampa. Bandykite dar kartą."
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Qyzylorda"
+msgstr "Qyzylorda"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:16001
-msgid "Empty password"
-msgstr "Tuščias slaptažodis"
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Aqtobe"
+msgstr "Aqtobe"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:16001
-msgid ""
-"You entered an empty password, which is not allowed. Please choose a non-"
-"empty password."
-msgstr ""
-"Įvedėte tuščią slaptažodį, tačiau tai neleistina. Pasirinkite netuščią "
-"slaptažodį."
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Atyrau"
+msgstr "Atyrau"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:17001
-msgid "Enable shadow passwords?"
-msgstr "Ar leisti paslėptų (shadow) slaptažodžių palaikymą?"
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Oral"
+msgstr "Oral"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:17001
-msgid ""
-"Shadow passwords make your system more secure because nobody is able to view "
-"even encrypted passwords. The passwords are stored in a separate file that "
-"can only be read by special programs. The use of shadow passwords is "
-"strongly recommended, except in a few cases such as NIS environments."
-msgstr ""
-"Paslėpti (shadow) slaptažodžiai pagerina sistemos saugumą, kadangi niekas "
-"negalės matyti net ir užšifruotų slaptažodžių. Slaptažodžiai saugomi "
-"atskirame faile, kurį skaityti gali tik specialios programos. Labai "
-"rekomenduojama naudoti paslėptus slaptažodžius, bet jei žadate naudoti NIS, "
-"gali kilti problemų."
+#. Type: select
+#. Choices
+#. Time zone for Mongolia
+#: ../common.templates:22001
+msgid "Ulaanbaatar"
+msgstr "Ulanbatoras"
 
-#. Type: title
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:18001
-msgid "Set up users and passwords"
-msgstr "Naudotojų ir slaptažodžių nustatymas"
+#. Type: select
+#. Choices
+#. Time zone for Mongolia
+#: ../common.templates:22001
+msgid "Hovd"
+msgstr "Hovd"
+
+#. Type: select
+#. Choices
+#. Time zone for Mongolia
+#: ../common.templates:22001
+msgid "Choibalsan"
+msgstr "Choibalsan"
+
+#. Type: select
+#. Choices
+#. Time zone for New Zealand
+#: ../common.templates:24001
+msgid "Auckland"
+msgstr "Oklandas"
+
+#. Type: select
+#. Choices
+#. Time zone for New Zealand
+#: ../common.templates:24001
+msgid "Chatham Islands"
+msgstr "Chatham salos"
+
+#. Type: select
+#. Choices
+#. Time zone for French Polynesia
+#: ../common.templates:25001
+msgid "Tahiti (Society Islands)"
+msgstr "Taitis (Draugijos salos)"
+
+#. Type: select
+#. Choices
+#. Time zone for French Polynesia
+#: ../common.templates:25001
+msgid "Marquesas Islands"
+msgstr "Markizo salos"
+
+#. Type: select
+#. Choices
+#. Time zone for French Polynesia
+#: ../common.templates:25001
+msgid "Gambier Islands"
+msgstr "Gambier salos"
+
+#. Type: select
+#. Choices
+#. Time zone for Portugal
+#: ../common.templates:26001
+msgid "Lisbon"
+msgstr "Lisabona"
+
+#. Type: select
+#. Choices
+#. Time zone for Portugal
+#: ../common.templates:26001
+msgid "Madeira Islands"
+msgstr "Madeira salos"
+
+#. Type: select
+#. Choices
+#. Time zone for Portugal
+#: ../common.templates:26001
+msgid "Azores"
+msgstr "Azoro salos"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow-01 - Kaliningrad"
+msgstr "Maskva-01 – Kaliningradas"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow+00 - Moscow"
+msgstr "Maskva+00 – Maskva"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow+02 - Yekaterinburg"
+msgstr "Maskva+02 – Jekaterinburgas"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow+03 - Omsk"
+msgstr "Maskva+03 – Omskas"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow+04 - Krasnoyarsk"
+msgstr "Maskva+04 – Krasnojarskas"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow+05 - Irkutsk"
+msgstr "Maskva+05 – Irkutskas"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow+06 - Yakutsk"
+msgstr "Maskva+06 – Jakutskas"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow+07 - Vladivostok"
+msgstr "Maskva+07 – Vladivostokas"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow+08 - Magadan"
+msgstr "Maskva+08 – Magadanas"
+
+#. Type: select
+#. Choices
+#. Time zone for United States Minor Outlying Islands
+#: ../common.templates:28001
+msgid "Johnston Atoll"
+msgstr "Džonstono atolas"
+
+#. Type: select
+#. Choices
+#. Time zone for United States Minor Outlying Islands
+#: ../common.templates:28001
+msgid "Midway Islands"
+msgstr "Midvėjaus salos"
+
+#. Type: select
+#. Choices
+#. Time zone for United States Minor Outlying Islands
+#: ../common.templates:28001
+msgid "Wake Island"
+msgstr "Veiko sala"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "Alaska"
+msgstr "Aliaska"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "Hawaii"
+msgstr "Havajai"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "Arizona"
+msgstr "Arizona"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "East Indiana"
+msgstr "Rytinė Indiana"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "Samoa"
+msgstr "Samoa"
 
 #. Type: text
 #. Description
 #. finish-install progress bar item
 #. :sl1:
-#: ../user-setup-udeb.templates:19001
-msgid "Setting users and passwords..."
-msgstr "Nustatomi naudotojai ir slaptažodžiai..."
+#: ../tzsetup-udeb.templates:1001
+msgid "Saving the time zone..."
+msgstr "Išsaugojama laiko zona..."
+
+#, fuzzy
+#~ msgid "North-West"
+#~ msgstr "Šiaurės Somersetas"
+
+#~ msgid "Sonora"
+#~ msgstr "Sonora"
+
+#~ msgid "South-East"
+#~ msgstr "Šiaurės rytų rajonas"
+
+#~ msgid "Moscow+01 - Samara"
+#~ msgstr "Maskva+01 - Kaspijos jūra"
+
+#, fuzzy
+#~ msgid "Port Moresby"
+#~ msgstr "Port Luisas"
+
+#, fuzzy
+#~ msgid "Bougainville"
+#~ msgstr "Brazavilis"

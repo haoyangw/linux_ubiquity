@@ -14,328 +14,918 @@
 # Nabin Gautam <nabin@mpp.org.np>, 2007.
 # Shyam Krishna Bal <balshyam24@yahoo.com>, 2008.
 # Shiva Prasad Pokharel <shiva@mpp.org.np>, 2008, 2010, 2011.
-# Jeewal Kunwar <jeewalkunwar1@gmail.com>, 2017.
 #
 # Translations from iso-codes:
 #   Shyam Krishna Bal <shyamkrishna_bal@yahoo.com>, 2006.
-#   Shiva Prasad Pokharel <shiva@mpp.org.np>, 2006, 2011.
+# Shiva Prasad Pokharel <shiva@mpp.org.np>, 2006, 2011.
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_ne\n"
-"Report-Msgid-Bugs-To: user-setup@packages.debian.org\n"
-"POT-Creation-Date: 2012-02-16 22:49+0000\n"
-"PO-Revision-Date: 2017-12-17 18:40+0000\n"
-"Last-Translator: Jeewal Kunwar <jeewalkunwar1@gmail.com>\n"
+"Report-Msgid-Bugs-To: tzsetup@packages.debian.org\n"
+"POT-Creation-Date: 2014-04-12 22:00+0000\n"
+"PO-Revision-Date: 2011-02-22 17:11-0600\n"
+"Last-Translator: Shiva Prasad Pokharel <shiva@mpp.org.np>\n"
 "Language-Team: American English <kde-i18n-doc@kde.org>\n"
 "Language: ne\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=n !=1\n"
 
-#. Type: boolean
+#. Type: select
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:5001
-msgid "Allow login as root?"
-msgstr "मूलको रुपमा लगइन अनुमति दिनुहुन्छ ?"
-
-#. Type: boolean
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:5001
+#. :sl3:
+#: ../common.templates:1001
 msgid ""
-"If you choose not to allow root to log in, then a user account will be "
-"created and given the power to become root using the 'sudo' command."
+"If the desired time zone is not listed, then please go back to the step "
+"\"Choose language\" and select a country that uses the desired time zone "
+"(the country where you live or are located)."
 msgstr ""
-"यदि तपाईँ मूललाई लगइन गर्न अनुमति नदिने रोज्नुहुन्छ भने, प्रयोगकर्ता खाता सिर्जना हुनेछ र "
-"'sudo' आदेश प्रयोग गरेर मूल बन्ने शक्ति दिइनेछ ।"
-
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid "Root password:"
-msgstr "मूल पासवर्ड:"
-
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid ""
-"You need to set a password for 'root', the system administrative account. A "
-"malicious or unqualified user with root access can have disastrous results, "
-"so you should take care to choose a root password that is not easy to guess. "
-"It should not be a word found in dictionaries, or a word that could be "
-"easily associated with you."
-msgstr ""
-"तपाईँले मूलका लागि पासवर्ड सेट गर्नुपर्दछ, प्रणाली प्रशासनिक खाता । मूल पहुँच सँगै एउटा "
-"दोषी वा अयोग्य प्रयोगकर्ता सँग दुःखद् परिणामहरू हुन सक्छन्, त्यसैले मूल पासवर्ड रोज्न सावधान "
-"रहनुहोस् जुन अनुमान गर्न सजिलो छैन । यो शब्दकोषहरुमा फेला परेको शब्द होइन, वा तपाईँ सँग "
-"सजिलै सम्बन्ध जोड्ने शब्द होइन ।"
-
-#. Type: password
-#. Description
-#. :sl1:
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001 ../user-setup-udeb.templates:13001
-msgid ""
-"A good password will contain a mixture of letters, numbers and punctuation "
-"and should be changed at regular intervals."
-msgstr ""
-"एउटा असल पासवर्डमा अक्षरहरूको, संख्याहरूको र विराम चिन्हहरूको समिश्रण समाविष्ट हुन्छ र "
-"नियमित अन्तरालहरुमा परिवर्तन हुन्छ ।"
-
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid ""
-"The root user should not have an empty password. If you leave this empty, "
-"the root account will be disabled and the system's initial user account will "
-"be given the power to become root using the \"sudo\" command."
-msgstr ""
-"यदि तपाईँ मूललाई लगइन गर्न अनुमति नदिने रोज्नुहुन्छ भने, प्रयोगकर्ता खाता सिर्जना हुनेछ र "
-"\"sudo\" आदेश प्रयोग गरेर मूल बन्ने शक्ति दिइनेछ ।"
-
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:6001
-msgid "Note that you will not be able to see the password as you type it."
-msgstr "ध्यान दिनुहोस् कि तपाईंले टाइप गर्नुहुने पासवर्ड हेर्न सक्नुहुन्न।"
-
-#. Type: password
-#. Description
-#. :sl1:
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:7001 ../user-setup-udeb.templates:14001
-msgid "Re-enter password to verify:"
-msgstr "रूजु गर्नलाई पासवर्ड पुन-प्रविष्ट गर्नुहोस्:"
-
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:7001
-msgid ""
-"Please enter the same root password again to verify that you have typed it "
-"correctly."
-msgstr ""
-"तपाईँले टाइप गर्नु भएको पासवर्ड सही छ छैन रूजु गर्नलाई कृपया फेरी उही मूल पासवर्ड प्रविष्ट "
+"यदि चाहेको समय क्षेत्र सूचित गरीएको छैन भने, त्यसपछि कृपया पछिल्लो चरण \"भाषा छनौट "
+"गर्नुहोस्\"मा जानुहोस् र प्रयोग भएको समय क्षेत्र(तोकिएको वा तपाइँ बस्नुभएको देश) देश चयन "
 "गर्नुहोस् ।"
 
-#. Type: boolean
+#. Type: text
 #. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid "Create a normal user account now?"
-msgstr "अहिल्यै सामन्य प्रयोगकर्ता खाता सिर्जना गर्नुहोस्?"
+#. :sl3:
+#: ../common.templates:2001
+msgid "Coordinated Universal Time (UTC)"
+msgstr "समन्वकृत विश्वव्यापि समय (UTC)"
 
-#. Type: boolean
+#. Type: text
 #. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid ""
-"It's a bad idea to use the root account for normal day-to-day activities, "
-"such as the reading of electronic mail, because even a small mistake can "
-"result in disaster. You should create a normal user account to use for those "
-"day-to-day tasks."
-msgstr ""
-"सामान्य दिन प्रति दिनको क्रियाकलापहरुका लागि मूल खाता प्रयोग गर्नु खराब विचार   हो "
-"किन भने सानै गल्तिले पनि आकस्मिक दुर्घटना गराउँदछ, जस्तै विद्युतीय मेल पढ्नु । तपाईँले दिन "
-"प्रति दिनको कार्यहरू प्रयोग गर्न सामान्य प्रयोगकर्ता खाता सिर्जना गर्नुपर्दछ ।"
+#. :sl3:
+#: ../common.templates:3001
+msgid "Select your time zone:"
+msgstr "तपाईँको टाइमजोन चयन गर्नुहोस्:"
 
-#. Type: boolean
+#. Type: text
 #. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:8001
-msgid ""
-"Note that you may create it later (as well as any additional account) by "
-"typing 'adduser <username>' as root, where <username> is an username, like "
-"'imurdock' or 'rms'."
-msgstr ""
-"द्रष्टब्य यो छ कि तपाईँ यसलाई मूलको रुपमा 'adduser <username>' टाइप गरेर (कुनै थप "
-"खाता जस्तै ) पछि सिर्जना गर्न सक्नुहुनेछ, जहाँ <username> एउटा प्रयोगकर्ता नाम हो, जस्तै "
-"'imurdock' वा 'rms'"
+#. :sl3:
+#: ../common.templates:4001
+msgid "Select a location in your time zone:"
+msgstr "तपाईँको टाइमजोनमा स्थान चयन गर्नुहोस्:"
 
-#. Type: string
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid "Full name for the new user:"
-msgstr "नयाँ प्रयोगकर्ताका लागि पूरै नाम:"
+#. :sl3:
+#: ../common.templates:5001
+msgid "Select a city in your time zone:"
+msgstr "तपाईँको टाइमजोनमा शहर चयन गर्नुहोस्:"
 
-#. Type: string
+#. Type: text
 #. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid ""
-"A user account will be created for you to use instead of the root account "
-"for non-administrative activities."
-msgstr ""
-"अप्रशासनिक क्रियाकलापका लागि तपाईँलाई प्रयोग गर्न मूल खाताको सट्टा प्रयोगकर्ता खाता "
-"सिर्जना हुनेछ ।"
-
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:9001
-msgid ""
-"Please enter the real name of this user. This information will be used for "
-"instance as default origin for emails sent by this user as well as any "
-"program which displays or uses the user's real name. Your full name is a "
-"reasonable choice."
-msgstr ""
-"कृपया यो प्रयोगकर्ताको वास्तविक नाम प्रविष्ट गर्नुहोस् । यो सूचना प्रयोगकर्ताले पठाएको "
-"इमेलहरुलाई पूर्वनिर्धारित उत्पत्तिको रुपमा प्रतिरुप गर्न एवं प्रकारले कुनै कार्यक्रममा "
-"प्रयोगकर्ताको वास्तविक नाम प्रयोग वा प्रदर्शित गर्न प्रयोग हुनेछ ।"
-
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:10001
-msgid "Username for your account:"
-msgstr "तपाईँको खाताका लागि प्रयोगकर्ता नाम:"
-
-#. Type: string
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:10001
-msgid ""
-"Select a username for the new account. Your first name is a reasonable "
-"choice. The username should start with a lower-case letter, which can be "
-"followed by any combination of numbers and more lower-case letters."
-msgstr ""
-"नयाँ खाताका लागि प्रयोगकर्ता नाम चयन गर्नुहोस् । तपाईँको पहिलो नाम उचित छनौट हो । "
-"प्रयोगकर्ता नामहरू सानो अक्षरबाट सुरू हुन्छ, जसलाई कुनै पनि संख्याहरुको संयोजन र धेरै सानो "
-"अक्षरहरूले पछ्याउँन सक्ने छन् ।"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:11001
-msgid "Invalid username"
-msgstr "अवैध प्रयोगकर्ता नाम"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:11001
+#. :sl3:
+#: ../common.templates:6001
 #, fuzzy
-msgid ""
-"The username you entered is invalid. Note that usernames must start with a "
-"lower-case letter, which can be followed by any combination of numbers and "
-"more lower-case letters, and must be no more than 32 characters long."
+msgid "Select the state or province to set your time zone:"
+msgstr "तपाईँको टाइमजोनमा स्थान चयन गर्नुहोस्:"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "McMurdo"
+msgstr "मक मुर्दो"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Rothera"
+msgstr "रोथेरा"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Palmer"
+msgstr "पाल्मर"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Mawson"
+msgstr "म्वसुन"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Davis"
+msgstr "डेभिस"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Casey"
+msgstr "केसि"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Vostok"
+msgstr "भोतसोक"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Dumont-d'Urville"
+msgstr "DumontDUrville"
+
+#. Type: select
+#. Choices
+#. Time zone for Antarctica
+#: ../common.templates:8001
+msgid "Syowa"
+msgstr "स्योया"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Australian Capital Territory"
 msgstr ""
-"तपाईँले प्रविष्टि गर्नु भएको प्रयोगकर्ता नाम अवैध छ । द्रष्टब्य यो छ कि प्रयोगकर्ता नामहरू "
-"सानो अक्षरबाट सुरू हुन्छ, जसलाई कुनै पनि संख्याहरुको संयोजन र धेरै सानो अक्षरहरूले पछ्याउँन "
-"सक्ने छन् ।"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:12001
-msgid "Reserved username"
-msgstr "सञ्चित प्रयोगकर्ता नाम"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:12001
-msgid ""
-"The username you entered (${USERNAME}) is reserved for use by the system. "
-"Please select a different one."
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "New South Wales"
 msgstr ""
-"तपाईँले प्रविष्ट गर्नु भएको (${USERNAME}) प्रयोगकर्तानाम प्रणालीलाई प्रयोग गर्न सञ्चित "
-"गरिएको हुन्छ । कृपया विभिन्न चयन गर्नुहोस् ।"
 
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:13001
-msgid "Choose a password for the new user:"
-msgstr "नयाँ प्रयोगकर्ताका लागि पासवर्ड रोज्नुहोस्:"
-
-#. Type: password
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:14001
-msgid ""
-"Please enter the same user password again to verify you have typed it "
-"correctly."
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Victoria"
 msgstr ""
-"तपाईँले टाइप गर्नु भएको पासवर्ड सही छ छैन रूजु गर्नलाई कृपया फेरी उही मूल पासवर्ड प्रविष्ट "
-"गर्नुहोस् ।"
 
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:15001
-msgid "Password input error"
-msgstr "पासवर्ड आगत त्रुटि"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:15001
-msgid "The two passwords you entered were not the same. Please try again."
-msgstr "तपाईँले प्रविष्टि गर्नु भएको दुईटा पासवर्डहरू उही छैनन । कृपया फेरी प्रयास गर्नुहोस् ।"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:16001
-msgid "Empty password"
-msgstr "खाली पासवर्ड"
-
-#. Type: error
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:16001
-msgid ""
-"You entered an empty password, which is not allowed. Please choose a non-"
-"empty password."
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Northern Territory"
 msgstr ""
-"तपाईँले अनुमति नभएको, खाली पासवर्ड प्रविष्टि गर्नुभयो । कृपया खाली नभएको पासवर्ड "
-"रोज्नुहोस् ।"
 
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:17001
-msgid "Enable shadow passwords?"
-msgstr "स्याडो पासवर्डहरू सक्षम गर्नुहुन्छ?"
-
-#. Type: boolean
-#. Description
-#. :sl2:
-#: ../user-setup-udeb.templates:17001
-msgid ""
-"Shadow passwords make your system more secure because nobody is able to view "
-"even encrypted passwords. The passwords are stored in a separate file that "
-"can only be read by special programs. The use of shadow passwords is "
-"strongly recommended, except in a few cases such as NIS environments."
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Queensland"
 msgstr ""
-"स्याडो पासवर्डहरुले तपाईँको प्रणालीलाई धेरै सुरक्षित बनाउँदछ यद्यपि गुप्तीकृत पासवर्डहरू पनि "
-"कसैले देख्न सक्दैन । पासवर्डहरू अलग्गै फाइलमा भण्डारण भएको हुन्छ जुन विशेष कार्यक्रमहरुले मात्रै "
-"पढ्न सक्छ । स्याडो पासवर्डहरू केही केसहरू जस्तै NIS परिवेशहरुमा बाहेक अरुमा जोडदार सिफारिस "
-"गरिन्छ ।"
 
-#. Type: title
-#. Description
-#. :sl1:
-#: ../user-setup-udeb.templates:18001
-msgid "Set up users and passwords"
-msgstr "प्रयोगकर्ताहरू र पासवर्डहरू सेट गर्नुहोस्"
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+#, fuzzy
+msgid "South Australia"
+msgstr "दक्षिण अमेरिका"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+#, fuzzy
+msgid "Tasmania"
+msgstr "रोमानियन"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Western Australia"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Eyre Highway"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+#, fuzzy
+msgid "Yancowinna County"
+msgstr "यानकोविना"
+
+#. Type: select
+#. Choices
+#. Time zone for Australia
+#: ../common.templates:9001
+msgid "Lord Howe Island"
+msgstr "लर्ड हवे आईस्ल्यान्ड"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+#, fuzzy
+msgid "Acre"
+msgstr "Atlantic/अजोर्स"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+#, fuzzy
+msgid "Alagoas"
+msgstr "गलाप्यागोस"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+#, fuzzy
+msgid "Amazonas"
+msgstr "US/एरिजोना"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Amapá"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Bahia"
+msgstr "बहिया"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Ceará"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Distrito Federal"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Espírito Santo"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Fernando de Noronha"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Goiás"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Maranhão"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Minas Gerais"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Mato Grosso do Sul"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Mato Grosso"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Pará"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Paraíba"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Pernambuco"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Piauí"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Paraná"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Rio de Janeiro"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Rio Grande do Norte"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Rondônia"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+#, fuzzy
+msgid "Roraima"
+msgstr "रोमानियन"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Rio Grande do Sul"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Santa Catarina"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Sergipe"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+#, fuzzy
+msgid "São Paulo"
+msgstr "साओ पाओलो"
+
+#. Type: select
+#. Choices
+#. Time zone for Brazil
+#: ../common.templates:10001
+msgid "Tocantins"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#: ../common.templates:11001
+msgid "Newfoundland"
+msgstr "न्यू फाउन्डल्यान्ड"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#: ../common.templates:11001
+msgid "Atlantic"
+msgstr "एटलान्टिक"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:11001 ../common.templates:29001
+msgid "Eastern"
+msgstr "पूर्विय"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#. Type: select
+#. Choices
+#. Time zone for Mexico
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:11001 ../common.templates:23001
+#: ../common.templates:29001
+msgid "Central"
+msgstr "केन्द्रिय"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#: ../common.templates:11001
+msgid "East Saskatchewan"
+msgstr "पूर्व-सस्क्याचवान"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#: ../common.templates:11001
+msgid "Saskatchewan"
+msgstr "सस्क्याचवान"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#. Type: select
+#. Choices
+#. Time zone for Mexico
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:11001 ../common.templates:23001
+#: ../common.templates:29001
+msgid "Mountain"
+msgstr "पहाड"
+
+#. Type: select
+#. Choices
+#. Time zone for Canada
+#. Type: select
+#. Choices
+#. Time zone for Mexico
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:11001 ../common.templates:23001
+#: ../common.templates:29001
+msgid "Pacific"
+msgstr "प्राशान्त"
+
+#. Type: select
+#. Choices
+#. Time zone for Congo, The Democratic Republic of the
+#: ../common.templates:12001
+msgid "Kinshasa"
+msgstr "किन्हसा"
+
+#. Type: select
+#. Choices
+#. Time zone for Congo, The Democratic Republic of the
+#: ../common.templates:12001
+msgid "Lubumbashi"
+msgstr "लुबुम्बासि"
+
+#. Type: select
+#. Choices
+#. Time zone for Chile
+#: ../common.templates:13001
+msgid "Santiago"
+msgstr "सानटियगो"
+
+#. Type: select
+#. Choices
+#. Time zone for Chile
+#: ../common.templates:13001
+msgid "Easter Island"
+msgstr "इस्टर"
+
+#. Type: select
+#. Choices
+#. Time zone for Germany
+#: ../common.templates:14001
+msgid "Berlin"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Germany
+#: ../common.templates:14001
+msgid "Busingen"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Ecuador
+#: ../common.templates:15001
+msgid "Guayaquil"
+msgstr "गुयाक्विल"
+
+#. Type: select
+#. Choices
+#. Time zone for Ecuador
+#: ../common.templates:15001
+msgid "Galapagos"
+msgstr "गलाप्यागोस"
+
+#. Type: select
+#. Choices
+#. Time zone for Spain
+#: ../common.templates:16001
+msgid "Madrid"
+msgstr "म्याड्रिड"
+
+#. Type: select
+#. Choices
+#. Time zone for Spain
+#: ../common.templates:16001
+msgid "Ceuta"
+msgstr "सेउटा"
+
+#. Type: select
+#. Choices
+#. Time zone for Spain
+#: ../common.templates:16001
+msgid "Canary Islands"
+msgstr "क्यानरि"
+
+#. Type: select
+#. Choices
+#. Time zone for Micronesia, Federated States of
+#: ../common.templates:17001
+msgid "Yap"
+msgstr "याप"
+
+#. Type: select
+#. Choices
+#. Time zone for Micronesia, Federated States of
+#: ../common.templates:17001
+msgid "Truk"
+msgstr "ट्रक"
+
+#. Type: select
+#. Choices
+#. Time zone for Micronesia, Federated States of
+#: ../common.templates:17001
+#, fuzzy
+msgid "Pohnpei"
+msgstr "पोनेप"
+
+#. Type: select
+#. Choices
+#. Time zone for Micronesia, Federated States of
+#: ../common.templates:17001
+msgid "Kosrae"
+msgstr "कोस्रेइ"
+
+#. Type: select
+#. Choices
+#. Time zone for Greenland
+#: ../common.templates:18001
+msgid "Godthab"
+msgstr "गडथ्याब"
+
+#. Type: select
+#. Choices
+#. Time zone for Greenland
+#: ../common.templates:18001
+msgid "Danmarkshavn"
+msgstr "दानमार्क्सहान"
+
+#. Type: select
+#. Choices
+#. Time zone for Greenland
+#: ../common.templates:18001
+msgid "Scoresbysund"
+msgstr "स्कोरबाइसन्ड"
+
+#. Type: select
+#. Choices
+#. Time zone for Greenland
+#: ../common.templates:18001
+msgid "Thule"
+msgstr "थुले"
+
+#. Type: select
+#. Choices
+#. Time zone for Indonesia
+#: ../common.templates:19001
+msgid "Western (Sumatra, Jakarta, Java, West and Central Kalimantan)"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Indonesia
+#: ../common.templates:19001
+msgid "Central (Sulawesi, Bali, Nusa Tenggara, East and South Kalimantan)"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Indonesia
+#: ../common.templates:19001
+msgid "Eastern (Maluku, Papua)"
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Time zone for Kiribati
+#: ../common.templates:20001
+msgid "Tarawa (Gilbert Islands)"
+msgstr "तरावा"
+
+#. Type: select
+#. Choices
+#. Time zone for Kiribati
+#: ../common.templates:20001
+msgid "Enderbury (Phoenix Islands)"
+msgstr "इन्डेबरि"
+
+#. Type: select
+#. Choices
+#. Time zone for Kiribati
+#: ../common.templates:20001
+msgid "Kiritimati (Line Islands)"
+msgstr "क्रितिमाति"
+
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Almaty"
+msgstr "अल्माटि"
+
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Qyzylorda"
+msgstr "क्वेजेलोर्डा"
+
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Aqtobe"
+msgstr "अक्टोब"
+
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Atyrau"
+msgstr "अक्टुवा"
+
+#. Type: select
+#. Choices
+#. Time zone for Kazakhstan
+#: ../common.templates:21001
+msgid "Oral"
+msgstr "ओरल"
+
+#. Type: select
+#. Choices
+#. Time zone for Mongolia
+#: ../common.templates:22001
+msgid "Ulaanbaatar"
+msgstr "उलानबटार"
+
+#. Type: select
+#. Choices
+#. Time zone for Mongolia
+#: ../common.templates:22001
+msgid "Hovd"
+msgstr "हभ्ड"
+
+#. Type: select
+#. Choices
+#. Time zone for Mongolia
+#: ../common.templates:22001
+msgid "Choibalsan"
+msgstr "Asia/छोइबल्सान"
+
+#. Type: select
+#. Choices
+#. Time zone for New Zealand
+#: ../common.templates:24001
+msgid "Auckland"
+msgstr "Pacific/अक्ल्यान्ड"
+
+#. Type: select
+#. Choices
+#. Time zone for New Zealand
+#: ../common.templates:24001
+msgid "Chatham Islands"
+msgstr "Pacific/च्याटहम"
+
+#. Type: select
+#. Choices
+#. Time zone for French Polynesia
+#: ../common.templates:25001
+msgid "Tahiti (Society Islands)"
+msgstr "Pacific/तहिति"
+
+#. Type: select
+#. Choices
+#. Time zone for French Polynesia
+#: ../common.templates:25001
+msgid "Marquesas Islands"
+msgstr "Pacific/मर्क्विसास"
+
+#. Type: select
+#. Choices
+#. Time zone for French Polynesia
+#: ../common.templates:25001
+msgid "Gambier Islands"
+msgstr "Pacific/ग्याम्बियर"
+
+#. Type: select
+#. Choices
+#. Time zone for Portugal
+#: ../common.templates:26001
+msgid "Lisbon"
+msgstr "Europe/लिस्बन"
+
+#. Type: select
+#. Choices
+#. Time zone for Portugal
+#: ../common.templates:26001
+msgid "Madeira Islands"
+msgstr "Atlantic/मेडइरा"
+
+#. Type: select
+#. Choices
+#. Time zone for Portugal
+#: ../common.templates:26001
+msgid "Azores"
+msgstr "Atlantic/अजोर्स"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow-01 - Kaliningrad"
+msgstr "Europe/कलिलिन्ग्राड"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+#, fuzzy
+msgid "Moscow+00 - Moscow"
+msgstr "Asia/यकाटेरिनबर्ग"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+#, fuzzy
+msgid "Moscow+02 - Yekaterinburg"
+msgstr "Asia/अनाड्यर"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+#, fuzzy
+msgid "Moscow+03 - Omsk"
+msgstr "Asia/यकाटेरिनबर्ग"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+#, fuzzy
+msgid "Moscow+04 - Krasnoyarsk"
+msgstr "Asia/यकाटेरिनबर्ग"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+#, fuzzy
+msgid "Moscow+05 - Irkutsk"
+msgstr "Asia/यकाटेरिनबर्ग"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+#, fuzzy
+msgid "Moscow+06 - Yakutsk"
+msgstr "Asia/यकाटेरिनबर्ग"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+#, fuzzy
+msgid "Moscow+07 - Vladivostok"
+msgstr "Asia/नोभोसिबिर्स्क"
+
+#. Type: select
+#. Choices
+#. Time zone for Russian Federation
+#: ../common.templates:27001
+msgid "Moscow+08 - Magadan"
+msgstr "Asia/मगादन"
+
+#. Type: select
+#. Choices
+#. Time zone for United States Minor Outlying Islands
+#: ../common.templates:28001
+msgid "Johnston Atoll"
+msgstr "Pacific/जोन्सटोन"
+
+#. Type: select
+#. Choices
+#. Time zone for United States Minor Outlying Islands
+#: ../common.templates:28001
+msgid "Midway Islands"
+msgstr "Pacific/Miमिड्वे"
+
+#. Type: select
+#. Choices
+#. Time zone for United States Minor Outlying Islands
+#: ../common.templates:28001
+msgid "Wake Island"
+msgstr "Pacific/Waवेक"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "Alaska"
+msgstr "US/अलस्का"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "Hawaii"
+msgstr "US/हवाई"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "Arizona"
+msgstr "US/एरिजोना"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "East Indiana"
+msgstr "US/पूर्व-इन्डियना"
+
+#. Type: select
+#. Choices
+#. Time zone for United States
+#: ../common.templates:29001
+msgid "Samoa"
+msgstr "US/सामोआ"
 
 #. Type: text
 #. Description
 #. finish-install progress bar item
 #. :sl1:
-#: ../user-setup-udeb.templates:19001
-msgid "Setting users and passwords..."
-msgstr "प्रयोगकर्ताहरू र पासवर्डहरू सेट गरिदै..."
+#: ../tzsetup-udeb.templates:1001
+msgid "Saving the time zone..."
+msgstr "टाइमजोन बचत गरिदैछ..."
+
+#~ msgid "Moscow+01 - Samara"
+#~ msgstr "Europe/समरा"
