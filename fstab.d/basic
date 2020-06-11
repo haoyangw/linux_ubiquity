@@ -85,7 +85,11 @@ for dev in $DEVICES/*; do
 						options="$options,utf8"
 					fi
 				fi
-				echo "$path" "$mountpoint" vfat $options 0 0
+				# base-passwd defines gid 46 as group plugdev
+				if [ "$method" != efi ]; then
+					options="$options,umask=007,gid=46"
+				fi
+				echo "$path" "$mountpoint" vfat $options 0 1
 			fi
 			;;
 		    ntfs)
@@ -95,7 +99,8 @@ for dev in $DEVICES/*; do
 			if [ "$utf8" ] && [ ! -f /var/lib/partman/ntfs-3g ]; then
 				options="$options,nls=utf8"
 			fi
-			echo "$path" "$mountpoint" ntfs $options 0 0
+			# base-passwd defines gid 46 as group plugdev
+			echo "$path" "$mountpoint" ntfs $options,umask=007,gid=46 0 0
 			;;
 		esac
 	done
