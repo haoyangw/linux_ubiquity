@@ -38,7 +38,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: hw-detect@packages.debian.org\n"
-"POT-Creation-Date: 2010-06-01 22:47+0000\n"
+"POT-Creation-Date: 2014-02-13 18:42+0000\n"
 "PO-Revision-Date: 2014-09-21 21:21+0200\n"
 "Last-Translator: Holger Wansing <linux@wansing-online.de>\n"
 "Language-Team: Debian German <debian-l10n-german@lists.debian.org>\n"
@@ -191,6 +191,45 @@ msgstr "Es wurde kein Medium gefunden, das partitioniert werden kann."
 #: ../disk-detect.templates:4001
 msgid "Please check that a hard disk is attached to this machine."
 msgstr "Bitte prüfen Sie, ob eine Festplatte angeschlossen ist."
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:6001
+msgid "Activate MDADM containers (Intel/DDF RAID)?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:6001
+#, fuzzy
+msgid ""
+"One or more drives containing MDADM containers (Intel/DDF RAID) have been "
+"found.  Do you wish to activate these RAID devices?"
+msgstr ""
+"Ein oder mehrere Laufwerke, die serielle ATA-RAID-Konfigurationen "
+"beinhalten, wurden gefunden. Möchten Sie diese RAID-Geräte aktivieren?"
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:7001
+msgid "Activate Serial ATA RAID devices?"
+msgstr "Serielle ATA-RAID-Geräte aktivieren?"
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:7001
+msgid ""
+"One or more drives containing Serial ATA RAID configurations have been "
+"found. Do you wish to activate these RAID devices?"
+msgstr ""
+"Ein oder mehrere Laufwerke, die serielle ATA-RAID-Konfigurationen "
+"beinhalten, wurden gefunden. Möchten Sie diese RAID-Geräte aktivieren?"
+
+#. Type: text
+#. Description
+#: ../disk-detect.templates:8001
+msgid "login to iSCSI targets"
+msgstr "Bei iSCSI-Zielen anmelden"
 
 #. Type: text
 #. Description

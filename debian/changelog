@@ -1,3 +1,93 @@
+hw-detect (1.117ubuntu7) eoan; urgency=medium
+
+  * Add iSCSI iBFT support to the installer (LP: #1817321)
+    - disk-detect.templates: add option 'disk-detect/ibft/enable' for preseeding.
+    - disk-detect.sh: detect iSCSI iBFT disks with 'disk-detect/ibft/enable=true'.
+
+ -- Mauricio Faria de Oliveira <mfo@canonical.com>  Fri, 22 Mar 2019 18:24:15 -0300
+
+hw-detect (1.117ubuntu6) bionic; urgency=medium
+
+  * Drop hw-detect.pre-pkgsel.d/20install-hwpackages, as it installs
+    universe package, which is probably in itself not useful on
+    Ubuntu. LP: #1577833
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 15 Feb 2018 12:27:37 +0000
+
+hw-detect (1.117ubuntu5) bionic; urgency=medium
+
+  * hw-detect.sh: install opal-prd on OpenPOWER machines. LP: #1555904
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 29 Nov 2017 12:55:19 +0000
+
+hw-detect (1.117ubuntu4) zesty; urgency=medium
+
+  * disk-detect.sh: unconditionally modprobe dm-service-time and
+    dm-queue-length multipath path selector modules alongside dm-round-robin.
+    (LP: #1673350)
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Mon, 27 Mar 2017 21:23:41 -0400
+
+hw-detect (1.117ubuntu3) yakkety; urgency=medium
+
+  * {hw-,disk-,net}detect.sh, check-missing-firmware.sh: use 'modprobe -b'
+    in order to honor module blacklisting from kernel cmdline parameters.
+    (LP: #1602717)
+
+ -- Mauricio Faria de Oliveira <mauricfo@linux.vnet.ibm.com>  Thu, 29 Sep 2016 09:52:10 -0400
+
+hw-detect (1.117ubuntu2) xenial; urgency=medium
+
+  * Enable disk-detect/multipath/enable by default on s390x.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 14 Apr 2016 14:16:02 +0100
+
+hw-detect (1.117ubuntu1) xenial; urgency=low
+
+  * Merge 1.117 from debian to pick up fix for LP: #1559193.
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add an 'archdetect-deb' package, containing /usr/bin/archdetect.  Add
+      an archdetect(1) manual page.
+    - Add support for activating fakeraid devices with mdadm.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Make dmraid logging a bit neater.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - disk-detect.sh: Use mpath[a-z] now rather than mpath[0-9] to identify
+      multipath devices and thus know to install partman-multipath.
+    - disk-detect.sh: run update-dev after installing multipath and sg3.
+    - debian/control: Depends on multipath-udeb (>= 0.5.0), which introduces
+      the multipath device naming changes above.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Bump question to load driver injection disk from medium to high, and
+      raise driver-injection-disk package priority to standard. Thus the
+      udeb will be loaded by default, but before installing any debs from
+      the OEMDRV a confirmation question will be asked (default true, can be
+      pre-seeded)
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Remove FireWire Ethernet support.
+    - disk-detect.sh: multipath: reload udev rules before re-add devices
+      to guarantee all devices may get new udev properties
+    - disk-detect.sh: multipath: deactivate LVM volumes before multipath
+      discovery to unlock individual paths
+    - disk-detect.sh: multipath: deactivate md arrays before multipath
+      discovery to unlock individual paths
+    - disk-detect.sh: use iscsi-start wrapper in partman-iscsi to be able to set
+      a custom iSCSI initiatorName from the installer.
+    - disk-detect.sh: load SCSI device handlers before SCSI low-level
+      device drivers.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Mon, 04 Apr 2016 14:37:02 +0100
+
 hw-detect (1.117) unstable; urgency=medium
 
   * Team upload
@@ -21,6 +111,66 @@ hw-detect (1.115) unstable; urgency=medium
   * Compress devnames-static.gz using "gzip -n" (Lintian).
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 17 Jan 2016 21:31:03 +0100
+
+hw-detect (1.114ubuntu4) xenial; urgency=medium
+
+  [ Mauricio Faria de Oliveira ]
+  * disk-detect.sh: multipath: reload udev rules before re-add devices
+    to guarantee all devices may get new udev properties (LP: #1549456)
+  * disk-detect.sh: multipath: deactivate LVM volumes before multipath
+    discovery to unlock individual paths (LP: #1549504)
+  * disk-detect.sh: multipath: deactivate md arrays before multipath
+    discovery to unlock individual paths (LP: #1549506)
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Mon, 21 Mar 2016 14:24:03 -0400
+
+hw-detect (1.114ubuntu3) xenial; urgency=medium
+
+  * disk-detect.sh: use iscsi-start wrapper in partman-iscsi to be able to set
+    a custom iSCSI initiatorName from the installer.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Tue, 01 Mar 2016 16:39:30 -0500
+
+hw-detect (1.114ubuntu2) xenial; urgency=medium
+
+  * disk-detect.sh: load SCSI device handlers before SCSI low-level
+    device drivers (LP: #1546606).
+
+ -- Mauricio Faria de Oliveira <mauricfo@linux.vnet.ibm.com>  Wed, 17 Feb 2016 10:19:45 -0200
+
+hw-detect (1.114ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add an 'archdetect-deb' package, containing /usr/bin/archdetect.  Add
+      an archdetect(1) manual page.
+    - Add support for activating fakeraid devices with mdadm.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Make dmraid logging a bit neater.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - disk-detect.sh: Use mpath[a-z] now rather than mpath[0-9] to identify
+      multipath devices and thus know to install partman-multipath.
+    - disk-detect.sh: run update-dev after installing multipath and sg3.
+    - debian/control: Depends on multipath-udeb (>= 0.5.0), which introduces
+      the multipath device naming changes above.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Bump question to load driver injection disk from medium to high, and
+      raise driver-injection-disk package priority to standard. Thus the
+      udeb will be loaded by default, but before installing any debs from
+      the OEMDRV a confirmation question will be asked (default true, can be
+      pre-seeded)
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Remove FireWire Ethernet support.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Fri, 04 Dec 2015 12:19:18 -0500
 
 hw-detect (1.114) unstable; urgency=high
 
@@ -208,6 +358,96 @@ hw-detect (1.97) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 07 Sep 2013 07:43:20 +0200
 
+hw-detect (1.95ubuntu7) wily; urgency=medium
+
+  * disk-detect.sh: run update-dev after installing multipath and sg3.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Mon, 03 Aug 2015 09:41:46 -0400
+
+hw-detect (1.95ubuntu6) wily; urgency=medium
+
+  * debian/control: drop the Depends I added; with the multipath command
+    always there but dm-multipath modules not loaded, the output of multipath
+    can confuse partman-base. This is the least intrusive change by dropping
+    delta for now.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Thu, 09 Jul 2015 17:43:30 -0400
+
+hw-detect (1.95ubuntu5) wily; urgency=medium
+
+  * disk-detect.sh: Use mpath[a-z] now rather than mpath[0-9] to identify
+    multipath devices and thus know to install partman-multipath.
+  * debian/control: Depends on multipath-udeb (>= 0.5.0), which introduces
+    the multipath device naming changes above.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Mon, 06 Jul 2015 11:20:20 -0400
+
+hw-detect (1.95ubuntu4) utopic; urgency=medium
+
+  * driver-injection-disk.sh: also probe disks for OEMDRV label (LP: #1332187)
+
+ -- Kent Baxley <kent.baxley@canonical.com>  Fri, 27 Jun 2014 11:52:43 -0500
+
+hw-detect (1.95ubuntu3) utopic; urgency=medium
+
+  * Drop "Register rtc module on i386 and amd64". Kernel dropped this
+    module. (LP: #1317077)
+  * Drop "Register lp module on i386 and amd64." as cups now ships
+    /etc/modules-load.d/cups-filters.conf which loads lp modules.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 07 May 2014 09:32:31 +0100
+
+hw-detect (1.95ubuntu2) trusty; urgency=medium
+
+  * Add support for activating fakeraid devices with mdadm.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 13 Feb 2014 21:44:26 +0000
+
+hw-detect (1.95ubuntu1) saucy; urgency=low
+
+  [ Colin Watson ]
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - Stop installing acpi, acpid, and acpi-support-base if acpi is
+      available.
+    - Add an 'archdetect-deb' package, containing /usr/bin/archdetect.  Add
+      an archdetect(1) manual page.
+    - Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
+    - Load xenbus_probe_frontend if we're running under the Xen hypervisor.
+    - Redirect update-dev output to /dev/null, as it is in principle
+      possible for it to write to stdout and that would interfere with
+      debconf.
+  * Drop changes for PS3 and Cell, since we haven't been able to support
+    these platforms for some time.
+
+  [ Dmitrijs Ledkovs ]
+  * Move firmware/injected drivers' .deb packages installation from
+    post-base-installer.d stage to pre-pkgsel.d stage. (LP: #1209287, LP:
+    #1216043)
+  * Bump question to load driver injection disk from medium to high, and
+    raise driver-injection-disk package priority to standard. Thus the
+    udeb will be loaded by default, but before installing any debs from
+    the OEMDRV a confirmation question will be asked (default true, can be
+    pre-seeded)
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Fri, 04 Oct 2013 10:40:26 +0100
+
 hw-detect (1.95) unstable; urgency=low
 
   [ Updated translations ]
@@ -231,12 +471,82 @@ hw-detect (1.93) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 17 May 2013 19:34:43 +0200
 
+hw-detect (1.92ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - Stop installing acpi, acpid, and acpi-support-base if acpi is
+      available.
+    - Add an 'archdetect-deb' package, containing /usr/bin/archdetect.  Add
+      an archdetect(1) manual page.
+    - Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
+    - Load xenbus_probe_frontend if we're running under the Xen hypervisor.
+    - Redirect update-dev output to /dev/null, as it is in principle
+      possible for it to write to stdout and that would interfere with
+      debconf.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 18 Feb 2013 16:45:36 +0000
+
 hw-detect (1.92) unstable; urgency=low
 
   [ Updated translations ]
   * Catalan (ca.po) by Jordi Mallach
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 10 Dec 2012 22:08:28 +0100
+
+hw-detect (1.91ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - Stop installing acpi, acpid, and acpi-support-base if acpi is
+      available.
+    - Add an 'archdetect-deb' package, containing /usr/bin/archdetect.  Add
+      an archdetect(1) manual page.
+    - Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
+    - Load xenbus_probe_frontend if we're running under the Xen hypervisor.
+    - Redirect update-dev output to /dev/null, as it is in principle
+      possible for it to write to stdout and that would interfere with
+      debconf.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 28 Nov 2012 15:40:15 +0000
 
 hw-detect (1.91) unstable; urgency=low
 
@@ -256,6 +566,40 @@ hw-detect (1.90) unstable; urgency=low
   * Croatian (hr.po) by Tomislav Krznar
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 26 Jul 2012 02:08:00 +0200
+
+hw-detect (1.89ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - Stop installing acpi, acpid, and acpi-support-base if acpi is
+      available.
+    - Add an 'archdetect-deb' package, containing /usr/bin/archdetect.  Add
+      an archdetect(1) manual page.
+    - Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
+    - Load xenbus_probe_frontend if we're running under the Xen hypervisor.
+  * Redirect update-dev output to /dev/null, as it is in principle possible
+    for it to write to stdout and that would interfere with debconf.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 13 Jul 2012 10:15:53 +0100
 
 hw-detect (1.89) unstable; urgency=low
 
@@ -290,6 +634,44 @@ hw-detect (1.89) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 15 Jun 2012 07:21:09 +0200
 
+hw-detect (1.88ubuntu2) precise; urgency=low
+
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Apr 2012 11:45:59 +0100
+
+hw-detect (1.88ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - Stop installing acpi, acpid, and acpi-support-base if acpi is
+      available.
+    - Add an 'archdetect-deb' package, containing /usr/bin/archdetect.  Add
+      an archdetect(1) manual page.
+    - Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
+    - Load xenbus_probe_frontend if we're running under the Xen hypervisor.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 28 Nov 2011 15:43:43 +0000
+
 hw-detect (1.88) unstable; urgency=low
 
   [ Milan Kupcevic ]
@@ -305,6 +687,38 @@ hw-detect (1.88) unstable; urgency=low
     (Thanks, Brian Potkin, for testing the fix.)
 
  -- Joey Hess <joeyh@debian.org>  Thu, 17 Nov 2011 12:38:54 -0400
+
+hw-detect (1.87ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - Stop installing acpi, acpid, and acpi-support-base if acpi is
+      available.
+    - Add an 'archdetect-deb' package, containing /usr/bin/archdetect.  Add
+      an archdetect(1) manual page.
+    - Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
+    - Load xenbus_probe_frontend if we're running under the Xen hypervisor.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 23 Oct 2011 20:08:42 +0100
 
 hw-detect (1.87) unstable; urgency=low
 
@@ -396,6 +810,51 @@ hw-detect (1.82) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Wed, 24 Nov 2010 09:52:34 -0200
 
+hw-detect (1.81ubuntu3) oneiric; urgency=low
+
+  * Load xenbus_probe_frontend if we're running under the Xen hypervisor
+    (LP: #857662).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 23 Sep 2011 23:21:48 +0100
+
+hw-detect (1.81ubuntu2) natty; urgency=low
+
+  * Add an 'archdetect-deb' package, containing /usr/bin/archdetect.  Add an
+    archdetect(1) manual page.
+  * Refer to /usr/share/common-licenses/GPL-2 in debian/copyright.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Jan 2011 12:14:44 -0600
+
+hw-detect (1.81ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Reinstate snd-powermac for i2s-a devices since apparently the lock-up
+      has been fixed.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - Stop installing acpi, acpid, and acpi-support-base if acpi is
+      available.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Nov 2010 10:45:26 +0000
+
 hw-detect (1.81) unstable; urgency=low
 
   [ Thibaut Girka ]
@@ -413,6 +872,36 @@ hw-detect (1.81) unstable; urgency=low
   * Icelandic (is.po) by Sveinn  Felli
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 12 Nov 2010 14:42:31 -0200
+
+hw-detect (1.80ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Reinstate snd-powermac for i2s-a devices since apparently the lock-up
+      has been fixed.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - Stop installing acpi, acpid, and acpi-support-base if acpi is
+      available.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 15 Oct 2010 13:21:28 +0100
 
 hw-detect (1.80) unstable; urgency=low
 
@@ -642,6 +1131,74 @@ hw-detect (1.74) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Thu, 24 Dec 2009 03:23:27 +0100
 
+hw-detect (1.73ubuntu5) maverick; urgency=low
+
+  * Backport from trunk:
+    - Add -g/--guess option to archdetect to ask for heuristics that make it
+      easier to bring up new boards, based on a patch from Michael
+      Casadevall.  See
+      http://lists.debian.org/debian-boot/2010/08/msg00641.html for
+      rationale.  Requires libdebian-installer4-dev (>= 0.76).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 14 Sep 2010 18:46:00 +0100
+
+hw-detect (1.73ubuntu4) lucid; urgency=low
+
+  * Enable backup while running iscsi_login, to match behaviour when running
+    iscsi_login from partman.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 23 Apr 2010 21:09:45 +0100
+
+hw-detect (1.73ubuntu3) lucid; urgency=low
+
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 15 Apr 2010 00:17:52 +0100
+
+hw-detect (1.73ubuntu2) lucid; urgency=low
+
+  * Don't try to install libc6-vfp any more; it hasn't been built since
+    eglibc 2.10.1-0ubuntu10 in karmic.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 10 Feb 2010 12:26:38 +0000
+
+hw-detect (1.73ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Install mouseemu on systems likely to have single-button mice (i.e.
+      non-desktop Macs), but not powerpc64 since that causes an oops in the
+      input layer.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Reinstate snd-powermac for i2s-a devices since apparently the lock-up
+      has been fixed.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Install libc6-vfp on armel systems where the vfp word is found in the
+      /proc/cpuinfo features.
+    - Offer iSCSI targets for preseeding if partman-iscsi is available and
+      no disk devices are found.
+    - Stop installing acpi, acpid, and acpi-support-base if acpi is
+      available.
+    - Add support for Dell Driver Injection disk v1, an integrated flash
+      media based solution for adding in drivers after OS launches.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 09 Nov 2009 10:38:34 +0000
+
 hw-detect (1.73) unstable; urgency=low
 
   [ Otavio Salvador ]
@@ -665,6 +1222,80 @@ hw-detect (1.73) unstable; urgency=low
   * Swedish (sv.po) by Daniel Nylander
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 23 Jul 2009 16:40:23 +0100
+
+hw-detect (1.72ubuntu5) karmic; urgency=low
+
+  * Fix db_fget arguments when checking for partman-iscsi preseeding.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 14 Oct 2009 20:51:53 +0100
+
+hw-detect (1.72ubuntu4) karmic; urgency=low
+
+  [ Colin Watson ]
+  * Drop disk-detect/iscsi/enable template, which is no longer used.
+  * Don't install mouseemu on Intel Mac desktops (LP: #251830).
+
+  [ Mario Limonciello ]
+  * Add support for Dell Driver Injection disk v1, an integrated flash media based 
+    solution for adding in drivers after OS launches.  This feature will be on 
+    upcoming Dell servers. (LP: #341526)
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 28 Aug 2009 09:59:27 +0100
+
+hw-detect (1.72ubuntu3) karmic; urgency=low
+
+  * Support preseeding of partman-iscsi/login/address.
+  * Don't call 'anna-install open-iscsi-udeb' if the iSCSI login choice is
+    selected; partman-iscsi must already be installed for this choice to be
+    offered, and it depends on open-iscsi-udeb already.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Aug 2009 18:05:43 +0100
+
+hw-detect (1.72ubuntu2) karmic; urgency=low
+
+  * Default iSCSI configuration to true, and stop installing open-iscsi-udeb
+    unconditionally here; partman-iscsi will take care of that. Instead,
+    offer iSCSI targets as a choice if partman-iscsi is available and no
+    disk devices are found, and implement compatibility with old-style
+    open-iscsi/targets preseeding (LP: #237460).
+  * Stop installing acpi, acpid, and acpi-support-base if acpi is available.
+    Most of these are going away and desktop facilities should take care of
+    whatever's left.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Aug 2009 13:24:35 +0100
+
+hw-detect (1.72ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Install mouseemu on systems likely to have single-button mice (i.e.
+      Macs), but not powerpc64 since that causes an oops in the input layer.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - Add hooks for iSCSI support.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Reinstate snd-powermac for i2s-a devices since apparently the lock-up
+      has been fixed.
+    - Remove dm-emc from the multipath modules, since it's gone since
+      2.6.27.
+    - Improve checks for dm-* drivers being present to avoid relying on them
+      being built as modules.
+    - Install libc6-vfp on armel systems where the vfp word is found in the
+      /proc/cpuinfo features.
+  * Don't use 'grep -w' in VFP-detection code, since busybox doesn't
+    implement it (LP: #359915).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 02 Jun 2009 17:14:06 +0100
 
 hw-detect (1.72) unstable; urgency=low
 
@@ -693,6 +1324,75 @@ hw-detect (1.72) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Fri, 08 May 2009 07:45:48 +0200
 
+hw-detect (1.71ubuntu6) jaunty; urgency=low
+
+  [ Loic Minier ]
+  * Install libc6-vfp on armel systems where the vfp word is found in the
+    /proc/cpuinfo features.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Mar 2009 11:52:40 +0000
+
+hw-detect (1.71ubuntu5) jaunty; urgency=low
+
+  * Use 'update-dev --settle' rather than 'update-dev' after loading modules
+    (although not after installing new module packages, which may still
+    require a trigger). Requires di-utils 1.66.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 04 Mar 2009 16:31:50 +0000
+
+hw-detect (1.71ubuntu4) jaunty; urgency=low
+
+  * Check dmraid's exit code as well as parsing its output, the latter for
+    backward compatibility with dmraid << 1.0.0.rc15-1~exp4 only
+    (LP: #325947).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 12 Feb 2009 10:19:04 +0000
+
+hw-detect (1.71ubuntu3) jaunty; urgency=low
+
+  * Improve checks for dm-* drivers being present to avoid relying on them
+    being built as modules.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 30 Dec 2008 14:38:36 +0000
+
+hw-detect (1.71ubuntu2) jaunty; urgency=low
+
+  * Backport from trunk:
+    - Ask the correct parameters question if modprobe fails.
+    - Cope with dm-mod being built-in.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 29 Dec 2008 21:28:16 +0000
+
+hw-detect (1.71ubuntu1) jaunty; urgency=low
+
+  [ Timo Aaltonen ]
+  * disk-detect.sh: Remove dm-emc from the multipath modules, since
+    it's gone since 2.6.27.
+
+  [ Colin Watson ]
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Install mouseemu on systems likely to have single-button mice (i.e.
+      Macs), but not powerpc64 since that causes an oops in the input layer.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - Add hooks for iSCSI support.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+    - Make dmraid logging a bit neater.
+    - 'dmraid -c -s' changed its output format; cope with both old and new.
+    - Reinstate snd-powermac for i2s-a devices since apparently the lock-up
+      has been fixed.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 23 Dec 2008 19:01:16 +0000
+
 hw-detect (1.71) unstable; urgency=low
 
   * Pass all_generic_ide as a plain boot option instead of with the value 1 as
@@ -700,6 +1400,41 @@ hw-detect (1.71) unstable; urgency=low
     behavior is correct is debatable.
 
  -- Frans Pop <fjp@debian.org>  Wed, 17 Dec 2008 20:54:19 +0100
+
+hw-detect (1.70ubuntu3) jaunty; urgency=low
+
+  * Reinstate snd-powermac for i2s-a devices since apparently the lock-up
+    has been fixed (LP: #87652).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 Nov 2008 17:46:21 +0000
+
+hw-detect (1.70ubuntu2) jaunty; urgency=low
+
+  * Make dmraid logging a bit neater.
+  * 'dmraid -c -s' changed its output format; cope with both old and new.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 20 Nov 2008 18:20:39 +0000
+
+hw-detect (1.70ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Install mouseemu on systems likely to have single-button mice (i.e.
+      Macs), but not powerpc64 since that causes an oops in the input layer.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - Add hooks for iSCSI support.
+    - disk-detect.sh: Do not check the kernel command line for any option
+      to enable dmraid support. If functional dmraid arrays are found, the
+      user will be asked if they wish to activate them.
+
+ -- Luke Yelavich <themuso@ubuntu.com>  Wed, 05 Nov 2008 10:56:29 +1100
 
 hw-detect (1.70) unstable; urgency=low
 
@@ -863,6 +1598,47 @@ hw-detect (1.64) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Mon, 07 Jul 2008 13:50:33 -0400
 
+hw-detect (1.63ubuntu4) intrepid; urgency=low
+
+  * disk-detect.sh, debian/disk-detect.templates: If dmraid arrays are found,
+    ask the user if they want to use them. (LP: #279288)
+
+ -- Luke Yelavich <themuso@ubuntu.com>  Wed, 15 Oct 2008 09:41:15 +1100
+
+hw-detect (1.63ubuntu3) intrepid; urgency=low
+
+  * disk-detect.sh: Do not pass the complete device node path to
+    dmraid-activate, since it no longer uses basename.
+
+ -- Luke Yelavich <themuso@ubuntu.com>  Thu, 25 Sep 2008 11:09:36 +1000
+
+hw-detect (1.63ubuntu2) intrepid; urgency=low
+
+  * disk-detect.sh: Do not check the kernel command line for any option
+    to enable dmraid support. If functional dmraid arrays are found, they
+    will be activated.
+  * debian/disk-detect.templates: Remove disk-detect/dmraid/enable template.
+
+ -- Luke Yelavich <themuso@ubuntu.com>  Thu, 28 Aug 2008 00:13:21 +1000
+
+hw-detect (1.63ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Install mouseemu on systems likely to have single-button mice (i.e.
+      Macs), but not powerpc64 since that causes an oops in the input layer.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - Add hooks for iSCSI support.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 26 Jun 2008 13:00:09 +0100
+
 hw-detect (1.63) unstable; urgency=low
 
   [ Colin Watson, Frans Pop ]
@@ -877,6 +1653,24 @@ hw-detect (1.63) unstable; urgency=low
   * Russian (ru.po) by Yuri Kozlov
 
  -- Frans Pop <fjp@debian.org>  Tue, 17 Jun 2008 14:08:02 +0200
+
+hw-detect (1.62ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Install mouseemu on systems likely to have single-button mice (i.e.
+      Macs), but not powerpc64 since that causes an oops in the input layer.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+    - Add hooks for iSCSI support.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 15 Jun 2008 22:37:38 +0100
 
 hw-detect (1.62) unstable; urgency=low
 
@@ -940,6 +1734,30 @@ hw-detect (1.59) unstable; urgency=low
   * Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 15 Feb 2008 08:14:58 -0200
+
+hw-detect (1.58ubuntu2) hardy; urgency=low
+
+  * Add hooks for iSCSI support.
+
+ -- Soren Hansen <soren@ubuntu.com>  Fri, 08 Feb 2008 17:08:44 +0100
+
+hw-detect (1.58ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Install mouseemu on systems likely to have single-button mice (i.e.
+      Macs), but not powerpc64 since that causes an oops in the input layer.
+    - On powerpc/ps3 systems, load ps3rom, ps3disk, and ps3_gelic, and add
+      snd_ps3 to /etc/modules.
+    - Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+  * Set Vcs-Bzr for Ubuntu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 27 Nov 2007 14:13:59 +0000
 
 hw-detect (1.58) unstable; urgency=low
 
@@ -1033,6 +1851,35 @@ hw-detect (1.54) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Fri, 06 Jul 2007 00:17:19 +0200
 
+hw-detect (1.53ubuntu3) gutsy; urgency=low
+
+  * We now need to use ps3rom and ps3disk rather than ps3_storage.
+  * gelic_net was renamed to ps3_gelic.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 Sep 2007 14:28:19 +0100
+
+hw-detect (1.53ubuntu2) gutsy; urgency=low
+
+  * Install elfspe2 on Cell (powerpc/ps3 and powerpc/cell) platforms.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 20 Sep 2007 21:42:09 +0100
+
+hw-detect (1.53ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Install mouseemu on systems likely to have single-button mice (i.e.
+      Macs), but not powerpc64 since that causes an oops in the input layer.
+    - On powerpc/ps3 systems, load ps3_storage and gelic_net and add snd_ps3
+      to /etc/modules.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Mon, 11 Jun 2007 10:31:27 -0400
+
 hw-detect (1.53) unstable; urgency=low
 
   [ Joey Hess ]
@@ -1043,6 +1890,29 @@ hw-detect (1.53) unstable; urgency=low
   * Romanian (ro.po) by Eddy Petrișor
 
  -- Frans Pop <fjp@debian.org>  Mon, 21 May 2007 16:38:31 +0200
+
+hw-detect (1.52ubuntu2) gutsy; urgency=low
+
+  * Install ps3pf-utils on powerpc/ps3 systems.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 17 May 2007 14:58:59 +0100
+
+hw-detect (1.52ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Depend on pciutils-udeb for lspci.
+    - Install mouseemu on systems likely to have single-button mice (i.e.
+      Macs), but not powerpc64 since that causes an oops in the input layer.
+    - On powerpc/ps3 systems, load ps3_storage and gelic_net and add snd_ps3
+      to /etc/modules.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 26 Apr 2007 15:30:32 +0100
 
 hw-detect (1.52) unstable; urgency=low
 
@@ -1128,6 +1998,47 @@ hw-detect (1.46) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Thu, 21 Dec 2006 16:24:44 +0100
 
+hw-detect (1.45ubuntu5) feisty; urgency=low
+
+  * Don't install mouseemu on powerpc64 for now; it causes a kernel oops
+    somewhere in the input layer (thanks, Benjamin Herrenschmidt).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 15 Apr 2007 10:06:28 +0100
+
+hw-detect (1.45ubuntu4) feisty; urgency=low
+
+  * Load ps3_storage and gelic_net on powerpc/ps3 systems. (The initramfs
+    will take care of loading them on the installed system.)
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Apr 2007 03:10:38 +0100
+
+hw-detect (1.45ubuntu3) feisty; urgency=low
+
+  * Add snd_ps3 to /etc/modules on powerpc/ps3 systems.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 30 Mar 2007 17:59:32 +0100
+
+hw-detect (1.45ubuntu2) feisty; urgency=low
+
+  * Install mouseemu on systems likely to have single-button mice (i.e.
+    Macs).
+  * Set Maintainer to ubuntu-installer@lists.ubuntu.com.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 23 Feb 2007 14:59:32 +0000
+
+hw-detect (1.45ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Depend on pciutils-udeb for lspci.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 19 Dec 2006 14:07:25 +0000
+
 hw-detect (1.45) unstable; urgency=low
 
   * Add sbus-discover back in as sysfs support for sbus turns out to be
@@ -1164,6 +2075,19 @@ hw-detect (1.44) unstable; urgency=low
   * Swedish (sv.po) by Daniel Nylander
 
  -- Frans Pop <fjp@debian.org>  Thu, 30 Nov 2006 15:33:36 +0100
+
+hw-detect (1.43ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Remove FireWire Ethernet support.
+    - Register lp module on i386 and amd64.
+    - Exit zero if you continue all the way through ethdetect's errors about
+      having no network interfaces.
+    - Register rtc module on amd64.
+    - Drop priorities of a couple of ethdetect questions to medium.
+    - Depend on pciutils-udeb for lspci.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 22 Nov 2006 12:01:12 +0000
 
 hw-detect (1.43) unstable; urgency=low
 
@@ -1253,6 +2177,20 @@ hw-detect (1.42) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Sat, 16 Sep 2006 11:38:58 +0200
 
+hw-detect (1.41ubuntu2) edgy; urgency=low
+
+  * Backport from trunk:
+    - Use list-devices to check for disks if parted_devices if unavailable.
+      Requires di-utils 1.33.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 29 Aug 2006 11:13:10 +0100
+
+hw-detect (1.41ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 29 Aug 2006 10:25:30 +0100
+
 hw-detect (1.41) unstable; urgency=low
 
   [ Colin Watson ]
@@ -1307,6 +2245,28 @@ hw-detect (1.39) unstable; urgency=low
   * Panjabi (pa.po) by A S Alam
 
  -- Frans Pop <fjp@debian.org>  Tue, 25 Jul 2006 13:04:38 +0200
+
+hw-detect (1.38ubuntu3) edgy; urgency=low
+
+  * If /proc/sys/kernel/hotplug is empty or /sbin/udevsend, then
+    HOTPLUG_TYPE is always udev even if /etc/hotplug is present (closes:
+    Malone #53400).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 19 Jul 2006 07:35:48 +0100
+
+hw-detect (1.38ubuntu2) edgy; urgency=low
+
+  * Backport from trunk:
+    - Fix disk_found to return 1 (no disks found) if it falls off the end of
+      its loop.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 18 Jul 2006 15:29:49 +0100
+
+hw-detect (1.38ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 28 Jun 2006 13:21:11 +0100
 
 hw-detect (1.38) unstable; urgency=low
 
@@ -1503,6 +2463,47 @@ hw-detect (1.33) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed,  1 Feb 2006 15:40:33 +0100
 
+hw-detect (1.32ubuntu6) dapper; urgency=low
+
+  * Backport from trunk:
+    - Fix sysfs-update-devnames not to try to use 'local' outside a
+      function, which bash doesn't like.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  8 May 2006 11:48:09 +0100
+
+hw-detect (1.32ubuntu5) dapper; urgency=low
+
+  * Take floppy back out of /etc/modules; turns out the kernel's PnP
+    subsystem is broken.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  2 Mar 2006 13:11:19 +0000
+
+hw-detect (1.32ubuntu4) dapper; urgency=low
+
+  * Add floppy to /etc/modules (closes: Malone #32599).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 28 Feb 2006 11:03:44 +0000
+
+hw-detect (1.32ubuntu3) dapper; urgency=low
+
+  * Remove old hack to register specific sparc modules.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Fri, 24 Feb 2006 11:28:14 +0100
+
+hw-detect (1.32ubuntu2) dapper; urgency=low
+
+  * Stop registering mousedev, which is built into the kernel now.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  2 Feb 2006 18:15:21 +0000
+
+hw-detect (1.32ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Drop casper symlinks, no longer required following casper's
+    reimplementation as initramfs hooks.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 18 Jan 2006 01:06:30 +0000
+
 hw-detect (1.32) unstable; urgency=low
 
   * I observed a scsi disk that required three seconds from the end of
@@ -1546,6 +2547,20 @@ hw-detect (1.30) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Sat,  3 Dec 2005 12:55:10 -0500
 
+hw-detect (1.29ubuntu2) dapper; urgency=low
+
+  * Replace another udevsynthesize call with update-dev.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  5 Dec 2005 22:50:30 +0000
+
+hw-detect (1.29ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Depend on udev-udeb ahead of discover to make sure germinate doesn't get
+    confused.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  2 Dec 2005 11:31:56 +0000
+
 hw-detect (1.29) unstable; urgency=low
 
   * Add udev-udeb as alternate dependency for discover.
@@ -1554,6 +2569,12 @@ hw-detect (1.29) unstable; urgency=low
   * Latvian (lv.po) by Aigars Mahinovs
 
  -- Colin Watson <cjwatson@debian.org>  Fri,  2 Dec 2005 10:38:29 +0000
+
+hw-detect (1.28ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  1 Dec 2005 13:26:37 +0000
 
 hw-detect (1.28) unstable; urgency=low
 
@@ -1583,6 +2604,12 @@ hw-detect (1.27) unstable; urgency=low
   * Romanian (ro.po) by Eddy Petrişor
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 22 Nov 2005 21:16:15 +0000
+
+hw-detect (1.26ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 21 Nov 2005 13:03:49 +0000
 
 hw-detect (1.26) unstable; urgency=low
 
@@ -1615,6 +2642,12 @@ hw-detect (1.25) unstable; urgency=low
   * Turkish (tr.po) by Recai Oktaş
 
  -- Frans Pop <fjp@debian.org>  Tue, 15 Nov 2005 20:55:09 +0100
+
+hw-detect (1.24ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 Oct 2005 12:07:54 +0100
 
 hw-detect (1.24) unstable; urgency=low
 
@@ -1650,6 +2683,25 @@ hw-detect (1.23) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Wed, 17 Aug 2005 09:29:46 -0400
 
+hw-detect (1.22ubuntu3) breezy; urgency=low
+
+  * Sparc only change: remove sunlance, sunbmac and sunqe autoprobe.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Sat, 01 Oct 2005 17:29:03 +0200
+
+hw-detect (1.22ubuntu2) breezy; urgency=low
+
+  * Sparc only change: be sure to load modules for devices that can be on sbus
+    (not hotplug friendly yet)
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Thu, 29 Sep 2005 15:45:59 +0200
+
+hw-detect (1.22ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 28 Jul 2005 16:30:32 +0100
+
 hw-detect (1.22) unstable; urgency=low
 
   [ Joey Hess ]
@@ -1672,6 +2724,12 @@ hw-detect (1.22) unstable; urgency=low
     - Ukrainian (uk.po) by Eugeniy Meshcheryakov
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 28 Jul 2005 10:59:46 +0100
+
+hw-detect (1.21ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 20 Jul 2005 14:43:23 +0100
 
 hw-detect (1.21) unstable; urgency=low
 
@@ -1748,6 +2806,19 @@ hw-detect (1.19) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Fri, 17 Jun 2005 23:06:58 -0400
 
+ddetect (1.18ubuntu2) breezy; urgency=low
+
+  * Don't register ide-* modules; hotplug is responsible for loading them
+    now (closes: Ubuntu #9099).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 29 Jun 2005 12:59:14 +0100
+
+ddetect (1.18ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  7 Jun 2005 21:07:06 +0100
+
 ddetect (1.18) unstable; urgency=low
 
   * Joey Hess
@@ -1778,6 +2849,12 @@ ddetect (1.18) unstable; urgency=low
     - Turkish (tr.po) by Recai Oktaş
 
  -- Colin Watson <cjwatson@debian.org>  Mon, 30 May 2005 01:08:39 +0100
+
+ddetect (1.17ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 May 2005 14:35:22 +0100
 
 ddetect (1.17) unstable; urgency=low
 
@@ -1860,6 +2937,12 @@ ddetect (1.15) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Sun,  1 May 2005 16:51:56 -0400
 
+ddetect (1.14ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 14 Apr 2005 19:38:00 +0100
+
 ddetect (1.14) unstable; urgency=low
 
   * Kurt Roeckx
@@ -1903,6 +2986,94 @@ ddetect (1.12) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Mon, 10 Jan 2005 15:56:59 -0500
 
+ddetect (1.11ubuntu13) hoary; urgency=low
+
+  * Don't install pcmcia-cs if hw-detect/start_pcmcia=false (closes: Ubuntu
+    #8678).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  5 Apr 2005 14:14:20 +0100
+
+ddetect (1.11ubuntu12) hoary; urgency=low
+
+  * Add draft Xhosa translation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 22 Mar 2005 13:55:05 +0000
+
+ddetect (1.11ubuntu11) hoary; urgency=low
+
+  * Move udevstart call to the end of hw-detect, in an attempt to make
+    device creation more reliable.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  8 Mar 2005 11:50:12 +0000
+
+ddetect (1.11ubuntu10) hoary; urgency=low
+
+  * Don't exit early if there are no modules to load (as can easily happen,
+    since Ubuntu's rootskel coldplugs everything it can at boot time when
+    using hotplug).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat,  5 Mar 2005 16:17:27 +0000
+
+ddetect (1.11ubuntu9) hoary; urgency=low
+
+  * Run udevstart after running hotplug scripts, to make sure that it
+    creates device nodes synchronously.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 28 Feb 2005 19:35:55 +0000
+
+ddetect (1.11ubuntu8) hoary; urgency=low
+
+  * Escape commas in lspci output for devnames.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 24 Feb 2005 15:45:28 +0000
+
+ddetect (1.11ubuntu7) hoary; urgency=low
+
+  * Add pciutils-udeb dependency to ethdetect too so that cdrom installs
+    pull it in.
+  * Check that lspci is available before updating devnames from sysfs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 18 Feb 2005 11:14:10 +0000
+
+ddetect (1.11ubuntu6) hoary; urgency=low
+
+  * After each hardware detection run, update /etc/network/devnames from
+    /sys/class/net, using lspci to get the network device name.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  8 Feb 2005 18:06:24 +0000
+
+ddetect (1.11ubuntu5) hoary; urgency=low
+
+  * Add link to prebaseconfig script in /usr/lib/casper/pre.d.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 18 Jan 2005 20:02:09 +0000
+
+ddetect (1.11ubuntu4) hoary; urgency=low
+
+  * Test for the /etc/hotplug directory rather than hotplug.real or udevsend
+    to decide whether we're using real hotplug.
+
+ -- Colin Watson <cjwatson@canonical.com>  Wed, 12 Jan 2005 15:10:49 +0000
+
+ddetect (1.11ubuntu3) hoary; urgency=low
+
+  * Acknowledge the presence of udevsend, as well as hotplug.real, when
+    deciding whether we are using real hotplug
+
+ -- Matt Zimmerman <mdz@canonical.com>  Wed, 12 Jan 2005 00:26:01 -0800
+
+ddetect (1.11ubuntu2) hoary; urgency=low
+
+  * Drop priorities of a couple of ethdetect questions to medium.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sat,  1 Jan 2005 23:50:49 +0000
+
+ddetect (1.11ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sun,  5 Dec 2004 16:09:34 +0000
+
 ddetect (1.11) unstable; urgency=low
 
   * Colin Watson
@@ -1931,6 +3102,34 @@ ddetect (1.11) unstable; urgency=low
     - Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Joey Hess <joeyh@debian.org>  Wed,  1 Dec 2004 16:14:06 -0500
+
+ddetect (1.10ubuntu4) hoary; urgency=low
+
+  * Test $HOTPLUG_TYPE, not $hotplug_type.
+
+ -- Colin Watson <cjwatson@canonical.com>  Wed, 24 Nov 2004 17:44:59 +0000
+
+ddetect (1.10ubuntu3) hoary; urgency=low
+
+  * Depend on hotplug-udeb | discover rather than just discover.
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue, 23 Nov 2004 20:23:47 +0000
+
+ddetect (1.10ubuntu2) hoary; urgency=low
+
+  * Add integration with hotplug:
+    - Re-run hotplug rc scripts during hardware detection.
+    - Hook into net events so that we can record them for netcfg.
+    - Remove firmware loading support. hotplug itself should be able to
+      handle this now.
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue, 23 Nov 2004 18:08:04 +0000
+
+ddetect (1.10ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian (thanks, Scott James Remnant).
+
+ -- Colin Watson <cjwatson@canonical.com>  Thu, 28 Oct 2004 19:41:11 +0100
 
 ddetect (1.10) unstable; urgency=low
 
@@ -2064,6 +3263,114 @@ ddetect (1.04) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Fri,  3 Sep 2004 15:06:55 -0400
 
+ddetect (1.03ubuntu14) warty; urgency=low
+
+  * register-module rtc on amd64 (closes: Ubuntu #1659).
+
+ -- Colin Watson <cjwatson@canonical.com>  Sun, 17 Oct 2004 20:13:52 +0100
+
+ddetect (1.03ubuntu13) warty; urgency=low
+
+  * Create /sbin! Both /sbin/hotplug and (on powerpc) /bin/discover-mac-io
+    go missing otherwise.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sat,  2 Oct 2004 18:49:19 +0100
+
+ddetect (1.03ubuntu12) warty; urgency=low
+
+  * Look through all of /proc/device-tree/, not just the mac-io bus. Slower
+    but apparently necessary for at least the therm_* fan controllers, which
+    are on uni-n here (closes: Ubuntu #1606).
+
+ -- Colin Watson <cjwatson@canonical.com>  Thu, 30 Sep 2004 20:46:05 +0100
+
+ddetect (1.03ubuntu11) warty; urgency=low
+
+  * Copy firmware loading code from hotplug-pcmcia.sh to hotplug-misc.sh,
+    installed as /sbin/hotplug, so that firmware loading works for
+    non-PCMCIA devices.
+
+ -- Colin Watson <cjwatson@canonical.com>  Wed, 29 Sep 2004 00:46:27 +0100
+
+ddetect (1.03ubuntu10) warty; urgency=low
+
+  * Use /lib/hotplug/firmware rather than /lib/firmware, to match current
+    hotplug.
+
+ -- Colin Watson <cjwatson@canonical.com>  Wed, 29 Sep 2004 00:15:12 +0100
+
+ddetect (1.03ubuntu9) warty; urgency=low
+
+  * Register ide-disk in /etc/modules if IDE devices are present (closes:
+    Warty #1400).
+
+ -- Colin Watson <cjwatson@canonical.com>  Mon, 20 Sep 2004 14:35:28 +0100
+
+ddetect (1.03ubuntu8) warty; urgency=low
+
+  * Several improvements to discover-mac-io, backported from Debian:
+    - Detect mesh SCSI controller.
+    - Detect mace Ethernet controller.
+    - Detect mac53c94 SCSI controller.
+    - Detect therm_adt746x and therm_windtunnel fan controllers, although
+      only post-reboot for now since those modules aren't in
+      linux-kernel-di-powerpc-*.
+    - Cope with /proc/device-tree/aliases/mac-io pointing to a symlink.
+
+ -- Colin Watson <cjwatson@canonical.com>  Mon, 20 Sep 2004 13:53:10 +0100
+
+ddetect (1.03ubuntu7) warty; urgency=low
+
+  * Search for firmware in /lib/firmware as well as
+    /usr/lib/hotplug/firmware.
+  * Search for firmware with filenames including the kernel version number
+    (closes: Warty #1316).
+
+ -- Colin Watson <cjwatson@canonical.com>  Fri, 17 Sep 2004 20:28:37 +0100
+
+ddetect (1.03ubuntu6) warty; urgency=low
+
+  * Add the ability to back up from the error messages you get if ethdetect
+    can't find any network interfaces.
+  * Exit zero if you continue all the way through said errors. The warnings
+    are scary enough, and netcfg handles the no-interfaces case reasonably
+    gracefully.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sun, 12 Sep 2004 16:16:20 +0100
+
+ddetect (1.03ubuntu5) warty; urgency=low
+
+  * Unconditionally load the psmouse module for i386. 
+
+ -- Daniel Stone <daniels@debian.org>  Sun, 12 Sep 2004 02:07:17 +1000
+
+ddetect (1.03ubuntu4) warty; urgency=low
+
+  * Add firmware loading support (somewhat temporarily hacked-up until we
+    get a real hotplug-udeb).
+  * Register lp module on i386 and amd64 (closes: Warty #1039).
+
+ -- Colin Watson <cjwatson@canonical.com>  Mon,  6 Sep 2004 15:09:51 +0100
+
+ddetect (1.03ubuntu3) warty; urgency=low
+
+  * Register mousedev module, unconditionally.
+
+ -- Colin Watson <cjwatson@canonical.com>  Fri,  3 Sep 2004 03:56:45 +0100
+
+ddetect (1.03ubuntu2) warty; urgency=low
+
+  * Register apm_emu module on powerpc systems with a via-pmu (closes: Warty
+    #974).
+
+ -- Colin Watson <cjwatson@canonical.com>  Fri,  3 Sep 2004 03:35:28 +0100
+
+ddetect (1.03ubuntu1) warty; urgency=low
+
+  * Merge from Debian to get mac-io detection improvements.
+
+ -- Colin Watson <cjwatson@canonical.com>  Thu,  2 Sep 2004 14:51:54 +0100
+
 ddetect (1.03) unstable; urgency=low
 
   * Martin Michlmayr
@@ -2133,6 +3440,12 @@ ddetect (1.01) unstable; urgency=medium
     - Latvian (lv.po) by Aigars Mahinovs
 
  -- Joshua Kwan <joshk@triplehelix.org>  Mon, 23 Aug 2004 01:44:51 -0700
+
+ddetect (1.00ubuntu1) warty; urgency=low
+
+  * Remove FireWire Ethernet support. We'll be removing it from hotplug too.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Wed,  1 Sep 2004 17:46:06 +0100
 
 ddetect (1.00) unstable; urgency=low
 
@@ -3796,3 +5109,4 @@ ddetect (0.03) unstable; urgency=low
   * Initial Release.
 
  -- David Whedon <dwhedon@gordian.com>  Mon, 13 Nov 2000 23:46:39 -0800
+

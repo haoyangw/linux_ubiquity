@@ -28,7 +28,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: hw-detect@packages.debian.org\n"
-"POT-Creation-Date: 2010-06-01 22:47+0000\n"
+"POT-Creation-Date: 2014-02-13 18:42+0000\n"
 "PO-Revision-Date: 2013-11-18 21:15+0100\n"
 "Last-Translator: Judit Gyimesi <judit.gyimesi.x@gmail.com>\n"
 "Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
@@ -218,6 +218,45 @@ msgstr "Nem találtam particionálható adathordozót."
 #: ../disk-detect.templates:4001
 msgid "Please check that a hard disk is attached to this machine."
 msgstr "Kérem ellenőrizze, hogy valóban csatlakozik merevlemez ehhez a géphez!"
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:6001
+msgid "Activate MDADM containers (Intel/DDF RAID)?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:6001
+#, fuzzy
+msgid ""
+"One or more drives containing MDADM containers (Intel/DDF RAID) have been "
+"found.  Do you wish to activate these RAID devices?"
+msgstr ""
+"Soros ATA RAID beállításokat tartalmazó lemezek vannak a gépben. Szeretné "
+"aktiválni ezeket a RAID eszközöket?"
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:7001
+msgid "Activate Serial ATA RAID devices?"
+msgstr "Aktiválja a soros ATA RAID eszközöket?"
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:7001
+msgid ""
+"One or more drives containing Serial ATA RAID configurations have been "
+"found. Do you wish to activate these RAID devices?"
+msgstr ""
+"Soros ATA RAID beállításokat tartalmazó lemezek vannak a gépben. Szeretné "
+"aktiválni ezeket a RAID eszközöket?"
+
+#. Type: text
+#. Description
+#: ../disk-detect.templates:8001
+msgid "login to iSCSI targets"
+msgstr "Bejelentkezés iSCSI célokra"
 
 #. Type: text
 #. Description

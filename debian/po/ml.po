@@ -26,7 +26,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Debian Installer Level 1\n"
 "Report-Msgid-Bugs-To: hw-detect@packages.debian.org\n"
-"POT-Creation-Date: 2010-06-01 22:47+0000\n"
+"POT-Creation-Date: 2014-02-13 18:42+0000\n"
 "PO-Revision-Date: 2010-11-21 10:16+0530\n"
 "Last-Translator: Hrishikesh K B <hrishi.kb@gmail.com>\n"
 "Language-Team: Debian Malayalam <debian-l10n-malayalam@lists.debian.org>\n"
@@ -178,6 +178,40 @@ msgstr "വിഭജിക്കാവുന്ന മീഡിയയൊന്�
 #: ../disk-detect.templates:4001
 msgid "Please check that a hard disk is attached to this machine."
 msgstr "ഈ കമ്പ്യൂട്ടറില്‍ ഒരു ഹാര്‍ഡ് ഡിസ്‌ക്ക് ഘടിപ്പിച്ചിട്ടുണ്ടെന്നു് ഉറപ്പുവരുത്തുക."
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:6001
+msgid "Activate MDADM containers (Intel/DDF RAID)?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:6001
+msgid ""
+"One or more drives containing MDADM containers (Intel/DDF RAID) have been "
+"found.  Do you wish to activate these RAID devices?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:7001
+msgid "Activate Serial ATA RAID devices?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:7001
+msgid ""
+"One or more drives containing Serial ATA RAID configurations have been "
+"found. Do you wish to activate these RAID devices?"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../disk-detect.templates:8001
+msgid "login to iSCSI targets"
+msgstr ""
 
 #. Type: text
 #. Description

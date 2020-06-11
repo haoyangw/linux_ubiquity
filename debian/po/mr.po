@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: hw-detect@packages.debian.org\n"
-"POT-Creation-Date: 2010-06-01 22:47+0000\n"
+"POT-Creation-Date: 2014-02-13 18:42+0000\n"
 "PO-Revision-Date: 2010-06-06 18:37+0530\n"
 "Last-Translator: Sampada <sampadanakhare@gmail.com>\n"
 "Language-Team: Marathi, janabhaaratii, C-DAC, Mumbai, India "
@@ -168,6 +168,48 @@ msgstr "विभाजन करण्यायोग्य साठवणी�
 #: ../disk-detect.templates:4001
 msgid "Please check that a hard disk is attached to this machine."
 msgstr "कृपया हार्ड डिस्क मशिनला जोडली आहे का ते तपासा."
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:6001
+msgid "Activate MDADM containers (Intel/DDF RAID)?"
+msgstr ""
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:6001
+#, fuzzy
+#| msgid ""
+#| "One or more drives containing Serial ATA RAID configurations have been "
+#| "found. Do you wish to activate these RAID devices?"
+msgid ""
+"One or more drives containing MDADM containers (Intel/DDF RAID) have been "
+"found.  Do you wish to activate these RAID devices?"
+msgstr ""
+"एक किंवा अधिक सीरिअल एटीए रेड असलेल्या ड्राईव्हज सापडल्या आहेत. ह्या रेड ड्राईव्हज "
+"तुम्हाला सुरु करायच्या आहेत?"
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:7001
+msgid "Activate Serial ATA RAID devices?"
+msgstr "Serial ATA RAID उपकरणे सक्रिय करायचे का?"
+
+#. Type: boolean
+#. Description
+#: ../disk-detect.templates:7001
+msgid ""
+"One or more drives containing Serial ATA RAID configurations have been "
+"found. Do you wish to activate these RAID devices?"
+msgstr ""
+"एक किंवा अधिक सीरिअल एटीए रेड असलेल्या ड्राईव्हज सापडल्या आहेत. ह्या रेड ड्राईव्हज "
+"तुम्हाला सुरु करायच्या आहेत?"
+
+#. Type: text
+#. Description
+#: ../disk-detect.templates:8001
+msgid "login to iSCSI targets"
+msgstr "आइएससीएसआइ(iSCSI) उद्दिष्टांत प्रवेश करा"
 
 #. Type: text
 #. Description

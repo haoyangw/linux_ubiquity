@@ -11,6 +11,7 @@ _Description: Detecting disks and all other hardware
 
 Template: disk-detect/module_select
 Type: select
+Choices-C: continue, ${CHOICES-C}, none
 # :sl2:
 #flag:translate!:2
 #flag:comment:3
@@ -30,15 +31,33 @@ _Description: No partitionable media
  .
  Please check that a hard disk is attached to this machine.
 
-Template: disk-detect/dmraid/enable
-Type: boolean
-Default: false
-Description: for internal use; can be preseeded
- Check for the presence of Serial ATA RAID (dmraid) disks?
-
 Template: disk-detect/multipath/enable
 Type: boolean
-Default: false
+Default: #MULTIPATH_DETECT#
 Description: for internal use; can be preseeded
  Check for the presence of multipath devices?
 
+Template: disk-detect/activate_mdadm
+Type: boolean
+Default: true
+_Description: Activate MDADM containers (Intel/DDF RAID)?
+ One or more drives containing MDADM containers (Intel/DDF RAID) have
+ been found.  Do you wish to activate these RAID devices?
+
+Template: disk-detect/activate_dmraid
+Type: boolean
+Default: true
+_Description: Activate Serial ATA RAID devices?
+ One or more drives containing Serial ATA RAID configurations have been found.
+ Do you wish to activate these RAID devices?
+
+Template: disk-detect/iscsi_choice
+Type: text
+_Description: login to iSCSI targets
+
+Template: disk-detect/ibft/enable
+Type: boolean
+Default: false
+Description: for internal use; can be preseeded
+ Check for the presence of iSCSI devices with
+ the iSCSI Boot Firmware Table (iBFT)?

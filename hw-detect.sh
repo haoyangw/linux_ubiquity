@@ -90,7 +90,7 @@ load_module() {
 	echo 0 > /proc/sys/kernel/printk
 
 	devs="$(snapshot_devs)"
-	if log-output -t hw-detect modprobe -v "$module"; then
+	if log-output -t hw-detect modprobe -v -b "$module"; then
 		olddevs="$devs"
 		devs="$(snapshot_devs)"
 		newdevs="$(compare_devs "$olddevs" "$devs")"
@@ -109,7 +109,7 @@ load_module() {
 		log "Error loading '$module'"
 		if [ "$module" != floppy ] && [ "$module" != ide-floppy ] && \
 		   [ "$module" != ide-cd ] && [ "$module" != ide-generic ]; then
-			db_subst hw-detect/modprobe_error CMD_LINE_PARAM "modprobe -v $module"
+			db_subst hw-detect/modprobe_error CMD_LINE_PARAM "modprobe -v -b $module"
 			db_input medium hw-detect/modprobe_error || [ $? -eq 30 ]
 			db_go
 		fi
@@ -368,21 +368,6 @@ if ! is_not_loaded ohci1394 || ! is_not_loaded firewire-ohci; then
 		fi
 	fi
 	db_progress STEP $OTHER_STEPSIZE
-
-	# also try to enable firewire ethernet (The right way to do this is
-	# really to catch the hotplug events from the kernel.)
-	if is_not_loaded eth1394; then
-		if is_available eth1394; then
-			db_subst hw-detect/load_progress_step CARDNAME "FireWire ethernet support"
-			db_subst hw-detect/load_progress_step MODULE "eth1394"
-			db_progress INFO hw-detect/load_progress_step
-			load_module eth1394 "FireWire ethernet"
-			# do not call register-module; udev/hotplug will load it
-			# on the installed system
-		else
-			missing_module eth1394 "FireWire ethernet"
-		fi
-	fi
 fi
 
 apply_pcmcia_resource_opts() {
@@ -504,6 +489,11 @@ fi
 # Install eject?
 if [ -n "$(list-devices cd; list-devices maybe-usb-floppy)" ]; then
 	apt-install eject || true
+fi
+
+# Install opeal-prd for OpenPOWER machines LP: #1555904
+if [ -d /sys/firmware/devicetree/base/ibm,opal/diagnostics ]; then
+	apt-install opal-prd || true
 fi
 
 # Install optimised libc based on CPU type
