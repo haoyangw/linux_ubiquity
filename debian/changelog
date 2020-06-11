@@ -1,3 +1,30 @@
+partman-efi (84ubuntu1) groovy; urgency=low
+
+  * Merge from Debian unstable.  Remaining changes:
+    - check.d/efi: Make sure we block on a missing EFI partition no matter what
+      architecture, not just for ia64. One could attempt to install on EFI x86
+      and will need an ESP to be able to install GRUB. (LP: #1803031)
+    - debian/partman-efi.templates: Make the no_efi template clearer, so that it
+      clearly explains why an EFI System partition is important.
+    - Clean-up leftover checks for the no longer used ignore_uefi file.
+    - Save the number of ESPs found to /var/lib/partman/efi_esp_count for
+      partman-auto. (LP: #1766945)
+    - Do not ask the user about forcing UEFI installation if there are BIOS
+      compatibility mode installed systems as those will still be bootable from
+      grub if we proceed in UEFI mode.  (LP: #1668148)
+    - debian/partman-efi.templates: remove the partman-efi/non_efi_system
+      template as we no longer need it.
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      kernels now.
+    - Require partman-base >= 129 to support a null value for the name.
+    - Only force an EFI system partition on ia64.
+    - Allow x86/macs booted in legacy mode to use EFI System partitions.
+
+  * Always init EFI mode, irrespective if booted in EFI or legacy
+    mode. LP: #1847721
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 26 May 2020 21:02:35 +0100
+
 partman-efi (84) unstable; urgency=medium
 
   * Team upload
@@ -131,6 +158,50 @@ partman-efi (72) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 27 Jan 2016 20:04:41 +0100
 
+partman-efi (71ubuntu5) disco; urgency=medium
+
+  * check.d/efi: Make sure we block on a missing EFI partition no matter what
+    architecture, not just for ia64. One could attempt to install on EFI x86
+    and will need an ESP to be able to install GRUB. (LP: #1803031)
+  * debian/partman-efi.templates: Make the no_efi template clearer, so that it
+    clearly explains why an EFI System partition is important.
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Fri, 08 Feb 2019 17:04:09 -0500
+
+partman-efi (71ubuntu4) cosmic; urgency=medium
+
+  * Clean-up leftover checks for the no longer used ignore_uefi file.
+
+ -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Tue, 03 Jul 2018 18:18:17 +0200
+
+partman-efi (71ubuntu3) cosmic; urgency=medium
+
+  * Save the number of ESPs found to /var/lib/partman/efi_esp_count for
+    partman-auto. (LP: #1766945)
+
+ -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Wed, 27 Jun 2018 16:41:25 +0200
+
+partman-efi (71ubuntu2) bionic; urgency=medium
+
+  * Do not ask the user about forcing UEFI installation if there are BIOS
+    compatibility mode installed systems as those will still be bootable from
+    grub if we proceed in UEFI mode.  (LP: #1668148)
+  * debian/partman-efi.templates: remove the partman-efi/non_efi_system
+    template as we no longer need it.
+
+ -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Wed, 28 Mar 2018 18:16:17 +0200
+
+partman-efi (71ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      kernels now.
+    - Require partman-base >= 129 to support a null value for the name.
+    - Only force an EFI system partition on ia64.
+    - Allow x86/macs booted in legacy mode to use EFI System partitions.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Wed, 23 Dec 2015 11:00:33 -0500
+
 partman-efi (71) unstable; urgency=medium
 
   [ Updated translations ]
@@ -194,6 +265,32 @@ partman-efi (63) unstable; urgency=low
   * Korean (ko.po) by Changwoo Ryu
 
  -- Christian Perrier <bubulle@debian.org>  Tue, 10 Feb 2015 06:58:06 +0100
+
+partman-efi (62ubuntu3) xenial; urgency=medium
+
+  * Follow partman-auto/disk to reuse the ESP. (LP: #1512589) 
+
+ -- Shih-Yuan Lee (FourDollars) <sylee@canonical.com>  Tue, 03 Nov 2015 14:51:37 +0800
+
+partman-efi (62ubuntu2) vivid; urgency=medium
+
+  * Honor preseeding of partman-efi/non_efi_system (and/or don't ask for it
+    again if the user has already responded).
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Wed, 15 Apr 2015 17:53:39 -0500
+
+partman-efi (62ubuntu1) vivid; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      kernels now.
+    - Require partman-base >= 129 to support a null value for the name.
+    - Only force an EFI system partition on ia64.
+  * Allow x86/macs booted in legacy mode to use EFI System partitions.
+  * Avoid false warning about being in EFI mode on x86/macs booted in
+    legacy mode.
+
+ -- dann frazier <dannf@ubuntu.com>  Mon, 02 Feb 2015 19:01:37 -0700
 
 partman-efi (62) unstable; urgency=low
 
@@ -562,6 +659,69 @@ partman-efi (26) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 16 Jun 2012 07:50:32 +0200
 
+partman-efi (25ubuntu7) vivid; urgency=medium
+
+  * fstab.d/efi: force umask in mount options to ensure directory never
+    ends up with incorrect permissions. (LP: #1390183)
+
+ -- Marc Deslauriers <marc.deslauriers@ubuntu.com>  Tue, 18 Nov 2014 08:39:09 -0500
+
+partman-efi (25ubuntu6) trusty; urgency=low
+
+  * Use mkfs.fat rather than mkdosfs if it exists (LP: #1257702).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 04 Dec 2013 14:36:21 +0000
+
+partman-efi (25ubuntu5) saucy; urgency=low
+
+  * Pass "-s 1" to mkdosfs if the logical sector size is not equal to 512
+    bytes, since mkdosfs has trouble with cluster calculations otherwise
+    (LP: #1065281).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 18 Sep 2013 13:54:58 +0100
+
+partman-efi (25ubuntu4) raring; urgency=low
+
+  * Depend on dosfstools-udeb for the changes in 25ubuntu3.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 18 Jan 2013 18:54:03 +0000
+
+partman-efi (25ubuntu3) raring; urgency=low
+
+  * Use mkdosfs to create FAT filesystems, since libparted cannot handle
+    doing that on non-512-sector disks (LP: #1065281).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 18 Jan 2013 18:51:51 +0000
+
+partman-efi (25ubuntu2) quantal; urgency=low
+
+  * check.d/efi: Fix parsing bug in code to find the EFI System Partition
+    size, spotted by Steve McIntyre.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 17 Sep 2012 18:59:44 +0100
+
+partman-efi (25ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - choose_method/efi/do_option: Make sure no mountpoint is set.
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      kernels now.
+    - Require partman-base >= 129 to support a null value for the name.
+    - Automatically mount the first method=efi filesystem we see on
+      /boot/efi.
+    - On x86 architectures, create EFI system partitions using FAT32 rather
+      than FAT16, and require newly-created ones to have a minimum size of
+      34091008 bytes.
+    - Never format EFI system partitions that already contain a filesystem.
+  * Detect existing EFI system partitions more reliably on GPT partition
+    tables (LP: #972122, #900245).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Apr 2012 15:06:07 +0100
+
 partman-efi (25) unstable; urgency=low
 
   [ Updated translations ]
@@ -585,6 +745,40 @@ partman-efi (25) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Thu, 15 Mar 2012 15:01:44 -0300
 
+partman-efi (24ubuntu3) precise; urgency=low
+
+  * On x86 architectures, create EFI system partitions using FAT32 rather
+    than FAT16, and require newly-created ones to have a minimum size of
+    34091008 bytes, experimentally verified as the minimum libparted will
+    accept (LP: #811485).
+  * Never format EFI system partitions that already contain a filesystem
+    (LP: #769669).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 14 Mar 2012 14:31:13 +0000
+
+partman-efi (24ubuntu2) oneiric; urgency=low
+
+  * Be case insensitive on matching the name EFI System Partition when 
+    detecting existing EFI system partitions.
+
+ -- Mario Limonciello <Mario_Limonciello@Dell.com>  Mon, 15 Aug 2011 18:24:38 +0800
+
+partman-efi (24ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - choose_method/efi/do_option: Make sure no mountpoint is set.
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      kernels now.
+    - Require partman-base >= 129 to support a null value for the name.
+    - Automatically mount the first method=efi filesystem we see on
+      /boot/efi.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 04 May 2011 00:17:35 +0100
+
 partman-efi (24) unstable; urgency=low
 
   [ Updated translations ]
@@ -602,6 +796,22 @@ partman-efi (24) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 30 Apr 2011 12:28:48 +0200
 
+partman-efi (23ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - choose_method/efi/do_option: Make sure no mountpoint is set.
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      kernels now.
+    - Require partman-base >= 129 to support a null value for the name.
+    - Automatically mount the first method=efi filesystem we see on
+      /boot/efi.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 26 Jan 2011 14:47:11 +0000
+
 partman-efi (23) unstable; urgency=low
 
   [ Updated translations ]
@@ -609,6 +819,22 @@ partman-efi (23) unstable; urgency=low
   * Sinhala (si.po) by Danishka Navin
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 24 Dec 2010 20:25:29 -0200
+
+partman-efi (22ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - choose_method/efi/do_option: Make sure no mountpoint is set.
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      kernels now.
+    - Require partman-base >= 129 to support a null value for the name.
+    - Automatically mount the first method=efi filesystem we see on
+      /boot/efi.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Nov 2010 11:20:13 +0000
 
 partman-efi (22) unstable; urgency=low
 
@@ -629,6 +855,23 @@ partman-efi (22) unstable; urgency=low
   * Telugu (te.po) by Arjuna Rao Chavala
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 12 Nov 2010 10:40:28 -0200
+
+partman-efi (21ubuntu1) maverick; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - choose_method/efi/do_option: Make sure no mountpoint is set.
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      kernels now.
+    - Require partman-base >= 129 to support a null value for the name.
+  * Automatically mount the first method=efi filesystem we see on /boot/efi.
+    (This replaces previous code in partman-basicfilesystems, which didn't
+    work since method=efi partitions don't have an acting_filesystem.)
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 03 Sep 2010 13:42:45 +0100
 
 partman-efi (21) unstable; urgency=low
 
@@ -661,6 +904,30 @@ partman-efi (21) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 11 Jul 2010 19:09:59 +0200
 
+partman-efi (20ubuntu2) maverick; urgency=low
+
+  * Drop lpia support.
+  * Only create a fat32 partition on Intel Macs; other compliant EFI
+    implementations should (as I read it) be able to cope with fat16, and
+    the 256MB minimum size of fat32 is inconvenient.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 11 Jun 2010 00:54:08 +0100
+
+partman-efi (20ubuntu1) karmic; urgency=low
+
+  * Resynchronize with Debian.  Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - choose_method/efi/do_option: Make sure no mountpoint is set.
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      kernels now
+    - Also support lpia
+  * Require partman-base >= 129 to support a null value for the name.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Wed, 24 Jun 2009 15:34:48 +0100
+
 partman-efi (20) unstable; urgency=low
 
   [ Christian Perrier ]
@@ -689,6 +956,21 @@ partman-efi (19) unstable; urgency=high
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 09 Jan 2009 07:59:28 +0100
 
+partman-efi (18ubuntu1) intrepid; urgency=low
+
+  [ Emmet Hikory ]
+  * Resynchronise with Debian. Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - choose_method/efi/do_option: Make sure no mountpoint is set.
+    - Remove efi-modules dependency; it seems to be built into Ubuntu
+      intrepid kernels now
+  * Also support lpia
+
+ -- Evan Dandrea <evand@ubuntu.com>  Wed, 08 Oct 2008 03:22:41 -0400
+
 partman-efi (18) unstable; urgency=low
 
   [ Updated translations ]
@@ -706,6 +988,24 @@ partman-efi (18) unstable; urgency=low
   * Serbian (sr.po) by Veselin Mijušković
 
  -- Otavio Salvador <otavio@debian.org>  Sun, 21 Sep 2008 21:11:08 -0300
+
+partman-efi (17ubuntu2) intrepid; urgency=low
+
+  * Remove efi-modules dependency; it seems to be built into Ubuntu intrepid
+    kernels now.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 20 Aug 2008 10:56:12 +0100
+
+partman-efi (17ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - choose_method/efi/do_option: Make sure no mountpoint is set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 19 May 2008 14:31:13 +0200
 
 partman-efi (17) unstable; urgency=low
 
@@ -742,6 +1042,17 @@ partman-efi (15) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Sat, 29 Dec 2007 22:13:31 +0100
 
+partman-efi (14ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - choose_method/efi/do_option: Make sure no mountpoint is set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Dec 2007 11:28:33 +0000
+
 partman-efi (14) unstable; urgency=low
 
   [ Colin Watson ]
@@ -768,6 +1079,24 @@ partman-efi (14) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed, 05 Dec 2007 13:20:33 +0100
 
+partman-efi (13ubuntu2) gutsy; urgency=low
+
+  * init.d/efi: Fix reversed logic affecting ia64 systems (LP: #137501).
+  * choose_method/efi/do_option: Make sure no mountpoint is set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 06 Sep 2007 11:43:48 +0100
+
+partman-efi (13ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Automatically use existing EFI system partitions on Intel Macs as EFI
+      boot partitions.
+    - Create fat32 EFI partitions with the name "EFI System Partition" by
+      default on Intel Macs.
+    - Move sanity-checking scripts from finish.d to check.d.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 14 May 2007 12:07:44 +0100
+
 partman-efi (13) unstable; urgency=low
 
   [ Updated translations ]
@@ -793,6 +1122,31 @@ partman-efi (12) unstable; urgency=low
   * Slovenian (sl.po) by Matej Kovačič
 
  -- Frans Pop <fjp@debian.org>  Wed, 31 Jan 2007 17:51:57 +0100
+
+partman-efi (11ubuntu3) feisty; urgency=low
+
+  * Remove gptsync code; parted does this itself now as of version
+    1.7.1-3ubuntu3.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  7 Mar 2007 12:57:39 +0000
+
+partman-efi (11ubuntu2) feisty; urgency=low
+
+  * Move sanity-checking scripts from finish.d to check.d.
+  * Set maintainer to ubuntu-installer@lists.ubuntu.com.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 20 Feb 2007 20:54:54 +0000
+
+partman-efi (11ubuntu1) feisty; urgency=low
+
+  * On Intel Macs, depend on gptsync-udeb and run gptsync on changed devices
+    after committing changes.
+  * Automatically use existing EFI system partitions on Intel Macs as EFI
+    boot partitions (LP: #38225).
+  * Create fat32 EFI partitions with the name "EFI System Partition" by
+    default on Intel Macs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 17 Jan 2007 13:58:59 +0000
 
 partman-efi (11) unstable; urgency=low
 
@@ -993,3 +1347,4 @@ partman-efi (1) unstable; urgency=high
       partitioning, which will cause the boot loader install to fail.
 
  -- dann frazier <dannf@dannf.org>  Wed, 11 Aug 2004 03:45:10 -0600
+

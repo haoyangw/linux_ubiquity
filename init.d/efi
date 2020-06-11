@@ -3,32 +3,8 @@
 # This script sets method "efi" for all fat16/fat32 partitions that
 # have the bootable flag set.
 
-ARCH="$(archdetect)"
-
-# Give the kernel a chance to create /proc/efi if appropriate.
-modprobe efivars >/dev/null 2>&1 || true
-
-in_efi_mode() {
-    [ -d /proc/efi ] || [ -d /sys/firmware/efi ]
-}
-
-if in_efi_mode; then
-	> /var/lib/partman/efi
-else
-	case $ARCH in
-	    i386/mac|amd64/mac)
-		# Intel Macs have an EFI partition, regardless of
-		# whether we're currently booted using BIOS
-		# compatibility or not (if we are, we won't be able to
-		# talk to EFI directly).
-		> /var/lib/partman/efi
-		;;
-	    *)
-		rm -f /var/lib/partman/efi
-		exit 0
-		;;
-	esac
-fi
+# It's 2020, always create ESP
+> /var/lib/partman/efi
 
 . /lib/partman/lib/base.sh
 
@@ -90,19 +66,4 @@ done
 
 log "Found $NUM_ESP ESPs, $NUM_NO non-ESPs"
 
-if in_efi_mode && [ $NUM_ESP = 0 ] && [ $NUM_NO -gt 0 ]; then
-	case $ARCH in
-		i386/*|amd64/*)
-			db_input critical partman-efi/non_efi_system || true
-			db_go || exit 1
-			db_fset partman-efi/non_efi_system seen true
-			db_get partman-efi/non_efi_system
-			if [ "$RET" = false ]; then
-				log "User chose to ignore UEFI"
-				touch /var/lib/partman/ignore_uefi
-			else
-				log "User chose to continue in UEFI mode"
-			fi
-		;;
-	esac
-fi
+echo $NUM_ESP >/var/lib/partman/efi_esp_count

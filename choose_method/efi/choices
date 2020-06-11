@@ -5,13 +5,7 @@
 dev=$1
 id=$2
 
-if [ ! -d /proc/efi ] && [ ! -d /sys/firmware/efi ]; then
-	exit 0
-fi
-
-if [ -f /var/lib/partman/ignore_uefi ]; then
-	exit 0
-fi
+[ -e /var/lib/partman/efi ] || exit 0
 
 db_metaget partman-efi/text/efi description
 

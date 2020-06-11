@@ -3,9 +3,7 @@
 # This script removes the efi flag for partitions whose method is not
 # efi and sets it for partition whose method is efi
 
-if [ ! -d /proc/efi ] && [ ! -d /sys/firmware/efi ]; then
-	exit 0
-fi
+[ -e /var/lib/partman/efi ] || exit 0
 
 . /lib/partman/lib/base.sh
 
