@@ -13,8 +13,12 @@ case $TYPE in
 	# USB is not supported on hurd
         exit 0
         ;;
+    mmc-partition)
+        # MMC is not supported on hurd
+        exit 0
+        ;;
     *)
-	echo "Usage: $0 cd|disk|partition|floppy|maybe-usb-floppy|usb-partition" >&2
+	echo "Usage: $0 cd|disk|partition|floppy|maybe-usb-floppy|usb-partition|mmc-partition" >&2
 	exit 2
         ;;
 esac

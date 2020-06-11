@@ -11,7 +11,6 @@ vga=normal initrd=/install.386/initrd.gz -- BOOT_IMAGE=/install.386/vmlinuz
 video=vesa:ywrap,mtrr vga=788 initrd=/install.386/igtk/initrd.gz -- BOOT_IMAGE=/install.386/vmlinuz priority=medium
 
 vga=normal initrd=/install.386/initrd.gz -- BOOT_IMAGE=/install.386/vmlinuz vga=788
-vga=788
 
 vga=normal initrd=/install.386/initrd.gz -- BOOT_IMAGE=/install.386/vmlinuz DEBIAN_FRONTEND=newt
 

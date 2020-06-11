@@ -1,3 +1,22 @@
+debian-installer-utils (1.124ubuntu1) bionic; urgency=low
+
+  * Merge from Debian unstable.  Remaining changes:
+    - Make sure udevd internal state is up-to-date before calling trigger
+    & settle. This insures that newly anna-installed udev rules and kernel
+    modules are loaded by udevd for correct processing of the udev rules.
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+    - log-output: Always install a no-op SIGCHLD handler, in case the
+      subsidiary process starts a daemon which does not fully disconnect its
+      standard file descriptors.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 17 Jan 2018 10:23:13 +0000
+
 debian-installer-utils (1.124) unstable; urgency=medium
 
   [ Updated translations ]
@@ -75,6 +94,31 @@ debian-installer-utils (1.114) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 14 Feb 2016 08:08:37 +0100
 
+debian-installer-utils (1.113ubuntu2) artful; urgency=medium
+
+  * Make sure udevd internal state is up-to-date before calling trigger &
+    settle. This insures that newly anna-installed udev rules and kernel
+    modules are loaded by udevd for correct processing of the udev
+    rules. LP: #1714505.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Sun, 17 Sep 2017 00:41:44 +0100
+
+debian-installer-utils (1.113ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+    - log-output: Always install a no-op SIGCHLD handler, in case the
+      subsidiary process starts a daemon which does not fully disconnect its
+      standard file descriptors.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Wed, 23 Dec 2015 15:15:15 -0500
+
 debian-installer-utils (1.113) unstable; urgency=high
 
   * Add support for NVMe devices (Closes: #799117). Thanks to Mario
@@ -102,6 +146,22 @@ debian-installer-utils (1.110) unstable; urgency=low
   * Danish (da.po) by Joe Hansen
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 08 Mar 2015 07:42:06 +0100
+
+debian-installer-utils (1.109ubuntu1) vivid; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+    - log-output: Always install a no-op SIGCHLD handler, in case the
+      subsidiary process starts a daemon which does not fully disconnect its
+      standard file descriptors.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 18 Nov 2014 15:34:00 +0000
 
 debian-installer-utils (1.109) unstable; urgency=medium
 
@@ -138,6 +198,19 @@ debian-installer-utils (1.106) unstable; urgency=high
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 25 Feb 2014 00:12:49 +0000
 
+debian-installer-utils (1.105ubuntu1) trusty; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 12 Feb 2014 12:21:39 +0000
+
 debian-installer-utils (1.105) unstable; urgency=medium
 
   * Use debian-installer/allow_unauthenticated_ssl to imply wget
@@ -146,6 +219,19 @@ debian-installer-utils (1.105) unstable; urgency=medium
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 12 Feb 2014 11:39:54 +0000
 
+debian-installer-utils (1.104ubuntu1) trusty; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Feb 2014 18:51:39 +0000
+
 debian-installer-utils (1.104) unstable; urgency=medium
 
   * Add HTTPS support to fetch-url, which will only work if d-i has been
@@ -153,6 +239,22 @@ debian-installer-utils (1.104) unstable; urgency=medium
     overloaded to imply the --no-check-certificate option (LP: #833994).
 
  -- Colin Watson <cjwatson@debian.org>  Mon, 10 Feb 2014 18:40:11 +0000
+
+debian-installer-utils (1.103ubuntu1) trusty; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+  * Drop Ubuntu delta to use /proc/self/fd/4 rather than /dev/fd/4 in
+    fetch-url-methods/http.  udevd reliably creates the /dev/fd symlink
+    these days.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 07 Feb 2014 17:26:21 +0000
 
 debian-installer-utils (1.103) unstable; urgency=medium
 
@@ -181,6 +283,24 @@ debian-installer-utils (1.101) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 08 Nov 2013 22:39:00 +0100
 
+debian-installer-utils (1.100ubuntu1) trusty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+    - log-output: Always install a no-op SIGCHLD handler, in case the
+      subsidiary process starts a daemon which does not fully disconnect its
+      standard file descriptors.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 28 Oct 2013 14:57:16 -0700
+
 debian-installer-utils (1.100) unstable; urgency=low
 
   [ Colin Watson ]
@@ -196,6 +316,24 @@ debian-installer-utils (1.99) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 06 Sep 2013 22:37:43 +0200
 
+debian-installer-utils (1.98ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+    - log-output: Always install a no-op SIGCHLD handler, in case the
+      subsidiary process starts a daemon which does not fully disconnect its
+      standard file descriptors.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 23 Jul 2013 00:09:42 +0100
+
 debian-installer-utils (1.98) unstable; urgency=low
 
   [ Joey Hess ]
@@ -208,6 +346,24 @@ debian-installer-utils (1.98) unstable; urgency=low
   * Set Vcs-* to canonical format.
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 13 Jul 2013 14:19:06 +0200
+
+debian-installer-utils (1.97ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+    - log-output: Always install a no-op SIGCHLD handler, in case the
+      subsidiary process starts a daemon which does not fully disconnect its
+      standard file descriptors.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 22 May 2013 17:10:46 +0100
 
 debian-installer-utils (1.97) unstable; urgency=low
 
@@ -229,12 +385,48 @@ debian-installer-utils (1.96) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 12 May 2013 12:39:01 +0200
 
+debian-installer-utils (1.95ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+    - log-output: Always install a no-op SIGCHLD handler, in case the
+      subsidiary process starts a daemon which does not fully disconnect its
+      standard file descriptors.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 28 Apr 2013 15:24:04 +0100
+
 debian-installer-utils (1.95) unstable; urgency=low
 
   [ Updated translations ]
   * Romanian (ro.po) by Ioan Eugen Stan
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 30 Mar 2013 14:42:37 +0100
+
+debian-installer-utils (1.94ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+    - log-output: Always install a no-op SIGCHLD handler, in case the
+      subsidiary process starts a daemon which does not fully disconnect its
+      standard file descriptors.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 20 Dec 2012 13:33:21 +0000
 
 debian-installer-utils (1.94) unstable; urgency=low
 
@@ -245,6 +437,25 @@ debian-installer-utils (1.94) unstable; urgency=low
   * Catalan (ca.po) by Jordi Mallach
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 10 Dec 2012 07:22:27 +0100
+
+debian-installer-utils (1.93ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices:
+      + New "mmc-partition" type for detecting partitions on MMC devices.
+      + Make sure we also detect platform-omap MMCs.
+      + Don't return entries for extended partitions.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+    - log-output: Always install a no-op SIGCHLD handler, in case the
+      subsidiary process starts a daemon which does not fully disconnect its
+      standard file descriptors.
+    - Use dpkg-buildflags.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 03 Dec 2012 17:11:48 +0000
 
 debian-installer-utils (1.93) unstable; urgency=low
 
@@ -267,6 +478,54 @@ debian-installer-utils (1.92) unstable; urgency=low
   * Replace XC-Package-Type by package-Type.
 
  -- Christian Perrier <bubulle@debian.org>  Tue, 07 Aug 2012 21:59:19 +0200
+
+debian-installer-utils (1.91ubuntu6) raring; urgency=low
+
+  * Cherry-pick from trunk:
+    - Use dpkg-buildflags.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 22 Nov 2012 02:39:14 +0000
+
+debian-installer-utils (1.91ubuntu5) quantal-proposed; urgency=low
+
+  * prevent list-devices-linux from returning entries for extended partitions
+    (ID_PART_ENTRY_TYPE 0x5,0xf and 0x85) (LP: #1028905)
+
+ -- Oliver Grawert <ogra@ubuntu.com>  Thu, 27 Sep 2012 13:11:57 +0200
+
+debian-installer-utils (1.91ubuntu4) quantal; urgency=low
+
+  * Remove unnecessary sourcing of preseed.sh from fetch-url (LP: #1049535).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 14 Sep 2012 12:28:43 +0100
+
+debian-installer-utils (1.91ubuntu3) quantal; urgency=low
+
+  * make sure we also detect platform-omap MMCs
+
+ -- Oliver Grawert <ogra@ubuntu.com>  Fri, 20 Jul 2012 19:29:57 +0200
+
+debian-installer-utils (1.91ubuntu2) quantal; urgency=low
+
+  * log-output: Always install a no-op SIGCHLD handler, in case the
+    subsidiary process starts a daemon which does not fully disconnect its
+    standard file descriptors (LP: #1021293).  See also the changelog for
+    1.36ubuntu2.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 20 Jul 2012 17:12:34 +0100
+
+debian-installer-utils (1.91ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 21 Jun 2012 10:19:39 +0100
 
 debian-installer-utils (1.91) unstable; urgency=low
 
@@ -300,12 +559,46 @@ debian-installer-utils (1.90) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 14 Jun 2012 22:15:49 +0200
 
+debian-installer-utils (1.89ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 02 May 2012 12:17:11 +0100
+
 debian-installer-utils (1.89) unstable; urgency=low
 
   [ Scott Moser ]
   * Add --quiet to dpkg-divert calls in chroot_setup (LP: #912431).
 
  -- Colin Watson <cjwatson@debian.org>  Fri, 06 Jan 2012 12:19:04 +0000
+
+debian-installer-utils (1.88ubuntu2) precise; urgency=low
+
+  [ Scott Moser ]
+  * Add --quiet to dpkg-divert calls in chroot_setup (LP: #912431).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 06 Jan 2012 12:19:21 +0000
+
+debian-installer-utils (1.88ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian (diversion change fixes LP: #900526).
+    Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 04 Jan 2012 14:36:47 +0000
 
 debian-installer-utils (1.88) unstable; urgency=low
 
@@ -318,6 +611,19 @@ debian-installer-utils (1.88) unstable; urgency=low
   * Kannada (kn.po) by Prabodh C P
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 04 Jan 2012 13:37:09 +0000
+
+debian-installer-utils (1.87ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 11 Nov 2011 12:42:31 +0000
 
 debian-installer-utils (1.87) unstable; urgency=low
 
@@ -334,6 +640,19 @@ debian-installer-utils (1.86) unstable; urgency=high
   * Hebrew (he.po) by Lior Kaplan
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 27 Oct 2011 17:45:21 +0100
+
+debian-installer-utils (1.85ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 18 Oct 2011 18:17:38 +0100
 
 debian-installer-utils (1.85) unstable; urgency=low
 
@@ -363,6 +682,19 @@ debian-installer-utils (1.85) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 27 Sep 2011 18:12:05 +0100
 
+debian-installer-utils (1.84ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 26 May 2011 16:29:22 +0100
+
 debian-installer-utils (1.84) unstable; urgency=low
 
   [ Samuel Thibault ]
@@ -373,6 +705,19 @@ debian-installer-utils (1.84) unstable; urgency=low
     latter exists.
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 26 May 2011 14:20:35 +0100
+
+debian-installer-utils (1.83ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 03 May 2011 11:39:44 +0100
 
 debian-installer-utils (1.83) unstable; urgency=low
 
@@ -396,6 +741,19 @@ debian-installer-utils (1.83) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 22 Apr 2011 22:40:45 +0200
 
+debian-installer-utils (1.82ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 05 Jan 2011 13:45:40 +0000
+
 debian-installer-utils (1.82) unstable; urgency=low
 
   [ Updated translations ]
@@ -405,6 +763,19 @@ debian-installer-utils (1.82) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 24 Dec 2010 19:52:53 -0200
 
+debian-installer-utils (1.81ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 13 Nov 2010 13:40:06 +0000
+
 debian-installer-utils (1.81) unstable; urgency=low
 
   [ Updated translations ]
@@ -412,6 +783,19 @@ debian-installer-utils (1.81) unstable; urgency=low
   * Catalan (ca.po) by Jordi Mallach
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 12 Nov 2010 15:21:32 -0200
+
+debian-installer-utils (1.80ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 15 Oct 2010 11:58:35 +0100
 
 debian-installer-utils (1.80) unstable; urgency=low
 
@@ -435,6 +819,19 @@ debian-installer-utils (1.80) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by YunQiang Su
 
  -- Otavio Salvador <otavio@debian.org>  Thu, 14 Oct 2010 12:00:27 -0300
+
+debian-installer-utils (1.79ubuntu1) maverick; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 23 Aug 2010 14:21:53 +0100
 
 debian-installer-utils (1.79) unstable; urgency=low
 
@@ -476,6 +873,19 @@ debian-installer-utils (1.78) unstable; urgency=low
 
  -- Aurelien Jarno <aurel32@debian.org>  Sun, 22 Aug 2010 19:27:27 +0200
 
+debian-installer-utils (1.77ubuntu1) maverick; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 20 Aug 2010 01:54:38 +0100
+
 debian-installer-utils (1.77) unstable; urgency=low
 
   [ Updated translations ]
@@ -513,6 +923,19 @@ debian-installer-utils (1.76) unstable; urgency=low
   * Ukrainian (uk.po) by Eugeniy Meshcheryakov
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 06 Jul 2010 11:30:19 +0100
+
+debian-installer-utils (1.75ubuntu1) maverick; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - user-params: Don't propagate vga=*, break=*, *-ubiquity, or
+      noninteractive to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 21 May 2010 16:57:48 +0100
 
 debian-installer-utils (1.75) unstable; urgency=low
 
@@ -572,6 +995,48 @@ debian-installer-utils (1.73) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed, 23 Dec 2009 00:21:43 +0100
 
+debian-installer-utils (1.72ubuntu5) lucid; urgency=low
+
+  * Backport from trunk:
+    - list-devices: Consider virtio devices as disks (LP: #568143).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 23 Apr 2010 00:07:00 +0100
+
+debian-installer-utils (1.72ubuntu4) lucid; urgency=low
+
+  * user-params: Skip *-ubiquity and noninteractive command line options,
+    only used on the live CD.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 12 Feb 2010 16:04:35 +0000
+
+debian-installer-utils (1.72ubuntu3) lucid; urgency=low
+
+  * Backport from trunk:
+    - list-devices: Don't fall over if dmraid fails (thanks, Joel Ebel;
+      LP: #514595).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 04 Feb 2010 11:27:40 -0800
+
+debian-installer-utils (1.72ubuntu2) lucid; urgency=low
+
+  * Backport from trunk:
+    - list-devices: Add support for dmraid disks and partitions.  Exclude
+      disks and partitions that are already part of a dmraid set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 27 Jan 2010 16:42:07 +0000
+
+debian-installer-utils (1.72ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 15 Nov 2009 17:38:02 -0600
+
 debian-installer-utils (1.72) unstable; urgency=low
 
   [ Colin Watson ]
@@ -621,6 +1086,19 @@ debian-installer-utils (1.72) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Sun, 15 Nov 2009 23:27:59 +0000
 
+debian-installer-utils (1.71ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "usb-partition" type for detecting partitions on USB
+      drives; new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Thu, 12 Nov 2009 03:21:30 -0800
+
 debian-installer-utils (1.71) unstable; urgency=low
 
   [ Luca Favatella ]
@@ -628,6 +1106,26 @@ debian-installer-utils (1.71) unstable; urgency=low
   * Make di-utils-terminfo Architecture: any to avoid size increase.
 
  -- Colin Watson <cjwatson@debian.org>  Sat, 18 Jul 2009 20:58:07 +0200
+
+debian-installer-utils (1.70ubuntu2) karmic; urgency=low
+
+  * list-devices: also allow platform-mxsdhci and platform-orion-ehci as
+    ID_PATH for mmc devices.
+
+ -- Loïc Minier <loic.minier@ubuntu.com>  Tue, 06 Oct 2009 23:03:39 +0100
+
+debian-installer-utils (1.70ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "usb-partition" type for detecting partitions on USB
+      drives; new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 07 Jul 2009 12:52:08 +0100
 
 debian-installer-utils (1.70) unstable; urgency=low
 
@@ -643,6 +1141,19 @@ debian-installer-utils (1.70) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Fri, 03 Jul 2009 14:26:17 +0100
 
+debian-installer-utils (1.69ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "usb-partition" type for detecting partitions on USB
+      drives; new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Jun 2009 17:29:47 +0100
+
 debian-installer-utils (1.69) unstable; urgency=low
 
   * block-attr: The 'type' builtin doesn't seem to handle variable
@@ -650,6 +1161,19 @@ debian-installer-utils (1.69) unstable; urgency=low
     PATH as a separate command in a subshell.
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 02 Jun 2009 13:02:50 +0100
+
+debian-installer-utils (1.68ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "usb-partition" type for detecting partitions on USB
+      drives; new "mmc-partition" type for detecting partitions on MMC
+      devices.
+    - Don't include the battery subsystem on calls to udevadm trigger.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 12 May 2009 14:19:48 +0100
 
 debian-installer-utils (1.68) unstable; urgency=low
 
@@ -668,6 +1192,27 @@ debian-installer-utils (1.68) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 12 May 2009 11:28:15 +0100
 
+debian-installer-utils (1.67ubuntu1) karmic; urgency=low
+
+  [ Colin Watson ]
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "usb-partition" type for detecting partitions on USB
+      drives.
+
+  [ Evan Dandrea ]
+  * Don't include the battery subsystem on calls to udevadm trigger
+    (LP: #331883).
+
+  [ Loic Minier ]
+  * Add support for listing MMC partitions in list-devices; note that many MMC
+    devices in e.g. netbooks or screens are actually connected over USB
+    though; LP: #364604.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 29 Apr 2009 00:46:18 +0100
+
 debian-installer-utils (1.67) unstable; urgency=low
 
   [ Frans Pop ]
@@ -679,6 +1224,17 @@ debian-installer-utils (1.67) unstable; urgency=low
   * Italian (it.po) by Milo Casagrande
 	
  -- Otavio Salvador <otavio@debian.org>  Sun, 05 Apr 2009 17:53:18 -0300
+
+debian-installer-utils (1.66ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "usb-partition" type for detecting partitions on USB
+      drives.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Feb 2009 06:50:43 +0000
 
 debian-installer-utils (1.66) unstable; urgency=low
 
@@ -703,6 +1259,24 @@ debian-installer-utils (1.66) unstable; urgency=low
   * Tagalog (tl.po) by Eric Pareja
 
  -- Colin Watson <cjwatson@debian.org>  Fri, 27 Feb 2009 06:08:26 +0000
+
+debian-installer-utils (1.65ubuntu2) jaunty; urgency=low
+
+  * start-shell: Use cdebconf-newt-terminal if available (closes: #412168,
+    LP: #35400).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 16 Feb 2009 14:00:25 +0000
+
+debian-installer-utils (1.65ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+    - Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http;
+      the latter doesn't seem to exist in d-i.
+    - list-devices: new "usb-partition" type for detecting partitions on USB
+      drives.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 03 Nov 2008 14:08:16 +0000
 
 debian-installer-utils (1.65) unstable; urgency=low
 
@@ -856,6 +1430,27 @@ debian-installer-utils (1.60) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Mon, 07 Jul 2008 14:09:33 -0400
 
+debian-installer-utils (1.59ubuntu3) intrepid; urgency=low
+
+  * list-devices: new "usb-partition" type for detecting partitions on
+    USB drives (LP: #234185)
+
+ -- Tormod Volden <debian.tormod@gmail.com>  Mon, 22 Sep 2008 00:31:05 +0200
+
+debian-installer-utils (1.59ubuntu2) intrepid; urgency=low
+
+  * Use /proc/self/fd/4 rather than /dev/fd/4 in fetch-url-methods/http; the
+    latter doesn't seem to exist in d-i.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 30 Jul 2008 13:48:12 +0100
+
+debian-installer-utils (1.59ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 23 Jun 2008 18:07:32 +0100
+
 debian-installer-utils (1.59) unstable; urgency=low
 
   * Ensure that terminfo files do not have strange modes, as in the last
@@ -892,6 +1487,15 @@ debian-installer-utils (1.58) unstable; urgency=low
   * Panjabi (pa.po) by Amanpreet Singh Alam
 
  -- Frans Pop <fjp@debian.org>  Tue, 17 Jun 2008 14:20:06 +0200
+
+debian-installer-utils (1.57ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate vga=* or break=* to installed system.
+    - update-dev: Avoid triggering sound events, which can cause audio to be
+      played every time update-dev runs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 08 May 2008 01:28:48 +0100
 
 debian-installer-utils (1.57) unstable; urgency=low
 
@@ -978,6 +1582,33 @@ debian-installer-utils (1.51) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Mon, 03 Dec 2007 12:43:29 +0000
 
+debian-installer-utils (1.50ubuntu3) hardy; urgency=low
+
+  * Backport from trunk:
+    - list-devices: udev 117 merged all udev tools into a single binary
+      called udevadm. Check for this and use it instead of udevinfo if
+      available.
+  * Backport from trunk (Frans Pop):
+    - user-params: also exclude debconf variables with '?=' (unset seen
+      flag). Update testset to catch that. Closes: #470892.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 08 Apr 2008 11:26:24 +0100
+
+debian-installer-utils (1.50ubuntu2) hardy; urgency=low
+
+  * Avoid sound events as they will trigger audio to be played on every
+    call to udevtrigger; udevsettle (LP: #178057).
+
+ -- Evan Dandrea <evand@ubuntu.com>  Mon, 25 Feb 2008 15:08:47 -0500
+
+debian-installer-utils (1.50ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate ks=*, vga=*, or break=* to installed
+      system.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 03 Dec 2007 12:41:36 +0000
+
 debian-installer-utils (1.50) unstable; urgency=low
 
   [ Frans Pop ]
@@ -1003,6 +1634,15 @@ debian-installer-utils (1.50) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed, 21 Nov 2007 15:51:29 +0100
 
+debian-installer-utils (1.49ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate ks=*, vga=*, or break=* to installed
+      system.
+  * Add XS-Vcs-Bzr for Ubuntu branch.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Mon, 19 Nov 2007 13:29:25 -0500
+
 debian-installer-utils (1.49) unstable; urgency=low
 
   [ Frans Pop ]
@@ -1013,6 +1653,19 @@ debian-installer-utils (1.49) unstable; urgency=low
     recommends.
 
  -- Frans Pop <fjp@debian.org>  Fri, 06 Jul 2007 00:14:53 +0200
+
+debian-installer-utils (1.48ubuntu2) gutsy; urgency=low
+
+  * user-params: Don't propagate break=* to installed system.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 04 Oct 2007 18:39:44 +0100
+
+debian-installer-utils (1.48ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate ks=* or vga=* to installed system.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Apr 2007 13:06:13 +0100
 
 debian-installer-utils (1.48) unstable; urgency=low
 
@@ -1033,6 +1686,19 @@ debian-installer-utils (1.47) unstable; urgency=low
     USB-devices (sticks, CD drives) that are misdetected as floppy.
 
  -- Frans Pop <fjp@debian.org>  Sat, 21 Apr 2007 00:56:58 +0200
+
+debian-installer-utils (1.46ubuntu2) gutsy; urgency=low
+
+  * Adjust expected user-params test output to account for Ubuntu changes.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 26 Apr 2007 22:56:37 +0100
+
+debian-installer-utils (1.46ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - user-params: Don't propagate ks=* or vga=* to installed system.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 25 Apr 2007 12:48:57 +0100
 
 debian-installer-utils (1.46) unstable; urgency=low
 
@@ -1097,6 +1763,22 @@ debian-installer-utils (1.43) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Sat,  6 Jan 2007 10:32:00 +0100
 
+debian-installer-utils (1.42ubuntu2) feisty; urgency=low
+
+  * Set Maintainer to ubuntu-installer@lists.ubuntu.com.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 16 Feb 2007 10:28:15 +0000
+
+debian-installer-utils (1.42ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Work around some weirdness in di_exec that caused log-output sometimes
+      to hang in poll(). We now install a no-op SIGCHLD handler to make sure
+      that poll() returns EINTR when the subsidiary process exits.
+    - user-params: Don't propagate ks=* or vga=* to installed system.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 22 Dec 2006 11:29:21 +0000
+
 debian-installer-utils (1.42) unstable; urgency=low
 
   [ Joey Hess ]
@@ -1110,6 +1792,18 @@ debian-installer-utils (1.42) unstable; urgency=low
   * Panjabi (pa.po) by A S Alam
 
  -- Frans Pop <fjp@debian.org>  Thu, 21 Dec 2006 16:26:21 +0100
+
+debian-installer-utils (1.41ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Work around some weirdness in di_exec that caused log-output sometimes
+      to hang in poll(). We now install a no-op SIGCHLD handler to make sure
+      that poll() returns EINTR when the subsidiary process exits.
+    - user-params: Don't propagate ks=* or vga=* to installed system.
+  * list-devices RAID fix also fixes floppy detection as a useful
+    side-effect (LP: #74657).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  6 Dec 2006 20:47:21 +0000
 
 debian-installer-utils (1.41) unstable; urgency=low
 
@@ -1150,6 +1844,16 @@ debian-installer-utils (1.39) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Mon, 30 Oct 2006 03:05:54 +0100
 
+debian-installer-utils (1.38ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Work around some weirdness in di_exec that caused log-output sometimes
+      to hang in poll(). We now install a no-op SIGCHLD handler to make sure
+      that poll() returns EINTR when the subsidiary process exits.
+    - user-params: Don't propagate ks=* or vga=* to installed system.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Oct 2006 15:22:06 +0100
+
 debian-installer-utils (1.38) unstable; urgency=low
 
   * apt-install/in-target: in some cases chroot_setup would fail because of an
@@ -1174,6 +1878,20 @@ debian-installer-utils (1.37) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Tue, 24 Oct 2006 14:38:07 +0200
 
+debian-installer-utils (1.36ubuntu2) edgy; urgency=low
+
+  * Work around some weirdness in di_exec that caused log-output sometimes
+    to hang in poll(). We now install a no-op SIGCHLD handler to make sure
+    that poll() returns EINTR when the subsidiary process exits.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  6 Oct 2006 21:28:47 +0100
+
+debian-installer-utils (1.36ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  5 Oct 2006 09:08:17 +0100
+
 debian-installer-utils (1.36) unstable; urgency=low
 
   [ Colin Watson ]
@@ -1197,6 +1915,19 @@ debian-installer-utils (1.36) unstable; urgency=low
   * Vietnamese (vi.po) by Clytie Siddall
 
  -- Colin Watson <cjwatson@debian.org>  Tue,  3 Oct 2006 23:42:44 +0100
+
+debian-installer-utils (1.35ubuntu2) edgy; urgency=low
+
+  * Backport from trunk:
+    - log-output: Flush stdout after each write in --pass-stdout mode.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  4 Sep 2006 11:44:38 +0100
+
+debian-installer-utils (1.35ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 23 Aug 2006 08:27:01 +0100
 
 debian-installer-utils (1.35) unstable; urgency=low
 
@@ -1232,6 +1963,12 @@ debian-installer-utils (1.33) unstable; urgency=low
   * Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Colin Watson <cjwatson@debian.org>  Mon, 21 Aug 2006 13:31:19 +0100
+
+debian-installer-utils (1.32ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 28 Jun 2006 11:40:37 +0100
 
 debian-installer-utils (1.32) unstable; urgency=low
 
@@ -1396,6 +2133,65 @@ debian-installer-utils (1.23) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Tue, 24 Jan 2006 20:10:46 -0500
 
+debian-installer-utils (1.22ubuntu8) dapper; urgency=low
+
+  * user-params: Stop propagating vga= to installed system. We don't believe
+    that it's needed to display a console any more now that we've switched
+    to 640x400 by default, and it breaks suspend/resume. People can always
+    type it in again at the installed boot loader if need be.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 Apr 2006 16:56:25 +0100
+
+debian-installer-utils (1.22ubuntu7) dapper; urgency=low
+
+  * Remove espresso-utils package (including archdetect), moved into
+    espresso proper.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  5 Apr 2006 21:35:57 +0100
+
+debian-installer-utils (1.22ubuntu6) dapper; urgency=low
+
+  * debconf-get, debconf-set: Use DEBIAN_FRONTEND=noninteractive rather than
+    none so that we don't have to sed these programs for use with debconf.
+    Requires cdebconf-udeb (>= 0.97).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  5 Apr 2006 12:58:16 +0100
+
+debian-installer-utils (1.22ubuntu5) dapper; urgency=low
+
+  * Fix build failure due to changed path to espresso-utils' debconf-get.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 25 Jan 2006 08:58:14 +0000
+
+debian-installer-utils (1.22ubuntu4) dapper; urgency=low
+
+  * Install espresso-utils programs to /bin rather than /usr/bin, for the
+    benefit of various hardcoded paths.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 24 Jan 2006 14:11:05 +0000
+
+debian-installer-utils (1.22ubuntu3) dapper; urgency=low
+
+  * Add archdetect to espresso-utils, copied from hw-detect as a stopgap
+    measure in lieu of a proper archdetect.deb.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 23 Jan 2006 17:53:37 +0000
+
+debian-installer-utils (1.22ubuntu2) dapper; urgency=low
+
+  * Add debian-installer/add-kernel-opts template to espresso-utils.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 23 Jan 2006 14:37:02 +0000
+
+debian-installer-utils (1.22ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Drop casper symlink, no longer required following casper's
+    reimplementation as initramfs hooks.
+  * Lower priority of espresso-utils to optional.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun,  1 Jan 2006 16:35:43 +0000
+
 debian-installer-utils (1.22) unstable; urgency=low
 
   [ Colin Watson ]
@@ -1420,6 +2216,15 @@ debian-installer-utils (1.21) unstable; urgency=low
     as chroot_setup clears that variable.
 
  -- Frans Pop <fjp@debian.org>  Fri,  9 Dec 2005 17:36:40 +0100
+
+debian-installer-utils (1.20ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Create an espresso-utils package containing debconf-get, log-output,
+    mapdevfs, and user-params, to save reimplementing these useful utilities
+    for Espresso.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  7 Dec 2005 10:54:02 +0000
 
 debian-installer-utils (1.20) unstable; urgency=low
 
@@ -1446,6 +2251,13 @@ debian-installer-utils (1.20) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Wed,  7 Dec 2005 10:36:17 +0000
 
+debian-installer-utils (1.19ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Call udevplug from update-dev if available.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 30 Nov 2005 21:37:16 +0000
+
 debian-installer-utils (1.19) unstable; urgency=low
 
   * Add new update-dev program to centralise duplicated
@@ -1457,6 +2269,14 @@ debian-installer-utils (1.19) unstable; urgency=low
   * Romanian (ro.po) by Eddy Petrişor
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 30 Nov 2005 21:19:55 +0000
+
+debian-installer-utils (1.18ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Drop APT::Get::AllowUnauthenticated=true from apt-install;
+    base-installer handles this now.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 21 Nov 2005 13:14:02 +0000
 
 debian-installer-utils (1.18) unstable; urgency=low
 
@@ -1496,6 +2316,12 @@ debian-installer-utils (1.17) unstable; urgency=low
   * Tagalog (tl.po) by Eric Pareja
 
  -- Frans Pop <fjp@debian.org>  Tue, 15 Nov 2005 20:40:50 +0100
+
+debian-installer-utils (1.16ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 25 Oct 2005 13:38:11 +0100
 
 debian-installer-utils (1.16) unstable; urgency=low
 
@@ -1579,6 +2405,19 @@ debian-installer-utils (1.11) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Sat,  9 Jul 2005 18:41:20 +0300
 
+debian-installer-utils (1.10ubuntu2) breezy; urgency=low
+
+  * Backport from trunk (Matt Kraai, closes: Ubuntu #14608):
+    - Copy the terminfo files from /usr/share instead of /etc.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat,  3 Sep 2005 09:52:03 +0100
+
+debian-installer-utils (1.10ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 15 Jun 2005 23:17:07 +0100
+
 debian-installer-utils (1.10) unstable; urgency=low
 
   * Colin Watson
@@ -1600,6 +2439,13 @@ debian-installer-utils (1.10) unstable; urgency=low
     - Russian (ru.po) by Yuri Kozlov
 
  -- Joey Hess <joeyh@debian.org>  Tue, 31 May 2005 20:53:29 -0400
+
+debian-installer-utils (1.09ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+  * Remove run-in-target, which turned out not to be very useful.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  3 May 2005 16:25:46 +0100
 
 debian-installer-utils (1.09) unstable; urgency=low
 
@@ -1645,6 +2491,64 @@ debian-installer-utils (1.09) unstable; urgency=low
     - Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Joey Hess <joeyh@debian.org>  Sun,  1 May 2005 11:16:15 -0400
+
+debian-installer-utils (1.08ubuntu8) hoary; urgency=low
+
+  * Add draft Xhosa translation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 22 Mar 2005 14:39:49 +0000
+
+debian-installer-utils (1.08ubuntu7) hoary; urgency=low
+
+  * Add run-in-target, to run a program while chrooted into /target with the
+    correct locale set.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 15 Mar 2005 15:27:39 +0000
+
+debian-installer-utils (1.08ubuntu6) hoary; urgency=low
+
+  * Disable authentication checks if installing from CD. There's no need,
+    and it seems to fail occasionally in ways that are very difficult to
+    work around at this stage (e.g. #5723).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  8 Mar 2005 14:26:52 +0000
+
+debian-installer-utils (1.08ubuntu5) hoary; urgency=low
+
+  * Don't output init=* or ks=* from user-params.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 27 Feb 2005 22:07:22 +0000
+
+debian-installer-utils (1.08ubuntu4) hoary; urgency=low
+
+  * Make apt-get use gpgv --ignore-time-conflict to avoid validation errors
+    due to clock problems.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  9 Feb 2005 11:13:13 +0000
+
+debian-installer-utils (1.08ubuntu3) hoary; urgency=low
+
+  * Stop setting APT::Get::AllowUnauthenticated to true in apt-install,
+    since the CD's Release files are now signed.
+  * Backport from trunk:
+    - debconf-set-selections: Add an --unseen flag, to allow for interactive
+      preseeding.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 25 Jan 2005 19:49:47 +0000
+
+debian-installer-utils (1.08ubuntu2) hoary; urgency=low
+
+  * Add link to prebaseconfig script in /usr/lib/casper/pre.d.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 18 Jan 2005 20:18:29 +0000
+
+debian-installer-utils (1.08ubuntu1) hoary; urgency=low
+
+  * Set APT::Get::AllowUnauthenticated to true in apt-install. This is far
+    from ideal, but debian-cd necessarily has to regenerate Packages files
+    and so the Release files on the CD are unsigned ...
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue, 14 Dec 2004 10:51:42 +0100
 
 debian-installer-utils (1.08) unstable; urgency=low
 
@@ -2732,3 +3636,4 @@ debian-installer-utils (0.01) unstable; urgency=low
   * Initial Release.
 
  -- David Whedon <dwhedon@debian.org>  Mon, 12 Feb 2001 21:16:51 -0800
+
