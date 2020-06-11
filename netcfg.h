@@ -2,10 +2,13 @@
 #define _NETCFG_H_
 
 #define INTERFACES_FILE "/etc/network/interfaces"
+#define NETPLAN_YAML    "/etc/netplan/01-netcfg.yaml"
 #define HOSTS_FILE      "/etc/hosts"
 #define HOSTNAME_FILE   "/etc/hostname"
 #define NETWORKS_FILE   "/etc/networks"
 #define RESOLV_FILE     "/etc/resolv.conf"
+#define RESOLVCONF_FILE "/run/resolvconf/resolv.conf"
+#define RESOLVED_FILE   "/run/systemd/resolve/stub-resolv.conf"
 #define DHCLIENT_CONF   "/etc/dhclient.conf"
 #define DOMAIN_FILE     "/tmp/domain_name"
 #define NTP_SERVER_FILE "/tmp/dhcp-ntp-servers"
@@ -151,6 +154,11 @@ struct netcfg_interface {
 	/* WPA */
 	wpa_t wpa_supplicant_status;
 	char *passphrase;
+
+	/* VLAN */
+	char *parentif;
+	int vlanid;
+
 };
 
 /* Somewhere we can store both in_addr and in6_addr; convenient for all those
@@ -186,7 +194,7 @@ extern int netcfg_get_hostname(struct debconfclient *client, char *template, cha
 
 extern int netcfg_get_nameservers (struct debconfclient *client, char **nameservers, char *default_nameservers);
 
-extern int netcfg_get_domain(struct debconfclient *client,  char domain[]);
+extern int netcfg_get_domain(struct debconfclient *client,  char domain[], const char *priority);
 
 extern int netcfg_get_static(struct debconfclient *client, struct netcfg_interface *interface);
 
@@ -195,6 +203,8 @@ extern int netcfg_activate_dhcp(struct debconfclient *client, struct netcfg_inte
 extern int nameserver_count (const struct netcfg_interface *interface);
 
 extern int read_resolv_conf_nameservers (char *resolv_conf_file, struct netcfg_interface *interface);
+extern int is_resolvconf_used();
+extern int is_resolved_used();
 
 extern void sigchld_handler (int sig __attribute__ ((unused)));
 
@@ -220,6 +230,9 @@ extern void deconfigure_network(struct netcfg_interface *iface);
 
 extern void interface_up (const char *if_name);
 extern void interface_down (const char *if_name);
+
+extern void netcfg_interface_up (const struct netcfg_interface *iface);
+extern void netcfg_interface_down (const struct netcfg_interface *iface);
 
 extern void loop_setup(void);
 extern int get_hostname_from_dns(const struct netcfg_interface *interface, char *hostname, const size_t max_hostname_len);
@@ -257,7 +270,7 @@ extern int nc_v6_interface_configured(const struct netcfg_interface *interface, 
 extern int nc_v6_get_config_flags(struct debconfclient *client, struct netcfg_interface *interface);
 
 /* write_interfaces.c */
-extern int netcfg_write_interface(const struct netcfg_interface *interface);
+extern int netcfg_write_interface(struct debconfclient *client, const struct netcfg_interface *interface, const char *domain);
 
 /* rdnssd.c */
 extern int start_rdnssd(struct debconfclient *client);
@@ -269,5 +282,8 @@ extern void read_rdnssd_nameservers(struct netcfg_interface *interface);
 extern void cleanup_dhcpv6_client(void);
 extern int start_dhcpv6_client(struct debconfclient *client, const struct netcfg_interface *interface);
 extern int netcfg_autoconfig(struct debconfclient *client, struct netcfg_interface *interface);
+
+/* vlan.c */
+extern int netcfg_set_vlan(struct debconfclient *client, struct netcfg_interface *interface);
 
 #endif /* _NETCFG_H_ */

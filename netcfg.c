@@ -40,7 +40,11 @@ response_t netcfg_get_method(struct debconfclient *client)
 {
     int iret;
 
+#ifdef __s390__
+    iret = debconf_input(client, "high", "netcfg/use_autoconfig");
+#else
     iret = debconf_input(client, "medium", "netcfg/use_autoconfig");
+#endif
 
     if (debconf_go(client) == CMD_GOBACK)
         return GO_BACK;
@@ -67,6 +71,7 @@ int main(int argc, char *argv[])
            GET_METHOD,
            GET_DHCP,
            GET_STATIC,
+           GET_VLAN,
            WCONFIG,
            WCONFIG_ESSID,
            WCONFIG_SECURITY_TYPE,
@@ -80,6 +85,9 @@ int main(int argc, char *argv[])
     char **ifaces;
     char *defiface = NULL, *defwireless = NULL;
     response_t res;
+    int num_ifaces;
+    char buf[256];
+    int rv = 0;
     struct netcfg_interface interface;
 #ifdef NM
     struct nm_config_info nmconf;
@@ -117,11 +125,19 @@ int main(int argc, char *argv[])
     else
         debconf_set(client, "netcfg/use_autoconfig", "true");
 
+    /* Don't ask use_autoconfig question on s390x when
+     * disable_autoconfig was preseeded */
+    debconf_fget(client, "netcfg/disable_autoconfig", "seen");
+    if (!strcmp(client->value, "true"))
+        debconf_fset(client, "netcfg/use_autoconfig", "seen", "true");
+
     /* also support disable_dhcp for compatibility */
     debconf_get(client, "netcfg/disable_dhcp");
 
-    if (!strcmp(client->value, "true"))
+    if (!strcmp(client->value, "true")) {
         debconf_set(client, "netcfg/use_autoconfig", "false");
+        debconf_fset(client, "netcfg/use_autoconfig", "seen", "true");
+    }
 
     for (;;) {
         switch(state) {
@@ -135,8 +151,34 @@ int main(int argc, char *argv[])
              * leave it in an inconsistant state */
             kill_wpa_supplicant();
 
+            /* Reset all interfaces first */
+            num_ifaces = get_all_ifs(1, &ifaces);
+            if (num_ifaces > 0) {
+                while (*ifaces) {
+                    di_debug("Flushing addresses and routes on interface: %s\n", *ifaces);
+
+                    /* Flush all IPv4 addresses */
+                    snprintf(buf, sizeof(buf), "ip -f inet addr flush dev %s", *ifaces);
+                    rv |= di_exec_shell_log(buf);
+
+                    /* Flush all IPv6 addresses */
+                    snprintf(buf, sizeof(buf), "ip -f inet6 addr flush dev %s", *ifaces);
+                    rv |= di_exec_shell_log(buf);
+
+                    /* Flush all IPv4 routes */
+                    snprintf(buf, sizeof(buf), "ip -f inet route flush dev %s", *ifaces);
+                    rv |= di_exec_shell_log(buf);
+
+                    /* Flush all IPv6 routes */
+                    snprintf(buf, sizeof(buf), "ip -f inet6 route flush dev %s", *ifaces);
+                    rv |= di_exec_shell_log(buf);
+
+                    ifaces++;
+                }
+            }
+
             /* Choose a default by looking for link */
-            if (get_all_ifs(1, &ifaces) > 1) {
+            if (num_ifaces > 1) {
                 while (*ifaces) {
                     struct netcfg_interface link_interface;
 
@@ -216,13 +258,19 @@ int main(int argc, char *argv[])
                 state = BACKUP;
             else if (! interface.name || ! num_interfaces)
                 state = GET_HOSTNAME_ONLY;
-            else {
-                if (is_wireless_iface (interface.name))
-                    state = WCONFIG;
-                else
-                    state = GET_METHOD;
-            }
+            else if (is_wireless_iface (interface.name))
+                state = WCONFIG;
+            else
+                state = GET_VLAN;
             break;
+
+	case GET_VLAN:
+            if (netcfg_set_vlan(client, &interface) == GO_BACK)
+                state = BACKUP;
+            else
+                state = GET_METHOD;
+            break;
+
         case GET_HOSTNAME_ONLY:
             if(netcfg_get_hostname(client, "netcfg/get_hostname", hostname, 0))
                 state = BACKUP;
@@ -231,6 +279,7 @@ int main(int argc, char *argv[])
                 state = QUIT;
             }
             break;
+
         case GET_METHOD:
             if ((res = netcfg_get_method(client)) == GO_BACK)
                 state = (num_interfaces == 1) ? BACKUP : GET_INTERFACE;

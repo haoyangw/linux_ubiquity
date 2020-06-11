@@ -1,3 +1,87 @@
+netcfg (1.142ubuntu8) disco; urgency=medium
+
+  * write_interfaces.c: Make sure ifupdown gets pulled in if someone preseeds
+    netcfg/do_not_use_netplan=true; otherwise they would have config written
+    but nothing to apply it at boot.
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Fri, 15 Feb 2019 14:35:12 -0500
+
+netcfg (1.142ubuntu7) bionic; urgency=medium
+
+  * Write out nameservers without a domain, for example when preseeding a
+    static network configuration without any domains. LP: #1757078
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 25 Apr 2018 13:25:45 +0100
+
+netcfg (1.142ubuntu6) bionic; urgency=medium
+
+  * IPv6 addresses in netplan YAML usually need to be quoted, let's make sure
+    they are always surrounded by double-quotes. (LP: #1751151)
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Sun, 18 Mar 2018 21:24:47 -0400
+
+netcfg (1.142ubuntu5) artful; urgency=medium
+
+  * Make sure we write nameservers and search domains correctly when using
+    netplan to drive network configuration. (LP: #1721798)
+  * Fix writing IPv6 static config in the netplan case.
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Thu, 12 Oct 2017 09:31:02 -0400
+
+netcfg (1.142ubuntu4) artful; urgency=medium
+
+  * Add resolved support. LP: #1714167
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 20 Sep 2017 09:52:03 +0100
+
+netcfg (1.142ubuntu3) artful; urgency=medium
+
+  * Add description for non-PCI platform network interfaces. LP: #1697914
+
+ -- dann frazier <dannf@ubuntu.com>  Wed, 19 Jul 2017 13:09:36 -0400
+
+netcfg (1.142ubuntu2) artful; urgency=medium
+
+  * Add support for using netplan for network configuration.
+  * debian/netcfg-common.templates: add debconf template for
+    netcfg/do_not_use_netplan.
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Fri, 26 May 2017 15:29:16 -0400
+
+netcfg (1.142ubuntu1) artful; urgency=low
+
+  * Merge from Debian unstable.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Set priority for get_domain to high for static configurations.
+    - Set priority for get_domain to medium for non-static configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Set DHCP and DHCPv6 timeout to 30s.
+    - Use isc-dhcp-client-udeb on all architectures.
+    - Flush all addresses and routes before configuring interfaces
+      (LP: #848072)
+    - Don't copy /etc/resolv.conf to target if resolvconf is installed.  (We
+      already write resolvconf configuration to /etc/network/interfaces.)
+    - Add a post-base-install hook to detect resolvconf and copy
+      /run/resolvconf/resolv.conf to outside the target so that when /run is
+      bind-mounted DNS resolving continues to work. (LP: #926447)
+    - Apply patch from Alec Warner making netcfg respect
+      netcfg/dhcpv6_timeout and running dhclient in one-shot mode (-1).
+      (LP: #917905)
+    - Fix nm-conf to generate a valid NetworkManager static configuration
+      file.
+    - Always allow fe80::/64 for the default gateway. (LP: #1382295)
+    - Add vlan support.
+    - On s390x ask if DHCP autoconfiguration should be performed or not.
+    - Do now show an empty option 4 when using netcfg, without a wifi-card,
+      and when automatic configuration fails.
+    - Also use short stable systemd-udev names to discover descriptions for
+      the network interfaces. LP: #1572620
+    - On NetworkManager-using systems, write a netplan config file to hand
+      over control of all our interfaces to NetworkManager (LP: #1616400)
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Fri, 26 May 2017 15:24:23 -0400
+
 netcfg (1.142) unstable; urgency=medium
 
   * IPv6 autoconfiguration: fix NTP server name handling, which would be
@@ -28,6 +112,66 @@ netcfg (1.139) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 15 Aug 2016 10:03:46 +0200
 
+netcfg (1.138ubuntu5) zesty; urgency=medium
+
+  * Don't reap old resolv.conf if resolvconf is in use. Thanks Dariusz Gadomsky
+    for the patch. (LP: #1646585)
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Mon, 03 Apr 2017 13:45:53 -0400
+
+netcfg (1.138ubuntu4) zesty; urgency=medium
+ 
+  * Do now show an empty option 4 when using netcfg, without a wifi-card,
+    and when automatic configuration fails. This is achieved by
+    substituting all choices into the question, from two internal select
+    templates of identical options but wifireconf one. This resolves UX
+    bug without changing translation strings or fuzzing any of the
+    existing translations. LP: #1558271
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 10 Jan 2017 15:47:43 +0000
+
+netcfg (1.138ubuntu3) zesty; urgency=medium
+
+  * Also use short stable systemd-udev names to discover descriptions for
+    the network interfaces. LP: #1572620
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Mon, 09 Jan 2017 12:51:54 +0000
+
+netcfg (1.138ubuntu2) yakkety; urgency=medium
+
+  * On NetworkManager-using systems, write a netplan config file to hand
+    over control of all our interfaces to NetworkManager (LP: #1616400)
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Thu, 25 Aug 2016 09:29:05 -0600
+
+netcfg (1.138ubuntu1) yakkety; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Set priority for get_domain to high for static configurations.
+    - Set priority for get_domain to medium for non-static configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Set DHCP and DHCPv6 timeout to 30s.
+    - Use isc-dhcp-client-udeb on all architectures.
+    - Flush all addresses and routes before configuring interfaces
+      (LP: #848072)
+    - Don't copy /etc/resolv.conf to target if resolvconf is installed.  (We
+      already write resolvconf configuration to /etc/network/interfaces.)
+    - Add a post-base-install hook to detect resolvconf and copy
+      /run/resolvconf/resolv.conf to outside the target so that when /run is
+      bind-mounted DNS resolving continues to work. (LP: #926447)
+    - Apply patch from Alec Warner making netcfg respect
+      netcfg/dhcpv6_timeout and running dhclient in one-shot mode (-1).
+      (LP: #917905)
+    - Fix nm-conf to generate a valid NetworkManager static configuration
+      file.
+    - Always allow fe80::/64 for the default gateway. (LP: #1382295)
+    - Add vlan support.
+    - On s390x ask if DHCP autoconfiguration should be performed or not.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Fri, 12 Aug 2016 09:34:18 +0100
+
 netcfg (1.138) unstable; urgency=medium
 
   [ Hendrik Brueckner ]
@@ -55,6 +199,83 @@ netcfg (1.136) unstable; urgency=medium
   * Fix confusing indentation pointed out by GCC 6 (closes: #811589).
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 20 Jan 2016 13:43:39 +0000
+
+netcfg (1.135ubuntu6) yakkety; urgency=medium
+
+  * With vlan connection type, finish-install.d would decide to purge
+    network configuration and writeout loopback interfaces only, due to
+    the assumption that !wired, must be wireless. Write out loopback only
+    config with wireless only connection type. With this change vlan
+    settings propagate through to the system, after additional
+    network-manager changes were added. LP: #1567687
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 12 May 2016 12:26:10 +0100
+
+netcfg (1.135ubuntu5) yakkety; urgency=medium
+
+  * When DHCP is disabled via preseed, do not ask the DHCP question on
+    s390x by propagating the seen flags from preseed-only keys to the
+    interactive question. This is a side-effect / regression from
+    1.135ubuntu3. LP: #1572607
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 11 May 2016 11:44:18 +0100
+
+netcfg (1.135ubuntu4) xenial; urgency=medium
+
+  * Add vlan support, based on YunQiang Su patch and Philipp Kern's
+    rewrite, with own additions. Closes: #433568
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 20 Apr 2016 13:17:04 +0100
+
+netcfg (1.135ubuntu3) xenial; urgency=medium
+
+  * On s390x ask the user if DHCP network autoconfiguration should be
+    proceeded or not. DHCP should be supported in KVM|MAAS|OpenStack
+    deployements, however at the same time most LPAR|z/VM deployments use
+    static network configuration on s390x. LP: #1567688
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Fri, 08 Apr 2016 07:53:27 +0100
+
+netcfg (1.135ubuntu2) xenial; urgency=medium
+
+  Cherrypick commits from debian netcfg master.
+
+  [ Hendrik Brueckner ]
+  * common/ipaddr: remove leading and trailing whitespaces
+  * static: trim user-specified values for IP and other addresses
+  * Closes: #818611, LP: #1541955
+
+  [ Dimitri John Ledkov ]
+  * Makefile: link with -lm to resolve undefined log and other functions
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 31 Mar 2016 13:55:14 +0100
+
+netcfg (1.135ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Set priority for get_domain to high for static configurations.
+    - Set priority for get_domain to medium for non-static configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Set DHCP and DHCPv6 timeout to 30s.
+    - Use isc-dhcp-client-udeb on all architectures.
+    - Flush all addresses and routes before configuring interfaces
+      (LP: #848072)
+    - Don't copy /etc/resolv.conf to target if resolvconf is installed.  (We
+      already write resolvconf configuration to /etc/network/interfaces.)
+    - Add a post-base-install hook to detect resolvconf and copy
+      /run/resolvconf/resolv.conf to outside the target so that when /run is
+      bind-mounted DNS resolving continues to work. (LP: #926447)
+    - Apply patch from Alec Warner making netcfg respect
+      netcfg/dhcpv6_timeout and running dhclient in one-shot mode (-1).
+      (LP: #917905)
+    - Fix FTBFS by checking the return value of fgets and fscanf.
+    - Fix nm-conf to generate a valid NetworkManager static configuration
+      file.
+    - Always allow fe80::/64 for the default gateway. (LP: #1382295)
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Thu, 26 Nov 2015 15:51:04 -0500
 
 netcfg (1.135) unstable; urgency=medium
 
@@ -116,6 +337,40 @@ netcfg (1.129) unstable; urgency=medium
   * Danish (da.po) by Joe Hansen
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 08 Mar 2015 07:53:02 +0100
+
+netcfg (1.127ubuntu1) vivid; urgency=medium
+
+  [ Mathieu Trudel-Lapierre ]
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Set priority for get_domain to high for static configurations.
+    - Set priority for get_domain to medium for non-static configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Set DHCP and DHCPv6 timeout to 30s.
+    - Use isc-dhcp-client-udeb on all architectures.
+    - Flush all addresses and routes before configuring interfaces
+      (LP: #848072)
+    - Don't copy /etc/resolv.conf to target if resolvconf is installed.  (We
+      already write resolvconf configuration to /etc/network/interfaces.)
+    - Add a post-base-install hook to detect resolvconf and copy
+      /run/resolvconf/resolv.conf to outside the target so that when /run is
+      bind-mounted DNS resolving continues to work. (LP: #926447)
+    - Apply patch from Alec Warner making netcfg respect
+      netcfg/dhcpv6_timeout and running dhclient in one-shot mode (-1).
+      (LP: #917905)
+    - Fix FTBFS by checking the return value of fgets and fscanf.
+    - Fix nm-conf to generate a valid NetworkManager static configuration
+      file.
+    - Always allow fe80::/64 for the default gateway. (LP: #1382295)
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Fri, 06 Mar 2015 10:36:15 -0500
+
+netcfg (1.128) UNRELEASED; urgency=medium
+
+  * Pacify GCC 5 misdetecting link_waits as uninitialised (closes: #778023).
+
+ -- Colin Watson <cjwatson@debian.org>  Fri, 06 Mar 2015 13:59:34 +0000
 
 netcfg (1.127) unstable; urgency=medium
 
@@ -179,6 +434,38 @@ netcfg (1.120) unstable; urgency=medium
 
  -- Cyril Brulebois <kibi@debian.org>  Fri, 05 Sep 2014 23:40:24 +0200
 
+netcfg (1.119ubuntu2) utopic; urgency=medium
+
+  * Always allow fe80::/64 for the default gateway. (LP: #1382295)
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Mon, 20 Oct 2014 13:08:39 -0400
+
+netcfg (1.119ubuntu1) utopic; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Set priority for get_domain to high for static configurations.
+    - Set priority for get_domain to medium for non-static configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Set DHCP and DHCPv6 timeout to 30s.
+    - Use isc-dhcp-client-udeb on all architectures.
+    - Flush all addresses and routes before configuring interfaces
+      (LP: #848072)
+    - Don't copy /etc/resolv.conf to target if resolvconf is installed.  (We
+      already write resolvconf configuration to /etc/network/interfaces.)
+    - Add a post-base-install hook to detect resolvconf and copy
+      /run/resolvconf/resolv.conf to outside the target so that when /run is
+      bind-mounted DNS resolving continues to work. (LP: #926447)
+    - Apply patch from Alec Warner making netcfg respect
+      netcfg/dhcpv6_timeout and running dhclient in one-shot mode (-1).
+      (LP: #917905)
+    - Fix FTBFS by checking the return value of fgets and fscanf.
+    - Fix nm-conf to generate a valid NetworkManager static configuration
+      file.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 28 Aug 2014 12:42:06 -0700
+
 netcfg (1.119) unstable; urgency=medium
 
   [ Colin Watson ]
@@ -213,6 +500,30 @@ netcfg (1.117) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 11 May 2014 12:40:57 +0200
 
+netcfg (1.116ubuntu1) trusty; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Set priority for get_domain to high for static configurations.
+    - Set priority for get_domain to medium for non-static configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Set DHCP and DHCPv6 timeout to 30s.
+    - Use isc-dhcp-client-udeb on all architectures.
+    - Flush all addresses and routes before configuring interfaces
+      (LP: #848072)
+    - Don't copy /etc/resolv.conf to target if resolvconf is installed.
+      (We already write resolvconf configuration to /etc/network/interfaces.)
+    - Add a post-base-install hook to detect resolvconf and copy
+      /run/resolvconf/resolv.conf to outside the target so that when /run
+      is bind-mounted DNS resolving continues to work. (LP: #926447)
+    - Apply patch from Alec Warner making netcfg respect netcfg/dhcpv6_timeout
+      and running dhclient in one-shot mode (-1). (LP: #917905)
+    - Fix FTBFS by checking the return value of fgets and fscanf.
+    - Fix nm-conf to generate a valid NetworkManager static configuration file.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 03 Apr 2014 14:46:49 +0100
+
 netcfg (1.116) unstable; urgency=medium
 
   [ Colin Watson ]
@@ -230,6 +541,30 @@ netcfg (1.115) unstable; urgency=medium
 
  -- Cyril Brulebois <kibi@debian.org>  Fri, 14 Mar 2014 17:25:08 +0100
 
+netcfg (1.114ubuntu1) trusty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Set priority for get_domain to high for static configurations.
+    - Set priority for get_domain to medium for non-static configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Set DHCP and DHCPv6 timeout to 30s.
+    - Use isc-dhcp-client-udeb on all architectures.
+    - Flush all addresses and routes before configuring interfaces
+      (LP: #848072)
+    - Don't copy /etc/resolv.conf to target if resolvconf is installed.
+      (We already write resolvconf configuration to /etc/network/interfaces.)
+    - Add a post-base-install hook to detect resolvconf and copy
+      /run/resolvconf/resolv.conf to outside the target so that when /run
+      is bind-mounted DNS resolving continues to work. (LP: #926447)
+    - Apply patch from Alec Warner making netcfg respect netcfg/dhcpv6_timeout
+      and running dhclient in one-shot mode (-1). (LP: #917905)
+    - Fix FTBFS by checking the return value of fgets and fscanf.
+    - Fix nm-conf to generate a valid NetworkManager static configuration file.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 13 Dec 2013 11:26:35 +0000
+
 netcfg (1.114) unstable; urgency=low
 
   * Make netcfg Arch: any again. This reverts a change made in version
@@ -244,12 +579,60 @@ netcfg (1.113) unstable; urgency=low
 
  -- dann frazier <dannf@debian.org>  Thu, 12 Dec 2013 10:47:25 -0700
 
+netcfg (1.112ubuntu1) trusty; urgency=low
+
+  * Merge from Debian unstable. Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Set priority for get_domain to high for static configurations.
+    - Set priority for get_domain to medium for non-static configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Set DHCP and DHCPv6 timeout to 30s.
+    - Use isc-dhcp-client-udeb on all architectures.
+    - Flush all addresses and routes before configuring interfaces
+      (LP: #848072)
+    - Don't copy /etc/resolv.conf to target if resolvconf is installed.
+      (We already write resolvconf configuration to /etc/network/interfaces.)
+    - Add a post-base-install hook to detect resolvconf and copy
+      /run/resolvconf/resolv.conf to outside the target so that when /run
+      is bind-mounted DNS resolving continues to work. (LP: #926447)
+    - Apply patch from Alec Warner making netcfg respect netcfg/dhcpv6_timeout
+      and running dhclient in one-shot mode (-1). (LP: #917905)
+    - Fix FTBFS by checking the return value of fgets and fscanf.
+    - Fix nm-conf to generate a valid NetworkManager static configuration file.
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Thu, 14 Nov 2013 17:37:34 -0500
+
 netcfg (1.112) unstable; urgency=low
 
   [ Updated translations ]
   * Tajik (tg.po) by Victor Ibragimov
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 09 Nov 2013 19:16:58 +0100
+
+netcfg (1.111ubuntu1) trusty; urgency=low
+
+  * Merge from Debian unstable. Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Set priority for get_domain to high for static configurations.
+    - Set priority for get_domain to medium for non-static configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Set DHCP and DHCPv6 timeout to 30s.
+    - Use isc-dhcp-client-udeb on all architectures.
+    - Flush all addresses and routes before configuring interfaces
+      (LP: #848072)
+    - Don't copy /etc/resolv.conf to target if resolvconf is installed.
+      (We already write resolvconf configuration to /etc/network/interfaces.)
+    - Add a post-base-install hook to detect resolvconf and copy
+      /run/resolvconf/resolv.conf to outside the target so that when /run
+      is bind-mounted DNS resolving continues to work. (LP: #926447)
+    - Apply patch from Alec Warner making netcfg respect netcfg/dhcpv6_timeout
+      and running dhclient in one-shot mode (-1). (LP: #917905)
+  * Fix FTBFS by checking the return value of fgets and fscanf.
+  * Fix nm-conf to generate a valid NetworkManager static configuration file.
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Tue, 22 Oct 2013 16:18:23 -0400
 
 netcfg (1.111) unstable; urgency=high
 
@@ -951,6 +1334,151 @@ netcfg (1.69) unstable; urgency=low
 
  -- Jurij Smakov <jurij@debian.org>  Wed, 02 Nov 2011 06:46:19 +0000
 
+netcfg (1.68ubuntu17) raring; urgency=low
+
+  [ Philipp Kern ]
+  * netcfg.c (main): Remove a local definition of hostname. 
+    (Closes: #690330, LP: #901700)
+
+ -- Brian Murray <brian@ubuntu.com>  Wed, 12 Dec 2012 13:37:02 -0800
+
+netcfg (1.68ubuntu16) quantal; urgency=low
+
+  [ Philipp Kern ]
+  * autoconfig.c: initialize getline's lineptr with NULL.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 23 Aug 2012 17:18:05 +0100
+
+netcfg (1.68ubuntu15) quantal; urgency=low
+
+  * base-installer.d/40netcfg: If resolvconf is installed and
+    /target/run/resolvconf/ already exists, then copy /etc/resolv.conf to
+    /target/run/resolvconf/resolv.conf to serve as temporary resolver
+    configuration during installation, since resolvconf won't have been run
+    yet.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 22 Jul 2012 01:21:47 +0100
+
+netcfg (1.68ubuntu14) precise; urgency=low
+
+  * Fix detection of empty domains when writing to /etc/hosts in the case
+    where there is no static IP address (LP: #950664).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 09 Mar 2012 16:06:35 +0000
+
+netcfg (1.68ubuntu13) precise; urgency=low
+
+  * When wireless detection doesn't find any network and the user doesn't
+    enter any essid, skip directly to the hostname dialog rather than
+    prompt for security options on a non-existing network. (LP: #36426)
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Mon, 05 Mar 2012 15:41:00 -0500
+
+netcfg (1.68ubuntu12) precise; urgency=low
+
+  * Apply patch from Matthew L. Dailey to fix the dns- entries in
+    /etc/network/interfaces. (LP: #932275)
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Thu, 23 Feb 2012 12:27:28 -0500
+
+netcfg (1.68ubuntu11) precise; urgency=low
+
+  * Drop additional debug statements that were included in ubuntu10 by
+    mistake...
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Tue, 07 Feb 2012 09:27:24 -0500
+
+netcfg (1.68ubuntu10) precise; urgency=low
+
+  * Fix bug where netcfg gets the wrong return value of dhclient6 and
+    marked the DHCPv6 connection as failed when it shouldn't.
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Mon, 06 Feb 2012 21:18:45 -0500
+
+netcfg (1.68ubuntu9) precise; urgency=low
+
+  * Add a post-base-install hook to detect resolvconf and copy
+    /run/resolvconf/resolv.conf to outside the target so that when /run
+    is bind-mounted DNS resolving continues to work. (LP: #926447)
+  * Apply patch from Alec Warner making netcfg respect netcfg/dhcpv6_timeout
+    and running dhclient in one-shot mode (-1). (LP: #917905)
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Mon, 06 Feb 2012 12:05:02 -0500
+
+netcfg (1.68ubuntu8) precise; urgency=low
+
+  * Don't copy /etc/resolv.conf to target if resolvconf is installed.  (We
+    already write resolvconf configuration to /etc/network/interfaces.)
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Jan 2012 17:50:50 +0000
+
+netcfg (1.68ubuntu7) oneiric; urgency=low
+
+  * Fix crash when there are no network interfaces (LP: #870212).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 08 Oct 2011 00:42:42 +0100
+
+netcfg (1.68ubuntu6) oneiric; urgency=low
+
+  [ Colin Watson ]
+  * Backport from trunk:
+    - Don't log "Starting netcfg" messages when invoked as ptom.
+
+  [ Stéphane Graber ]
+  * Flush all addresses and routes before configuring interfaces (LP: #848072)
+
+ -- Stéphane Graber <stgraber@ubuntu.com>  Thu, 29 Sep 2011 13:46:34 -0400
+
+netcfg (1.68ubuntu5) oneiric; urgency=low
+
+  * Don't preseed IP addresses as hostnames (LP: #856088).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 26 Sep 2011 12:31:41 +0100
+
+netcfg (1.68ubuntu4) oneiric; urgency=low
+
+  * print-dhcpv6-info: Exit immediately if reason is not BOUND6, RENEW6, or
+    REBIND6.
+  * Don't bother unlinking /var/lib/netcfg/dhcp6c-finished unless we're
+    using dhcp6c.
+  * print-dhcpv6-info: Actually apply IPv6 address and resolv.conf entries
+    received from the DHCPv6 server.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 19 Sep 2011 21:40:25 +0100
+
+netcfg (1.68ubuntu3) oneiric; urgency=low
+
+  * Make print-dhcp6c-info and print-dhcpv6-info executable.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 19 Sep 2011 19:53:11 +0100
+
+netcfg (1.68ubuntu2) oneiric; urgency=low
+
+  * Rebuild source package without spurious BASE/THIS/OTHER files.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 07 Sep 2011 14:29:08 +0100
+
+netcfg (1.68ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Bump the DHCP timeout to 30 seconds.
+    - Build for armhf and ppc64.
+  * Merge upstream IPv6 branch (not yet mergeable in Debian since it's
+    waiting for ifupdown 0.7).  Thanks to Matt Palmer for the bulk of this
+    work.
+  * Backport from trunk:
+    - Explicitly ignore some errors to placate -Wunused-result.
+    - Adjust start_dhcp_client to placate -Wformat-security.
+    - Handle failure to read a pid from the wpasupplicant pid file.
+  * Use isc-dhcp-client-udeb on all architectures.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 10 Aug 2011 14:53:45 +0100
+
 netcfg (1.68) unstable; urgency=low
 
   [ Updated translations ]
@@ -1023,6 +1551,33 @@ netcfg (1.64) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Wed, 06 Jul 2011 14:47:12 +0100
 
+netcfg (1.63ubuntu2) oneiric; urgency=low
+
+  * Free domain_nodot at the end of netcfg_write_common (thanks, Bryce
+    Harrington; LP: #724636).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 24 Jul 2011 13:48:49 +0100
+
+netcfg (1.63ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/NetworkManager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Bump the DHCP timeout to 30 seconds.
+    - Strip trailing dots from domain when writing to /etc/hosts.
+    - Build for ppc64.
+    - Move release-dhcp-lease finish-install script after unmounting
+      filesystems, to avoid interfering with iSCSI.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 16 Jun 2011 18:10:47 +0100
+
 netcfg (1.63) unstable; urgency=low
 
   * If BOOTIF= is set on the Linux command line, look for an interface with
@@ -1034,6 +1589,33 @@ netcfg (1.63) unstable; urgency=low
   * Italian (it.po) by Milo Casagrande
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 16 Jun 2011 18:03:01 +0100
+
+netcfg (1.62ubuntu2) oneiric; urgency=low
+
+  * finish-install.d/55netcfg: call ifblacklist_migrate.sh from
+    /usr/lib/NetworkManager now. (LP: #790604)
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Tue, 31 May 2011 16:02:49 +0100
+
+netcfg (1.62ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Bump the DHCP timeout to 30 seconds.
+    - Strip trailing dots from domain when writing to /etc/hosts.
+    - Build for ppc64.
+    - Move release-dhcp-lease finish-install script after unmounting
+      filesystems, to avoid interfering with iSCSI.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 03 May 2011 16:18:01 +0100
 
 netcfg (1.62) unstable; urgency=low
 
@@ -1083,6 +1665,36 @@ netcfg (1.61) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Sat, 12 Mar 2011 14:40:39 -0300
 
+netcfg (1.60ubuntu3) natty; urgency=low
+
+  * Move release-dhcp-lease finish-install script after unmounting
+    filesystems, to avoid interfering with iSCSI.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 07 Apr 2011 15:06:17 +0100
+
+netcfg (1.60ubuntu2) natty; urgency=low
+
+  * Build for ppc64.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 08 Feb 2011 19:23:18 +0000
+
+netcfg (1.60ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Bump the DHCP timeout to 30 seconds.
+    - Strip trailing dots from domain when writing to /etc/hosts.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 08 Feb 2011 13:00:39 +0000
+
 netcfg (1.60) unstable; urgency=low
 
   [ Matt Palmer ]
@@ -1115,6 +1727,23 @@ netcfg (1.60) unstable; urgency=low
 
  -- Matt Palmer <mpalmer@debian.org>  Sun, 06 Feb 2011 12:59:07 +1100
 
+netcfg (1.59ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Bump the DHCP timeout to 30 seconds.
+    - Strip trailing dots from domain when writing to /etc/hosts.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 05 Jan 2011 17:16:06 +0000
+
 netcfg (1.59) unstable; urgency=low
 
   [ Matt Palmer ]
@@ -1137,6 +1766,38 @@ netcfg (1.58) unstable; urgency=low
   * Sinhala (si.po) by Danishka Navin
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 24 Dec 2010 20:06:41 -0200
+
+netcfg (1.57ubuntu3) natty; urgency=low
+
+  * Revert <net/if.h> avoidance from 1.57ubuntu2; linux-libc-dev has been
+    fixed.
+  * Strip trailing dots from domain when writing to /etc/hosts
+    (LP: #255117).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 Dec 2010 14:24:55 +0000
+
+netcfg (1.57ubuntu2) natty; urgency=low
+
+  * Temporarily include <linux/if.h> rather than <net/if.h> on Linux, to
+    work around LP #673073.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Nov 2010 12:04:04 +0000
+
+netcfg (1.57ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Bump the DHCP timeout to 30 seconds.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Nov 2010 10:54:21 +0000
 
 netcfg (1.57) unstable; urgency=low
 
@@ -1161,6 +1822,22 @@ netcfg (1.57) unstable; urgency=low
   * Romanian (ro.po) by Andrei Popescu
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 12 Nov 2010 14:27:38 -0200
+
+netcfg (1.56ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Bump the DHCP timeout to 30 seconds.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 15 Oct 2010 11:26:45 +0100
 
 netcfg (1.56) unstable; urgency=low
 
@@ -1278,6 +1955,28 @@ netcfg (1.52) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Sun, 21 Feb 2010 23:02:42 -0300
 
+netcfg (1.51ubuntu2) lucid; urgency=low
+
+  * Rebuild against libiw30.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 01 Mar 2010 17:47:09 +0000
+
+netcfg (1.51ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Bump the DHCP timeout to 30 seconds.
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Thu, 12 Nov 2009 03:39:44 -0800
+
 netcfg (1.51) unstable; urgency=low
 
   [ Luca Favatella ]
@@ -1324,6 +2023,22 @@ netcfg (1.50) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Sun, 19 Jul 2009 15:02:44 -0300
 
+netcfg (1.49ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Bump the DHCP timeout to 30 seconds.
+
+ -- Muharem Hrnjadovic <muharem@ubuntu.com>  Mon, 15 Jun 2009 08:50:06 +0200
+
 netcfg (1.49) unstable; urgency=low
 
   [ Frans Pop ]
@@ -1340,6 +2055,22 @@ netcfg (1.49) unstable; urgency=low
   * Slovak (sk.po) by Ivan Masár
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 14 Jun 2009 19:45:15 +0200
+
+netcfg (1.48ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Bump the DHCP timeout to 30 seconds.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 29 Apr 2009 22:26:31 +0100
 
 netcfg (1.48) unstable; urgency=low
 
@@ -1381,6 +2112,28 @@ netcfg (1.47) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Thu, 19 Feb 2009 01:16:16 +0000
 
+netcfg (1.46ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Add an /etc/network/interfaces stanza for lo even if the netcfg menu
+      item wasn't run.
+    - Build for lpia.
+    - Bump the DHCP timeout to 30 seconds.
+    - If we detect that the user entered a fully-qualified domain name as
+      the hostname, then remove the domain part from the hostname as well as
+      copying it to netcfg/get_domain.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 09 Nov 2008 17:02:05 +0000
+
 netcfg (1.46) unstable; urgency=low
 
   [ Updated translations ]
@@ -1420,6 +2173,48 @@ netcfg (1.45) unstable; urgency=low
   * Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Martin Michlmayr <tbm@cyrius.com>  Mon, 08 Sep 2008 16:27:20 +0300
+
+netcfg (1.44ubuntu4) intrepid; urgency=low
+
+  [ Alain Knaff ]
+  * If we detect that the user entered a fully-qualified domain name as the
+    hostname, then remove the domain part from the hostname as well as
+    copying it to netcfg/get_domain (LP: #11019).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 13 Oct 2008 20:46:52 +0100
+
+netcfg (1.44ubuntu3) intrepid; urgency=low
+
+  * Bump the DHCP timeout to 30 seconds (slightly reluctantly - I still
+    advise that people use netcfg/dhcp_timeout to adjust the timeout where
+    necessary and possible; LP: #267656).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 16 Sep 2008 12:13:51 +0100
+
+netcfg (1.44ubuntu2) intrepid; urgency=low
+
+  * Build for lpia.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 07 Aug 2008 15:59:17 +0100
+
+netcfg (1.44ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium for non-static
+      configurations.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use. May be preseeded away with
+      netcfg/network-manager.
+    - Add an /etc/network/interfaces stanza for lo even if the netcfg menu
+      item wasn't run.
+  * Drop libiw-dev build-dependency change; it's no longer a practical
+    problem.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 17 May 2008 18:06:18 +0200
 
 netcfg (1.44) unstable; urgency=low
 
@@ -1527,6 +2322,51 @@ netcfg (1.41) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Mon, 14 Jan 2008 02:58:40 +0100
 
+netcfg (1.40ubuntu5) hardy; urgency=low
+
+  * Support preseeding netcfg/network-manager to false to suppress
+    adjustment of /etc/network/interfaces for network-manager (thanks,
+    Andrew Pollock).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 08 Apr 2008 00:06:06 +0100
+
+netcfg (1.40ubuntu4) hardy; urgency=low
+
+  * Backport from trunk:
+    - RFC 2181 clarifies that host names may be as short as one octet, so
+      allow that (LP: #193054).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 19 Feb 2008 11:19:22 +0000
+
+netcfg (1.40ubuntu3) hardy; urgency=low
+
+  * Add an /etc/network/interfaces stanza for lo even if the netcfg menu
+    item wasn't run (LP: #9532).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 21 Dec 2007 15:55:33 +0000
+
+netcfg (1.40ubuntu2) hardy; urgency=low
+
+  * Change priority of netcfg/get_domain to high for static network
+    configurations.
+
+ -- Soren Hansen <soren@ubuntu.com>  Wed, 12 Dec 2007 23:56:25 +0100
+
+netcfg (1.40ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium.
+    - Bump libiw-dev build-dependency to ensure building against libiw29.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Call /usr/lib/network-manager/ifblacklist_migrate.sh from
+      finish-install if present, so that 'auto dhcp' interfaces are disabled
+      if network-manager is in use.
+  * debian/control: Add XS-Vcs-Bzr for the Ubuntu branch.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Fri, 23 Nov 2007 13:48:46 -0500
+
 netcfg (1.40) unstable; urgency=low
 
   [ Frans Pop ]
@@ -1590,6 +2430,38 @@ netcfg (1.40) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Mon, 29 Oct 2007 13:34:15 -0400
 
+netcfg (1.39ubuntu4) gutsy; urgency=low
+
+  * Add missing line-continuation backslash to finish-install script.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 22 Sep 2007 12:13:02 +0100
+
+netcfg (1.39ubuntu3) gutsy; urgency=low
+
+  * Call /usr/lib/network-manager/ifblacklist_migrate.sh from finish-install
+    if present, so that 'auto dhcp' interfaces are disabled if
+    network-manager is in use (LP: #139403).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 19 Sep 2007 12:38:08 +0100
+
+netcfg (1.39ubuntu2) gutsy; urgency=low
+
+  * Revert change to copy udev's persistent-net rules to the target system;
+    udev-udeb 113-0ubuntu6 does this now.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 20 Jul 2007 13:50:18 +0100
+
+netcfg (1.39ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Bump libiw-dev build-dependency to ensure building against libiw29.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 16 Jul 2007 16:32:45 +0100
+
 netcfg (1.39) unstable; urgency=low
 
   * Switch to dhcp3 as the default DHCP client in the installer.
@@ -1628,6 +2500,25 @@ netcfg (1.38) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by Ming Hua
 
  -- Frans Pop <fjp@debian.org>  Fri, 06 Jul 2007 00:31:33 +0200
+
+netcfg (1.37ubuntu2) gutsy; urgency=low
+
+  * Remove /etc/iftab generation code; copy
+    /etc/udev/rules.d/70-persistent-net.rules to /target instead.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 17 Jun 2007 11:16:12 +0100
+
+netcfg (1.37ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Write an /etc/iftab entry for each network interface.
+    - Set default hostname to 'ubuntu'.
+    - Drop priority of netcfg/get_domain to medium.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+  * Bump libiw-dev build-dependency to ensure building against libiw29.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 27 Apr 2007 15:24:40 +0100
 
 netcfg (1.37) unstable; urgency=low
 
@@ -1736,6 +2627,38 @@ netcfg (1.33) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed, 31 Jan 2007 22:24:25 +0100
 
+netcfg (1.32ubuntu4) feisty; urgency=low
+
+  * Revert change in 1.32ubuntu3.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Tue, 03 Apr 2007 14:53:54 +0200
+
+netcfg (1.32ubuntu3) feisty; urgency=low
+
+  * Add comments in interfaces files on how to enable IPv6 autoconfiguration.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Sat, 31 Mar 2007 07:16:34 +0200
+
+netcfg (1.32ubuntu2) feisty; urgency=low
+
+  * Set Maintainer to ubuntu-installer@lists.ubuntu.com.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 15 Mar 2007 00:26:31 +0000
+
+netcfg (1.32ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Write an /etc/iftab entry for each network interface.
+    - Set default hostname to 'ubuntu'.
+    - Fix up some backup cases to behave more usefully.
+    - Drop priority of netcfg/get_domain to medium.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Give up gracefully if netcfg/wireless_essid was preseeded but
+      association failed.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 19 Dec 2006 16:31:58 +0000
+
 netcfg (1.32) unstable; urgency=low
 
   [ Colin Watson ]
@@ -1756,6 +2679,21 @@ netcfg (1.32) unstable; urgency=low
   * Swedish (sv.po) by Daniel Nylander
 
  -- Frans Pop <fjp@debian.org>  Thu, 30 Nov 2006 15:36:07 +0100
+
+netcfg (1.31ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Write an /etc/iftab entry for each network interface.
+    - Set default hostname to 'ubuntu'.
+    - Fix up some backup cases to behave more usefully.
+    - Drop priority of netcfg/get_domain to medium.
+    - Use 'auto <interface>' for all interfaces, dropping allow-hotplug
+      which doesn't work with current udev.
+    - Give up gracefully if netcfg/wireless_essid was preseeded but
+      association failed.
+    - Fix missing iface subst into netcfg/wireless_essid_again.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 21 Nov 2006 10:39:24 +0000
 
 netcfg (1.31) unstable; urgency=low
 
@@ -1885,6 +2823,19 @@ netcfg (1.28) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Thu, 13 Jul 2006 17:15:47 +0200
 
+netcfg (1.27ubuntu2) edgy; urgency=low
+
+  * Bring .po files back into sync with reality.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 30 Jun 2006 14:09:09 +0100
+
+netcfg (1.27ubuntu1) edgy; urgency=low
+
+  [ Ubuntu Merge-o-Matic ]
+  * Merge from debian unstable.
+
+ -- Scott James Remnant <scott@ubuntu.com>  Thu, 29 Jun 2006 22:56:02 +0100
+
 netcfg (1.27) unstable; urgency=low
 
   * Remove the now useless mapping clause from the interfaces file.
@@ -2005,6 +2956,49 @@ netcfg (1.24) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Sat, 18 Mar 2006 15:28:29 -0500
 
+netcfg (1.23ubuntu6) dapper; urgency=low
+
+  * Fix the last change so it actually compiles correctly.
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Wed, 12 Apr 2006 21:40:58 +1000
+
+netcfg (1.23ubuntu5) dapper; urgency=low
+
+  * Always append "arp X" to /etc/iftab lines, to deal with cards which
+    suddenly change driver and break.
+
+ -- Scott James Remnant <scott@ubuntu.com>  Wed, 12 Apr 2006 08:40:45 +0100
+
+netcfg (1.23ubuntu4) dapper; urgency=low
+
+  * Avoid writing duplicated MAC/ARP matching lines to /etc/iftab, as
+    we can't handle that.  This notably breaks Sparc machines which can
+    have multiple interfaces with the same MAC address (as it's generated
+    from the machine id).  Ubuntu #33787.
+
+ -- Scott James Remnant <scott@ubuntu.com>  Mon,  6 Mar 2006 12:37:37 +0000
+
+netcfg (1.23ubuntu3) dapper; urgency=low
+
+  * Don't write out a "mapping" section, it's completely meaningless.
+
+ -- Scott James Remnant <scott@ubuntu.com>  Wed, 15 Feb 2006 13:03:01 +0000
+
+netcfg (1.23ubuntu2) dapper; urgency=low
+
+  * When writing /etc/iftab check to see whether another interface shares
+    the same MAC address, if so write an arp selector out as well.
+
+ -- Scott James Remnant <scott@ubuntu.com>  Tue, 14 Feb 2006 02:29:24 +0000
+
+netcfg (1.23ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Drop casper symlinks, no longer required following casper's
+    reimplementation as initramfs hooks.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 17 Jan 2006 13:19:35 +0000
+
 netcfg (1.23) unstable; urgency=low
 
   * Don't propagate NetcfgDHClient class identifier to installed system.
@@ -2040,6 +3034,19 @@ netcfg (1.22) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Mon, 16 Jan 2006 16:14:01 +0000
 
+netcfg (1.21ubuntu2) dapper; urgency=low
+
+  * Use 'auto <interface>' for all interfaces for now, dropping
+    allow-hotplug which doesn't seem to work with current udev.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  3 Jan 2006 16:03:33 +0000
+
+netcfg (1.21ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 13 Dec 2005 16:22:43 +0000
+
 netcfg (1.21) unstable; urgency=low
 
   * dhcp3 calls the "dhcp-class-identifier" option "vendor-class-identifier"
@@ -2049,6 +3056,12 @@ netcfg (1.21) unstable; urgency=low
   * Galician (gl.po) by Jacobo Tarrio
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 13 Dec 2005 16:11:09 +0000
+
+netcfg (1.20ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  7 Dec 2005 12:46:36 +0000
 
 netcfg (1.20) unstable; urgency=low
 
@@ -2084,6 +3097,13 @@ netcfg (1.18) unstable; urgency=low
   * Russian (ru.po) by Yuri Kozlov
 
  -- Frans Pop <fjp@debian.org>  Mon, 28 Nov 2005 16:36:15 +0100
+
+netcfg (1.17ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+  * Restore some translations accidentally dropped from 1.16ubuntu1.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 28 Nov 2005 21:23:00 +0000
 
 netcfg (1.17) unstable; urgency=low
 
@@ -2129,6 +3149,12 @@ netcfg (1.17) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by Ming Hua
 
  -- Frans Pop <fjp@debian.org>  Tue, 15 Nov 2005 20:59:54 +0100
+
+netcfg (1.16ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 31 Oct 2005 07:12:05 -0500
 
 netcfg (1.16) unstable; urgency=low
 
@@ -2257,6 +3283,20 @@ netcfg (1.13) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Fri, 19 Aug 2005 21:08:39 +0200
 
+netcfg (1.12ubuntu2) breezy; urgency=low
+
+  * Backport from trunk:
+    - Close debconf client output when starting the DHCP client, to avoid
+      the DHCP client holding it open.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  8 Aug 2005 13:34:41 +0100
+
+netcfg (1.12ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 13 Jul 2005 12:39:23 +0100
+
 netcfg (1.12) unstable; urgency=low
 
   [ Joey Hess ]
@@ -2374,6 +3414,85 @@ netcfg (1.09) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Fri, 20 May 2005 19:56:07 +0100
 
+netcfg (1.08ubuntu9) breezy; urgency=low
+
+  * Backport from trunk:
+    - On glibc 2.3.5, getaddrinfo() doesn't return a host name in
+      res->ai_canonname, so seeding the host name from DNS failed. This
+      appears to have been a bug in earlier versions of glibc, since POSIX
+      says: "A numeric host address string is not a 'name', and thus does
+      not have a 'canonical name' form; no address to host name translation
+      is performed." Use getnameinfo() instead.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 13 May 2005 17:06:50 +0100
+
+netcfg (1.08ubuntu8) hoary; urgency=low
+
+  * Update French translation (thanks, Sebastien Bacher).
+  * Update German translation (thanks, Michael Vogt).
+  * Update Greek translation (thanks, Giorgos Logiotatidis).
+  * Update Norwegian Bokmål translation (thanks, Terance Edward Sola).
+  * Update Romanian translation (thanks, Ovidiu Damian).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  5 Apr 2005 17:11:01 +0100
+
+netcfg (1.08ubuntu7) hoary; urgency=low
+
+  * Update Spanish translation (thanks, Enrique Matías Sánchez).
+  * Update Xhosa translation (thanks, Adi Attar).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 31 Mar 2005 18:38:58 +0100
+
+netcfg (1.08ubuntu6) hoary; urgency=low
+
+  * Update French translation (thanks, Sebastien Bacher).
+  * Update German translation (thanks, Maximilian Gerlach).
+  * Update Hungarian translation (thanks, Gabor Burjan).
+  * Update Indonesian translation (thanks, Yoppy Hidayanto).
+  * Update Polish translation (thanks, Dominik Zabłotny).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 28 Mar 2005 20:17:17 +0100
+
+netcfg (1.08ubuntu5) hoary; urgency=low
+
+  * Update Brazilian Portuguese translation (thanks, Carlos Eduardo Pedroza
+    Santiviago).
+  * Update German translation (thanks, Herbert Straub).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 26 Mar 2005 03:00:46 +0000
+
+netcfg (1.08ubuntu4) hoary; urgency=low
+
+  * Substitute ${iface} in netcfg/wireless_essid_again (closes: Ubuntu
+    #8174).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 25 Mar 2005 00:56:40 +0000
+
+netcfg (1.08ubuntu3) hoary; urgency=low
+
+  * If an interface's kill switch is enabled but the user continues without
+    disabling it, go on to the next interface (closes: Ubuntu #7451).
+  * Avoid infinite loop on wireless configuration if no access points are
+    available, by introducing a slightly different question the second time
+    round the loop; entering an empty ESSID there breaks out of wireless
+    configuration (closes: Ubuntu #7098).
+  * Add draft Xhosa translation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 23 Mar 2005 14:32:46 +0000
+
+netcfg (1.08ubuntu2) hoary; urgency=low
+
+  * Check correct variable for read() return value when checking RF kill
+    switch (really closes: Ubuntu #1877).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 28 Feb 2005 10:15:38 +0000
+
+netcfg (1.08ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 22 Feb 2005 13:37:53 +0000
+
 netcfg (1.08) unstable; urgency=low
 
   * Joshua Kwan
@@ -2418,6 +3537,56 @@ netcfg (1.07.1) unstable; urgency=low
     - Romanian (ro.po) by Eddy Petrisor
 
  -- Joey Hess <joeyh@debian.org>  Wed,  2 Feb 2005 18:31:11 -0500
+
+netcfg (1.07ubuntu7) hoary; urgency=low
+
+  * If wireless association fails, we re-ask netcfg/wireless_essid. If this
+    question isn't going to be asked, perhaps because it was preseeded, just
+    give up rather than going into an infinite loop.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 18 Feb 2005 12:36:09 +0000
+
+netcfg (1.07ubuntu6) hoary; urgency=low
+
+  * Update Polish branding (thanks, Piotr Szotkowski).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 14 Feb 2005 11:50:38 +0000
+
+netcfg (1.07ubuntu5) hoary; urgency=low
+
+  * Update Hebrew branding (thanks, Sivan Green).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  4 Feb 2005 17:04:39 +0000
+
+netcfg (1.07ubuntu4) hoary; urgency=low
+
+  * Detect ipw2100 and ipw2200 hardware kill switches, and warn the user if
+    they're enabled (closes: Ubuntu #1877).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 19 Jan 2005 14:09:31 +0000
+
+netcfg (1.07ubuntu3) hoary; urgency=low
+
+  * Add link to base-installer script in /usr/lib/casper/pre.d.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 18 Jan 2005 20:15:36 +0000
+
+netcfg (1.07ubuntu2) hoary; urgency=low
+
+  * Drop priorities back to high of several questions that had been locally
+    changed in Ubuntu from high to critical.
+  * Drop priority of netcfg/get_domain to medium.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sat,  1 Jan 2005 23:56:06 +0000
+
+netcfg (1.07ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+    - Add comment from Debian .po files to netcfg-common.templates to avoid
+      lots of needless diffs.
+    - Apply Ubuntu branding from scratch.
+
+ -- Colin Watson <cjwatson@canonical.com>  Mon, 15 Nov 2004 11:31:58 +0000
 
 netcfg (1.07) unstable; urgency=high
 
@@ -2489,6 +3658,14 @@ netcfg (1.06) unstable; urgency=high
     - Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Joey Hess <joeyh@debian.org>  Sun, 31 Oct 2004 13:46:46 -0500
+
+netcfg (1.05ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian (thanks, Scott James Remnant).
+  * Drop netcfg/internal-wlan template; it's not worth it without proper
+    userspace support.
+
+ -- Colin Watson <cjwatson@canonical.com>  Fri, 29 Oct 2004 13:36:10 +0100
 
 netcfg (1.05) unstable; urgency=high
 
@@ -2628,6 +3805,83 @@ netcfg (1.02) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Fri, 10 Sep 2004 14:18:39 -0400
 
+netcfg (1.01ubuntu11) warty; urgency=low
+
+  * Updated translations:
+    - Catalan (ca.po) by Jordi Mallach
+    - German (de.po) by Martin Pitt
+    - Greek (el.po) by Logiotatidis George
+
+ -- Colin Watson <cjwatson@canonical.com>  Tue, 12 Oct 2004 14:47:38 +0100
+
+netcfg (1.01ubuntu10) warty; urgency=low
+
+  * If the first WEP key entered fails, make sure to retry the question at
+    priority critical, not high.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sun, 12 Sep 2004 17:19:13 +0100
+
+netcfg (1.01ubuntu9) warty; urgency=low
+
+  * Add netcfg/internal-wlan template, identical to netcfg/internal-wifi,
+    for wireless devices using the wlan-ng drivers.
+  * Repair upload following clashing uploads of 1.01ubuntu7 about which I
+    didn't find out until after uploading 1.01ubuntu8.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sun, 12 Sep 2004 15:41:51 +0100
+
+netcfg (1.01ubuntu8) warty; urgency=low
+
+  * Ask about WEP keys at priority critical. "See if it works, then ask"
+    would be nicer, but there's no code for this yet.
+
+ -- Colin Watson <cjwatson@canonical.com>  Thu,  9 Sep 2004 14:48:27 +0100
+
+netcfg (1.01ubuntu7) warty; urgency=low
+
+  * Add a reference to iftab(5) to the comment added to /etc/iftab
+
+ -- Matt Zimmerman <mdz@canonical.com>  Wed,  8 Sep 2004 11:56:15 -0700
+
+netcfg (1.01ubuntu6) warty; urgency=low
+
+  * Copy networking configuration files to /target before base-installer
+    runs rather than in prebaseconfig.
+
+ -- Colin Watson <cjwatson@canonical.com>  Thu,  2 Sep 2004 16:48:12 +0100
+
+netcfg (1.01ubuntu5) warty; urgency=low
+
+  * debconf_go() returns 30 on backup, not 10.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Wed,  1 Sep 2004 13:28:10 +0100
+
+netcfg (1.01ubuntu4) warty; urgency=low
+
+  * Fix up some backup cases to behave more usefully.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Tue, 31 Aug 2004 21:42:00 +0100
+
+netcfg (1.01ubuntu3) warty; urgency=low
+
+  * Ask netcfg/get_nameservers at priority critical; if you're doing static
+    network configuration, you probably need to be asked this.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Fri, 27 Aug 2004 16:19:15 +0100
+
+netcfg (1.01ubuntu2) warty; urgency=low
+
+  * Ask netcfg/continue_configure_static at priority critical.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Wed, 25 Aug 2004 17:50:13 +0100
+
+netcfg (1.01ubuntu1) warty; urgency=low
+
+  * Merge from Debian: several fixes in 1.01 are relevant to us.
+  * Update Ubuntu branding.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Wed, 25 Aug 2004 15:26:01 +0100
+
 netcfg (1.01) unstable; urgency=medium
 
   * Joey Hess
@@ -2683,6 +3937,45 @@ netcfg (1.00) unstable; urgency=low
     - Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Joey Hess <joeyh@debian.org>  Sun, 25 Jul 2004 19:09:47 -0400
+
+netcfg (0.72ubuntu6) warty; urgency=low
+
+  * Fix Ubuntu branding; debian/*.templates hadn't been updated, and fuzzy
+    markers were broken.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Wed, 25 Aug 2004 13:47:56 +0100
+
+netcfg (0.72ubuntu5) warty; urgency=low
+
+  * Set default hostname to 'ubuntu'.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Mon, 23 Aug 2004 23:30:36 +0100
+
+netcfg (0.72ubuntu4) warty; urgency=low
+
+  * Bump hostname question to critical. It's too awkward to change it after
+    the install.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Mon, 23 Aug 2004 21:25:49 +0100
+
+netcfg (0.72ubuntu3) warty; urgency=low
+
+  * Ubuntu branding.
+
+ -- Tollef Fog Heen <tfheen@raw.no>  Fri, 20 Aug 2004 10:24:24 +0200
+
+netcfg (0.72ubuntu2) warty; urgency=low
+
+  * Switch from /etc/mactab to /etc/iftab
+
+ -- Matt Zimmerman <mdz@alcor.net>  Thu, 12 Aug 2004 11:09:26 -0700
+
+netcfg (0.72ubuntu1) warty; urgency=low
+
+  * Write an /etc/mactab entry for each ethernet interface, so that interface
+    names stay consistent
+
+ -- Matt Zimmerman <mdz@alcor.net>  Fri, 30 Jul 2004 19:25:33 -0700
 
 netcfg (0.72) unstable; urgency=low
 
@@ -4092,3 +5385,4 @@ netcfg (0.01) unstable; urgency=low
   * Initial Release.
 
  -- David Whedon <dwhedon@gordian.com>  Fri,  8 Dec 2000 22:19:20 -0800
+
