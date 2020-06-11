@@ -82,7 +82,10 @@ else
 	if [ -z "$probed" ]; then
 		# installing the only OS, so use UTC
 		db_set clock-setup/utc true
-		pri=low
+		db_get clock-setup/utc-auto
+		if [ "$RET" = true ]; then
+			pri=low
+		fi
 	fi
 fi
 
@@ -96,13 +99,17 @@ utcfile=/target/etc/default/rcS
 
 db_get clock-setup/utc
 if [ "$RET" = true ]; then
-	sed -i -e 's:^UTC="no":UTC="yes":' -e 's:^UTC=no:UTC=yes:' $utcfile
+	if [ -e "$utcfile" ]; then
+		sed -i -e 's:^UTC="no":UTC="yes":' -e 's:^UTC=no:UTC=yes:' $utcfile
+	fi
 	if [ -e /target/etc/adjtime ]; then
 		sed -i -e 's:^LOCAL$:UTC:' /target/etc/adjtime
 	fi
 	OPT="--utc"
 else
-	sed -i -e 's:^UTC="yes":UTC="no":' -e 's:^UTC=yes:UTC=no:' $utcfile
+	if [ -e "$utcfile" ]; then
+		sed -i -e 's:^UTC="yes":UTC="no":' -e 's:^UTC=yes:UTC=no:' $utcfile
+	fi
 	if [ -e /target/etc/adjtime ]; then
 		sed -i -e 's:^UTC$:LOCAL:' /target/etc/adjtime
 	fi
@@ -117,7 +124,7 @@ if [ "$RET" = true ]; then
 	hwclock_prepare
 
 	db_progress INFO clock-setup/progress/hwclock
-	log-output -t clock-setup chroot /target hwclock $OPT --systohc --debug &
+	log-output -t clock-setup chroot /target hwclock $OPT --systohc --debug --noadjfile &
 	pid="$!"
 	count=0
 
