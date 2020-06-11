@@ -33,8 +33,8 @@ LIBS=-ldebconfclient -ldebian-installer
 STRIP=strip
 
 # Derivative distributions may want to change these.
-MIRRORLISTURL=https://anonscm.debian.org/git/mirror/mirror-masterlist.git/plain/Mirrors.masterlist
-MASTERLIST=Mirrors.masterlist
+#MIRRORLISTURL=https://anonscm.debian.org/git/mirror/mirror-masterlist.git/plain/Mirrors.masterlist
+MASTERLIST=Mirrors.masterlist.ubuntu
 
 ifdef DEBUG
 CFLAGS:=$(CFLAGS) -DDODEBUG

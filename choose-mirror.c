@@ -6,6 +6,7 @@
 #include <stdlib.h>
 #include <stdio.h>
 #include <assert.h>
+#include <ctype.h>
 #include "mirrors.h"
 #ifdef WITH_HTTP
 #include "mirrors_http.h"
@@ -139,6 +140,21 @@ static inline int has_mirror(char *country) {
 		return 1;
 	mirrors = mirrors_in(country);
 	return (mirrors[0] == NULL) ? 0 : 1;
+}
+
+/* Returns true if there is a mirror in the specified country, discounting
+ * GeoDNS.
+ */
+static int has_real_mirror(const char *country) {
+	int i;
+	struct mirror_t *mirrors = mirror_list();
+
+	for (i = 0; mirrors[i].site != NULL; i++) {
+		if (mirrors[i].country &&
+		    strcmp(mirrors[i].country, country) == 0)
+			return 1;
+	}
+	return 0;
 }
 
 /* Returns the root of the mirror, given the hostname. */
@@ -294,6 +310,8 @@ char *get_wget_options(void) {
 	return options;
 }
 
+static int manual_entry;
+
 /*
  * Fetch a Release file, extract its Suite and Codename and check its valitity.
  */
@@ -304,6 +322,28 @@ static int get_release(struct release_t *release, const char *name) {
 	char line[BUFFER_LENGTH];
 	char *p;
 	char buf[BUFFER_LENGTH];
+
+	if (base_on_cd && ! manual_entry) {
+		/* We have the base system on the CD, so instead of trying
+		 * to contact the mirror (which might take some time to time
+		 * out if there's no network connection), let's just assume
+		 * that the CD will be sufficient to get a basic system up,
+		 * setting codename = suite.  Note that this is an
+		 * Ubuntu-specific change since (a) Debian netinst CDs etc.
+		 * may not be able to install a complete system from the
+		 * network and (b) codename != suite in Debian.
+		 *
+		 * We only do this for mirrors in our mirror list, since we
+		 * assume that those have a good chance of not being typoed.
+		 * For manually-entered mirrors, we still do full mirror
+		 * validation.
+		 */
+		di_log(DI_LOG_LEVEL_INFO, "base system installable from CD; skipping mirror check");
+		release->name = strdup(name);
+		release->suite = strdup(name);
+		release->status = IS_VALID | GET_CODENAME;
+		return 1;
+	}
 
 	hostname = add_protocol("hostname");
 	debconf_get(debconf, hostname);
@@ -523,6 +563,8 @@ static int check_base_on_cd(void) {
 		base_on_cd = 1;
 		fclose(fp);
 	}
+	else if (getenv("OVERRIDE_BASE_INSTALLABLE") != NULL)
+		base_on_cd = 1;
 	return 0;
 }
 
@@ -597,7 +639,8 @@ static int choose_country(void) {
 	if (! strlen(debconf->value)) {
 		/* Not set yet. Seed with a default value. */
 		if ((debconf_get(debconf, "debian-installer/country") == 0) &&
-		    (debconf->value != NULL) ) {
+		    (debconf->value != NULL) &&
+		    has_real_mirror(debconf->value)) {
 			country = strdup (debconf->value);
 			debconf_set(debconf, DEBCONF_BASE "country", country);
 		}
@@ -606,9 +649,11 @@ static int choose_country(void) {
 	}
 
 	/* Ensure 'country' is set to something. */
-	if (country == NULL || *country == 0) {
+	if (country == NULL || *country == 0 ||
+	    (strcmp(country, MANUAL_ENTRY) != 0 &&
+	     !has_real_mirror(country))) {
 		free(country);
-		country = strdup("US");
+		country = strdup("GB");
 	}
 
 	char *countries;
@@ -618,7 +663,7 @@ static int choose_country(void) {
 		debconf_fget(debconf, DEBCONF_BASE "country", "seen");
 		debconf_fset(debconf, countries, "seen", debconf->value);
 	}
-	debconf_input(debconf, "high", countries);
+	debconf_input(debconf, base_on_cd ? "medium" : "high", countries);
 
 	free (countries);
 	return 0;
@@ -642,10 +687,31 @@ static int set_country(void) {
 	return 0;
 }
 
-static int manual_entry;
+static char *get_localized_archive(char *archive) {
+	char *countryarchive;
+	int i;
+
+	debconf_get(debconf, DEBCONF_BASE "country");
+
+	/* archive should always be preceded by a dot. */
+	countryarchive=malloc(strlen(country) +
+			      strlen(archive) + 1);
+
+	if (debconf_get(debconf, "debian-installer/locale") == 0 &&
+	    debconf->value != NULL && strcmp(debconf->value, "C") == 0)
+		strcpy(countryarchive, archive + 1);
+	else {
+		for (i = 0; country[i]; ++i)
+			countryarchive[i] = tolower((unsigned char) country[i]);
+		strcpy(countryarchive + i, archive);
+	}
+
+	return countryarchive;
+}
 
 static int choose_mirror(void) {
 	char *list;
+	char *countryarchive;
 
 	debconf_get(debconf, DEBCONF_BASE "country");
 #ifndef WITH_FTP_MANUAL
@@ -663,9 +729,25 @@ static int choose_mirror(void) {
 		/* Prompt for mirror in selected country. */
 		list = debconf_list(mirrors_in(country));
 		debconf_subst(debconf, mir, "mirrors", list);
+		if ((debconf_get(debconf, mir) == 0 &&
+		     strcmp(debconf->value, "CC.archive.ubuntu.com") == 0) ||
+		    debconf_fget(debconf, mir, "seen") != 0 ||
+		    strcmp(debconf->value, "true") != 0) {
+			countryarchive = get_localized_archive(".archive.ubuntu.com");
+			if (mirror_root(countryarchive))
+				debconf_set(debconf, mir, countryarchive);
+			free(countryarchive);
+		}
+		if (debconf_get(debconf, mir) == 0 &&
+		    strcmp(debconf->value, "CC.ports.ubuntu.com") == 0) {
+			countryarchive = get_localized_archive(".ports.ubuntu.com");
+			if (mirror_root(countryarchive))
+				debconf_set(debconf, mir, countryarchive);
+			free(countryarchive);
+		}
 		free(list);
 
-		debconf_input(debconf, "high", mir);
+		debconf_input(debconf, base_on_cd ? "medium" : "high", mir);
 		free(mir);
 	} else {
 		char *host = add_protocol("hostname");
@@ -751,8 +833,14 @@ static int validate_mirror(void) {
 static int choose_proxy(void) {
 	char *px = add_protocol("proxy");
 
-	/* Always ask about a proxy. */
-	debconf_input(debconf, "high", px);
+	/* This is a nasty way to check whether we ought to have a network
+	 * connection; if we don't, it isn't worthwhile to ask for a proxy.
+	 * We should really change netcfg to write out a flag somewhere.
+	 */
+	if (debconf_get(debconf, "netcfg/dhcp_options") == 0 && debconf->value != NULL && strncmp(debconf->value, "Do not configure", strlen("Do not configure")) == 0)
+		debconf_input(debconf, "low", px);
+	else
+		debconf_input(debconf, "high", px);
 
 	free(px);
 	return 0;
@@ -830,9 +918,6 @@ static int choose_suite(void) {
 	 */
 	if (! have_default)
 		debconf_fset(debconf, DEBCONF_BASE "suite", "seen", "false");
-	if (! base_on_cd)
-		debconf_input(debconf, have_default ? "medium" : "critical",
-			      DEBCONF_BASE "suite");
 
 	return 0;
 }
@@ -880,6 +965,12 @@ int check_arch (void) {
 	FILE *f = NULL;
 	char *wget_options, *hostname, *directory, *codename = NULL;
 	int valid = 0;
+
+	if (base_on_cd && ! manual_entry) {
+		/* See comment in get_release. */
+		di_log(DI_LOG_LEVEL_INFO, "base system installable from CD; skipping architecture check");
+		return 0;
+	}
 
 	hostname = add_protocol("hostname");
 	debconf_get(debconf, hostname);

@@ -433,3 +433,228 @@ msgstr ""
 "ཡིག་སྣོད་ཚུ་ཕབ་ལེན་འབདཝ་ད་ལག་ལེན་འཐབ་ནིའི་དོན་ལུ་གནད་སྤེལ་ལམ་ལུགས་སེལ་འཐུ་འབད་གནང་ ངེས་བདེན་"
 "མེད་པ་ཅིན་\"http\"སེལ་འཐུ་འབད་ འ་ནི་འདི་ཕ་ཡེར་ཝཱལ་ཚུ་འཚུད་འདི་དཀའ་ངལ་ཚུ་འབྱུང་ནི་ལུ་ཉེན་ཁ་ཆུང་"
 "ནི་ཨིན།"
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../choose-mirror-bin.templates-in:5001
+#, fuzzy
+msgid "Checking the Ubuntu archive mirror"
+msgstr "ཌི་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་འདི་ཞིབ་དཔྱད་འབད་དོ།"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:7001
+msgid ""
+"The specified (default) Ubuntu version (${RELEASE}) is not available from "
+"the selected mirror. It is possible to continue and select a different "
+"release for your installation, but normally you should go back and select a "
+"different mirror that does support the correct version."
+msgstr ""
+"གསལ་བཀོད་འབད་ཡོན་མི་(སྔོན་སྒྲིག) ཌི་བི་ཡཱན་ཐོན་རིམ་ (${RELEASE}) འདི་ སེལ་འཐུ་འབད་ཡོད་མི་མི་རོར་"
+"ལས་འཐོབ་མི་ཚུགས་པས། འཕྲོ་མཐུད་དེ་འབད་ནི་དང་ཁྱོད་ཀྱི་གཞི་བཙུགས་ཀྱི་དོན་ལུ་གསར་སྟོན་སོ་སོ་སེལ་འཐུ་འབད་"
+"བཏུབ་ དེ་འབདཝ་ད་ སྤྱིར་གཏང་ལུ་ཁྱོད་ཀྱིས་ལོག་འགྱོ་ཞིནམ་ལས་ ཐོན་རིམ་ངེས་བདེན་ལུ་བརྒྱབ་བསྐྱོར་ཡོད་མི་ མི་"
+"རོར་སོ་སོ་གཅིག་སེལ་འཐུ་འབད་དགོ"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:8001
+msgid ""
+"An error has been detected while trying to use the specified Ubuntu archive "
+"mirror."
+msgstr ""
+"གསལ་བཀོད་འབད་ཡོད་མི་ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་ལག་ལེན་འཐབ་ནིའི་འབད་རྩོལ་བསྐྱེད་བའི་སྐབས་འཛོལ་བ་"
+"གཅིག་སྐྱོན་འཛིན་འབད་ནུག།"
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:8001
+msgid ""
+"Possible reasons for the error are: incorrect mirror specified; mirror is "
+"not available (possibly due to an unreliable network connection); mirror is "
+"broken (for example because an invalid Release file was found); mirror does "
+"not support the correct Ubuntu version."
+msgstr ""
+"འབྱུང་སྲིད་པའི་འཛོལ་བ་ཚུ: བདེན་མེད་མི་རོར་གསལ་བཀོད་འབད་ཡོདཔ་དང་ མི་རོར་འཐོབ་མ་ཚུགསཔ(བློ་གཏད་མ་"
+"ཚུགས་པའི་ཡོངས་འབྲེལ་མཐུད་ལམ་ལས་བརྟེན) དེ་ལས་ མི་རོར་ཆག་ཆགཔ(དཔེར་ན་ ནུས་མེད་གསར་སྟོན་ཡིག་སྣོད་ཐོབ་"
+"ཡོདཔ) དང་ མི་རོར་གྱིས་ཌེ་བི་ཡཱན་གྱི་ཐོན་རིམ་ངེས་བདེན་བརྒྱབ་བསྐྱོར་མ་འབད་མི།"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../choose-mirror-bin.templates-in:9001
+msgid ""
+"The specified Ubuntu archive mirror does not seem to support your "
+"architecture. Please try a different mirror."
+msgstr ""
+"ཁྱོད་ཀྱི་བཟོ་བཀོད་ལུ་གསོལ་བཀོད་འབད་མི་ཡིག་མཛོད་ངོ་འཆར་འདི་གིས་རྒྱབ་སྐྱོར་འབད་དོ་བཟུམ་མི་མཐོང་པས་ ངོ་"
+"འཆར་སོ་སོ་ལུ་འབད་རྩོལ་བསྐྱེད་གནང་།"
+
+#. Type: text
+#. Description
+#. main-menu
+#. :sl1:
+#: ../choose-mirror-bin.templates-in:14001
+#, fuzzy
+msgid "Choose a mirror of the Ubuntu archive"
+msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ཀྱི་ངོ་འཆར་གདམ་ཁ་རྐྱབས།"
+
+#. Type: select
+#. Default
+#. Translators, you should put here the ISO 3166 code of a country
+#. which you know hosts at least one Ubuntu HTTP mirror. Please check
+#. that the country really has an Ubuntu HTTP mirror before putting a
+#. random value here
+#.
+#. First check that the country you mention here is listed in
+#. http://svn.debian.org/wsvn/webwml/trunk/webwml/english/mirror/Mirrors.masterlist
+#.
+#. BE CAREFUL to use the TWO LETTER ISO-3166 CODE and not anything else
+#.
+#. You do not need to translate what's between the square brackets
+#. You should even NOT put square brackets in translations:
+#. msgid "GB[ Default value for http]"
+#. msgstr "FR"
+#. :sl1:
+#: ../choose-mirror-bin.templates.http-in:2002
+msgid "GB[ Default value for http]"
+msgstr "IN"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:2003
+#: ../choose-mirror-bin.templates.ftp.sel-in:2003
+#, fuzzy
+msgid "Ubuntu archive mirror country:"
+msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་རྒྱལ་ཁབ:"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:2003
+#: ../choose-mirror-bin.templates.ftp.sel-in:2003
+#, fuzzy
+msgid ""
+"The goal is to find a mirror of the Ubuntu archive that is close to you on "
+"the network -- be aware that nearby countries, or even your own, may not be "
+"the best choice."
+msgstr ""
+"ཁྱོད་ལུ་ཡོངས་འབྲེལ་ནང་ཁ་བསྡམས་མི་འདི་ཌེ་བི་ཡཱན་ཡིག་མཛོད་འཚོལ་ནིའི་དམིགས་ཡུལ་ཨིན་ ཁྱོད་རའི་རང་དབང་དང་"
+"ཡང་ན་སྦོ་ལོག་ཁར་ཡོད་པའི་རྒྱལ་ཁབ་ཚུ་དྲན་ཚོར་འབད་ ཡང་ཅིན་གདམ་ཁ་དྲག་ཤོས་མེནམ་འོང་།"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+#, fuzzy
+msgid "Ubuntu archive mirror:"
+msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར།"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+#, fuzzy
+msgid ""
+"Please select an Ubuntu archive mirror. You should use a mirror in your "
+"country or region if you do not know which mirror has the best Internet "
+"connection to you."
+msgstr ""
+"ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་སེལ་འཐུ་འབད་གནང་ ཁྱོད་ཀྱིས་ངོ་འཆར་ག་ལུ་ཨིན་ཊར་ནེཊི་འཕྲོ་མཐུད་དྲག་ཤོས་ཡོད་"
+"ག་མ་ཤེས་པ་ཅིན་ ཁྱོད་ཀྱི་རྒྱལ་ཁབ་ ཡང་ན་ལུང་ཕྱོགས་ཀྱི་ངོ་འཆར་ལག་ལེན་འཐབ་དགོ།"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+msgid "Usually, <your country code>.archive.ubuntu.com is a good choice."
+msgstr "སྤྱིར་བཏང་ལུ་bt.archive.ubuntu.com འདི་གདམ་ཁ་ལེགས་ཤོམ་ཨིན།"
+
+#. Type: string
+#. Description
+#. :sl1:
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:4001
+#: ../choose-mirror-bin.templates.ftp.base-in:2001
+#, fuzzy
+msgid "Ubuntu archive mirror hostname:"
+msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་ཀྱི་ཧོསཊི་མིང་།"
+
+#. Type: string
+#. Description
+#. :sl1:
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:4001
+#: ../choose-mirror-bin.templates.ftp.base-in:2001
+#, fuzzy
+msgid ""
+"Please enter the hostname of the mirror from which Ubuntu will be downloaded."
+msgstr "ཌེ་བི་ཡཱན་ག་སྟེ་ལས་ཕབ་ལེན་འབད་ནི་ཨིན་ན་ངོ་འཆར་ཀྱི་ཧོསཊི་མིང་བཙུགས་གནང་།"
+
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:5001
+#: ../choose-mirror-bin.templates.ftp.base-in:3001
+#, fuzzy
+msgid "Ubuntu archive mirror directory:"
+msgstr "ཌེ་བི་ཡཱན་ཡིག་མཛོད་ངོ་འཆར་སྣོད་ཐོ།"
+
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:5001
+#: ../choose-mirror-bin.templates.ftp.base-in:3001
+#, fuzzy
+msgid ""
+"Please enter the directory in which the mirror of the Ubuntu archive is "
+"located."
+msgstr ""
+"ཌེ་བི་ཡཱན་ཡིག་མཛོད་ཀྱི་ངོ་འཆར་འདི་ག་སྟེ་ལུ་གནས་འདི་ཡོདཔ་ཨིན་ན་འདི་ནང་ལུ་སྣོད་ཐོ་འདི་བཙུགས་གནང་།"
+
+#. Type: select
+#. Default
+#. Translators, you should put here the ISO 3166 code of a country
+#. which you know hosts at least one Ubuntu FTP mirror. Please check
+#. that the country really has an Ubuntu FTP mirror before putting a
+#. random value here
+#.
+#. First check that the country you mention here is listed in
+#. http://svn.debian.org/wsvn/webwml/trunk/webwml/english/mirror/Mirrors.masterlist
+#.
+#. BE CAREFUL to use the TWO LETTER ISO-3166 CODE and not anything else
+#.
+#. You do not need to translate what's between the square brackets
+#. You should even NOT put square brackets in translations:
+#. msgid "GB[ Default value for ftp]"
+#. msgstr "FR"
+#. :sl2:
+#: ../choose-mirror-bin.templates.ftp.sel-in:2002
+msgid "GB[ Default value for ftp]"
+msgstr "IN"

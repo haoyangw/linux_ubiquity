@@ -425,3 +425,214 @@ msgid ""
 msgstr ""
 "කරුණාකර ගොනු බාගැනීම සඳහා වන නීතිමාලාවක් තෝරන්න. විශ්වාස නැතිනම් \"http\" තෝරාගන්න; එය "
 "ගිණි පවුරු සමඟ අඩු ගැටළු සංඛ්‍යාවක් ඇතිකරයි. "
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../choose-mirror-bin.templates-in:5001
+msgid "Checking the Ubuntu archive mirror"
+msgstr "Ubuntu ලේඛනාගාර කැඩපත පරීක්ෂා කරමින්"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:7001
+msgid ""
+"The specified (default) Ubuntu version (${RELEASE}) is not available from "
+"the selected mirror. It is possible to continue and select a different "
+"release for your installation, but normally you should go back and select a "
+"different mirror that does support the correct version."
+msgstr ""
+"නිවේශිත (පෙරනිමි) Ubuntu (${RELEASE}) සංස්කරණය තෝරාගත් පිලිබිඹුවේ නොපවතී. ඔබේ ස්ථාපනය "
+"සඳහා ආපසු ගොස් වෙනත් නිකුතුවක් තෝරාගත හැක. නමුත් සාමාන්‍යයෙන් ඔබ කල යුතු වන්නේ ආපසු ගොස් "
+"නිවැරදි නිකුතුවට සහාද දක්වන පිලිබිඹුවක් තෝරාගැනීමයි."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:8001
+msgid ""
+"An error has been detected while trying to use the specified Ubuntu archive "
+"mirror."
+msgstr "නිවේශිත Ubuntu සංරක්‍ෂක පිළිබිඹුව භාවිත කිරීමට යාමේදී දෝශයක් හඳුනාගැණිනි."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:8001
+msgid ""
+"Possible reasons for the error are: incorrect mirror specified; mirror is "
+"not available (possibly due to an unreliable network connection); mirror is "
+"broken (for example because an invalid Release file was found); mirror does "
+"not support the correct Ubuntu version."
+msgstr ""
+"මෙම දෝශයට හේතු විය හැක්කේ: නිවැරදි නොවන පිළිබිඹුවක් සැපයීම; පිළිබිඹුව නොපැවතීම (බොහෝවිට මෙය "
+"අස්ථිර ජාල සම්බන්ධය නිසා විය හැක); පිළිබිඹුව බිඳ වැටීම (උදාහරණයක් ලෙස වලංගු  නොවන නිකුතු "
+"ගොනුවක් හමුවීම); නිවැරදි Ubuntu සංස්කරණය සඳහා පිළිබිඹුව සහාය නොදැක්වීම."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../choose-mirror-bin.templates-in:9001
+msgid ""
+"The specified Ubuntu archive mirror does not seem to support your "
+"architecture. Please try a different mirror."
+msgstr ""
+"නිවෙශිත Ubuntu සංරක්‍ෂක පිළිබිඹුව ඔබේ ආකෘතියට සහාය දක්වන බවක් නොපෙනේ, කරුණාකර වෙනත් "
+"පිළිබිඹුවක් තෝරන්න."
+
+#. Type: text
+#. Description
+#. main-menu
+#. :sl1:
+#: ../choose-mirror-bin.templates-in:14001
+msgid "Choose a mirror of the Ubuntu archive"
+msgstr "Ubuntu ලේඛනාගාරයේ කැඩපතක් තෝරන්න"
+
+#. Type: select
+#. Default
+#. Translators, you should put here the ISO 3166 code of a country
+#. which you know hosts at least one Ubuntu HTTP mirror. Please check
+#. that the country really has an Ubuntu HTTP mirror before putting a
+#. random value here
+#.
+#. First check that the country you mention here is listed in
+#. http://svn.debian.org/wsvn/webwml/trunk/webwml/english/mirror/Mirrors.masterlist
+#.
+#. BE CAREFUL to use the TWO LETTER ISO-3166 CODE and not anything else
+#.
+#. You do not need to translate what's between the square brackets
+#. You should even NOT put square brackets in translations:
+#. msgid "GB[ Default value for http]"
+#. msgstr "FR"
+#. :sl1:
+#: ../choose-mirror-bin.templates.http-in:2002
+msgid "GB[ Default value for http]"
+msgstr "IN"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:2003
+#: ../choose-mirror-bin.templates.ftp.sel-in:2003
+msgid "Ubuntu archive mirror country:"
+msgstr "Ubuntu සංරක්‍ෂිත කැඩපත් ඇති රට:"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:2003
+#: ../choose-mirror-bin.templates.ftp.sel-in:2003
+msgid ""
+"The goal is to find a mirror of the Ubuntu archive that is close to you on "
+"the network -- be aware that nearby countries, or even your own, may not be "
+"the best choice."
+msgstr ""
+"ජාලයේ ඔබට ආසන්න Ubuntu ලේඛනාගරයක කැඩපතක් සොයා ගැනීම අරමුණයි. ආසන්න රටවල හෝ තමන්ගේම "
+"රටේ පවා ලේඛනාගාරය හොඳම එක නොවිය හැකි බව සිහියේ තබා ගන්න."
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+msgid "Ubuntu archive mirror:"
+msgstr "Ubuntu සංරක්‍ෂිත කැඩපත:"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+msgid ""
+"Please select an Ubuntu archive mirror. You should use a mirror in your "
+"country or region if you do not know which mirror has the best Internet "
+"connection to you."
+msgstr ""
+"කරුණාකර Ubuntu ලේඛනාගාර කැඩපතක් තෝරන්න. කුමන කැඩපතේ වඩාත්ම හොඳ අන්තර්ජාල සම්බන්ධතාවය "
+"තිබේ දැයි ඔබ ඔබ නොදන්නේ නම් ඔබේ රටේ හෝ ස්ථානයේ ඇති කැඩපතක් භාවිතා කළ යුතුය."
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+msgid "Usually, <your country code>.archive.ubuntu.com is a good choice."
+msgstr "සාමාන්‍යයෙන් <ඔබේ රටේ කේතය>.archive.ubuntu.com යනු හොඳ තේරිමකි."
+
+#. Type: string
+#. Description
+#. :sl1:
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:4001
+#: ../choose-mirror-bin.templates.ftp.base-in:2001
+msgid "Ubuntu archive mirror hostname:"
+msgstr "Ubuntu ලේඛනාගාර කැඩපත් සේවක නම:"
+
+#. Type: string
+#. Description
+#. :sl1:
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:4001
+#: ../choose-mirror-bin.templates.ftp.base-in:2001
+msgid ""
+"Please enter the hostname of the mirror from which Ubuntu will be downloaded."
+msgstr "ඔබ Ubuntu ලබාගන්න කැඩපත් අඩවියේ ධාරක නාමය කරුණාකර ඇතුළත් කරන්න."
+
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:5001
+#: ../choose-mirror-bin.templates.ftp.base-in:3001
+msgid "Ubuntu archive mirror directory:"
+msgstr "Ubuntu සංරක්‍ෂක පිලිබිඹු බහාළුම:"
+
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:5001
+#: ../choose-mirror-bin.templates.ftp.base-in:3001
+msgid ""
+"Please enter the directory in which the mirror of the Ubuntu archive is "
+"located."
+msgstr "කරුණාකර Ubuntu සංරක්‍ෂකයේ පිළිබිඹුව පවතින බහාළුම ඇතුළත් කරන්න"
+
+#. Type: select
+#. Default
+#. Translators, you should put here the ISO 3166 code of a country
+#. which you know hosts at least one Ubuntu FTP mirror. Please check
+#. that the country really has an Ubuntu FTP mirror before putting a
+#. random value here
+#.
+#. First check that the country you mention here is listed in
+#. http://svn.debian.org/wsvn/webwml/trunk/webwml/english/mirror/Mirrors.masterlist
+#.
+#. BE CAREFUL to use the TWO LETTER ISO-3166 CODE and not anything else
+#.
+#. You do not need to translate what's between the square brackets
+#. You should even NOT put square brackets in translations:
+#. msgid "GB[ Default value for ftp]"
+#. msgstr "FR"
+#. :sl2:
+#: ../choose-mirror-bin.templates.ftp.sel-in:2002
+msgid "GB[ Default value for ftp]"
+msgstr "IN"

@@ -436,3 +436,218 @@ msgid ""
 msgstr ""
 "ھۆججەت چۈشۈرۈشتە ئىشلىتىدىغان كېلىشىمنى تاللاڭ. ئەگەر جەزملىيەلمىسىڭىز،  "
 "\"http\" نى ئىشلىتىڭ. مۇداپىئە تېمى بولغان تەقدىردىمۇ خاتالىق كۆرۈلمەيدۇ."
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../choose-mirror-bin.templates-in:5001
+msgid "Checking the Ubuntu archive mirror"
+msgstr "Ubuntu بوغچىسى تەسۋىر مۇلازىمېتىرىنى تەكشۈرۈۋاتىدۇ"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:7001
+msgid ""
+"The specified (default) Ubuntu version (${RELEASE}) is not available from "
+"the selected mirror. It is possible to continue and select a different "
+"release for your installation, but normally you should go back and select a "
+"different mirror that does support the correct version."
+msgstr ""
+"تاللىغان تەسۋىردىكى بەلگىلەنگەن (كۆڭۈلدىكى) Ubuntu نەشرى (${RELEASE})نى "
+"ئىشلەتكىلى بولمايدۇ. داۋاملاشتۇرۇپ ئورنىتىشىڭىزغا باشقا بىر نەشرىنى "
+"تاللىسىڭىز بولىدۇ، ئەمما ئادەتتە كەينىگە قايتىپ توغرا نەشرىنى قوللايدىغان "
+"تەسۋىرنى تاللاڭ."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:8001
+msgid ""
+"An error has been detected while trying to use the specified Ubuntu archive "
+"mirror."
+msgstr ""
+"بەلگىلەنگەن Ubuntu ئارخىپ تەسۋىرىنى ئىشلىتىشنى سىناۋاتقاندا خاتالىق بايقالدى."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:8001
+msgid ""
+"Possible reasons for the error are: incorrect mirror specified; mirror is "
+"not available (possibly due to an unreliable network connection); mirror is "
+"broken (for example because an invalid Release file was found); mirror does "
+"not support the correct Ubuntu version."
+msgstr ""
+"بۇ خاتالىقنىڭ مۇمكىن بولغان سەۋەبى: خاتا تەسۋىر كۆرسىتىلگەن؛ تەسۋىرنى "
+"ئىشلەتكىلى بولمايدۇ (بەلكىم ئىشەنچسىز تور ئۇلىنىشى بولۇشى مۇمكىن)؛ تەسۋىر "
+"بۇزۇلغان (مەسىلەن، ئىناۋەتسىز بولغان تارقاتقان نەشرىنى تاپقان)؛"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../choose-mirror-bin.templates-in:9001
+msgid ""
+"The specified Ubuntu archive mirror does not seem to support your "
+"architecture. Please try a different mirror."
+msgstr ""
+"بەلگىلەنگەن Ubuntu بوغچا تەسۋىرى سىزنىڭ ئىشلىتىۋاتقان قاتتىق دېتالىڭىزنىڭ "
+"قۇرۇلمىسىنى قوللىمايدىكەن. باشقا تەسۋىرنى ئىشلىتىڭ."
+
+#. Type: text
+#. Description
+#. main-menu
+#. :sl1:
+#: ../choose-mirror-bin.templates-in:14001
+msgid "Choose a mirror of the Ubuntu archive"
+msgstr "Ubuntu بوغچىسىنىڭ تەسۋىرىدىن بىرنى تاللاڭ"
+
+#. Type: select
+#. Default
+#. Translators, you should put here the ISO 3166 code of a country
+#. which you know hosts at least one Ubuntu HTTP mirror. Please check
+#. that the country really has an Ubuntu HTTP mirror before putting a
+#. random value here
+#.
+#. First check that the country you mention here is listed in
+#. http://svn.debian.org/wsvn/webwml/trunk/webwml/english/mirror/Mirrors.masterlist
+#.
+#. BE CAREFUL to use the TWO LETTER ISO-3166 CODE and not anything else
+#.
+#. You do not need to translate what's between the square brackets
+#. You should even NOT put square brackets in translations:
+#. msgid "GB[ Default value for http]"
+#. msgstr "FR"
+#. :sl1:
+#: ../choose-mirror-bin.templates.http-in:2002
+msgid "GB[ Default value for http]"
+msgstr "GB"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:2003
+#: ../choose-mirror-bin.templates.ftp.sel-in:2003
+msgid "Ubuntu archive mirror country:"
+msgstr "Ubuntu بوغچىسىنىڭ تەسۋىرى بار دۆلەت:"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:2003
+#: ../choose-mirror-bin.templates.ftp.sel-in:2003
+msgid ""
+"The goal is to find a mirror of the Ubuntu archive that is close to you on "
+"the network -- be aware that nearby countries, or even your own, may not be "
+"the best choice."
+msgstr ""
+"بۇ تەڭشەكنىڭ مەقسىتى سىزگە ئەڭ يېقىن Ubuntu تەسۋىرنى تېپىش-- دىققەت، قوشنا "
+"دۆلىتىڭىز ھەتتا ئۆزىڭىزنىڭ دۆلىتى ئەڭ ياخشى تاللىشىڭىز بولماسلىقى مۇمكىن."
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+msgid "Ubuntu archive mirror:"
+msgstr "Ubuntu بوغچىسىنىڭ تەسۋىرى:"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+msgid ""
+"Please select an Ubuntu archive mirror. You should use a mirror in your "
+"country or region if you do not know which mirror has the best Internet "
+"connection to you."
+msgstr ""
+"Ubuntu بوغچا تەسۋىرىدىن بىرنى تاللاڭ.  ئەگەر قايسى تەسۋىرنىڭ سىز بىلەن "
+"بولغان ئۇلىنىشىنىڭ ئەڭ ياخشى ئىكەنلىكىنى بىلمىسىڭىز دۆلىتىڭىزدىكى ياكى "
+"رايونىڭىزدىكى تەسۋىرنى تاللاڭ."
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+#, fuzzy
+msgid "Usually, <your country code>.archive.ubuntu.com is a good choice."
+msgstr "ئادەتتە ftp.<دۆلەت كودىڭىز>.debian.org نىسبەتەن ياخشى تاللىشىڭىز."
+
+#. Type: string
+#. Description
+#. :sl1:
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:4001
+#: ../choose-mirror-bin.templates.ftp.base-in:2001
+msgid "Ubuntu archive mirror hostname:"
+msgstr "Ubuntu بوغچىسىنىڭ تەسۋىرى بار مۇلازىمېتىر ئاتى:"
+
+#. Type: string
+#. Description
+#. :sl1:
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:4001
+#: ../choose-mirror-bin.templates.ftp.base-in:2001
+msgid ""
+"Please enter the hostname of the mirror from which Ubuntu will be downloaded."
+msgstr "Ubuntu تەسۋىرىنى چۈشۈرىدىغان ئاساسىي ئاپپارات ئاتىنى كىرگۈزۈڭ."
+
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:5001
+#: ../choose-mirror-bin.templates.ftp.base-in:3001
+msgid "Ubuntu archive mirror directory:"
+msgstr "Ubuntu بوغچىسىنىڭ تەسۋىرى بار مۇندەرىجە:"
+
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:5001
+#: ../choose-mirror-bin.templates.ftp.base-in:3001
+msgid ""
+"Please enter the directory in which the mirror of the Ubuntu archive is "
+"located."
+msgstr "Ubuntu بوغچىسىنىڭ تەسۋىرى بار مۇندەرىجىنى كىرگۈزۈڭ."
+
+#. Type: select
+#. Default
+#. Translators, you should put here the ISO 3166 code of a country
+#. which you know hosts at least one Ubuntu FTP mirror. Please check
+#. that the country really has an Ubuntu FTP mirror before putting a
+#. random value here
+#.
+#. First check that the country you mention here is listed in
+#. http://svn.debian.org/wsvn/webwml/trunk/webwml/english/mirror/Mirrors.masterlist
+#.
+#. BE CAREFUL to use the TWO LETTER ISO-3166 CODE and not anything else
+#.
+#. You do not need to translate what's between the square brackets
+#. You should even NOT put square brackets in translations:
+#. msgid "GB[ Default value for ftp]"
+#. msgstr "FR"
+#. :sl2:
+#: ../choose-mirror-bin.templates.ftp.sel-in:2002
+msgid "GB[ Default value for ftp]"
+msgstr "GB"

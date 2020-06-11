@@ -421,3 +421,227 @@ msgid ""
 msgstr ""
 "ఫైళ్లు డౌన్ లోడ్ చేయటానికి ప్రొటొకాల్ ఎంచుకో. ఏది  ఎంపిక చేయాలో అనుమానంగా వుంటే, \"http\" ఎంచుకో; "
 "ఫైర్వాల్లు వున్నా, సమస్యలు తక్కువగా వుంటాయి. "
+
+#. Type: text
+#. Description
+#. :sl1:
+#: ../choose-mirror-bin.templates-in:5001
+#, fuzzy
+msgid "Checking the Ubuntu archive mirror"
+msgstr "డెబియన్  సంగ్రహం మిర్రర్ స్థితి ని  పరిశీలించుట"
+
+#. Type: boolean
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:7001
+#, fuzzy
+msgid ""
+"The specified (default) Ubuntu version (${RELEASE}) is not available from "
+"the selected mirror. It is possible to continue and select a different "
+"release for your installation, but normally you should go back and select a "
+"different mirror that does support the correct version."
+msgstr ""
+"గుర్తించబడిన (అప్రమేయ) డెబియన్  రూపం  (${RELEASE}) ఎంచుకున్న మిర్రర్ లో లేదు. స్థాపన కోసం వేరొక "
+"విడుదల  ఎంచుకొని కొనసాగించవచ్చు. కాని , వెనక్కి వెళ్లి, మీకు కావలసిన రూపం గల వేరొక మిర్రర్ని  "
+"ఎంచుకుంటే బాగుంటుంది."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:8001
+#, fuzzy
+msgid ""
+"An error has been detected while trying to use the specified Ubuntu archive "
+"mirror."
+msgstr "ఎంపికైన డెబియన్ సంగ్రహ మిర్రర్ వాడటంలో దోషం కనుగొనబడింది."
+
+#. Type: error
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates-in:8001
+#, fuzzy
+msgid ""
+"Possible reasons for the error are: incorrect mirror specified; mirror is "
+"not available (possibly due to an unreliable network connection); mirror is "
+"broken (for example because an invalid Release file was found); mirror does "
+"not support the correct Ubuntu version."
+msgstr ""
+"దోషానికి బహుశా కారణాలు: సరిగా మిర్రర్ ఇవ్వలేదు; మిర్రర్ అందుబాటులో లేదు (నమ్మకంలేని  నెట్వర్క్ అనుసంధానం "
+"వలన కావచ్చు); మిర్రర్ విరిగినది(ఉదా: సరిలేని విడుదల ఫైల్  కనబడుటవలన); మిర్రర్  సరియైన డెబియన్ రూపం "
+"తొడ్పాటు లేదు."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../choose-mirror-bin.templates-in:9001
+#, fuzzy
+msgid ""
+"The specified Ubuntu archive mirror does not seem to support your "
+"architecture. Please try a different mirror."
+msgstr ""
+"ఇవ్వబడిన డెబియన్ ఆర్కైవ్ మిర్రర్ లో మీ కంప్యూటర్  ఆర్కిటెక్చర్ తోడ్పాటు లేదు. ఇంకొక మిర్రర్ తో ప్రయత్నించు. "
+
+#. Type: text
+#. Description
+#. main-menu
+#. :sl1:
+#: ../choose-mirror-bin.templates-in:14001
+#, fuzzy
+msgid "Choose a mirror of the Ubuntu archive"
+msgstr "డెబియన్  సంగ్రహం మిర్రర్  ఎంచుకో"
+
+#. Type: select
+#. Default
+#. Translators, you should put here the ISO 3166 code of a country
+#. which you know hosts at least one Ubuntu HTTP mirror. Please check
+#. that the country really has an Ubuntu HTTP mirror before putting a
+#. random value here
+#.
+#. First check that the country you mention here is listed in
+#. http://svn.debian.org/wsvn/webwml/trunk/webwml/english/mirror/Mirrors.masterlist
+#.
+#. BE CAREFUL to use the TWO LETTER ISO-3166 CODE and not anything else
+#.
+#. You do not need to translate what's between the square brackets
+#. You should even NOT put square brackets in translations:
+#. msgid "GB[ Default value for http]"
+#. msgstr "FR"
+#. :sl1:
+#: ../choose-mirror-bin.templates.http-in:2002
+msgid "GB[ Default value for http]"
+msgstr "IN"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:2003
+#: ../choose-mirror-bin.templates.ftp.sel-in:2003
+#, fuzzy
+msgid "Ubuntu archive mirror country:"
+msgstr "డెబియన్  సంగ్రహం మిర్రర్  దేశం:"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:2003
+#: ../choose-mirror-bin.templates.ftp.sel-in:2003
+#, fuzzy
+msgid ""
+"The goal is to find a mirror of the Ubuntu archive that is close to you on "
+"the network -- be aware that nearby countries, or even your own, may not be "
+"the best choice."
+msgstr ""
+"మీ నెట్వర్క్ కి దగ్గరలోని డెబియన్  సంగ్రహం మిర్రర్   కనుగొనుట లక్ష్యం. దగ్గరిలోని దేశాలు, లేదా మీ దేశం "
+"ఉత్తమ ఎంపిక కాకపోవచ్చు అని తెలుసుకోండి."
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+#, fuzzy
+msgid "Ubuntu archive mirror:"
+msgstr "డెబియన్  సంగ్రహం మిర్రర్:"
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+#, fuzzy
+msgid ""
+"Please select an Ubuntu archive mirror. You should use a mirror in your "
+"country or region if you do not know which mirror has the best Internet "
+"connection to you."
+msgstr ""
+" డెబియన్  సంగ్రహం మిర్రర్     ఎంచుకో. మీకి ఏ మిర్రర్ కి ఉత్తమ అంతర్జాల సంపర్కముందో తెలియకపోతే, మీ "
+"దేశం  లేక ప్రాంతంలో వున్న మిర్రర్ వాడండి."
+
+#. Type: select
+#. Description
+#. :sl1:
+#. Type: select
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:3001
+#: ../choose-mirror-bin.templates.ftp.sel-in:3001
+msgid "Usually, <your country code>.archive.ubuntu.com is a good choice."
+msgstr "సాధారణంగా, <ఆంగ్ల అక్షరాలలోమీ దేశపు గుర్తు >.archive.ubuntu.com మంచి ఎంపిక."
+
+#. Type: string
+#. Description
+#. :sl1:
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:4001
+#: ../choose-mirror-bin.templates.ftp.base-in:2001
+#, fuzzy
+msgid "Ubuntu archive mirror hostname:"
+msgstr "డెబియన్  సంగ్రహం మిర్రర్ హోస్ట్ పేరు:"
+
+#. Type: string
+#. Description
+#. :sl1:
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:4001
+#: ../choose-mirror-bin.templates.ftp.base-in:2001
+#, fuzzy
+msgid ""
+"Please enter the hostname of the mirror from which Ubuntu will be downloaded."
+msgstr "ఏ మిర్రర్ నుండి డెబియన్   డౌన్ లోడ్ చేస్తారో  దాని  హోస్ట్ పేరు ప్రవేశపెట్టండి."
+
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:5001
+#: ../choose-mirror-bin.templates.ftp.base-in:3001
+#, fuzzy
+msgid "Ubuntu archive mirror directory:"
+msgstr "డెబియన్ సంగ్రహ మిర్రర్  డైరెక్టరీ:"
+
+#. Type: string
+#. Description
+#. :sl2:
+#: ../choose-mirror-bin.templates.http-in:5001
+#: ../choose-mirror-bin.templates.ftp.base-in:3001
+#, fuzzy
+msgid ""
+"Please enter the directory in which the mirror of the Ubuntu archive is "
+"located."
+msgstr "డెబియన్ సంగ్రహ మిర్రర్   గల డైరెక్టరీ ప్రవేశపెట్టుము."
+
+#. Type: select
+#. Default
+#. Translators, you should put here the ISO 3166 code of a country
+#. which you know hosts at least one Ubuntu FTP mirror. Please check
+#. that the country really has an Ubuntu FTP mirror before putting a
+#. random value here
+#.
+#. First check that the country you mention here is listed in
+#. http://svn.debian.org/wsvn/webwml/trunk/webwml/english/mirror/Mirrors.masterlist
+#.
+#. BE CAREFUL to use the TWO LETTER ISO-3166 CODE and not anything else
+#.
+#. You do not need to translate what's between the square brackets
+#. You should even NOT put square brackets in translations:
+#. msgid "GB[ Default value for ftp]"
+#. msgstr "FR"
+#. :sl2:
+#: ../choose-mirror-bin.templates.ftp.sel-in:2002
+msgid "GB[ Default value for ftp]"
+msgstr "GB"

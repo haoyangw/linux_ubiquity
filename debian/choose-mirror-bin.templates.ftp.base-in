@@ -4,18 +4,20 @@ Template: mirror/ftp/hostname
 Type: string
 Default: mirror
 # :sl2:
-_Description: Debian archive mirror hostname:
- Please enter the hostname of the mirror from which Debian will be downloaded.
+_Description: Ubuntu archive mirror hostname:
+ Please enter the hostname of the mirror from which Ubuntu will be downloaded.
  .
  An alternate port can be specified using the standard [hostname]:[port]
  format.
 
 Template: mirror/ftp/directory
 Type: string
-Default: /debian/
+Default: /ubuntu-ports/
+Default[amd64]: /ubuntu/
+Default[i386]: /ubuntu/
 # :sl2:
-_Description: Debian archive mirror directory:
- Please enter the directory in which the mirror of the Debian archive is
+_Description: Ubuntu archive mirror directory:
+ Please enter the directory in which the mirror of the Ubuntu archive is
  located.
 
 Template: mirror/ftp/proxy
