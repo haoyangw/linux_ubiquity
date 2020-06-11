@@ -1,3 +1,11 @@
+partman-btrfs (29ubuntu1) zesty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 19 Jan 2017 15:07:41 +0000
+
 partman-btrfs (29) unstable; urgency=medium
 
   [ Updated translations ]
@@ -18,6 +26,14 @@ partman-btrfs (27) unstable; urgency=medium
   * Japanese (ja.po) by Kenshi Muto
 
  -- Christian Perrier <bubulle@debian.org>  Tue, 13 Dec 2016 08:33:11 +0100
+
+partman-btrfs (26ubuntu1) zesty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 06 Dec 2016 15:15:06 +0100
 
 partman-btrfs (26) unstable; urgency=medium
 
@@ -43,6 +59,14 @@ partman-btrfs (24) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 13 Nov 2016 07:49:36 +0100
 
+partman-btrfs (23ubuntu1) zesty; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 12 Oct 2016 11:11:57 +0000
+
 partman-btrfs (23) unstable; urgency=medium
 
   [ Updated translations ]
@@ -56,6 +80,21 @@ partman-btrfs (22) unstable; urgency=medium
   * On s390x, zipl bootloader cannot handle /boot on btrfs. LP: #1609140
 
  -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 04 Oct 2016 13:52:18 +0100
+
+partman-btrfs (21ubuntu2) yakkety; urgency=medium
+
+  * Mark fstab.d/btrfs as executable, otherwise partman fails to install
+    anything with btrfs. LP: #1605399.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 27 Jul 2016 13:03:46 +0100
+
+partman-btrfs (21ubuntu1) yakkety; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Thu, 07 Jul 2016 20:54:27 -0400
 
 partman-btrfs (21) unstable; urgency=medium
 
@@ -76,6 +115,14 @@ partman-btrfs (19) unstable; urgency=medium
   * Set btrfs fstab passno to zero, as there is no btrfs fsck scripts.
 
  -- Dimitri John Ledkov <xnox@debian.org>  Sun, 08 Nov 2015 15:01:42 +0000
+
+partman-btrfs (18ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Wed, 02 Dec 2015 15:06:53 -0500
 
 partman-btrfs (18) unstable; urgency=medium
 
@@ -106,6 +153,22 @@ partman-btrfs (15) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 22 Mar 2014 18:57:54 +0100
 
+partman-btrfs (14ubuntu2) trusty; urgency=medium
+
+  * Force formatting as btrfs filesystem, to bypass mkfs.btrfs
+    safety-check that target (possibly) contains existing filesystem when
+    formatting partitions with btrfs. (LP: #1276356)
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 04 Feb 2014 22:24:45 +0000
+
+partman-btrfs (14ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 01 Oct 2013 10:44:56 +0100
+
 partman-btrfs (14) unstable; urgency=low
 
   * Add nodiratime and discard mount options (see #722598; LP: #978032).
@@ -119,6 +182,14 @@ partman-btrfs (13) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 08 Sep 2013 16:29:20 +0200
 
+partman-btrfs (12ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 02 Aug 2013 11:18:39 +0100
+
 partman-btrfs (12) unstable; urgency=low
 
   [ Dmitrijs Ledkovs ]
@@ -127,6 +198,14 @@ partman-btrfs (12) unstable; urgency=low
   * Set Vcs-* to canonical format.
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 13 Jul 2013 12:56:05 +0200
+
+partman-btrfs (11ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 20 May 2013 22:23:02 +0100
 
 partman-btrfs (11) unstable; urgency=low
 
@@ -141,12 +220,28 @@ partman-btrfs (11) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 19 May 2013 17:47:44 +0200
 
+partman-btrfs (10ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 28 Nov 2012 13:16:59 +0000
+
 partman-btrfs (10) unstable; urgency=low
 
   [ Updated translations ]
   * German (de.po) by Holger Wansing
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 05 Nov 2012 07:05:40 +0100
+
+partman-btrfs (9ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 21 Jun 2012 11:51:26 +0100
 
 partman-btrfs (9) unstable; urgency=low
 
@@ -161,6 +256,14 @@ partman-btrfs (9) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 15 Jun 2012 16:02:10 +0200
 
+partman-btrfs (8ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Apr 2012 12:28:17 +0100
+
 partman-btrfs (8) unstable; urgency=low
 
   [ Updated translations ]
@@ -172,6 +275,14 @@ partman-btrfs (8) unstable; urgency=low
   * Kannada (kn.po) by Prabodh C P
 
  -- Otavio Salvador <otavio@debian.org>  Thu, 15 Mar 2012 14:58:24 -0300
+
+partman-btrfs (7ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 20 Dec 2011 16:40:00 +0000
 
 partman-btrfs (7) unstable; urgency=low
 
@@ -219,6 +330,15 @@ partman-btrfs (7) unstable; urgency=low
 
  -- Otavio Salvador <otavio@debian.org>  Sat, 19 Nov 2011 16:19:53 -0200
 
+partman-btrfs (6ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Allow btrfs /boot on amd64/i386, now that grub2 supports it.
+    - Add support for creating and mounting btrfs subvolumes corresponding
+      to / and /home, in case of a btrfs rootfs.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 04 May 2011 08:46:53 +0100
+
 partman-btrfs (6) unstable; urgency=low
 
   [ Updated translations ]
@@ -236,6 +356,25 @@ partman-btrfs (6) unstable; urgency=low
   * Uyghur (ug.po) by Sahran
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 24 Apr 2011 08:24:45 +0200
+
+partman-btrfs (5ubuntu3) natty; urgency=low
+
+  * Make sure subvolumes are world-readable.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 04 Feb 2011 14:29:25 +0000
+
+partman-btrfs (5ubuntu2) natty; urgency=low
+
+  * Adding support for creating and respectively mounting btrfs subvolumes
+    corresponding to / and /home, in case of a btrfs rootfs.
+
+ -- Surbhi Palande <surbhi.palande@canonical.com>  Fri, 28 Jan 2011 15:35:18 +0200
+
+partman-btrfs (5ubuntu1) natty; urgency=low
+
+  * Allow btrfs /boot on amd64/i386, now that grub2 supports it.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 07 Jan 2011 15:55:57 +0000
 
 partman-btrfs (5) unstable; urgency=low
 
@@ -352,3 +491,4 @@ partman-btrfs (1) unstable; urgency=low
   * Added error messages if /boot is on btrfs.
 
  -- Colin Watson <cjwatson@debian.org>  Mon, 14 Jun 2010 14:08:21 +0100
+
