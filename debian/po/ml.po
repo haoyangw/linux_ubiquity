@@ -552,3 +552,50 @@ msgstr "നീക്കി വച്ച ബയോസ് ബൂട്ട് ഏ�
 #: ../partman-partitioning.templates:33001
 msgid "biosgrub"
 msgstr "biosgrub"
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-partitioning.templates:38001
+#: ../partman-partitioning.templates:39001
+msgid "Go back to the menu and correct this problem?"
+msgstr "മെനുവിലേയ്ക്കു് തിരിച്ചു് പോയി ഈ പ്രശ്നം ശരിയാക്കണോ?"
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-partitioning.templates:38001
+msgid ""
+"The partition table format in use on your disks normally requires you to "
+"create a separate partition for boot loader code. This partition should be "
+"marked for use as an \"EFI boot partition\" and should be at least 35 MB in "
+"size. Note that this is not the same as a partition mounted on /boot."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-partitioning.templates:38001
+#: ../partman-partitioning.templates:39001
+msgid ""
+"If you do not go back to the partitioning menu and correct this error, boot "
+"loader installation may fail later, although it may still be possible to "
+"install the boot loader to a partition."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#. :sl5:
+#: ../partman-partitioning.templates:39001
+msgid ""
+"The partition table format in use on your disks normally requires you to "
+"create a separate partition for boot loader code. This partition should be "
+"marked for use as a \"Reserved BIOS boot area\" and should be at least 1 MB "
+"in size. Note that this is not the same as a partition mounted on /boot."
+msgstr ""

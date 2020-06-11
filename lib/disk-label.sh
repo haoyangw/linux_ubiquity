@@ -19,12 +19,7 @@ default_disk_label () {
 			echo msdos
 		fi;;
 	    amd64|kfreebsd-amd64|i386|kfreebsd-i386|hurd-i386)
-		case "$sub" in
-		    mac|efi)
-			echo gpt;;
-		    *)
-			echo msdos;;
-		esac;;
+		echo gpt;;
 	    arm|armeb|armel|armhf)
 		echo msdos;;
 	    arm64)
@@ -74,6 +69,8 @@ default_disk_label () {
 			echo msdos;;
 		    cell)
 			echo msdos;;
+		    fsl)
+			echo gpt;;
 		    *)
 			echo UNKNOWN;;
 		esac;;
@@ -82,6 +79,13 @@ default_disk_label () {
 	    s390|s390x)
 		if [ -e ./label ]; then
 		    disklabel=$(cat label)
+		fi
+		# FBA devices have parted label dasd, but should not use dasd
+		# partition table. Maybe FBA|ECKD type should be exposed by
+		# partman-base and/or parted. LP: #1650300
+		device=$(sed 's|.*/||' ./device)
+		if grep -q "(FBA ).*$device" /proc/dasd/devices; then
+		    disklabel=msdos
 		fi
 		if [ "$disklabel" != dasd ]; then
 		    disklabel=msdos
