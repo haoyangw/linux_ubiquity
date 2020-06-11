@@ -1,11 +1,13 @@
 Source: preseed
 Section: debian-installer
 Priority: optional
-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
+Maintainer: Ubuntu Installer Team <ubuntu-installer@lists.ubuntu.com>
+XSBC-Original-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
 Uploaders: Philip Hands <phil@hands.com>, Christian Perrier <bubulle@debian.org>
 Build-Depends: debhelper (>= 9), dpkg-dev (>= 1.9)
-Vcs-Browser: https://anonscm.debian.org/cgit/d-i/preseed.git
-Vcs-Git: https://anonscm.debian.org/git/d-i/preseed.git
+XS-Debian-Vcs-Browser: https://anonscm.debian.org/cgit/d-i/preseed.git
+XS-Debian-Vcs-Git: https://anonscm.debian.org/git/d-i/preseed.git
+Vcs-Bzr: http://bazaar.launchpad.net/~ubuntu-core-dev/preseed/ubuntu
 
 Package: preseed-common
 Architecture: all

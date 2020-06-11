@@ -1,3 +1,73 @@
+preseed (1.71ubuntu11) focal; urgency=medium
+
+  * Change default preseed root to "d-i/focal/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Wed, 30 Oct 2019 10:18:04 -0600
+
+preseed (1.71ubuntu10) eoan; urgency=medium
+
+  * Change default preseed root to "d-i/eoan/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Sun, 21 Apr 2019 23:38:41 -0600
+
+preseed (1.71ubuntu9) disco; urgency=medium
+
+  * Change default preseed root to "d-i/disco/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Wed, 31 Oct 2018 22:47:17 -0600
+
+preseed (1.71ubuntu8) cosmic; urgency=medium
+
+  * Change default preseed root to "d-i/cosmic/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Wed, 02 May 2018 14:54:03 -0600
+
+preseed (1.71ubuntu7) bionic; urgency=medium
+
+  * Fix for netcfg/hostname, if set, to take precedence. (LP: #1745531)
+    - Modify debian/network-preseed.postinst to make it more robust
+
+ -- Hua Zhang <joshua.zhang@canonical.com>  Thu, 25 Jan 2018 15:12:38 +0800
+
+preseed (1.71ubuntu6) bionic; urgency=medium
+
+  * Change default preseed root to "d-i/bionic/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Fri, 17 Nov 2017 14:43:17 -0700
+
+preseed (1.71ubuntu5) artful; urgency=medium
+
+  * Change default preseed root to "d-i/artful/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Wed, 26 Apr 2017 12:03:35 -0600
+
+preseed (1.71ubuntu4) zesty; urgency=medium
+
+  * Change default preseed root to "d-i/zesty/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Mon, 24 Oct 2016 12:09:31 -0600
+
+preseed (1.71ubuntu3) yakkety; urgency=medium
+
+  * Fix for netcfg/hostname, if set, to take precedence. (LP: #1452202)
+    - Modify debian/network-preseed.postinst
+
+ -- Eric Desrochers <eric.desrochers@canonical.com>  Wed, 05 Oct 2016 11:50:09 -0400
+
+preseed (1.71ubuntu2) yakkety; urgency=medium
+
+  * Change default preseed root to "d-i/yakkety/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Fri, 22 Apr 2016 06:01:48 -0600
+
+preseed (1.71ubuntu1) xenial; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/xenial/./preseed.cfg".
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 24 Feb 2016 11:40:47 +0000
+
 preseed (1.71) unstable; urgency=medium
 
   [ Hendrik Brueckner ]
@@ -20,6 +90,14 @@ preseed (1.69) unstable; urgency=medium
     the latter. Closes: #805291
 
  -- Philip Hands <phil@hands.com>  Fri, 08 Jan 2016 19:49:20 +0100
+
+preseed (1.68ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/xenial/./preseed.cfg".
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Wed, 02 Dec 2015 11:03:49 -0500
 
 preseed (1.68) unstable; urgency=medium
 
@@ -56,6 +134,32 @@ preseed (1.65) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 06 Sep 2014 14:41:58 +0200
 
+preseed (1.64ubuntu4) xenial; urgency=medium
+
+  * Change default preseed root to "d-i/xenial/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Thu, 12 Nov 2015 12:07:40 -0700
+
+preseed (1.64ubuntu3) wily; urgency=medium
+
+  * Change default preseed root to "d-i/wily/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Tue, 05 May 2015 01:32:57 -0600
+
+preseed (1.64ubuntu2) vivid; urgency=medium
+
+  * Change default preseed root to "d-i/vivid/./preseed.cfg".
+
+ -- Adam Conrad <adconrad@ubuntu.com>  Wed, 29 Oct 2014 23:37:20 -0600
+
+preseed (1.64ubuntu1) utopic; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/utopic/./preseed.cfg".
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Mon, 07 Jul 2014 11:14:33 +0100
+
 preseed (1.64) unstable; urgency=low
 
   [ Samuel Thibault ]
@@ -74,6 +178,14 @@ preseed (1.63) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 19 Dec 2013 21:05:28 +0100
 
+preseed (1.62ubuntu1) trusty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/trusty/./preseed.cfg".
+
+ -- Dmitrijs Ledkovs <xnox@ubuntu.com>  Mon, 21 Oct 2013 16:19:12 +0100
+
 preseed (1.62) unstable; urgency=low
 
   [ Updated translations ]
@@ -87,6 +199,14 @@ preseed (1.61) unstable; urgency=low
   * Tajik (tg.po)
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 17 Aug 2013 08:44:17 +0200
+
+preseed (1.60ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/saucy/./preseed.cfg".
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Fri, 02 Aug 2013 11:34:04 +0100
 
 preseed (1.60) unstable; urgency=low
 
@@ -111,6 +231,20 @@ preseed (1.58) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 10 Jan 2013 07:38:34 +0100
 
+preseed (1.57ubuntu2) raring; urgency=low
+
+  * Cherrypick ml.po template fix from d-i svn. Fixes ubiquity ftbfs.
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Wed, 09 Jan 2013 14:58:23 +0000
+
+preseed (1.57ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/raring/./preseed.cfg".
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 08 Jan 2013 10:15:51 +0000
+
 preseed (1.57) unstable; urgency=low
 
   [ Cyril Brulebois ]
@@ -124,6 +258,14 @@ preseed (1.57) unstable; urgency=low
 
  -- Cyril Brulebois <kibi@debian.org>  Wed, 26 Dec 2012 19:10:05 +0100
 
+preseed (1.56ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/raring/./preseed.cfg".
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 03 Dec 2012 18:11:00 +0000
+
 preseed (1.56) unstable; urgency=low
 
   [ Updated translations ]
@@ -131,12 +273,28 @@ preseed (1.56) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 01 Nov 2012 20:04:02 +0100
 
+preseed (1.55ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/raring/./preseed.cfg".
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 30 Oct 2012 17:00:57 +0000
+
 preseed (1.55) unstable; urgency=low
 
   [ Updated translations ]
   * Malayalam (ml.po) by Hrishikesh K B
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 21 Oct 2012 19:22:52 +0200
+
+preseed (1.54ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/quantal/./preseed.cfg".
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 10 Aug 2012 15:48:35 +0100
 
 preseed (1.54) unstable; urgency=low
 
@@ -146,6 +304,14 @@ preseed (1.54) unstable; urgency=low
   * Spanish (es.po) by Javier Fernández-Sanguino
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 05 Aug 2012 08:40:19 +0200
+
+preseed (1.53ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+    - Change default preseed root to "d-i/quantal/./preseed.cfg".
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 03 Jul 2012 13:56:44 +0100
 
 preseed (1.53) unstable; urgency=low
 
@@ -164,6 +330,15 @@ preseed (1.52) unstable; urgency=low
   * Croatian (hr.po) by Tomislav Krznar
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 21 Jun 2012 22:56:51 +0200
+
+preseed (1.51ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode.
+  * Change default preseed root to "d-i/quantal/./preseed.cfg"
+    (LP: #1015727).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 20 Jun 2012 19:31:39 +0100
 
 preseed (1.51) unstable; urgency=low
 
@@ -207,6 +382,15 @@ preseed (1.51) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 15 Jun 2012 18:59:44 +0200
 
+preseed (1.50ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Change the "keymap" alias to keyboard-configuration/layoutcode, since
+      Ubuntu uses console-setup.
+  * Change default preseed root to "d-i/precise/./preseed.cfg".
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 05 Mar 2012 12:28:50 +0000
+
 preseed (1.50) unstable; urgency=low
 
   [ Updated translations ]
@@ -240,6 +424,18 @@ preseed (1.50) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by YunQiang Su
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 26 Dec 2011 19:09:19 +0100
+
+preseed (1.49ubuntu1) oneiric; urgency=low
+
+  [ Max Bowsher ]
+  * In 'autoserver' mode, fetch the preseed file for 'oneiric' instead for
+    'wheezy'. LP: #681396
+
+  [ Colin Watson ]
+  * Change the "keymap" alias to keyboard-configuration/layoutcode, since
+    Ubuntu uses console-setup (LP: #74829).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 04 May 2011 13:26:42 +0100
 
 preseed (1.49) unstable; urgency=low
 
@@ -1189,3 +1385,4 @@ preseed (0.01) unstable; urgency=low
   * Initial release.
 
  -- Joey Hess <joeyh@debian.org>  Wed, 18 Aug 2004 23:43:45 +0100
+
