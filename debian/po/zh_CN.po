@@ -32,7 +32,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-auto@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-25 22:00+0000\n"
+"POT-Creation-Date: 2011-02-06 22:48+0000\n"
 "PO-Revision-Date: 2014-03-05 14:59+0800\n"
 "Last-Translator: YunQiang Su <wzssyqa@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
@@ -247,8 +247,8 @@ msgstr "将 /home 放在单独的分区"
 #. :sl1:
 #. TRANSLATORS: This is a menu entry. Keep in under 55 columns/characters
 #: ../partman-auto.templates:21001
-msgid "Separate /home, /var, and /tmp partitions"
-msgstr "将 /home、/var 和 /tmp 都分别放在单独的分区"
+msgid "Separate /home, /usr, /var, and /tmp partitions"
+msgstr "将 /home、/usr、/var 和 /tmp 都分别放在单独的分区"
 
 #. Type: text
 #. Description
@@ -257,3 +257,34 @@ msgstr "将 /home、/var 和 /tmp 都分别放在单独的分区"
 #: ../partman-auto.templates:22001
 msgid "Small-disk (< 1GB) partitioning scheme"
 msgstr "小磁盘 (< 1GB) 分区方案"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:24001
+msgid "Guided - resize ${PARTITION} and use freed space"
+msgstr "Guided - 调整${PARTITION}分区的大小并使用空闲出的空间。"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:25001
+msgid "Guided - use entire partition, ${PARTITION}"
+msgstr "向导 - 使用整个分区，${PARTITION}"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid "Failed to create enough space for installation"
+msgstr "无法为安装创建足够的磁盘空间"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid ""
+"The resize operation did not create enough free space for the installation. "
+"Resizing may have failed. You will have to set up partitions manually."
+msgstr ""
+"调整分区大小的操作没有为安装创建足够的磁盘空间.分区大小调整可能失败了。你将不"
+"得不手工设置分区。"
+
+#~ msgid "Separate /home, /var, and /tmp partitions"
+#~ msgstr "将 /home、/var 和 /tmp 都分别放在单独的分区"

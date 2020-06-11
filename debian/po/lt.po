@@ -24,7 +24,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-auto@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-25 22:00+0000\n"
+"POT-Creation-Date: 2011-02-06 22:48+0000\n"
 "PO-Revision-Date: 2012-08-26 02:00+0300\n"
 "Last-Translator: Rimas Kudelis <rq@akl.lt>\n"
 "Language-Team: Lithuanian <komp_lt@konferencijos.lt>\n"
@@ -250,8 +250,8 @@ msgstr "Atskiras /home disko skirsnis"
 #. :sl1:
 #. TRANSLATORS: This is a menu entry. Keep in under 55 columns/characters
 #: ../partman-auto.templates:21001
-msgid "Separate /home, /var, and /tmp partitions"
-msgstr "Atskiri /home, /var, ir /tmp disko skirsniai"
+msgid "Separate /home, /usr, /var, and /tmp partitions"
+msgstr "Atskiri /home, /usr, /var, ir /tmp disko skirsniai"
 
 #. Type: text
 #. Description
@@ -260,3 +260,35 @@ msgstr "Atskiri /home, /var, ir /tmp disko skirsniai"
 #: ../partman-auto.templates:22001
 msgid "Small-disk (< 1GB) partitioning scheme"
 msgstr "Mažo disko (< 1GB) dalijimo schema"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:24001
+msgid "Guided - resize ${PARTITION} and use freed space"
+msgstr "Automatiškai: pakeisti ${PARTITION} dydį ir naudoti atlaisvintą vietą"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:25001
+msgid "Guided - use entire partition, ${PARTITION}"
+msgstr "Valdomas - naudoti visą skirsnį, ${PARTITION}"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid "Failed to create enough space for installation"
+msgstr "Nepavyko sukurti įdiegimui pakankamai vietos"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid ""
+"The resize operation did not create enough free space for the installation. "
+"Resizing may have failed. You will have to set up partitions manually."
+msgstr ""
+"Dydžio keitimo operacijos metu nebuvo sukurta įdiegimui pakankamai laisvos "
+"vietos. Dydžio keitimas galėjo nepavykti. Turėsite sutvarkyti skirsnius "
+"rankiniu būdu."
+
+#~ msgid "Separate /home, /var, and /tmp partitions"
+#~ msgstr "Atskiri /home, /var, ir /tmp disko skirsniai"

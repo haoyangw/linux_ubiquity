@@ -24,7 +24,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer.2006071\n"
 "Report-Msgid-Bugs-To: partman-auto@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-25 22:00+0000\n"
+"POT-Creation-Date: 2011-02-06 22:48+0000\n"
 "PO-Revision-Date: 2011-03-01 12:49+0400\n"
 "Last-Translator: Aiet Kolkhi <aietkolkhi@gmail.com>\n"
 "Language-Team: Georgian\n"
@@ -254,8 +254,8 @@ msgstr "დამოუკიდებელი /home დანაყოფი"
 #. :sl1:
 #. TRANSLATORS: This is a menu entry. Keep in under 55 columns/characters
 #: ../partman-auto.templates:21001
-msgid "Separate /home, /var, and /tmp partitions"
-msgstr "დამოუკიდებელი /home, /var, და /tmp დანაყოფები"
+msgid "Separate /home, /usr, /var, and /tmp partitions"
+msgstr "დამოუკიდებელი /home, /usr, /var, და /tmp დანაყოფები"
 
 #. Type: text
 #. Description
@@ -264,3 +264,35 @@ msgstr "დამოუკიდებელი /home, /var, და /tmp და�
 #: ../partman-auto.templates:22001
 msgid "Small-disk (< 1GB) partitioning scheme"
 msgstr "პატარა დისკის (< 1GB) დაყოფის სქემა"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:24001
+msgid "Guided - resize ${PARTITION} and use freed space"
+msgstr ""
+"${PARTITION} დანაყოფის ზომის შეცვლა და გათავისუფლებული ადგილის გამოყენება"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:25001
+msgid "Guided - use entire partition, ${PARTITION}"
+msgstr ""
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid "Failed to create enough space for installation"
+msgstr "დაყენებისთვის საჭირო ადგილის გამოთავისუფლება ვერ მოხერხდა"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid ""
+"The resize operation did not create enough free space for the installation. "
+"Resizing may have failed. You will have to set up partitions manually."
+msgstr ""
+"ზომები შეიცვალა, მაგრამ დაყენებისათვის საკმარისი ადგილი არ გამოჩნდა. "
+"შეიძლება ზომების შეცვლა არასწორად მოხდა. სცადეთ ხელით დაყოფა."
+
+#~ msgid "Separate /home, /var, and /tmp partitions"
+#~ msgstr "დამოუკიდებელი /home, /var, და /tmp დანაყოფები"

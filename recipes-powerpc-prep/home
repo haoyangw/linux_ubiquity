@@ -15,7 +15,9 @@ partman-auto/text/home_scheme ::
 	mountpoint{ / } .
 
 96 512 300% linux-swap
+	$defaultignore{ }
 	$lvmok{ }
+	$reusemethod{ }
 	method{ swap }
 	format{ } .
 

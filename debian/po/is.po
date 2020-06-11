@@ -23,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_is\n"
 "Report-Msgid-Bugs-To: partman-auto@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-25 22:00+0000\n"
+"POT-Creation-Date: 2011-02-06 22:48+0000\n"
 "PO-Revision-Date: 2013-10-03 13:25+0000\n"
 "Last-Translator: Sveinn í Felli <sveinki@nett.is>\n"
 "Language-Team: Icelandic <translation-team-is@lists.sourceforge.net>\n"
@@ -249,8 +249,8 @@ msgstr "Sérstök disksneið fyrir heimasvæði (/home)"
 #. :sl1:
 #. TRANSLATORS: This is a menu entry. Keep in under 55 columns/characters
 #: ../partman-auto.templates:21001
-msgid "Separate /home, /var, and /tmp partitions"
-msgstr "Aðskilja /home, /var og /tmp möppur"
+msgid "Separate /home, /usr, /var, and /tmp partitions"
+msgstr "Aðskilja /home, /usr, /var og /tmp möppur"
 
 #. Type: text
 #. Description
@@ -259,3 +259,34 @@ msgstr "Aðskilja /home, /var og /tmp möppur"
 #: ../partman-auto.templates:22001
 msgid "Small-disk (< 1GB) partitioning scheme"
 msgstr "Lítill diskur (<1GB)"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:24001
+msgid "Guided - resize ${PARTITION} and use freed space"
+msgstr "Leiðbeint - breyta stærð ${PARTITION} og nota laust pláss"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:25001
+msgid "Guided - use entire partition, ${PARTITION}"
+msgstr ""
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid "Failed to create enough space for installation"
+msgstr "Tókst ekki að búa til nægt pláss fyrir uppsetningu"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid ""
+"The resize operation did not create enough free space for the installation. "
+"Resizing may have failed. You will have to set up partitions manually."
+msgstr ""
+"Stærðarbreytingin bjó ekki til nægt laust pláss fyrir uppsetninguna. "
+"Aðgerðin gæti hafa mistekist. Þú þarft að stilla disksneiðar handvirkt."
+
+#~ msgid "Separate /home, /var, and /tmp partitions"
+#~ msgstr "Aðskilja /home, /var og /tmp möppur"

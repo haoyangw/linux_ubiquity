@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer Level 1\n"
 "Report-Msgid-Bugs-To: partman-auto@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-25 22:00+0000\n"
+"POT-Creation-Date: 2011-02-06 22:48+0000\n"
 "PO-Revision-Date: 2013-05-22 09:21+0100\n"
 "Last-Translator: Hai-Nam Nguyen <hainam@jcisio.com>\n"
 "Language-Team: Vietnamese <debian-l10n-vietnamese@lists.debian.org>\n"
@@ -243,8 +243,8 @@ msgstr "Phân vùng « /home » riêng"
 #. :sl1:
 #. TRANSLATORS: This is a menu entry. Keep in under 55 columns/characters
 #: ../partman-auto.templates:21001
-msgid "Separate /home, /var, and /tmp partitions"
-msgstr "Các phân vùng « /home », « /var », và « /tmp » riêng"
+msgid "Separate /home, /usr, /var, and /tmp partitions"
+msgstr "Các phân vùng « /home », « /usr », « /var », và « /tmp » riêng"
 
 #. Type: text
 #. Description
@@ -253,3 +253,36 @@ msgstr "Các phân vùng « /home », « /var », và « /tmp » riêng"
 #: ../partman-auto.templates:22001
 msgid "Small-disk (< 1GB) partitioning scheme"
 msgstr "Lược đồ phân vùng đĩa nhỏ (< 1GB)"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:24001
+msgid "Guided - resize ${PARTITION} and use freed space"
+msgstr ""
+"Hướng dẫn - chỉnh lại kích thước ${PARTITION} và sử dụng vùng đĩa trống"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:25001
+msgid "Guided - use entire partition, ${PARTITION}"
+msgstr "Theo hướng dẫn - dùng toàn bộ phân vùng, ${PARTITION}"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid "Failed to create enough space for installation"
+msgstr "Lỗi không có đủ dung lượng cho việc cài đặt"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid ""
+"The resize operation did not create enough free space for the installation. "
+"Resizing may have failed. You will have to set up partitions manually."
+msgstr ""
+"Hành động chỉnh lại kích thước đã không tạo đủ dung lượng trống cho việc cài "
+"đặt. Việc chỉnh kích thước thất bại. Bạn sẽ phải cấu hình các phân vùng một "
+"cách thủ công."
+
+#~ msgid "Separate /home, /var, and /tmp partitions"
+#~ msgstr "Các phân vùng « /home », « /var », và « /tmp » riêng"

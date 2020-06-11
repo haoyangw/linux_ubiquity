@@ -1,3 +1,137 @@
+partman-auto (134ubuntu13) focal; urgency=medium
+
+  * recipes: always create ESP partition, in case SeaBIOS boot is switched
+    to UEFI boot.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Mon, 17 Feb 2020 11:55:05 +0000
+
+partman-auto (134ubuntu12) eoan; urgency=medium
+
+  * lib/auto-shared.sh: drop /cdrom check completely, and instead rely on
+    partman-base/init.d/parted to correctly detect installation_medium
+    devices, even when parted fails to parse the block device partition
+    table. LP: #1847944
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Mon, 14 Oct 2019 12:25:11 +0100
+
+partman-auto (134ubuntu11) eoan; urgency=medium
+
+  * lib/auto-shared.sh: skip installer disk when it's mounted as a
+    partition too, as the current casper tries to do by default when
+    presented with a multi-partition el-torito hybrid image. LP: #1845571
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 10 Oct 2019 02:50:54 +0100
+
+partman-auto (134ubuntu10) cosmic; urgency=medium
+
+  * recipes-amd64-efi/*: enforce creating ESP on a primary partition, as
+    efibootmgr fails to create correct (nested) logical MBR parition
+    bootentries as per UEFI spec. LP: #1796260
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 16 Oct 2018 17:03:15 +0100
+
+partman-auto (134ubuntu9) cosmic; urgency=medium
+
+  * recipes-amd64-efi/*: remove the restriction of the ESP partition that only
+    allowed it being created when the partition table was GPT. This basically
+    fixes cases where the ESP wasn't created if the previous installation was
+    in BIOS legacy mode. (LP: #1766945)
+  * automatically_partition/reuse/choices: do not offer reusing of a partition
+    in EFI mode if there is no ESP present. Only works when a newer
+    partman-efi is available.
+
+ -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Fri, 22 Jun 2018 16:57:39 +0200
+
+partman-auto (134ubuntu8) bionic; urgency=medium
+
+  * Introduce partman-auto/cap-ram, to allow capping RAM size as used for
+    swap partition calculations. This allows us to effectively cap the
+    swap partitions size to maximum of 2*CAP. Default is set to 1024, thus
+    capping swap partitions to 2GB maximum. LP: #1351267
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Fri, 23 Feb 2018 13:53:15 +0000
+
+partman-auto (134ubuntu7) artful; urgency=medium
+
+  * Bump minimum and maximum sizes for /boot partitions on default, x86, and 
+    EFI platforms to a minimum of 512Mb and maximum of 768Mb. (LP: #1716999)
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Wed, 13 Sep 2017 11:35:21 -0700
+
+partman-auto (134ubuntu6) zesty; urgency=medium
+
+  * Ignore swap partitions in default installation types, thus use
+    swapfile for non-lvm installations.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 30 Nov 2016 16:03:19 +0000
+
+partman-auto (134ubuntu5) zesty; urgency=medium
+
+  * Mark /boot partition to be ignored for lvm auto-partitioning for
+    ppc64el. LP: #1639801
+  * Switch /boot partition from ext2 to ext4, to match all over
+    configurations. This is only relevant for full disk encryption
+    installations.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Fri, 18 Nov 2016 16:41:48 +0000
+
+partman-auto (134ubuntu4) zesty; urgency=medium
+
+  * Mark /boot partition to be ignored for lvm auto-partitioning in the
+    default and efi recipes. LP: #1639801
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Thu, 10 Nov 2016 12:39:33 +0000
+
+partman-auto (134ubuntu3) yakkety; urgency=medium
+
+  * lib/auto-shared.sh: take 2; list Software RAID devices on NVMe disks.
+    Really make the changes this time. (LP: #1615650)
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Tue, 06 Sep 2016 13:34:50 -0400
+
+partman-auto (134ubuntu2) yakkety; urgency=medium
+
+  * lib/auto-shared.sh: list Software RAID devices on NVMe disks. Thanks to
+    Mauricio Faria De Oliveira for the patch. (LP: #1615650)
+
+ -- Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>  Tue, 06 Sep 2016 13:20:11 -0400
+
+partman-auto (134ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    Recipe changes:
+    - Adjust default partition and EFI sizes for Ubuntu.
+    - Change the x86 atomic recipes to make the minimum swap size be 100% of
+      RAM, so that hibernate always works.
+    - In addition to EFI partition, reuse existing swap partitions and
+      BIOS Boot Partitions, if any, rather than creating new ones.
+    - Use fat32 rather than free as a filesystem type for the efi partitions
+      for amd64, arm64, i386; otherwise it's seen as an ext2 partition by
+      partman-efi, which causes errors or missing settings.
+
+    Automatic Partitioning:
+    - Offer resize_use_free autopartitioning method, except on armel/armhf.
+    - Add an option to reuse an existing installation.
+    - Split out the replace option from resize_use_free.
+
+    Code changes:
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+    - Support resizing the largest partition on multiple disks.
+    - Support formatting the entire partition for any partition that can be
+      resized.
+  * Double minimum and maximum sizes for the /boot partitions on amd64, i386,
+    and arm (especially for EFI). (LP: #1465050)
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Wed, 09 Mar 2016 17:20:43 -0500
+
 partman-auto (134) unstable; urgency=medium
 
   [ Colin Watson ]
@@ -44,6 +178,40 @@ partman-auto (132) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 08 Jan 2016 06:52:25 +0100
 
+partman-auto (131ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    Recipe changes:
+    - Adjust default partition and EFI sizes for Ubuntu.
+    - Change the x86 atomic recipes to make the minimum swap size be 100% of
+      RAM, so that hibernate always works.
+    - In addition to EFI partition, reuse existing swap partitions and
+      BIOS Boot Partitions, if any, rather than creating new ones.
+    - Use fat32 rather than free as a filesystem type for the efi partitions
+      for amd64, arm64, i386; otherwise it's seen as an ext2 partition by
+      partman-efi, which causes errors or missing settings.
+
+    Automatic Partitioning:
+    - Offer resize_use_free autopartitioning method, except on armel/armhf.
+    - Add an option to reuse an existing installation.
+    - Split out the replace option from resize_use_free.
+
+    Code changes:
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+    - Support resizing the largest partition on multiple disks.
+    - Support formatting the entire partition for any partition that can be
+      resized.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Tue, 22 Dec 2015 16:02:50 -0500
+
 partman-auto (131) unstable; urgency=medium
 
   [ Helge Deller ]
@@ -87,6 +255,45 @@ partman-auto (126) unstable; urgency=low
   * Danish (da.po) by Joe Hansen
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 08 Mar 2015 11:45:24 +0100
+
+partman-auto (125ubuntu2) vivid; urgency=medium
+
+  * Use fat32 rather than free as a filesystem type for the efi partitions
+    for amd64, arm64, i386; otherwise it's seen as an ext2 partition by
+    partman-efi, which causes errors or missing settings. (LP: #1428877)
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Tue, 14 Apr 2015 11:29:20 -0500
+
+partman-auto (125ubuntu1) vivid; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    Recipe changes:
+    - Adjust default partition and EFI sizes for Ubuntu.
+    - Change the x86 atomic recipes to make the minimum swap size be 100% of
+      RAM, so that hibernate always works.
+    - In addition to EFI partition, reuse existing swap partitions and
+      BIOS Boot Partitions, if any, rather than creating new ones.
+
+    Automatic Partitioning:
+    - Offer resize_use_free autopartitioning method, except on armel/armhf.
+    - Add an option to reuse an existing installation.
+    - Split out the replace option from resize_use_free.
+
+    Code changes:
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+    - Support resizing the largest partition on multiple disks.
+    - Support formatting the entire partition for any partition that can be
+      resized.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Thu, 12 Feb 2015 16:10:29 -0500
 
 partman-auto (125) unstable; urgency=medium
 
@@ -147,6 +354,68 @@ partman-auto (119) unstable; urgency=medium
     (closes: #729326).
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 08 Jul 2014 12:56:28 +0100
+
+partman-auto (118ubuntu5) vivid; urgency=medium
+
+  * Re-add recipes-ppc64el symlink. It was mistakenly dropped in the
+    last upload because I failed to notice it hadn't been committed.
+
+ -- dann frazier <dannf@ubuntu.com>  Mon, 02 Feb 2015 20:55:38 -0700
+
+partman-auto (118ubuntu4) vivid; urgency=medium
+
+  * Add arm64/efi recipe, reusing amd64/efi. (From Debian)
+
+ -- dann frazier <dannf@ubuntu.com>  Mon, 02 Feb 2015 19:37:10 -0700
+
+partman-auto (118ubuntu3) trusty; urgency=medium
+
+  * Increase the EFI System Partition size slightly to ensure that it's at
+    least 512MiB, not just 512MB.  See LP #1306164.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 11 Apr 2014 13:45:17 +0100
+
+partman-auto (118ubuntu2) trusty; urgency=medium
+
+  * Add ppc64el recipe, just a symlink to powerpc-chrp_ibm for now.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 29 Jan 2014 16:45:59 +0000
+
+partman-auto (118ubuntu1) trusty; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    Recipe changes:
+    - Adjust default partition and EFI sizes for Ubuntu.
+    - Change the x86 atomic recipes to make the minimum swap size be 100% of
+      RAM, so that hibernate always works.
+    - In addition to EFI partition, reuse existing swap partitions and
+      BIOS Boot Partitions, if any, rather than creating new ones.
+
+    Automatic Partitioning:
+    - Offer resize_use_free autopartitioning method, except on armel/armhf.
+    - Add an option to reuse an existing installation.
+    - Split out the replace option from resize_use_free.
+
+    Code changes:
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+    - Support resizing the largest partition on multiple disks.
+    - Support formatting the entire partition for any partition that can be
+      resized.
+    - Signal to clear_partitions in partman-target that it should not notify
+      the user about the unformatted partitions we have set up.
+    - Add a hack to stop EFI System Partitions showing up as to-be-formatted
+      in the confirm-changes screen when there's an existing filesystem that
+      would cause partman-efi to skip them.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 Jan 2014 16:09:42 +0000
 
 partman-auto (118) unstable; urgency=low
 
@@ -227,6 +496,60 @@ partman-auto (108) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 13 Jul 2013 14:18:03 +0200
 
+partman-auto (107ubuntu3) saucy; urgency=low
+
+  * Filter out reused partitions when calculating the size used by a recipe
+    (LP: #1197766).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 30 Sep 2013 15:48:32 +0100
+
+partman-auto (107ubuntu2) saucy; urgency=low
+
+  * Bump EFI partition size range to 512-1024MB, in line with Debian; 100MB
+    is too small on a disk with 4KiB logical sectors (LP: #1065281).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 12 Sep 2013 13:49:08 +0100
+
+partman-auto (107ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    Recipe changes:
+    - Adjust default partition and EFI sizes for Ubuntu.
+    - Change the x86 atomic recipes to make the minimum swap size be 100% of
+      RAM, so that hibernate always works.
+    - In addition to EFI partition, reuse existing swap partitions and
+      BIOS Boot Partitions, if any, rather than creating new ones.
+
+    Automatic Partitioning:
+    - Offer resize_use_free autopartitioning method, except on armel/armhf.
+    - Add an option to reuse an existing installation.
+    - Split out the replace option from resize_use_free.
+
+    Code changes:
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+    - Support resizing the largest partition on multiple disks.
+    - Support formatting the entire partition for any partition that can be
+      resized.
+    - Signal to clear_partitions in partman-target that it should not notify
+      the user about the unformatted partitions we have set up.
+    - Add a hack to stop EFI System Partitions showing up as to-be-formatted
+      in the confirm-changes screen when there's an existing filesystem that
+      would cause partman-efi to skip them.
+
+  * Drop armel/dove recipes; we no longer support this architecture.
+  * Restore changes to recipes/atomic and recipes/home from partman-auto 94,
+    bumping the minimum size for / to 900MiB in these recipes.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 03 Jun 2013 12:54:05 +0100
+
 partman-auto (107) unstable; urgency=low
 
   [ Updated translations ]
@@ -240,6 +563,81 @@ partman-auto (106) unstable; urgency=low
   * Catalan (ca.po) by Jordi Mallach
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 12 Dec 2012 06:52:35 +0100
+
+partman-auto (105ubuntu3) raring; urgency=low
+
+  * Adjust reuse and replace scripts to redirect grub-mount in the same way
+    we redirect mount, to avoid interference with debconf and parted_server
+    (LP: #1080701).  Thanks to Dmitrijs Ledkovs, Dan Kegel, Larry Works, and
+    others for tireless debugging.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 23 Apr 2013 13:20:15 +0100
+
+partman-auto (105ubuntu2) raring; urgency=low
+
+  * Reuse & Replace recipes:
+    - Avoid using blkid, as it may sometimes hang indefinitely without
+      timing out. See blkid bugs http://pad.lv/987718 and
+      http://pad.lv/1044111. This change should address (LP: #1085991)
+    - Skip mounting filesystems that ought to not be Ubuntu root
+      filesystems (empty, swap, fat, ntfs, hfs). This also should speed up
+      automatic partitioning page.
+    - Silence warnings from umount in the clean-up (typically should
+      already be unmounted)
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Wed, 02 Jan 2013 14:00:50 +0000
+
+partman-auto (105ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    Recipe changes:
+    - Adjust default partition and EFI sizes for Ubuntu.
+    - Change the x86 atomic recipes to make the minimum swap size be 100% of
+      RAM, so that hibernate always works.
+    - In addition to EFI partition, reuse existing swap partitions and
+      BIOS Boot Partitions, if any, rather than creating new ones.
+    - Add armel/dove recipes.
+    - Temporarily back out changes to recipes/atomic and recipes/home from
+      partman-auto 94.
+
+    Automatic Partitioning:
+    - Offer resize_use_free autopartitioning method, except on armel/armhf.
+    - Add an option to reuse an existing installation.
+    - Split out the replace option from resize_use_free.
+
+    Code changes:
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+    - Support resizing the largest partition on multiple disks.
+    - Support formatting the entire partition for any partition that can be
+      resized.
+    - Signal to clear_partitions in partman-target that it should not notify
+      the user about the unformatted partitions we have set up.
+    - Add a hack to stop EFI System Partitions showing up as to-be-formatted
+      in the confirm-changes screen when there's an existing filesystem that
+      would cause partman-efi to skip them.
+
+  * Changes Debian merged from ubuntu:
+    - EFI recipes, but not for kfreebsd and with larger system partition
+      sizes. Kept our efi partition sizes, which closer match Windows/Mac
+      EFI partition sizes.
+    - $reusemethod was also merge, but used for EFI partitions only and
+      not for swap & BIOS Boot Partitions.
+    - Drop the bootable flag from i386/amd64 recipes.
+
+  * Dropped changes:
+    - "Add kfreebsd-i386/efi, and kfreebsd-amd64/efi symlinks to regular
+      efi recipes." Ubuntu doesn't have kfreebsd port, and debian didn't
+      take this change.
+  
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Sat, 20 Oct 2012 23:47:53 +0100
 
 partman-auto (105) unstable; urgency=low
 
@@ -261,6 +659,69 @@ partman-auto (104) unstable; urgency=low
       recommendations
 
  -- Cyril Brulebois <kibi@debian.org>  Thu, 20 Sep 2012 15:25:52 +0200
+
+partman-auto (103ubuntu4) quantal; urgency=low
+
+  * Carefully clean up tmp mountpoints, which can be unmounted yet still
+    present. (LP: #1065502)
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Tue, 16 Oct 2012 16:17:50 +0100
+
+partman-auto (103ubuntu3) quantal; urgency=low
+
+  * Also prefer grub-mount in reuse-do_option & replace-choices. (LP: #1065034)
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Fri, 12 Oct 2012 18:47:47 +0100
+
+partman-auto (103ubuntu2) quantal; urgency=low
+
+  * Make reuse option use preferrably grub-mount, over mount. As it has
+    more chances of succeeding. This makes reuse options become available
+    once again on the desktop/server CDs (LP: #1050562)
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Fri, 28 Sep 2012 15:17:50 +0100
+
+partman-auto (103ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method, except on armel/armhf.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Add armel/dove recipes.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+    - Add i386/efi (and amd64/efi, kfreebsd-i386/efi, and
+      kfreebsd-amd64/efi) recipes that create an EFI System Partition.
+    - Support resizing the largest partition on multiple disks.
+    - Support formatting the entire partition for any partition that can be
+      resized.
+    - Change the x86 atomic recipes to make the minimum swap size be 100% of
+      RAM, so that hibernate always works.
+    - Add an option to reuse an existing installation.
+    - Split out the replace option from resize_use_free.
+    - Signal to clear_partitions in partman-target that it should not notify
+      the user about the unformatted partitions we have set up.
+    - Add $reusemethod internal specifier, which excludes the partition if a
+      partition with the same method already exists.
+    - Reuse existing swap partitions, BIOS Boot Partitions, and EFI System
+      Partitions, if any, rather than creating new ones.
+    - Increase minimum size of EFI System Partitions to 100MB.
+    - Add a hack to stop EFI System Partitions showing up as to-be-formatted
+      in the confirm-changes screen when there's an existing filesystem that
+      would cause partman-efi to skip them.
+    - Temporarily back out changes to recipes/atomic and recipes/home from
+      partman-auto 94.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 19 Sep 2012 10:29:47 +0100
 
 partman-auto (103) unstable; urgency=low
 
@@ -295,6 +756,55 @@ partman-auto (102) unstable; urgency=low
   * Traditional Chinese (zh_TW.po) by Yao Wei (魏銘廷)
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 15 Jun 2012 12:23:51 +0200
+
+partman-auto (101ubuntu2) precise; urgency=low
+
+  * Temporarily back out changes to recipes/atomic and recipes/home from
+    partman-auto 94.  These can be restored after precise when we have more
+    time to test them.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 12 Apr 2012 00:27:17 +0100
+
+partman-auto (101ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method, except on armel/armhf.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Add armel/dove recipes.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+    - Add i386/efi (and amd64/efi, kfreebsd-i386/efi, and
+      kfreebsd-amd64/efi) recipes that create an EFI System Partition.
+    - Support resizing the largest partition on multiple disks.
+    - Support formatting the entire partition for any partition that can be
+      resized.
+    - Change the x86 atomic recipes to make the minimum swap size be 100% of
+      RAM, so that hibernate always works.
+    - Add an option to reuse an existing installation.
+    - Split out the replace option from resize_use_free.
+    - Signal to clear_partitions in partman-target that it should not notify
+      the user about the unformatted partitions we have set up.
+    - Add $reusemethod internal specifier, which excludes the partition if a
+      partition with the same method already exists.
+    - Reuse existing swap partitions, BIOS Boot Partitions, and EFI System
+      Partitions, if any, rather than creating new ones.
+    - Increase minimum size of EFI System Partitions to 100MB.
+    - Add a hack to stop EFI System Partitions showing up as to-be-formatted
+      in the confirm-changes screen when there's an existing filesystem that
+      would cause partman-efi to skip them.
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Apr 2012 12:25:18 +0100
 
 partman-auto (101) unstable; urgency=low
 
@@ -415,6 +925,198 @@ partman-auto (94) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 03 Nov 2010 22:00:19 +0100
 
+partman-auto (93ubuntu22) precise; urgency=low
+
+  * Add a hack to stop EFI System Partitions showing up as to-be-formatted
+    in the confirm-changes screen when there's an existing filesystem that
+    would cause partman-efi to skip them.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 14 Mar 2012 14:35:32 +0000
+
+partman-auto (93ubuntu21) precise; urgency=low
+
+  * Increase minimum size of EFI System Partitions to 100MB (LP: #811485).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 14 Mar 2012 12:38:13 +0000
+
+partman-auto (93ubuntu20) precise; urgency=low
+
+  * Reuse existing swap partitions and EFI System Partitions, if any, rather
+    than creating new ones (LP: #311299).
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 09 Mar 2012 15:22:39 +0000
+
+partman-auto (93ubuntu19) precise; urgency=low
+
+  * Close mount's fds 6 and 7 when running within an
+    open_dialog/close_dialog pair, so that if ntfs-3g is in use it doesn't
+    keep those fds open in the background and cause havoc (LP: #912031).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 02 Feb 2012 14:47:27 +0000
+
+partman-auto (93ubuntu18) precise; urgency=low
+
+  * Remove the use of 'local' in shell scripts outside of functions.  Newer
+    shell script interpreters in precise complain otherwise.
+
+ -- Mario Limonciello <Mario_Limonciello@Dell.com>  Wed, 14 Dec 2011 14:23:35 -0600
+
+partman-auto (93ubuntu17) precise; urgency=low
+
+  * Don't offer resize_use_free autopartitioning method on armhf (already
+    excluded on armel).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 07 Dec 2011 17:58:00 +0000
+
+partman-auto (93ubuntu16) natty; urgency=low
+
+  * If an LV contains a partition table, then libparted will see the
+    partitions but device nodes won't be created for them, which broke the
+    reuse and replace automatically_partition scripts.  Tolerate this
+    situation by ignoring device nodes that don't exist, or for which
+    blockdev breaks in other ways (LP: #770041).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 26 Apr 2011 11:08:33 +0100
+
+partman-auto (93ubuntu15) natty; urgency=low
+
+  * Add $reusemethod internal specifier, which excludes the partition if a
+    partition with the same method already exists.
+  * If there is an existing BIOS Boot Partition, reuse it rather than
+    creating a new one (LP: #746313).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 20 Apr 2011 17:50:59 +0100
+
+partman-auto (93ubuntu14) natty; urgency=low
+
+  * Fix reuse and replace options to umount using the path name
+    instead of the device name to work around a bug where ntfs-3g
+    on dmraid can not be unmounted with the device name, which
+    then caused the installer to hang (LP: #725408).
+
+ -- Phillip Susi <psusi@cfl.rr.com>  Sun, 10 Apr 2011 12:27:57 -0400
+
+partman-auto (93ubuntu13) natty; urgency=low
+
+  * Make sure we have a partition selected for autopartitioning, not the
+    disk, when using the replace option (LP: #738366).
+  * Lazily unmount partitions in reuse/replace.
+
+ -- Evan Dandrea <ev@ubuntu.com>  Wed, 23 Mar 2011 16:36:49 +0000
+
+partman-auto (93ubuntu12) natty; urgency=low
+
+  * Disable swap partitions on the same disk before deleting the
+    partition in the replace option (LP: #740881).
+
+ -- Evan Dandrea <ev@ubuntu.com>  Wed, 23 Mar 2011 11:36:14 +0000
+
+partman-auto (93ubuntu11) natty; urgency=low
+
+  * Fix a bug whereby reuse/do_option was filling debconf with garbage by not
+    using the correct delimeter for read_paragraph.
+  * Refactor reuse/do_option so that it doesn't call blkid in an O(n^2)
+    fashion.
+
+ -- Evan Dandrea <ev@ubuntu.com>  Tue, 22 Mar 2011 03:00:55 +0000
+
+partman-auto (93ubuntu10) natty; urgency=low
+
+  * Guard against blkid returning non-zero (LP: #729394).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 14 Mar 2011 13:39:58 +0000
+
+partman-auto (93ubuntu9) natty; urgency=low
+
+  * Handle detected_filesystems not existing.
+
+ -- Evan Dandrea <ev@ubuntu.com>  Tue, 01 Mar 2011 06:22:14 +0000
+
+partman-auto (93ubuntu8) natty; urgency=low
+
+  [ Evan Dandrea ]
+  * Signal to clear_partitions in partman-target that it should not
+    notify the user about the unformatted partitions we have set up.
+
+  [ Colin Watson ]
+  * Guard against 'grep -s DISTRIB_ID $mountpoint/etc/lsb-release' returning
+    false and causing parted_server communications to get out of sync
+    (LP: #726131).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 28 Feb 2011 16:22:32 +0000
+
+partman-auto (93ubuntu7) natty; urgency=low
+
+  * Split out the replace option from resize_use_free.
+  * Don't warn about partitions not marked for formatting when using the
+    reuse choice.
+
+ -- Evan Dandrea <ev@ubuntu.com>  Sun, 27 Feb 2011 01:44:25 +0000
+
+partman-auto (93ubuntu6) natty; urgency=low
+
+  * Don't explode on unpartitioned space in the reuse option (LP:
+    #722198).
+
+ -- Evan Dandrea <ev@ubuntu.com>  Thu, 24 Feb 2011 15:29:10 +0000
+
+partman-auto (93ubuntu5) natty; urgency=low
+
+  * Set the executable bit on reuse/*.
+
+ -- Evan Dandrea <ev@ubuntu.com>  Tue, 15 Feb 2011 12:15:40 +0000
+
+partman-auto (93ubuntu4) natty; urgency=low
+
+  * Add an option to reuse an existing installation.
+
+ -- Evan Dandrea <ev@ubuntu.com>  Tue, 15 Feb 2011 09:51:15 +0000
+
+partman-auto (93ubuntu3) natty; urgency=low
+
+  * Change the x86 atomic recipes to make the minimum swap size be 100% of
+    RAM, so that hibernate always works (LP: #345126).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 Dec 2010 14:43:31 +0000
+
+partman-auto (93ubuntu2) natty; urgency=low
+
+  * Fix memory size calculations to use the total of the sizes of all memory
+    modules rather than the highest address (LP: #675665).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 29 Nov 2010 16:07:06 +0000
+
+partman-auto (93ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method, except on armel.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Add armel/dove recipes.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+    - Add i386/efi (and amd64/efi, kfreebsd-i386/efi, and
+      kfreebsd-amd64/efi) recipes that create an EFI System Partition.
+    - Support resizing the largest partition on multiple disks.
+    - Support formatting the entire partition for any partition that can be
+      resized.
+    - Determine memory size for RAM-dependent recipe elements more
+      accurately on i386.
+  * Get memory size from /sys/firmware/memmap/* rather than using
+    dmi-available-memory, in line with current base-installer.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 21 Oct 2010 17:12:03 +0100
+
 partman-auto (93) unstable; urgency=low
 
   * Team upload
@@ -456,6 +1158,49 @@ partman-auto (92) unstable; urgency=low
   * Portuguese (Brazil) (pt_BR.po) by Felipe Augusto van de Wiel (faw)
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 11 Jul 2010 18:54:33 +0200
+
+partman-auto (91ubuntu4) maverick; urgency=low
+
+  * Use /usr/lib/base-installer/dmi-available-memory if available to
+    determine memory size for RAM-dependent recipe elements (LP: #604765).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 21 Aug 2010 00:09:22 +0100
+
+partman-auto (91ubuntu3) maverick; urgency=low
+
+  * Support resizing the largest partition on multiple disks.
+  * Support formatting the entire partition for any partition that can
+    be resized.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Tue, 13 Jul 2010 10:11:51 +0100
+
+partman-auto (91ubuntu2) maverick; urgency=low
+
+  * Add i386/efi (and amd64/efi, kfreebsd-i386/efi, and kfreebsd-amd64/efi)
+    recipes that create an EFI System Partition.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 18 Jun 2010 15:40:29 +0100
+
+partman-auto (91ubuntu1) maverick; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method, except on armel.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Add armel/dove recipes.
+    - Use new get_real_resize_range function from partman-partitioning
+      72ubuntu3, which caches calls to tune2fs and ntfsresize.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 May 2010 09:54:10 +0100
 
 partman-auto (91) unstable; urgency=low
 
@@ -512,6 +1257,76 @@ partman-auto (90) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Mon, 22 Feb 2010 04:15:54 +0100
 
+partman-auto (89ubuntu8) lucid; urgency=low
+
+  * Explicitly handle failures from get_real_resize_range (LP: #568021).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 23 Apr 2010 11:44:29 +0100
+
+partman-auto (89ubuntu7) lucid; urgency=low
+
+  * Run clean_method before starting autopartitioning instead of in the
+    middle of performing a recipe, and call autopartition just once for
+    multi-disk partitioning.  This means that methods applied to partitions
+    of physical disks in RAID recipes are applied to all disks rather than
+    just the last one (LP: #566965).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 21 Apr 2010 10:43:22 +0100
+
+partman-auto (89ubuntu6) lucid; urgency=low
+
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 15 Apr 2010 00:32:23 +0100
+
+partman-auto (89ubuntu5) lucid; urgency=low
+
+  * Don't offer resize_use_free on armel (LP: #550963).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 09 Apr 2010 12:35:15 +0100
+
+partman-auto (89ubuntu4) lucid; urgency=low
+
+  * Ignore $iflabel{ } specifiers if we aren't in a subdirectory of $DEVICES
+    when decoding the recipe (LP: #538536).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 31 Mar 2010 16:12:08 +0100
+
+partman-auto (89ubuntu3) lucid; urgency=low
+
+  * Use new get_real_resize_range function from partman-partitioning
+    72ubuntu3, which caches calls to tune2fs and ntfsresize.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 11 Feb 2010 01:45:12 +0000
+
+partman-auto (89ubuntu2) karmic; urgency=low
+
+  * Change armel+dove automatic partitioning to use the uboot pseudo-filesystem
+    instead of ext2. (LP: #455713)
+
+ -- Michael Casadevall <mcasadevall@ubuntu.com>  Tue, 20 Oct 2009 00:05:50 +0100
+
+partman-auto (89ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Remove explicit $primary{ } specifiers from standard recipes. We only
+      need them to be primary if no other primary partitions exist already.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+    - Add armel/dove recipes.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 09 Sep 2009 09:54:55 +0100
+
 partman-auto (89) unstable; urgency=low
 
   * Upgrade to debhelper v7.
@@ -542,6 +1357,42 @@ partman-auto (88) unstable; urgency=low
 
  -- Aurelien Jarno <aurel32@debian.org>  Sat, 22 Aug 2009 18:48:18 +0200
 
+partman-auto (87ubuntu3) karmic; urgency=low
+
+  * Added dove partman-auto support; dove is almost identical to kirkwood as
+    it's a uboot based SoC and requires a dedicated boot partition. /boot as
+    an ext2 partition may be replaced in the near future with a uboot
+    partition type similar to how EFI is currently implemented for ia64.
+    - Defaults for the /boot partition are 128M min, 256M max.
+
+ -- Michael Casadevall <mcasadevall@ubuntu.com>  Tue, 01 Sep 2009 15:15:31 +0100
+
+partman-auto (87ubuntu2) karmic; urgency=low
+
+  * Update translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 01 Sep 2009 13:18:39 +0100
+
+partman-auto (87ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Remove explicit $primary{ } specifiers from standard recipes. We only
+      need them to be primary if no other primary partitions exist already.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 14 Jul 2009 23:08:15 +0100
+
 partman-auto (87) unstable; urgency=low
 
   * Add support for writing sizes as a number plus a percentage of RAM, e.g.
@@ -557,6 +1408,26 @@ partman-auto (87) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 14 Jul 2009 14:35:51 +0100
 
+partman-auto (86ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Remove explicit $primary{ } specifiers from standard recipes. We only
+      need them to be primary if no other primary partitions exist already.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Jun 2009 17:37:51 +0100
+
 partman-auto (86) unstable; urgency=low
 
   [ Colin Watson ]
@@ -570,6 +1441,30 @@ partman-auto (86) unstable; urgency=low
   * Slovak (sk.po) by Ivan Masár
 
  -- Christian Perrier <bubulle@debian.org>  Fri, 12 Jun 2009 07:03:33 +0200
+
+partman-auto (85ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Remove explicit $primary{ } specifiers from standard recipes. We only
+      need them to be primary if no other primary partitions exist already.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exclude devices containing the installation medium from automatic
+      partitioning.
+  * Drop relatime from autopartitioning recipes; it's the default in Linux
+    2.6.30.
+  * Only ensure that there is at least one primary partition after
+    autopartitioning on partition tables that use extended partitions.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 29 Apr 2009 12:24:26 +0100
 
 partman-auto (85) unstable; urgency=low
 
@@ -602,6 +1497,52 @@ partman-auto (85) unstable; urgency=low
 
  -- Martin Michlmayr <tbm@cyrius.com>  Fri, 03 Apr 2009 15:58:56 +0200
 
+partman-auto (84ubuntu4) jaunty; urgency=low
+
+  * Add another 300MB to the amount of space we require to be left by
+    automatic resizing, to account for (a) growth in installation size, (b)
+    variable language pack sizes, and (c) increased memory sizes resulting
+    in upward pressure on swap partition sizes (LP: #361707).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 16 Apr 2009 14:00:00 +0100
+
+partman-auto (84ubuntu3) jaunty; urgency=low
+
+  * Update Ubuntu-specific strings from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 09 Apr 2009 02:10:45 +0100
+
+partman-auto (84ubuntu2) jaunty; urgency=low
+
+  * Exclude devices containing the installation medium from automatic
+    partitioning (LP: #347916). Requires partman-base 129ubuntu5 for this
+    change to work properly.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 02 Apr 2009 19:01:12 +0100
+
+partman-auto (84ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Remove explicit $primary{ } specifiers from standard recipes. We only
+      need them to be primary if no other primary partitions exist already.
+    - Add relatime to all autopartitioning recipes.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Exit straight away if a called script is killed by a signal.
+    - Add ext4 support.
+    - Add support for $default_filesystem as the partition type in a recipe,
+      and $default_filesystem{ } as an internal specifier.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Feb 2009 13:29:45 +0000
+
 partman-auto (84) unstable; urgency=low
 
   * recipes.sh: correct error handling for non-existant recipe description.
@@ -613,6 +1554,42 @@ partman-auto (84) unstable; urgency=low
     than 1TB. See: #510544.
 
  -- Frans Pop <fjp@debian.org>  Mon, 12 Jan 2009 22:12:55 +0100
+
+partman-auto (83ubuntu3) jaunty; urgency=low
+
+  * Add support for $default_filesystem as the partition type in a recipe,
+    and $default_filesystem{ } as an internal specifier. These are
+    equivalent to FS and filesystem{ FS } respectively, where FS is the
+    value of partman/default_filesystem. Requires partman-base 128ubuntu6.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 09 Feb 2009 22:30:54 +0100
+
+partman-auto (83ubuntu2) jaunty; urgency=low
+
+  * Add ext4 support (LP: #293465).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 08 Jan 2009 16:53:23 +0000
+
+partman-auto (83ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Remove explicit $primary{ } specifiers from standard recipes. We only
+      need them to be primary if no other primary partitions exist already.
+    - Add relatime to all autopartitioning recipes.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Make biggest_free use mapdevfs to produce a valid partman disk.
+    - Exit straight away if a called script is killed by a signal.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 15 Nov 2008 00:06:40 +0000
 
 partman-auto (83) unstable; urgency=low
 
@@ -713,6 +1690,40 @@ partman-auto (79) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed, 16 Jul 2008 13:53:09 +0200
 
+partman-auto (78ubuntu3) intrepid; urgency=low
+
+  * Exit straight away if a called script is killed by a signal.
+  * Update Ubuntu-specific strings from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 12 Oct 2008 00:05:33 +0100
+
+partman-auto (78ubuntu2) intrepid; urgency=low
+
+  * lib/auto-shared.sh: Consider device-mapper devices/dmraid arrays with
+    the sataraid flag set as usable for automatic partitioning.
+
+ -- Luke Yelavich <themuso@ubuntu.com>  Wed, 27 Aug 2008 21:52:27 +1000
+
+partman-auto (78ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+    - Drop the bootable flag from i386/amd64 recipes; it can break existing
+      Windows installations when autopartitioning only free space rather
+      than a whole disk.
+    - Remove explicit $primary{ } specifiers from standard recipes. We only
+      need them to be primary if no other primary partitions exist already.
+    - Add relatime to all autopartitioning recipes.
+    - Make biggest_free respect the selection made in partman-auto/disk.
+    - Make biggest_free use mapdevfs to produce a valid partman disk.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 20 May 2008 00:44:11 +0200
+
 partman-auto (78) unstable; urgency=low
 
   [ Updated translations ]
@@ -790,6 +1801,74 @@ partman-auto (74) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Mon, 21 Jan 2008 09:59:51 +0100
 
+partman-auto (73ubuntu7) hardy; urgency=low
+
+  [ Mario Limonciello ]
+  * biggest_free/choices:
+    - Use mapdevfs to produce a valid partman disk (LP: #186686).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 07 Apr 2008 17:23:55 +0100
+
+partman-auto (73ubuntu6) hardy; urgency=low
+
+  * Make biggest_free respect the selection made in partman-auto/disk
+    (LP: #204878).  Thanks Colin Watson.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Mon, 24 Mar 2008 12:01:56 -0400
+
+partman-auto (73ubuntu5) hardy; urgency=low
+
+  * Add relatime to all autopartitioning recipes.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 07 Mar 2008 10:20:39 +0000
+
+partman-auto (73ubuntu4) hardy; urgency=low
+
+  * Ensure that there is always at least one primary partition after
+    autopartitioning. An existing primary partition on the disk satisfies
+    this, as does a recipe partition explicitly marked $primary{ }; if
+    neither of those exists, then arbitrarily promote the first recipe
+    partition to be a primary partition.
+  * Remove explicit $primary{ } specifiers from standard recipes. We only
+    need them to be primary if no other primary partitions exist already.
+  * Relax auto-resize constraints now that a primary partition is not
+    unconditionally required; this will allow auto-resize partitioning on
+    systems that already have three primary partitions (LP: #134950).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 07 Mar 2008 00:26:42 +0000
+
+partman-auto (73ubuntu3) hardy; urgency=low
+
+  * Backport from trunk (LP: #181296):
+    - Support preseeding partman-auto/choose_recipe using the name of the
+      recipe you want (e.g. "home"), as an alternative to the localised
+      description.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 29 Feb 2008 12:11:39 +0000
+
+partman-auto (73ubuntu2) hardy; urgency=low
+
+  * Drop the bootable flag from i386/amd64 recipes; it can break existing
+    Windows installations when autopartitioning only free space rather than
+    a whole disk (LP: #14244). This reinstates the change from 40ubuntu3 now
+    that grub-installer ensures that there is one bootable partition.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 28 Feb 2008 14:59:36 +0000
+
+partman-auto (73ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+  * Remove dmsetup-udeb dependency, as the corresponding code was removed in
+    partman-auto 72.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 12 Dec 2007 10:56:24 +0000
+
 partman-auto (73) unstable; urgency=low
 
   * Moved definitions.sh to ./lib/base.sh.
@@ -812,6 +1891,21 @@ partman-auto (73) unstable; urgency=low
   * Malayalam (ml.po) by Praveen|പ്രവീണ്‍ A|എ
 
  -- Frans Pop <fjp@debian.org>  Tue, 11 Dec 2007 14:03:38 +0100
+
+partman-auto (72ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Make sure to wipe disk label on Sun disks before creating a new one.
+    - Depend on dmsetup-udeb.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+  * Set Vcs-Bzr for Ubuntu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Dec 2007 17:26:51 +0000
 
 partman-auto (72) unstable; urgency=low
 
@@ -836,6 +1930,20 @@ partman-auto (71) unstable; urgency=low
     initial guided partitioning screen. Closes: #446994.
 
  -- Frans Pop <fjp@debian.org>  Thu, 15 Nov 2007 12:28:20 +0100
+
+partman-auto (70ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Make sure to wipe disk label on Sun disks before creating a new one.
+    - Depend on dmsetup-udeb.
+    - Add support for partman-auto/method=loop via partman-auto-loop.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 23 Oct 2007 15:43:40 +0100
 
 partman-auto (70) unstable; urgency=low
 
@@ -881,6 +1989,45 @@ partman-auto (70) unstable; urgency=low
   * Wolof (wo.po) by Mouhamadou Mamoune Mbacke
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 02 Oct 2007 16:45:42 +0100
+
+partman-auto (69ubuntu5) gutsy; urgency=low
+
+  * Add support for partman-auto/method=loop via partman-auto-loop.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 30 Jul 2007 13:26:40 +0100
+
+partman-auto (69ubuntu4) gutsy; urgency=low
+
+  * Backport from trunk:
+    - Fix divide-by-zero error if the sum of the factors in the scheme is
+      equal to the sum of the minimum sizes, or if we run off the maximum
+      size of the recipe before we run out of disk to allocate.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 30 Jul 2007 12:30:35 +0100
+
+partman-auto (69ubuntu3) gutsy; urgency=low
+
+  * Don't offer /dev/mapper/* devices for automatic resizing.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 16 Jul 2007 23:17:16 +0100
+
+partman-auto (69ubuntu2) gutsy; urgency=low
+
+  * Depend on dmsetup-udeb.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 13 Jul 2007 09:11:39 +0100
+
+partman-auto (69ubuntu1) gutsy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Make sure to wipe disk label on Sun disks before creating a new one.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 26 Apr 2007 23:49:31 +0100
 
 partman-auto (69) unstable; urgency=low
 
@@ -1005,6 +2152,92 @@ partman-auto (63) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Wed, 10 Jan 2007 19:16:31 +0100
 
+partman-auto (62ubuntu10) feisty; urgency=low
+
+  * Update translations from Rosetta (LP: #104097).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 10 Apr 2007 16:45:28 +0100
+
+partman-auto (62ubuntu9) feisty; urgency=low
+
+  * resize_use_free: Add confirmation question before resizing (LP: #52830).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 29 Mar 2007 13:14:06 +0100
+
+partman-auto (62ubuntu8) feisty; urgency=low
+
+  * Don't offer some_device automatic partitioning if no disks are present.
+  * resize_use_free: Remove check for whether the disk has < 2.2GB free
+    before offering resizing; the number is debatable at best, and the check
+    can be annoying if you have multiple hard disks or other similar
+    situations.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 24 Mar 2007 18:12:56 +0000
+
+partman-auto (62ubuntu7) feisty; urgency=low
+
+  * Make use of changes in partman-partitioning 47ubuntu2 to use
+    tune2fs/resize2fs to handle ext2/ext3 resizing (LP: #59620).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 19 Mar 2007 12:04:46 +0000
+
+partman-auto (62ubuntu6) feisty; urgency=low
+
+  * automatically_partition/resize_use_free/choices: Rearrange scan_disk
+    data flow to avoid hijacking stdin, which confuses debconf (LP: #89004).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri,  2 Mar 2007 13:53:50 +0000
+
+partman-auto (62ubuntu5) feisty; urgency=low
+
+  * automatically_partition/biggest_free/do_option,
+    automatically_partition/resize_use_free/do_option,
+    automatically_partition/some_device/do_option: Propagate error codes
+    from autopartition.
+  * auto.d/initial_auto: If an autopartitioning choice fails, remove
+    /var/lib/partman/initial_auto so that we can try again.
+  * Set Maintainer to ubuntu-installer@lists.ubuntu.com.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 15 Feb 2007 12:46:14 +0000
+
+partman-auto (62ubuntu4) feisty; urgency=low
+
+  * auto.d/initial_auto: Fix broken partman-auto/disk magic default for
+    single-disk setups (thanks, John Eckersberg; LP: #83897).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  8 Feb 2007 00:08:20 +0000
+
+partman-auto (62ubuntu3) feisty; urgency=low
+
+  * auto.d/initial_auto: If partman-auto/method is preseeded and
+    partman-auto/disk is not but there is only one disk, act as though
+    partman-auto/disk had been preseeded to that disk. This simplifies a
+    number of preseeding scenarios that had been complicated by the removal
+    of devfs path support.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 23 Jan 2007 09:46:39 +0100
+
+partman-auto (62ubuntu2) feisty; urgency=low
+
+  * resize_use_free: Return early from scan_disk if GET_MAX_PRIMARY returns
+    nothing.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 15 Dec 2006 10:15:31 +0000
+
+partman-auto (62ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Offer resize_use_free autopartitioning method.
+    - Make sure to wipe disk label on Sun disks before creating a new one.
+  * Use new GET_MAX_PRIMARY command rather than hardcoding a maximum of four
+    primary partitions.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 12 Dec 2006 17:23:28 +0000
+
 partman-auto (62) unstable; urgency=low
 
   [ Frans Pop ]
@@ -1048,6 +2281,27 @@ partman-auto (61) unstable; urgency=low
   * Ukrainian (uk.po) by Eugeniy Meshcheryakov
 
  -- Martin Michlmayr <tbm@cyrius.com>  Fri, 24 Nov 2006 13:00:18 +0100
+
+partman-auto (60ubuntu2) feisty; urgency=low
+
+  * Propagate exit code from automatically_partition scripts so that
+    choose_partition is correctly skipped where appropriate.
+  * Improve logging when resize_use_free cannot be offered.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  6 Dec 2006 16:55:10 +0000
+
+partman-auto (60ubuntu1) feisty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Adjust default partition sizes for Ubuntu.
+    - Accept autopartitioning automatically rather than showing
+      choose_partition.
+    - Drop priority of partman-auto/choose_recipe question to medium.
+    - Make sure to wipe disk label on Sun disks before creating a new one.
+  * Remove partman_newlayout in favour of the two-level menu split
+    implemented in Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 23 Nov 2006 12:31:43 +0000
 
 partman-auto (60) unstable; urgency=low
 
@@ -1274,6 +2528,37 @@ partman-auto (55) unstable; urgency=low
   * Traditional Chinese (zh_TW.po) by Tetralet
 
  -- Joey Hess <joeyh@debian.org>  Thu, 31 Aug 2006 17:21:00 -0400
+
+partman-auto (54ubuntu4) edgy; urgency=low
+
+  * Use expr rather than shell arithmetic in resize_use_free, since dash
+    doesn't support 64-bit arithmetic.
+  * Change backup exit code from automatically_partition do_option scripts
+    from 254 to 99, to match similar changes in Debian.
+  * Support backup from partman-partitioning/impossible_resize errors in
+    resize_use_free.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 21 Sep 2006 11:26:08 +0100
+
+partman-auto (54ubuntu3) edgy; urgency=low
+
+  * Ask partman-auto/init_automatically_partition rather than
+    partman-auto/automatically_partition the first time round, to match
+    upstream and make preseeding easier.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 15 Sep 2006 11:30:28 +0100
+
+partman-auto (54ubuntu2) edgy; urgency=low
+
+  * Fix hang on partman startup if no disks are present.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 18 Jul 2006 15:25:30 +0100
+
+partman-auto (54ubuntu1) edgy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon,  3 Jul 2006 13:38:35 +0100
 
 partman-auto (54) unstable; urgency=low
 
@@ -1503,6 +2788,152 @@ partman-auto (46) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Wed,  7 Dec 2005 21:55:20 -0500
 
+partman-auto (45ubuntu16) dapper; urgency=low
+
+  * Fix encoding of Croatian translation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 29 May 2006 17:58:24 +0100
+
+partman-auto (45ubuntu15) dapper; urgency=low
+
+  * Update Ubuntu-specific and previously-untranslated translations from
+    Rosetta: Bengali, Czech, Basque, Hebrew, Croatian, Italian, Japanese,
+    Latvian, Dutch, Portuguese (Brazil), Romanian, Slovenian, Turkish.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 29 May 2006 17:11:14 +0100
+
+partman-auto (45ubuntu14) dapper; urgency=low
+
+  * Fix disk autoselection when there are logical volumes present but only
+    one disk (closes: Malone #47073).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 29 May 2006 15:24:01 +0100
+
+partman-auto (45ubuntu13) dapper; urgency=low
+
+  * Add 200MB to the minimum partition size that resize_use_free will
+    create, to give a little extra breathing room.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 23 May 2006 19:39:54 +0100
+
+partman-auto (45ubuntu12) dapper; urgency=low
+
+  * Subtract a little over 2GB from the maximum size presented by
+    resize_use_free, to ensure sufficient space for installation.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 23 May 2006 18:21:49 +0100
+
+partman-auto (45ubuntu11) dapper; urgency=low
+
+  * Don't show logical volumes (/dev/mapper/*-*) in the disk selector
+    (closes: Malone #32845).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  2 May 2006 15:22:43 +0100
+
+partman-auto (45ubuntu10) dapper; urgency=low
+
+  * Rename disk selector question to partman-auto/select_disk, and restore
+    partman-auto/disk to its former use in preseeding. Trying to overload
+    the two turned out to be too complicated, since people who are
+    preseeding partman-auto/disk generally just want to apply a recipe to
+    the whole disk, and subsequent questions such as
+    partman-auto/automatically_partition are hard to preseed (closes: Malone
+    #40186).
+  * Adjust the way we ask partman-auto/select_disk to make it easier to
+    preseed.
+  * Update Ubuntu-specific and previously-untranslated translations from
+    Rosetta: Bulgarian, Italian, Kurdish, Latvian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 28 Apr 2006 13:15:37 +0100
+
+partman-auto (45ubuntu9) dapper; urgency=low
+
+  * partman_newlayout: Support exit code 254 from automatically_partition
+    do_option scripts to indicate backup, so that backup from there can
+    return to the autopartitioning menu.
+  * Exit 254 from resize_use_free/do_option if ask_for_size indicates
+    backup.
+  * Update Ubuntu-specific translations from Rosetta: Bulgarian, Catalan,
+    Welsh, German, Greek, Esperanto, Spanish, Finnish, French, Hebrew,
+    Hungarian, Indonesian, Lithuanian, Macedonian, Norwegian Bokmål, Polish,
+    Portuguese, Portuguese (Brazil), Russian, Slovak, Swedish, Ukrainian,
+    Chinese (China).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 19 Apr 2006 15:29:26 +0100
+
+partman-auto (45ubuntu8) dapper; urgency=low
+
+  * When rerunning autopartitioning, try to filter out answers to
+    partman-auto/disk that don't correspond to devices (e.g. "Manually edit
+    partition table").
+  * Paranoid fix in partman_newlayout in case device names come out with
+    colons in them.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 17 Mar 2006 21:42:23 +0000
+
+partman-auto (45ubuntu7) dapper; urgency=low
+
+  [ Fabio M. Di Nitto, Colin Watson ]
+  * If multiple disks are present, ask which disk the user wants to
+    partition before moving on to autopartitioning, and make
+    autopartitioning apply only to that disk. Since no autopartitioning
+    choices apply to more than one disk at once anyway, this produces a
+    better UI on multiple-disk systems.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Fri, 17 Mar 2006 01:58:49 +0000
+
+partman-auto (45ubuntu6) dapper; urgency=low
+
+  [ Fabio M. Di Nitto ]
+  * Make sure to wipe disk label on sun disks before recreating a new one.
+
+  libparted did grow a C/H/S sanity check in disk_sun.c. While this is a sane
+  check to perform, parted_server doesn't understand the exception and fails
+  because it gets a wrong size of the disk when writing a new label.
+  Since we are in deep feature freeze, there is no time to make a proper fix
+  into parted_server (that needs to be propagated all the way and back to
+  the UI to handle it properly).
+
+  Make sure to wipe the first 512 bytes of the device once the user confirm
+  what really should be done so that libparted will initialize the label
+  properly and everything will work as it should.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Tue, 28 Feb 2006 11:40:24 +0100
+
+partman-auto (45ubuntu5) dapper; urgency=low
+
+  * resize_use_free: Cope with get_resize_range returning an empty result.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 10 Feb 2006 14:04:26 +0000
+
+partman-auto (45ubuntu4) dapper; urgency=low
+
+  * resize_use_free: Use partition paths supplied by parted_server rather
+    than trying to make them up ourselves and getting them wrong.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu,  5 Jan 2006 15:03:10 +0000
+
+partman-auto (45ubuntu3) dapper; urgency=low
+
+  * Rename shared.sh to auto-shared.sh.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Wed, 30 Nov 2005 15:27:39 +0100
+
+partman-auto (45ubuntu2) dapper; urgency=low
+
+  * Start merging common code with partman-auto-lvm:
+    - Move 4.5K of common code to shared.sh.
+    - Use wipe_disk, create_primary_partitions and create_partitions common
+      function.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Wed, 30 Nov 2005 11:46:25 +0100
+
+partman-auto (45ubuntu1) dapper; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 29 Nov 2005 00:31:29 +0000
+
 partman-auto (45) unstable; urgency=low
 
   [ Fabio M. Di Nitto ]
@@ -1577,6 +3008,70 @@ partman-auto (42) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Fri, 15 Jul 2005 17:17:14 +0300
 
+partman-auto (41ubuntu7) dapper; urgency=low
+
+  * Add lvmok{ } tag to generic, sparc and ppc recipes as per discussion on
+    debian-boot mailing list. This tag will be used by partman-auto-lvm to
+    identify what partitions can be created as lvm volumes.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Thu, 24 Nov 2005 10:20:03 +0100
+
+partman-auto (41ubuntu6) breezy; urgency=low
+
+  * resize_use_free:
+    - Partitioning recipes will need to create a primary partition, so give
+      up if there are no free primary partition slots.
+    - If there are no logical partitions already, then make sure there is an
+      extra primary partition slot in which to create a logical partition.
+    - Skip partitions which are separated from the extended partition by a
+      primary partition, and in which therefore logical partitions cannot be
+      created.
+  * Update Ubuntu-specific translations from Rosetta: Greek, Spanish,
+    French, Hungarian, Italian, Portuguese, Brazilian Portuguese, Slovak,
+    Swedish.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 30 Sep 2005 15:53:20 +0100
+
+partman-auto (41ubuntu5) breezy; urgency=low
+
+  * resize_use_free:
+    - Use safer printf syntax.
+    - Make sure not to print a choice if $bestpart is 'none'.
+    - Add some logging in the hope of figuring out Ubuntu #15513.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 16 Sep 2005 18:50:21 +0100
+
+partman-auto (41ubuntu4) breezy; urgency=low
+
+  * Don't attempt to automatically resize fat16 partitions, since they
+    appear to cause errors when finding the resize range and probably aren't
+    big enough to worry about anyway; should work around Ubuntu #13250.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed,  7 Sep 2005 15:08:22 +0100
+
+partman-auto (41ubuntu3) breezy; urgency=low
+
+  * Make 2 chunks of code recipes.sh functions since they are shared with
+    partman-auto-lvm.
+
+ -- Fabio M. Di Nitto <fabbione@ubuntu.com>  Tue, 05 Jul 2005 10:35:26 +0200
+
+partman-auto (41ubuntu2) breezy; urgency=low
+
+  * Add a "resize_use_free" autopartitioning method. This first checks
+    whether any disk has more than 2GB free; if not, and if there is a
+    partition with more than 3GB free, offers to shrink the partition with
+    most free space and automatically partition the free space thus created
+    (closes: Ubuntu #3323).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 24 May 2005 11:00:07 +0100
+
+partman-auto (41ubuntu1) breezy; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 21 Apr 2005 18:56:13 +1000
+
 partman-auto (41) unstable; urgency=low
 
   * Colin Watson
@@ -1601,6 +3096,33 @@ partman-auto (41) unstable; urgency=low
 
  -- Steve Langasek <vorlon@debian.org>  Sun, 27 Feb 2005 15:33:40 -0800
 
+partman-auto (40ubuntu4) hoary; urgency=low
+
+  * Revert changes from 40ubuntu3: we can end up with no bootable flag set,
+    and apparently some BIOSes don't like that
+
+ -- Matt Zimmerman <mdz@ubuntu.com>  Wed,  6 Apr 2005 13:21:46 -0700
+
+partman-auto (40ubuntu3) hoary; urgency=low
+
+  * Drop the bootable flag from i386/amd64 recipes; it can break existing
+    Windows installations when autopartitioning only free space rather than
+    a whole disk (closes: Ubuntu #7906).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue,  5 Apr 2005 17:53:31 +0100
+
+partman-auto (40ubuntu2) hoary; urgency=low
+
+  * Drop priority of partman-auto/choose_recipe question to medium.
+
+ -- Colin Watson <cjwatson@canonical.com>  Sat,  1 Jan 2005 23:58:18 +0000
+
+partman-auto (40ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+
+ -- Colin Watson <cjwatson@canonical.com>  Mon, 15 Nov 2004 10:24:05 +0000
+
 partman-auto (40) unstable; urgency=low
 
   * Add sun disk label write then read hack to autopartition script as was
@@ -1611,11 +3133,26 @@ partman-auto (40) unstable; urgency=low
 
  -- Joey Hess <joeyh@debian.org>  Thu, 11 Nov 2004 01:46:37 -0500
 
+partman-auto (39ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+  * Update Ubuntu branding.
+
+ -- Colin Watson <cjwatson@canonical.com>  Wed, 10 Nov 2004 13:53:50 +0000
+
 partman-auto (39) unstable; urgency=low
 
   * Fix reverse devfs mapping code. Closes: #277357
 
  -- Joey Hess <joeyh@debian.org>  Tue,  2 Nov 2004 10:17:17 -0500
+
+partman-auto (38ubuntu1) hoary; urgency=low
+
+  * Resynchronise with Debian.
+  * Restore "Use the largest continuous free space" option, but leave "Erase
+    entire disk" as the default.
+
+ -- Colin Watson <cjwatson@canonical.com>  Fri, 29 Oct 2004 17:36:22 +0100
 
 partman-auto (38) unstable; urgency=high
 
@@ -1907,6 +3444,43 @@ partman-auto (24) unstable; urgency=low
     - Ukrainian (uk.po) by Eugeniy Meshcheryakov
 
  -- Joey Hess <joeyh@debian.org>  Sun, 18 Jul 2004 16:57:32 -0400
+
+partman-auto (23ubuntu5) warty; urgency=low
+
+  * Display top-level partitioning choice again if you back up from it to
+    the main menu and then return to partman.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Tue, 31 Aug 2004 18:05:28 +0100
+
+partman-auto (23ubuntu4) warty; urgency=low
+
+  * Colin Watson
+    - Don't offer the "Use free space" option.
+    - Move init.d to auto.d, which has special exit code semantics as of
+      partman 40ubuntu1.
+    - Accept autopartitioning automatically.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Wed, 18 Aug 2004 23:41:34 +0100
+
+partman-auto (23ubuntu3) warty; urgency=low
+
+  * More ubuntu branding (translated templates as well)
+
+ -- Tollef Fog Heen <tfheen@debian.org>  Mon, 16 Aug 2004 18:58:45 +0200
+
+partman-auto (23ubuntu2) warty; urgency=low
+
+  * Ubuntu branding
+
+ -- Tollef Fog Heen <tfheen@raw.no>  Sun,  8 Aug 2004 10:47:02 +0200
+
+partman-auto (23ubuntu1) warty; urgency=low
+
+  * Colin Watson
+    - Increase the maximum size of / in the multi_user recipe to 300MB, and
+      add a gigabyte to the maximum size of /usr while I'm at it.
+
+ -- Colin Watson <cjwatson@flatline.org.uk>  Fri, 30 Jul 2004 18:42:05 +0100
 
 partman-auto (23) unstable; urgency=low
 
@@ -2385,6 +3959,3 @@ partman-auto (1) unstable; urgency=low
 
  -- Anton Zinoviev <zinoviev@debian.org>  Sat,  3 Jan 2004 18:28:41 +0200
 
-Local Variables:
-coding: utf-8
-End:

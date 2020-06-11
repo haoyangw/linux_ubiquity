@@ -34,7 +34,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_he\n"
 "Report-Msgid-Bugs-To: partman-auto@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-25 22:00+0000\n"
+"POT-Creation-Date: 2011-02-06 22:48+0000\n"
 "PO-Revision-Date: 2013-10-02 11:05+0300\n"
 "Last-Translator: Omer Zak <w1@zak.co.il>\n"
 "Language-Team: Hebrew <debian-hebrew-common@lists.alioth.debian.org>\n"
@@ -254,8 +254,8 @@ msgstr "מחיצה נפרדת ל-/home"
 #. :sl1:
 #. TRANSLATORS: This is a menu entry. Keep in under 55 columns/characters
 #: ../partman-auto.templates:21001
-msgid "Separate /home, /var, and /tmp partitions"
-msgstr "מחיצות נפרדות ל-/home, /var, ו-/tmp"
+msgid "Separate /home, /usr, /var, and /tmp partitions"
+msgstr "מחיצות נפרדות ל-/home, /usr, /var, ו-/tmp"
 
 #. Type: text
 #. Description
@@ -264,3 +264,34 @@ msgstr "מחיצות נפרדות ל-/home, /var, ו-/tmp"
 #: ../partman-auto.templates:22001
 msgid "Small-disk (< 1GB) partitioning scheme"
 msgstr "חלוקה למחיצות של דיסק קטן (< 1GB)"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:24001
+msgid "Guided - resize ${PARTITION} and use freed space"
+msgstr "מונחה - כיווץ ${PARTITION} ושימוש בשטח שהתפנה"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:25001
+msgid "Guided - use entire partition, ${PARTITION}"
+msgstr "מונחה - שימוש בכל המחיצה, ${PARTITION}"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid "Failed to create enough space for installation"
+msgstr "לא ניתן ליצור די מקום פנוי להתקנה"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid ""
+"The resize operation did not create enough free space for the installation. "
+"Resizing may have failed. You will have to set up partitions manually."
+msgstr ""
+"פעולת שינוי הגודל לא יצרה די מקום פנוי להתקנה. יתכן שהפעולה נכשלה. יהיה עליך "
+"להגדיר את המחיצות באופן ידני."
+
+#~ msgid "Separate /home, /var, and /tmp partitions"
+#~ msgstr "מחיצות נפרדות ל-/home, /var, ו-/tmp"

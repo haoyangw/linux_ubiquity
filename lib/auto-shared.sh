@@ -240,6 +240,8 @@ is_wholedisk_mdraid () {
 		case "$d" in
 			dm-*|md*)
 				;;
+			*/nvme*)
+				;;
 			*p[0-9]|*p[0-9][0-9])
 				ret=1
 				break
@@ -258,6 +260,9 @@ get_auto_disks() {
 
 		device=$(cat $dev/device)
 		
+		# Skip devices containing the installation medium
+		[ -e "$dev/installation_medium" ] && continue
+
 		# Skip software RAID (mdadm) devices (/dev/md/X and /dev/mdX)
 		# unless it's a whole-disk partitionable array
 		if echo "$device" | grep -Eq "/dev/md/?[0-9]*$"; then
@@ -265,9 +270,6 @@ get_auto_disks() {
 				continue
 			fi
 		fi
-
-		# Skip installer disk
-		$(mount | grep -qF "$device on /cdrom ") && continue
 
 		# Skip device mapper devices (/dev/mapper/),
 		# except for dmraid or multipath devices

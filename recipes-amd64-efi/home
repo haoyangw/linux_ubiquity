@@ -1,17 +1,18 @@
 partman-auto/text/home_scheme ::
 
-538 538 1075 free
-	$iflabel{ gpt }
+538 538 1075 fat32
 	$reusemethod{ }
+	$primary{ }
 	method{ efi }
 	format{ } .
 
-128 512 256 ext2
+512 1024 768 ext4
 	$defaultignore{ }
+	$lvmignore{ }
 	method{ format }
 	format{ }
 	use_filesystem{ }
-	filesystem{ ext2 }
+	filesystem{ ext4 }
 	mountpoint{ /boot } .
 
 1500 6000 30000 $default_filesystem
@@ -23,6 +24,7 @@ partman-auto/text/home_scheme ::
 	mountpoint{ / } .
 
 96 512 200% linux-swap
+	$defaultignore{ }
 	$lvmok{ }
 	$reusemethod{ }
 	method{ swap }

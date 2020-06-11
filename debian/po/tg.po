@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: partman-auto@packages.debian.org\n"
-"POT-Creation-Date: 2014-09-25 22:00+0000\n"
+"POT-Creation-Date: 2011-02-06 22:48+0000\n"
 "PO-Revision-Date: 2014-01-05 13:26+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik <victor.ibragimov@gmail.com>\n"
@@ -240,8 +240,8 @@ msgstr "Ҷудо кардани қисми диски /home"
 #. :sl1:
 #. TRANSLATORS: This is a menu entry. Keep in under 55 columns/characters
 #: ../partman-auto.templates:21001
-msgid "Separate /home, /var, and /tmp partitions"
-msgstr "Ҷудо кардани қисмҳои диски /home, /var, ва /tmp"
+msgid "Separate /home, /usr, /var, and /tmp partitions"
+msgstr "Ҷудо кардани қисмҳои диски /home, /usr, /var, ва /tmp"
 
 #. Type: text
 #. Description
@@ -250,3 +250,33 @@ msgstr "Ҷудо кардани қисмҳои диски /home, /var, ва /tmp
 #: ../partman-auto.templates:22001
 msgid "Small-disk (< 1GB) partitioning scheme"
 msgstr "Диски хурд (< 1ГБ) нақшаи қисмбандӣ"
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:24001
+msgid "Guided - resize ${PARTITION} and use freed space"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../partman-auto.templates:25001
+#, fuzzy
+msgid "Guided - use entire partition, ${PARTITION}"
+msgstr "Идорашаванда - тамоми дискро истифода баред"
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid "Failed to create enough space for installation"
+msgstr ""
+
+#. Type: error
+#. Description
+#: ../partman-auto.templates:26001
+msgid ""
+"The resize operation did not create enough free space for the installation. "
+"Resizing may have failed. You will have to set up partitions manually."
+msgstr ""
+
+#~ msgid "Separate /home, /var, and /tmp partitions"
+#~ msgstr "Ҷудо кардани қисмҳои диски /home, /var, ва /tmp"
