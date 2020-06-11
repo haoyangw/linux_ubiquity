@@ -9,4 +9,10 @@ while [ $code -eq 255 ]; do
 	autopartition-crypto $disk
 	code=$?
 done
-exit $code
+
+if [ $code -ne 0 ]; then
+	exit $code
+else
+	# accept the autopartitioning
+	exit 100
+fi
