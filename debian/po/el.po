@@ -218,3 +218,105 @@ msgstr ""
 #: ../partman-auto-lvm.templates:10001
 msgid "Please check the automatic partitioning recipe."
 msgstr "Παρακαλώ ελέγξτε τη συνταγή αυτόματης διαμέρισης."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid "Amount of volume group to use for guided partitioning:"
+msgstr ""
+"Ποσό της ομάδας τόμου που θα χρησιμοποιηθεί για την καθοδηγούμενη διαμέριση:"
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid ""
+"You may use the whole volume group for guided partitioning, or part of it. "
+"If you use only part of it, or if you add more disks later, then you will be "
+"able to grow logical volumes later using the LVM tools, so using a smaller "
+"part of the volume group at installation time may offer more flexibility."
+msgstr ""
+"Μπορείτε να χρησιμοποιήσετε ολόκληρη την ομάδα τόμων ή ένα μέρος από αυτή "
+"για καθοδηγούμενη διαμέριση. Αν χρησιμοποιήσετε ένα μέρος της ή αν αργότερα "
+"προσθέσετε επιπλέον δίσκους, θα μπορείτε τότε να επεκτείνετε αργότερα τους "
+"λογικούς τόμους χρησιμοποιώντας τα εργαλεία LMV. Έτσι η χρήση ενός "
+"μικρότερου τμήματος της ομάδας τόμων κατά την εγκατάσταση, σας δίνει "
+"περισσότερη ευελιξία."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid ""
+"The minimum size of the selected partitioning recipe is ${MINSIZE} (or "
+"${PERCENT}); please note that the packages you choose to install may require "
+"more space than this. The maximum available size is ${MAXSIZE}."
+msgstr ""
+"Το ελάχιστο μέγεθος του επιλεγμένου τρόπου διαμέρισης είναι ${MINSIZE} (ή "
+"${PERCENT}). Παρακαλούμε σημειώστε πως τα πακέτα που θα επιλέξετε να "
+"εγκαταστήσετε μπορεί να χρειαστούν περισσότερο χώρο από αυτόν. O μέγιστος "
+"διαθέσιμος χώρος είναι ${MAXSIZE}."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+#, no-c-format
+msgid ""
+"Hint: \"max\" can be used as a shortcut to specify the maximum size, or "
+"enter a percentage (e.g. \"20%\") to use that percentage of the maximum size."
+msgstr ""
+"Υπόδειξη: μπορείτε να χρησιμοποιήσετε το \"max\" σαν συντόμευση για τον "
+"προσδιορισμό του μέγιστου μεγέθους ή να εισάγετε ένα ποσοστό (πχ. \"20%\") "
+"για να χρησιμοποιήσετε αυτό το ποσοστό του μέγιστου μεγέθους."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:12001
+msgid "Invalid input"
+msgstr "Μη έγκυρη είσοδος"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:12001
+msgid "You entered \"${INPUT}\", which was not recognized as a valid size."
+msgstr "Εισάγατε \"${INPUT}\", το οποίο δεν αναγνωρίστηκε σαν έγκυρο μέγεθος."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:13001
+msgid "${SIZE} is too big"
+msgstr "${SIZE} είναι πολύ μεγάλο"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:13001
+msgid ""
+"You asked for ${SIZE} to be used for guided partitioning, but the available "
+"space is only ${MAXSIZE}."
+msgstr ""
+"Ζητήσατε ${SIZE} να χρησιμοποιηθούν για την καθοδηγούμενη διαμέριση, αλλά ο "
+"διαθέσιμος χώρος είναι μόνο ${MAXSIZE}."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:14001
+msgid "${SIZE} is too small"
+msgstr "${SIZE} είναι πολύ μικρό"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:14001
+msgid ""
+"You asked for ${SIZE} to be used for guided partitioning, but the selected "
+"partitioning recipe requires at least ${MINSIZE}."
+msgstr ""
+"Ζητήσατε ${SIZE} να χρησιμοποιηθούν για την καθοδηγούμενη διαμέριση, αλλά η "
+"επιλεγμένη διαμέριση απαιτεί το λιγότερο ${MINSIZE}."

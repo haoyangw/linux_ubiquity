@@ -32,7 +32,7 @@ db_progress STEP 1
 # lvm overhead gets calculated properly only using kbytes.
 # Switch to that. The worst scenario is that the last partition will
 # be one PE smaller, but in the big numbers it's nothing (4MB).
-free_size=$(vgs -o vg_free --units K --noheading --nosuffix $VG_name | sed -e 's/^[[:space:]]*//; s/\..*//g')
+free_size=$(LC_ALL=C vgs -o vg_free --units K --noheading --nosuffix $VG_name | sed -e 's/^[[:space:]]*//; s/\..*//g')
 
 newscheme=''
 foreach_partition '
@@ -51,6 +51,92 @@ foreach_partition '
 scheme="$newscheme"
 
 db_progress STEP 1
+
+# free_size and everything in the scheme are now in (decimal) kilobytes. For
+# conversion to human numbers, we need another multiple of 1000.
+minsize="$(min_size)"
+hminsize="$(longint2human "$minsize"000)"
+hmaxsize="$(longint2human "$free_size"000)"
+minsize_rounded="$(human2longint "$hminsize")"
+maxsize_rounded="$(human2longint "$hmaxsize")"
+minpercent="$(expr 100 \* "$minsize" / "$free_size")"
+
+guided_size=
+while [ -z "$guided_size" ]; do
+	db_fget partman-auto-lvm/guided_size seen
+	if [ "$RET" = false ]; then
+		db_set partman-auto-lvm/guided_size "$hmaxsize"
+	fi
+	db_subst partman-auto-lvm/guided_size MINSIZE "$hminsize"
+	db_subst partman-auto-lvm/guided_size MAXSIZE "$hmaxsize"
+	db_subst partman-auto-lvm/guided_size PERCENT "$minpercent%"
+	db_input high partman-auto-lvm/guided_size || true
+	db_go || return 255
+
+	db_get partman-auto-lvm/guided_size
+	case $RET in
+	    max)
+		guided_size="$free_size"000
+		;;
+	    *%)
+		digits="$(expr "$RET" : '\([1-9][0-9]*\) *%$')"
+		if [ "$digits" ]; then
+			maxmb="$(convert_to_megabytes "$free_size"000)"
+			guided_size="$(($digits * $maxmb / 100))000000"
+		fi
+		;;
+	    *)
+		if valid_human "$RET"; then
+			guided_size="$(human2longint "$RET")"
+		fi
+		;;
+	esac
+
+	if [ -z "$guided_size" ]; then
+		db_subst partman-auto-lvm/bad_guided_size INPUT "$RET"
+		db_input high partman-auto-lvm/bad_guided_size || true
+		db_go || true
+	elif ! longint_le "$guided_size" "$free_size"000; then
+		if longint_le "$guided_size" "$maxsize_rounded"; then
+			guided_size="$free_size"000
+		else
+			db_subst partman-auto-lvm/big_guided_size SIZE \
+				"$(longint2human "$guided_size")"
+			db_subst partman-auto-lvm/big_guided_size MAXSIZE \
+				"$hmaxsize"
+			db_input high partman-auto-lvm/big_guided_size || true
+			db_go || true
+			guided_size=
+		fi
+	elif ! longint_le "$minsize"000 "$guided_size"; then
+		if longint_le "$minsize_rounded" "$guided_size"; then
+			guided_size="$minsize"000
+		else
+			db_subst partman-auto-lvm/small_guided_size SIZE \
+				"$(longint2human "$guided_size")"
+			db_subst partman-auto-lvm/small_guided_size MINSIZE \
+				"$hminsize"
+			db_input high partman-auto-lvm/small_guided_size || true
+			db_go || true
+			guided_size=
+		fi
+	fi
+
+	if [ "$guided_size" ]; then
+		# We have a figure in (decimal) megabytes. Convert back to
+		# (decimal) kilobytes, which is what the rest of this is
+		# expecting.
+		guided_size="$(expr 0000"$guided_size" : '0*\(..*\)...$')"
+	else
+		db_fset partman-auto-lvm/guided_size seen false
+	fi
+done
+
+use_all=
+if [ "$guided_size" -ge "$free_size" ]; then
+	use_all=1
+fi
+free_size="$guided_size"
 
 expand_scheme
 
@@ -86,7 +172,7 @@ foreach_partition '
 		name_number=$(($name_number + 1))
 	fi
 
-	if [ "$last" = yes ]; then
+	if [ "$last" = yes ] && [ "$use_all" ]; then
 		vg_get_info "$VG_name"
 		lv_create $VG_name "$lvname" $FREEPE || autopartitioning_failed
 	else

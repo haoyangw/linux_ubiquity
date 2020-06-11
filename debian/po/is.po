@@ -214,3 +214,100 @@ msgstr ""
 #: ../partman-auto-lvm.templates:10001
 msgid "Please check the automatic partitioning recipe."
 msgstr "Athugaðu sjálfvirka uppsetningu disksneiðaskiptingar."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid "Amount of volume group to use for guided partitioning:"
+msgstr "Hluti sýndardisks sem á að nota fyrir leiðbeinda disksneiðingu:"
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid ""
+"You may use the whole volume group for guided partitioning, or part of it. "
+"If you use only part of it, or if you add more disks later, then you will be "
+"able to grow logical volumes later using the LVM tools, so using a smaller "
+"part of the volume group at installation time may offer more flexibility."
+msgstr ""
+"Þú getur notað allan sýndardiskinn undir skiptingu eða hluta hans. Þú getur "
+"búið til rökeiningar með LVM tólunum seinna ef þú notar aðeins hluta hans "
+"eða ef þú bætir fleiri diskum við. Þetta þýðir að það getur verið "
+"frjálslegra að nota smærri hluta sýndardisksins við uppsetningu."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid ""
+"The minimum size of the selected partitioning recipe is ${MINSIZE} (or "
+"${PERCENT}); please note that the packages you choose to install may require "
+"more space than this. The maximum available size is ${MAXSIZE}."
+msgstr ""
+"Minnsta stærðin fyrir valda disksneiðaskiptingu er ${MINSIZE} (þ.e.a.s. "
+"${PERCENT}); hafðu í huga að pakkarnir sem þú setur upp geti tekið meira "
+"pláss en þetta. Mesta stærðin sem þér býðst er ${MAXSIZE}."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+#, no-c-format
+msgid ""
+"Hint: \"max\" can be used as a shortcut to specify the maximum size, or "
+"enter a percentage (e.g. \"20%\") to use that percentage of the maximum size."
+msgstr ""
+"Hjálp: Hægt er að nota „max“ sem flýtivísun til að tilgreina stærstu "
+"mögulegu stærðina, og einnig er hægt að pikka inn hundraðshluti (til dæmis "
+"„20%“) til að nota þann hluta af stærstu mögulegu stærðinni."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:12001
+msgid "Invalid input"
+msgstr "Ógilt ílag"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:12001
+msgid "You entered \"${INPUT}\", which was not recognized as a valid size."
+msgstr "Þú skrifaðir „${INPUT}“ sem er ekki gild stærð."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:13001
+msgid "${SIZE} is too big"
+msgstr "${SIZE} er of stórt"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:13001
+msgid ""
+"You asked for ${SIZE} to be used for guided partitioning, but the available "
+"space is only ${MAXSIZE}."
+msgstr ""
+"Þú vildir nota ${SIZE} í disksneiðaskiptinguna, en aðeins er ${MAXSIZE}."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:14001
+msgid "${SIZE} is too small"
+msgstr "${SIZE} er of lítið"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:14001
+msgid ""
+"You asked for ${SIZE} to be used for guided partitioning, but the selected "
+"partitioning recipe requires at least ${MINSIZE}."
+msgstr ""
+"Þú vildir nota ${SIZE} í disksneiðaskiptingu en skiptingin sem þú valdir "
+"þarfnast að minnsta kosti ${MINSIZE}."

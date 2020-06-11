@@ -210,3 +210,102 @@ msgstr ""
 #: ../partman-auto-lvm.templates:10001
 msgid "Please check the automatic partitioning recipe."
 msgstr "Por favor, comprueba la configuración del particionáu automáticu."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid "Amount of volume group to use for guided partitioning:"
+msgstr "Cantidá nel grupu de volume a usar nel particionáu guiáu:"
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid ""
+"You may use the whole volume group for guided partitioning, or part of it. "
+"If you use only part of it, or if you add more disks later, then you will be "
+"able to grow logical volumes later using the LVM tools, so using a smaller "
+"part of the volume group at installation time may offer more flexibility."
+msgstr ""
+"Vusté puede usar tol volume pal particionáu guiáu, o parte d'él. Si usa "
+"namái una parte, o si amiesta más discos dempués, entós vusté sedrá quien a "
+"aumentar los volúmenes lóxicos usando les ferramientes de LVM, asina qu'usar "
+"una parte menor del grupu de volume nel intre d'instalación puede ufrir una "
+"mayor flexibilidá."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid ""
+"The minimum size of the selected partitioning recipe is ${MINSIZE} (or "
+"${PERCENT}); please note that the packages you choose to install may require "
+"more space than this. The maximum available size is ${MAXSIZE}."
+msgstr ""
+"El tamañu mínimu de la partición esbillada ye de ${MINSIZE} (o ${PERCENT}); "
+"por favor, decátese de que los paquetes qu'esbilló pa instalar pueden "
+"requerir más espaciu qu'esto. El tamañu másimu disponible ye de ${MAXSIZE}."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+#, no-c-format
+msgid ""
+"Hint: \"max\" can be used as a shortcut to specify the maximum size, or "
+"enter a percentage (e.g. \"20%\") to use that percentage of the maximum size."
+msgstr ""
+"Pista: \"max\" puede usase como atayu pa especificar el tamañu máximu, o "
+"introduz un porcentaxe (ex. \"20%\") pa usar esi porcentaxe del tamañu "
+"máximu."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:12001
+msgid "Invalid input"
+msgstr "Entrada inválida"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:12001
+msgid "You entered \"${INPUT}\", which was not recognized as a valid size."
+msgstr "Introduxo «${INPUT}», que nun foi reconocíu como un tamañu válidu."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:13001
+msgid "${SIZE} is too big"
+msgstr "${SIZE} ye enforma grande"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:13001
+msgid ""
+"You asked for ${SIZE} to be used for guided partitioning, but the available "
+"space is only ${MAXSIZE}."
+msgstr ""
+"Vusté solicitó por ${SIZE} a ser usáu pa particionáu guiáu, pero l'espaciu "
+"disponible ye de namái ${MAXSIZE}."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:14001
+msgid "${SIZE} is too small"
+msgstr "${SIZE} ye enforma pequeñu"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:14001
+msgid ""
+"You asked for ${SIZE} to be used for guided partitioning, but the selected "
+"partitioning recipe requires at least ${MINSIZE}."
+msgstr ""
+"Vusté solicitó por ${SIZE} a ser usáu pa particionáu guiáu, pero l'espaciu "
+"disponible requier de a lo menos ${MINSIZE}."

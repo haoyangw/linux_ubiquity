@@ -208,3 +208,103 @@ msgstr ""
 #: ../partman-auto-lvm.templates:10001
 msgid "Please check the automatic partitioning recipe."
 msgstr "Будь ласка, перевірте сценарій автоматичного розбиття."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid "Amount of volume group to use for guided partitioning:"
+msgstr ""
+"Розмір частини групи томів, що буде використана для розмітки з супроводом:"
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid ""
+"You may use the whole volume group for guided partitioning, or part of it. "
+"If you use only part of it, or if you add more disks later, then you will be "
+"able to grow logical volumes later using the LVM tools, so using a smaller "
+"part of the volume group at installation time may offer more flexibility."
+msgstr ""
+"Ви можете використати всю групу томів для розмітки з супроводом чи її "
+"частку. Якщо ви використаєте лише її частку чи якщо ви додасте більше дисків "
+"пізніше, тоді ви зможете збільшити логічні томи з використанням інструментів "
+"LVM, - таким чином використання меньшої частки групи томів під час "
+"встановлення може дати більше гнучкості."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+msgid ""
+"The minimum size of the selected partitioning recipe is ${MINSIZE} (or "
+"${PERCENT}); please note that the packages you choose to install may require "
+"more space than this. The maximum available size is ${MAXSIZE}."
+msgstr ""
+"Мінімальний розмір обраної розмітки ${MINSIZE} (чи ${PERCENT}); будь-ласка "
+"зауважте, що  пакети які ви виберете для інсталяції можуть потребувати "
+"більше місця ніж це. Максимальний доступний розмір  ${MAXSIZE}."
+
+#. Type: string
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:11001
+#, no-c-format
+msgid ""
+"Hint: \"max\" can be used as a shortcut to specify the maximum size, or "
+"enter a percentage (e.g. \"20%\") to use that percentage of the maximum size."
+msgstr ""
+"Порада: можна використовувати скорочення \"max\", щоб вказати максимально "
+"можливий розмір або ввести відсоток (напр. 20%) від максимально можливого "
+"розміру."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:12001
+msgid "Invalid input"
+msgstr "Невірний ввід"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:12001
+msgid "You entered \"${INPUT}\", which was not recognized as a valid size."
+msgstr "Ви ввели \"${INPUT}\", що не було визнано дійсним розміром."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:13001
+msgid "${SIZE} is too big"
+msgstr "${SIZE} занадто багато"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:13001
+msgid ""
+"You asked for ${SIZE} to be used for guided partitioning, but the available "
+"space is only ${MAXSIZE}."
+msgstr ""
+"Ви вимагаєте використання ${SIZE} для розмітки з супроводженням, але "
+"доступно лише ${MAXSIZE} вільного простору."
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:14001
+msgid "${SIZE} is too small"
+msgstr "${SIZE} занадто мало"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-auto-lvm.templates:14001
+msgid ""
+"You asked for ${SIZE} to be used for guided partitioning, but the selected "
+"partitioning recipe requires at least ${MINSIZE}."
+msgstr ""
+"Ви вимагаєте ${SIZE} для використання розмітки із супроводом, але обраний "
+"тип розмітки вимагає не менше ${MINSIZE}."
