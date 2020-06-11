@@ -455,8 +455,8 @@ msgid ""
 "the required package(s) later on."
 msgstr ""
 "Gali būti, kad sistemos paleidimo metu, bandant nustatyti šifruotus disko "
-"skaidinius, kils problemų. Šią padėtį galėsite ištaisyti, įdiegdami "
-"reikiamą(us) paketą(us) vėliau."
+"skaidinius, kils problemų. Šią padėtį galėsite ištaisyti, įdiegdami reikiamą"
+"(us) paketą(us) vėliau."
 
 #. Type: boolean
 #. Description
@@ -935,3 +935,67 @@ msgstr "Nėra pasirinktų įrenginių"
 #: ../partman-crypto.templates:61001
 msgid "No devices were selected for encryption."
 msgstr "Nėra pasirinkta įrenginių, skirtų šifravimui."
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:46001
+msgid ""
+"There is no way to recover this passphrase if you lose it. To avoid losing "
+"data, you should normally write down the passphrase and keep it in a safe "
+"place separate from this computer."
+msgstr ""
+"nėra jokio būdo atstatyti slaptai frazei bei ja užšifruotiems duomenims jei "
+"jūs ją pamiršite ar panašiai. Kad išvengtumėte duomenų praradimo, "
+"užsirašykite slaptą frazę ir laikykite ją saugioje vietoje atskirai nuo šio "
+"kompiuterio."
+
+#. Type: select
+#. Choices
+#. Note to translators : Please keep your translations of the choices
+#. below a 65 columns limit (which means 65 characters
+#. in single-byte languages)
+#. :sl3:
+#: ../partman-crypto.templates:59001
+msgid "Activate existing encrypted volumes"
+msgstr ""
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:62001
+#, fuzzy
+msgid "No LUKS devices found"
+msgstr "Nėra pasirinktų įrenginių"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:62001
+msgid ""
+"This partitioning program can only activate existing encrypted volumes that "
+"use the LUKS format (dm-crypt with a passphrase). No such volumes were "
+"found. If you have encrypted volumes using other formats, you may need to "
+"back up your data before continuing with installation."
+msgstr ""
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:63001
+msgid "Passphrase for ${DEVICE}:"
+msgstr ""
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:63001
+msgid "Please enter the passphrase for the encrypted volume ${DEVICE}."
+msgstr ""
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:63001
+msgid "If you don't enter anything, the volume will not be activated."
+msgstr ""

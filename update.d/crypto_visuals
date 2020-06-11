@@ -32,8 +32,9 @@ cryptdev_shortname ()
 	esac
 }
 
-if [ $method = crypto ]; then
-	db_metaget partman/method_short/$method description || RET=''
+case $method in
+    crypto|crypto_keep)
+	db_metaget partman/method_short/crypto description || RET=''
 	echo ${RET:-crypto} >$id/visual_filesystem
 
 	if [ -f $id/crypt_active ]; then
@@ -47,5 +48,6 @@ if [ $method = crypto ]; then
 
 	# open_dialog CHANGE_FILE_SYSTEM $id linux-swap
 	# close_dialog
-fi
+	;;
+esac
 

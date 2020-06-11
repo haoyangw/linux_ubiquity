@@ -365,6 +365,10 @@ _Description: Encryption passphrase:
  A good passphrase will contain a mixture of letters, numbers and
  punctuation. Passphrases are recommended to have a length of 20 or
  more characters.
+ .
+ There is no way to recover this passphrase if you lose it. To avoid
+ losing data, you should normally write down the passphrase and keep it
+ in a safe place separate from this computer.
 
 Template: partman-crypto/passphrase-again
 Type: password
@@ -464,12 +468,12 @@ _Description: Proceed to install crypto components despite insufficient memory?
 
 Template: partman-crypto/mainmenu
 Type: select
-Choices-C: create, finish
+Choices-C: activate, create, finish
 # Note to translators : Please keep your translations of the choices
 # below a 65 columns limit (which means 65 characters
 # in single-byte languages)
 # :sl3:
-__Choices: Create encrypted volumes, Finish
+__Choices: Activate existing encrypted volumes, Create encrypted volumes, Finish
 # :sl3:
 _Description: Encryption configuration actions
  This menu allows you to configure encrypted volumes.
@@ -488,3 +492,20 @@ Type: error
 # :sl3:
 _Description: No devices selected
  No devices were selected for encryption.
+
+Template: partman-crypto/activate/no_luks
+Type: error
+# :sl3:
+_Description: No LUKS devices found
+ This partitioning program can only activate existing encrypted volumes that
+ use the LUKS format (dm-crypt with a passphrase). No such volumes were
+ found. If you have encrypted volumes using other formats, you may need to
+ back up your data before continuing with installation.
+
+Template: partman-crypto/activate/passphrase-existing
+Type: password
+# :sl3:
+_Description: Passphrase for ${DEVICE}:
+ Please enter the passphrase for the encrypted volume ${DEVICE}.
+ .
+ If you don't enter anything, the volume will not be activated.

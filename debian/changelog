@@ -1,3 +1,39 @@
+partman-crypto (101ubuntu4) eoan; urgency=medium
+
+  * Drop a big block in finish.d that iterates partman, and then does
+    nothing with the result. As we install cryptsetup whenever any devices
+    are active, irrespective if they were created by partman, or a
+    pre-existing one was activated.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Fri, 21 Jun 2019 12:03:35 +0100
+
+partman-crypto (101ubuntu3) eoan; urgency=medium
+
+  * Change from installing cryptsetup (meta-package) to
+    cryptsetup-initramfs (boot support package).
+  * Also drop duplicate block of installing cryptsetup (miss-merge?).
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Fri, 21 Jun 2019 02:15:21 +0100
+
+partman-crypto (101ubuntu2) disco; urgency=medium
+
+  * Add basic experimental zkey support.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Fri, 08 Mar 2019 13:02:09 +0000
+
+partman-crypto (101ubuntu1) disco; urgency=medium
+
+  * Merge from Debian unstable.  Remaining changes:
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+    - lib/crypto-base.sh: don't regard zram devices as "unsafe", since we
+      know these are entirely RAM-backed.
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Mon, 11 Feb 2019 11:29:24 -0800
+
 partman-crypto (101) unstable; urgency=medium
   * Team upload
 
@@ -8,6 +44,20 @@ partman-crypto (101) unstable; urgency=medium
   * Romanian (ro.po) by Andrei POPESCU
 
  -- Holger Wansing <hwansing@mailbox.org>  Sat, 09 Feb 2019 09:16:38 +0100
+
+partman-crypto (100ubuntu1) disco; urgency=low
+
+  * Merge from Debian unstable.  Remaining changes:
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+    - lib/crypto-base.sh: don't regard zram devices as "unsafe", since we
+      know these are entirely RAM-backed.
+  * Migrate Ubuntu branches to git, update debian/control accordingly.
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Sat, 02 Feb 2019 21:57:08 -0800
 
 partman-crypto (100) unstable; urgency=medium
 
@@ -28,6 +78,19 @@ partman-crypto (99) unstable; urgency=medium
   * Set discard option on LUKS containers. (Closes: #902912)
 
  -- Philipp Kern <pkern@debian.org>  Tue, 31 Jul 2018 12:14:13 +0200
+
+partman-crypto (98ubuntu1) cosmic; urgency=low
+
+  * Merge from Debian unstable.  Remaining changes:
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+    - lib/crypto-base.sh: don't regard zram devices as "unsafe", since we
+      know these are entirely RAM-backed.
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Thu, 24 May 2018 16:05:52 -0700
 
 partman-crypto (98) unstable; urgency=medium
 
@@ -128,6 +191,24 @@ partman-crypto (87) unstable; urgency=medium
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 14 Feb 2016 19:37:41 +0100
 
+partman-crypto (86ubuntu2) bionic; urgency=medium
+
+  * lib/crypto-base.sh: don't regard zram devices as "unsafe", since we
+    know these are entirely RAM-backed.  LP: #1759732.
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Wed, 04 Apr 2018 17:07:27 -0700
+
+partman-crypto (86ubuntu1) xenial; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+
+ -- Mathieu Trudel-Lapierre <mathieu-tl@ubuntu.com>  Tue, 22 Dec 2015 16:22:58 -0500
+
 partman-crypto (86) unstable; urgency=high
 
   * Fix non-preseeded Encrypted LVM installs which were failing due to
@@ -188,6 +269,17 @@ partman-crypto (79) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Thu, 26 Mar 2015 07:51:46 +0100
 
+partman-crypto (78ubuntu1) vivid; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 10 Dec 2014 17:51:11 +0000
+
 partman-crypto (78) unstable; urgency=low
 
   [ Updated translations ]
@@ -195,6 +287,17 @@ partman-crypto (78) unstable; urgency=low
   * Spanish (es.po) by Javier Fernández-Sanguino Peña
 
  -- Christian Perrier <bubulle@debian.org>  Mon, 08 Dec 2014 06:15:18 +0100
+
+partman-crypto (77ubuntu1) vivid; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 03 Dec 2014 17:35:35 +0000
 
 partman-crypto (77) unstable; urgency=medium
 
@@ -232,6 +335,19 @@ partman-crypto (75) unstable; urgency=low
   * Panjabi (pa.po) by A S Alam
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 20 Sep 2014 14:11:50 +0200
+
+partman-crypto (74ubuntu1) utopic; urgency=medium
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 12 Aug 2014 18:21:29 +0100
 
 partman-crypto (74) unstable; urgency=high
 
@@ -334,6 +450,26 @@ partman-crypto (64) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 30 Oct 2013 20:24:43 +0100
 
+partman-crypto (63ubuntu2) trusty; urgency=medium
+
+  [ Stéphane Graber ]
+  * Allow discard on luks devices.
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 12 Mar 2014 15:58:20 +0000
+
+partman-crypto (63ubuntu1) trusty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+
+ -- Dmitrijs Ledkovs <xnox@ubuntu.com>  Mon, 21 Oct 2013 16:14:43 +0100
+
 partman-crypto (63) unstable; urgency=low
 
   [ Thiemo Nagel ]
@@ -347,6 +483,19 @@ partman-crypto (61) unstable; urgency=low
   * Tajik (tg.po) by Victor Ibragimov
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 08 Sep 2013 19:33:44 +0200
+
+partman-crypto (60ubuntu1) saucy; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Fri, 02 Aug 2013 10:54:38 +0100
 
 partman-crypto (60) unstable; urgency=low
 
@@ -400,6 +549,22 @@ partman-crypto (56) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Wed, 12 Dec 2012 07:15:01 +0100
 
+partman-crypto (55ubuntu1) raring; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as it is not supported.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+    - Move apt-install cryptsetup call to finish.d.  
+    - Move unsafe_swap checks from commit.d to check.d
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Sun, 21 Oct 2012 00:49:20 +0100
+
 partman-crypto (55) unstable; urgency=low
 
   * Add myself to Uploaders.
@@ -411,6 +576,27 @@ partman-crypto (55) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Tue, 16 Oct 2012 12:37:34 +0200
 
+partman-crypto (54ubuntu2) quantal; urgency=low
+
+  * Move unsafe_swap checks from commit.d to check.d (LP: #1056707)
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Mon, 01 Oct 2012 10:30:35 +0100
+
+partman-crypto (54ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as it is not supported.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+    - Move apt-install cryptsetup call to finish.d.  
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Tue, 14 Aug 2012 08:44:57 +0100
+
 partman-crypto (54) unstable; urgency=low
 
   [ Bastian Blank ]
@@ -419,6 +605,27 @@ partman-crypto (54) unstable; urgency=low
     - Double key size if xts mode is selected.
 
  -- Julien Cristau <jcristau@debian.org>  Fri, 03 Aug 2012 10:36:03 +0200
+
+partman-crypto (53ubuntu2) quantal; urgency=low
+
+  * Move apt-install cryptsetup call to finish.d.
+
+ -- Dmitrijs Ledkovs <dmitrij.ledkov@ubuntu.com>  Wed, 01 Aug 2012 10:53:29 +0100
+
+partman-crypto (53ubuntu1) quantal; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 03 Jul 2012 11:42:46 +0100
 
 partman-crypto (53) unstable; urgency=low
 
@@ -457,6 +664,22 @@ partman-crypto (51) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 16 Jun 2012 07:30:33 +0200
 
+partman-crypto (50ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 11 Apr 2012 12:42:53 +0100
+
 partman-crypto (50) unstable; urgency=low
 
   [ Updated translations ]
@@ -470,6 +693,21 @@ partman-crypto (50) unstable; urgency=low
   * Dutch (nl.po) by Jeroen Schot
 
  -- Otavio Salvador <otavio@debian.org>  Thu, 15 Mar 2012 14:59:17 -0300
+
+partman-crypto (49ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 22 Nov 2011 00:09:32 +0000
 
 partman-crypto (49) unstable; urgency=low
 
@@ -487,6 +725,23 @@ partman-crypto (49) unstable; urgency=low
   * Polish (pl.po) by Marcin Owsiany
 
  -- Colin Watson <cjwatson@debian.org>  Mon, 21 Nov 2011 23:49:12 +0000
+
+partman-crypto (48ubuntu1) precise; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+    - Allow crypto kernel modules to be built-in (aes-generic is built-in
+      nowadays).
+    - Add an "Activate existing encrypted volumes" option to the
+      partman-crypto main menu.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 23 Oct 2011 23:21:29 +0100
 
 partman-crypto (48) unstable; urgency=low
 
@@ -508,6 +763,36 @@ partman-crypto (48) unstable; urgency=low
   * Simplified Chinese (zh_CN.po) by YunQiang Su
 
  -- Joey Hess <joeyh@debian.org>  Tue, 20 Sep 2011 12:01:12 -0400
+
+partman-crypto (47ubuntu3) oneiric; urgency=low
+
+  * Add an "Activate existing encrypted volumes" option to the
+    partman-crypto main menu.  If selected, this searches for existing
+    volumes, and for each one prompts for its passphrase and attempts to
+    open it; it then returns directly to the partitioning menu (closes:
+    #451535, LP: #420080).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 09 Sep 2011 14:15:32 +0100
+
+partman-crypto (47ubuntu2) oneiric; urgency=low
+
+  * Allow crypto kernel modules to be built-in (aes-generic is built-in
+    nowadays).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 26 Aug 2011 13:22:36 +0100
+
+partman-crypto (47ubuntu1) oneiric; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 03 May 2011 17:05:32 +0100
 
 partman-crypto (47) unstable; urgency=low
 
@@ -532,6 +817,19 @@ partman-crypto (47) unstable; urgency=low
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 24 Apr 2011 12:43:47 +0200
 
+partman-crypto (46ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 26 Jan 2011 14:41:03 +0000
+
 partman-crypto (46) unstable; urgency=low
 
   [ Colin Watson ]
@@ -545,6 +843,25 @@ partman-crypto (46) unstable; urgency=low
   * Telugu (te.po) by Arjuna Rao Chavala
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 24 Dec 2010 19:15:49 -0200
+
+partman-crypto (45ubuntu2) natty; urgency=low
+
+  * Include <sys/mount.h> for BLKGETSIZE rather than <linux/fs.h>.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Nov 2010 13:13:31 +0000
+
+partman-crypto (45ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 15 Nov 2010 12:18:36 +0000
 
 partman-crypto (45) unstable; urgency=low
 
@@ -568,6 +885,19 @@ partman-crypto (45) unstable; urgency=low
   * Telugu (te.po) by Arjuna Rao Chavala
 
  -- Otavio Salvador <otavio@debian.org>  Fri, 12 Nov 2010 10:20:57 -0200
+
+partman-crypto (44ubuntu1) natty; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 12 Oct 2010 22:38:02 +0100
 
 partman-crypto (44) unstable; urgency=low
 
@@ -594,6 +924,19 @@ partman-crypto (44) unstable; urgency=low
   * Ukrainian (uk.po) by Borys Yanovych
 
  -- Christian Perrier <bubulle@debian.org>  Sun, 11 Jul 2010 19:07:00 +0200
+
+partman-crypto (43ubuntu1) maverick; urgency=low
+
+  * Resynchronise with Debian.  Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Allow preseeding the first passphrase prompt and
+      partman-crypto/weak_passphrase.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 27 May 2010 10:45:27 +0100
 
 partman-crypto (43) unstable; urgency=low
 
@@ -640,6 +983,44 @@ partman-crypto (41) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Mon, 22 Feb 2010 04:08:26 +0100
 
+partman-crypto (40ubuntu5) lucid; urgency=low
+
+  * Register partman-crypto/confirm_nooverwrite, associated with the
+    partman-crypto/confirm template.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 26 Apr 2010 14:54:47 +0100
+
+partman-crypto (40ubuntu4) lucid; urgency=low
+
+  * Update Ubuntu-specific translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 15 Apr 2010 00:50:01 +0100
+
+partman-crypto (40ubuntu3) lucid; urgency=low
+
+  * Allow preseeding partman-crypto/weak_passphrase too (LP: #546405).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 01 Apr 2010 12:24:49 +0100
+
+partman-crypto (40ubuntu2) lucid; urgency=low
+
+  * Allow preseeding the first passphrase prompt (LP: #546405).  (Preseeding
+    passphrases for multiple different physical volumes is a whole different
+    kettle of fish ...)
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 31 Mar 2010 23:33:32 +0100
+
+partman-crypto (40ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sat, 05 Dec 2009 22:29:57 +0000
+
 partman-crypto (40) unstable; urgency=low
 
   [ Colin Watson ]
@@ -668,6 +1049,17 @@ partman-crypto (40) unstable; urgency=low
   * Vietnamese (vi.po) by Clytie Siddall
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 10 Nov 2009 14:19:34 +0000
+
+partman-crypto (39ubuntu1) lucid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 10 Nov 2009 14:25:53 +0000
 
 partman-crypto (39) unstable; urgency=low
 
@@ -727,6 +1119,43 @@ partman-crypto (38) unstable; urgency=low
 
  -- Colin Watson <cjwatson@debian.org>  Tue, 28 Jul 2009 19:11:05 +0100
 
+partman-crypto (37ubuntu3) karmic; urgency=low
+
+  * Update translations from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 01 Sep 2009 13:22:18 +0100
+
+partman-crypto (37ubuntu2) karmic; urgency=low
+
+  * Add a menu under "Configure encrypted volumes", making this more in line
+    with partman-lvm and partman-md.
+  * Rearrange crypto configuration per the
+    foundations-karmic-server-installer-improvements specification. Instead
+    of requiring partitions to be set for use as physical volumes for
+    encryption first, we now offer all partitions that could be used as
+    physical volumes, and automatically set them up that way on request.
+    (Unlike LVM and RAID, we still offer the configuration menu for each
+    partition being newly set up this way, since it's the only opportunity
+    the user will have to change encryption settings.) This allows us to
+    offer our main menu option more or less all the time, and should require
+    many fewer keystrokes to operate.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 20 Jul 2009 11:59:07 +0100
+
+partman-crypto (37ubuntu1) karmic; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Write out /etc/crypttab using UUIDs, like we do for /etc/fstab.
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+    - Handle dm_mod and dm_crypt specially in crypto_load_module, to cope
+      with them being built-in.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 16 Jun 2009 11:58:42 +0100
+
 partman-crypto (37) unstable; urgency=low
 
   [ Colin Watson ]
@@ -751,6 +1180,50 @@ partman-crypto (37) unstable; urgency=low
   * Wolof (wo.po) by Mouhamadou Mamoune Mbacke
 
  -- Christian Perrier <bubulle@debian.org>  Sat, 13 Jun 2009 08:01:52 +0200
+
+partman-crypto (36ubuntu6) karmic; urgency=low
+
+  * Use block-attr from di-utils 1.68.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 12 May 2009 17:33:36 +0100
+
+partman-crypto (36ubuntu5) jaunty; urgency=low
+
+  * Update Ubuntu-specific strings from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Thu, 09 Apr 2009 02:18:27 +0100
+
+partman-crypto (36ubuntu4) jaunty; urgency=low
+
+  * Honour partman/default_filesystem. Requires partman-base 128ubuntu6.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 09 Feb 2009 22:32:03 +0100
+
+partman-crypto (36ubuntu3) jaunty; urgency=low
+
+  * Use UUIDs only if available, fixing key types other than passphrase
+    since only LUKS actually has a UUID (LP: #321732).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 28 Jan 2009 01:38:06 +0000
+
+partman-crypto (36ubuntu2) jaunty; urgency=low
+
+  * Handle dm_mod and dm_crypt specially in crypto_load_module, to cope with
+    them being built-in (LP: #314168).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Tue, 06 Jan 2009 15:54:52 +0000
+
+partman-crypto (36ubuntu1) jaunty; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Write out /etc/crypttab using UUIDs, like we do for /etc/fstab.
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Mon, 10 Nov 2008 12:14:35 +0000
 
 partman-crypto (36) unstable; urgency=low
 
@@ -869,6 +1342,24 @@ partman-crypto (33) unstable; urgency=low
   * Vietnamese (vi.po) by Clytie Siddall
 
  -- Frans Pop <fjp@debian.org>  Wed, 16 Jul 2008 13:55:30 +0200
+
+partman-crypto (32ubuntu2) intrepid; urgency=low
+
+  * Update Ubuntu-specific strings from Launchpad.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Sun, 12 Oct 2008 00:08:53 +0100
+
+partman-crypto (32ubuntu1) intrepid; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Write out /etc/crypttab using UUIDs, like we do for /etc/fstab.
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu.
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 16 May 2008 09:34:43 +0200
 
 partman-crypto (32) unstable; urgency=low
 
@@ -1021,6 +1512,25 @@ partman-crypto (26) unstable; urgency=low
 
  -- Frans Pop <fjp@debian.org>  Sat, 29 Dec 2007 22:12:48 +0100
 
+partman-crypto (25ubuntu2) hardy; urgency=low
+
+  * Disable partition erasing by default again. The cancel button has poor
+    UI (see LP #188085, #218912) which makes it hard to rely on it.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 18 Apr 2008 15:14:43 +0100
+
+partman-crypto (25ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - Write out /etc/crypttab using UUIDs, like we do for /etc/fstab.
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu (thanks, Loïc Minier).
+    - Warn that the passphrase cannot be recovered if lost.
+  * Re-enable partition erasing by default; it's now cancellable, which
+    solves the same problem.
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 12 Dec 2007 10:58:42 +0000
+
 partman-crypto (25) unstable; urgency=low
 
   * Moved definitions.sh to ./lib/base.sh.
@@ -1034,6 +1544,19 @@ partman-crypto (25) unstable; urgency=low
   * Malayalam (ml.po) by Praveen|പ്രവീണ്‍ A|എ
 
  -- Frans Pop <fjp@debian.org>  Tue, 11 Dec 2007 14:01:41 +0100
+
+partman-crypto (24ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - write out /etc/crypttab using UUIDs, like we do for /etc/fstab
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu (thanks, Loïc Minier).
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+  * Add Vcs-Bzr for Ubuntu; rename Vcs-Svn to Original-Vcs-Svn.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Tue, 11 Dec 2007 10:46:47 -0500
 
 partman-crypto (24) unstable; urgency=low
 
@@ -1078,6 +1601,18 @@ partman-crypto (23) unstable; urgency=low
 
  -- Max Vozeler <xam@debian.org>  Sun, 25 Nov 2007 17:01:43 +0100
 
+partman-crypto (22ubuntu1) hardy; urgency=low
+
+  * Resynchronise with Debian. Remaining changes:
+    - write out /etc/crypttab using UUIDs, like we do for /etc/fstab
+    - Skip loading partman-crypto-loop for now, as we don't support it in
+      Ubuntu (thanks, Loïc Minier).
+    - Disable partition erasing by default, as it's very slow and only of
+      moderate value.
+    - Warn that the passphrase cannot be recovered if lost.
+
+ -- Evan Dandrea <evand@ubuntu.com>  Wed, 28 Nov 2007 12:02:14 -0500
+
 partman-crypto (22) unstable; urgency=low
 
   [ Frans Pop ]
@@ -1092,6 +1627,28 @@ partman-crypto (22) unstable; urgency=low
   * Use 'mkdir -p' rather than more awkward test-then-create constructions.
 
  -- Max Vozeler <xam@debian.org>  Sun, 12 Aug 2007 20:31:48 +0200
+
+partman-crypto (21ubuntu3) gutsy; urgency=low
+
+  * Disable partition erasing by default, as it's very slow and only of
+    moderate value (LP: #151244).
+  * Warn that the passphrase cannot be recovered if lost (helps with LP
+    #151264).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Fri, 12 Oct 2007 14:51:34 +0100
+
+partman-crypto (21ubuntu2) gutsy; urgency=low
+
+  * Skip loading partman-crypto-loop for now, as we don't support it in
+    Ubuntu (thanks, Loïc Minier).
+
+ -- Colin Watson <cjwatson@ubuntu.com>  Wed, 03 Oct 2007 13:30:14 +0100
+
+partman-crypto (21ubuntu1) gutsy; urgency=low
+
+  * write out /etc/crypttab using UUIDs, like we do for /etc/fstab
+
+ -- Reinhard Tartler <siretart@tauware.de>  Sun, 30 Sep 2007 15:12:51 +0200
 
 partman-crypto (21) unstable; urgency=low
 
@@ -1636,3 +2193,4 @@ partman-crypto (1) unstable; urgency=low
     and all translators for contributing to partman-crypto.
 
  -- Max Vozeler <xam@debian.org>  Fri, 28 Apr 2006 14:47:28 +0200
+

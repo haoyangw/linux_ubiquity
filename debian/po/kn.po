@@ -251,10 +251,6 @@ msgstr "ಈ ವಿಭಜನೆಇಂದ${DEVICE} ದತ್ತಾಂಶವನ್�
 #. :sl3:
 #: ../partman-crypto.templates:22001
 #, fuzzy
-#| msgid ""
-#| "The data on ${DEVICE} will be overwritten with random data. It can no "
-#| "longer be recovered after this step has completed. This is the last "
-#| "opportunity to abort the erase."
 msgid ""
 "The data on ${DEVICE} will be overwritten with zeroes. It can no longer be "
 "recovered after this step has completed. This is the last opportunity to "
@@ -298,9 +294,6 @@ msgstr "${DEVICE}ನಲ್ಲಿನ ಮಾಹಿತಿಯನ್ನು ಅಳಿ�
 #. :sl3:
 #: ../partman-crypto.templates:25001
 #, fuzzy
-#| msgid ""
-#| "An error occurred trying to erase the data on ${DEVICE}. The data has not "
-#| "been erased."
 msgid ""
 "An error occurred while trying to overwrite the data on ${DEVICE} with "
 "zeroes. The data has not been erased."
@@ -940,3 +933,65 @@ msgstr "ಯಾವುದೇ ಸಾಧನವನ್ನು ಆಯ್ಕೆಮಾಡ�
 #: ../partman-crypto.templates:61001
 msgid "No devices were selected for encryption."
 msgstr "ಗೂಢಲಿಪೀಕರಣಕ್ಕಾಗಿ ಯಾವುದೇ ಉಪಕರಣಗಳನ್ನು ಆಯ್ಕೆಮಾಡಲಾಗಿಲ್ಲ."
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:46001
+msgid ""
+"There is no way to recover this passphrase if you lose it. To avoid losing "
+"data, you should normally write down the passphrase and keep it in a safe "
+"place separate from this computer."
+msgstr ""
+
+#. Type: select
+#. Choices
+#. Note to translators : Please keep your translations of the choices
+#. below a 65 columns limit (which means 65 characters
+#. in single-byte languages)
+#. :sl3:
+#: ../partman-crypto.templates:59001
+#, fuzzy
+msgid "Activate existing encrypted volumes"
+msgstr "ಗೂಢಲಿಪೀಗೊಂಡ ಶೇಖರಣಾ ಪರಿಮಾಣವನ್ನು ರಚಿಸಿ"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:62001
+#, fuzzy
+msgid "No LUKS devices found"
+msgstr "ಯಾವುದೇ ಸಾಧನವನ್ನು ಆಯ್ಕೆಮಾಡಲಾಗೀಲ್ಲ"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:62001
+msgid ""
+"This partitioning program can only activate existing encrypted volumes that "
+"use the LUKS format (dm-crypt with a passphrase). No such volumes were "
+"found. If you have encrypted volumes using other formats, you may need to "
+"back up your data before continuing with installation."
+msgstr ""
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:63001
+#, fuzzy
+msgid "Passphrase for ${DEVICE}:"
+msgstr "${DEVICE}ನ ದತ್ತಾಂಶವನ್ನು ಅಳಿಸಲಾಗುತ್ತಿದೆ"
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:63001
+msgid "Please enter the passphrase for the encrypted volume ${DEVICE}."
+msgstr ""
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:63001
+msgid "If you don't enter anything, the volume will not be activated."
+msgstr ""

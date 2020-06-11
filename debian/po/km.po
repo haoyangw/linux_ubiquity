@@ -240,10 +240,6 @@ msgstr "ពិត​ជា​លុប​ទិន្នន័យ​នៅ​ល
 #. :sl3:
 #: ../partman-crypto.templates:22001
 #, fuzzy
-#| msgid ""
-#| "The data on ${DEVICE} will be overwritten with random data. It can no "
-#| "longer be recovered after this step has completed. This is the last "
-#| "opportunity to abort the erase."
 msgid ""
 "The data on ${DEVICE} will be overwritten with zeroes. It can no longer be "
 "recovered after this step has completed. This is the last opportunity to "
@@ -287,9 +283,6 @@ msgstr "ការ​លុប​ទិន្នន័យ​នៅ​លើ ${DEV
 #. :sl3:
 #: ../partman-crypto.templates:25001
 #, fuzzy
-#| msgid ""
-#| "An error occurred trying to erase the data on ${DEVICE}. The data has not "
-#| "been erased."
 msgid ""
 "An error occurred while trying to overwrite the data on ${DEVICE} with "
 "zeroes. The data has not been erased."
@@ -904,3 +897,65 @@ msgstr "គ្មាន​ឧបករណ៍​បាន​ជ្រើស​ទ
 #: ../partman-crypto.templates:61001
 msgid "No devices were selected for encryption."
 msgstr "គ្មាន​ឧបករណ៍​ត្រូវបាន​ជ្រើ​សសម្រាប់​អ៊ីនគ្រិប​ទេ ។"
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:46001
+msgid ""
+"There is no way to recover this passphrase if you lose it. To avoid losing "
+"data, you should normally write down the passphrase and keep it in a safe "
+"place separate from this computer."
+msgstr ""
+"គ្មាន​ត្រូវ​ស្ដារ​ឃ្លាសម្ងាត់​នេះ​វិញ​ទេ​ប្រសិន​បើ​អ្នក​បាត់​វា ។ ដើម្បី​ជៀស​វាង​ការ​បាត់​ទិន្នន័យ, អ្នក​ត្រូវ​តែ​"
+"សរសេរ​ឃ្លា​សម្ងាត់​ដោយ​ធម្មតា និង​រក្សារ​វា​ក្នុង​កន្លែង​សុវត្ថិភាពដែល​ចេញ​មក​ពី​កុំព្យូទ័រ​នេះ ។"
+
+#. Type: select
+#. Choices
+#. Note to translators : Please keep your translations of the choices
+#. below a 65 columns limit (which means 65 characters
+#. in single-byte languages)
+#. :sl3:
+#: ../partman-crypto.templates:59001
+msgid "Activate existing encrypted volumes"
+msgstr ""
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:62001
+#, fuzzy
+msgid "No LUKS devices found"
+msgstr "គ្មាន​ឧបករណ៍​បាន​ជ្រើស​ទេ"
+
+#. Type: error
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:62001
+msgid ""
+"This partitioning program can only activate existing encrypted volumes that "
+"use the LUKS format (dm-crypt with a passphrase). No such volumes were "
+"found. If you have encrypted volumes using other formats, you may need to "
+"back up your data before continuing with installation."
+msgstr ""
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:63001
+msgid "Passphrase for ${DEVICE}:"
+msgstr ""
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:63001
+msgid "Please enter the passphrase for the encrypted volume ${DEVICE}."
+msgstr ""
+
+#. Type: password
+#. Description
+#. :sl3:
+#: ../partman-crypto.templates:63001
+msgid "If you don't enter anything, the volume will not be activated."
+msgstr ""
