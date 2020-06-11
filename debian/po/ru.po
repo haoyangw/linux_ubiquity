@@ -287,3 +287,54 @@ msgstr "Принцип применения этого раздела:"
 #: ../partman-target.templates:10001
 msgid "Use as:"
 msgstr "Использовать как:"
+
+#. Type: error
+#. Description
+#: ../partman-target.templates:13001
+msgid "Failed to remove conflicting files"
+msgstr "Не удалось удалить конфликтующие файлы"
+
+#. Type: error
+#. Description
+#: ../partman-target.templates:13001
+msgid ""
+"The installer needs to remove operating system files from the install "
+"target, but was unable to do so.  The install cannot continue."
+msgstr ""
+"Не удалось удалить файлы операционной системы на целевом разделе. Установка "
+"не может быть продолжена."
+
+#. Type: text
+#. Description
+#: ../partman-target.templates:14001
+msgid "Removing conflicting operating system files..."
+msgstr "Удаление конфликтующих файлов операционной системы..."
+
+#. Type: boolean
+#. Description
+#: ../partman-target.templates:15001
+msgid "Do you want to return to the partitioner?"
+msgstr "Вернуться к программе разметки?"
+
+#. Type: boolean
+#. Description
+#: ../partman-target.templates:15001
+msgid ""
+"The file system on ${PARTITION} assigned to ${MOUNTPOINT} has not been "
+"marked for formatting.  Directories containing system files (/etc, /lib, /"
+"usr, /var, ...) that already exist under any defined mountpoint will be "
+"deleted during the install."
+msgstr ""
+"Файловая система на ${PARTITION}, подключенная к ${MOUNTPOINT} не была "
+"помечена для форматирования. Уже имеющиеся каталоги, содержащие системные "
+"файлы (/etc, /lib, /usr, /var, ...) под любой определённой точкой "
+"монтирования будут удалены в процессе установки."
+
+#. Type: boolean
+#. Description
+#: ../partman-target.templates:15001
+msgid ""
+"Please ensure that you have backed up any critical data before installing."
+msgstr ""
+"Перед установкой удостоверьтесь в том, что вы сделали резервную копию важных "
+"данных."

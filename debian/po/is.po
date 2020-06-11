@@ -280,3 +280,53 @@ msgstr "Hvernig á að nota þessa disksneið:"
 #: ../partman-target.templates:10001
 msgid "Use as:"
 msgstr "Nota sem:"
+
+#. Type: error
+#. Description
+#: ../partman-target.templates:13001
+msgid "Failed to remove conflicting files"
+msgstr "Gat ekki fjarlægt skrár sem skarast á"
+
+#. Type: error
+#. Description
+#: ../partman-target.templates:13001
+msgid ""
+"The installer needs to remove operating system files from the install "
+"target, but was unable to do so.  The install cannot continue."
+msgstr ""
+"Uppsetningarforritið þarf að fjarlægja skrár úr stýrikerfinu en gat það "
+"ekki. Hætt verður við uppsetninguna."
+
+#. Type: text
+#. Description
+#: ../partman-target.templates:14001
+msgid "Removing conflicting operating system files..."
+msgstr "Fjarlægi stýrikerfisskrár sem skarast á..."
+
+#. Type: boolean
+#. Description
+#: ../partman-target.templates:15001
+#, fuzzy
+msgid "Do you want to return to the partitioner?"
+msgstr "Viltu halda disksneiðingu áfram?"
+
+#. Type: boolean
+#. Description
+#: ../partman-target.templates:15001
+msgid ""
+"The file system on ${PARTITION} assigned to ${MOUNTPOINT} has not been "
+"marked for formatting.  Directories containing system files (/etc, /lib, /"
+"usr, /var, ...) that already exist under any defined mountpoint will be "
+"deleted during the install."
+msgstr ""
+"Skráakerfið á ${PARTITION} á punktinn ${MOUNTPOINT} hefur ekki verið merkt "
+"til að vera forsniðið. Möppur sem innihalda kerfisskrár (/etc, /lib, /usr, /"
+"var, ...) sem eru þegar til undir einhverjum tengipunkti verður eytt á meðan "
+"á uppsetningu stendur."
+
+#. Type: boolean
+#. Description
+#: ../partman-target.templates:15001
+msgid ""
+"Please ensure that you have backed up any critical data before installing."
+msgstr "Taktu afrit af öllum mikilvægum skrám áður en uppsetning hefst."

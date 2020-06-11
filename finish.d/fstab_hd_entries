@@ -38,22 +38,32 @@ fstab=$(
 			;;
 		    (/*)
 			dev="/var/lib/partman/devices/$(echo "$fs" | sed 's:/:=:g')"
-			case "$mp" in
-			    (/*)	desc="$mp" ;;
-			    (*)		desc="$type" ;;
-			esac
-			if [ "$style" = label ] && \
-			   label="$(block-attr --label $fs)" && \
-			   [ "$label" ]; then
-				printf "# %s was on %s during installation\n" "$desc" "$(mapdevfs $fs)"
-				addfstab "LABEL=$label" "$mp" "$type" "$options" "$dump" "$pass"
-			elif ([ "$style" = label ] || [ "$style" = uuid ]) && \
-			     uuid="$(block-attr --uuid $fs)" && \
-			     [ "$uuid" ]; then
-				printf "# %s was on %s during installation\n" "$desc" "$(mapdevfs $fs)"
-				addfstab "UUID=$uuid" "$mp" "$type" "$options" "$dump" "$pass"
+			if [ -f "$dev/loop" ]; then
+				loop="$(cat "$dev/loop")"
+				if [ "$options" = defaults ]; then
+					options=loop
+				else
+					options="loop,$options"
+				fi
+				addfstab "$loop" "$mp" "$type" "$options" "$dump" "$pass"
 			else
-				addfstab "$(mapdevfs $fs)" "$mp" "$type" "$options" "$dump" "$pass"
+				case "$mp" in
+				    (/*)	desc="$mp" ;;
+				    (*)		desc="$type" ;;
+				esac
+				if [ "$style" = label ] && \
+				   label="$(block-attr --label $fs)" && \
+				   [ "$label" ]; then
+					printf "# %s was on %s during installation\n" "$desc" "$(mapdevfs $fs)"
+					addfstab "LABEL=$label" "$mp" "$type" "$options" "$dump" "$pass"
+				elif ([ "$style" = label ] || [ "$style" = uuid ]) && \
+				     uuid="$(block-attr --uuid $fs)" && \
+				     [ "$uuid" ]; then
+					printf "# %s was on %s during installation\n" "$desc" "$(mapdevfs $fs)"
+					addfstab "UUID=$uuid" "$mp" "$type" "$options" "$dump" "$pass"
+				else
+					addfstab "$(mapdevfs $fs)" "$mp" "$type" "$options" "$dump" "$pass"
+				fi
 			fi
 			;;
 		    ([a-zA-Z]*/ROOT/*)

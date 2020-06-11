@@ -268,3 +268,47 @@ msgstr "මෙම පංගුව භාවිතා කරන්නේ කෙ�
 #: ../partman-target.templates:10001
 msgid "Use as:"
 msgstr "ලෙස භාවිත කරන්න:"
+
+#. Type: error
+#. Description
+#: ../partman-target.templates:13001
+msgid "Failed to remove conflicting files"
+msgstr ""
+
+#. Type: error
+#. Description
+#: ../partman-target.templates:13001
+msgid ""
+"The installer needs to remove operating system files from the install "
+"target, but was unable to do so.  The install cannot continue."
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../partman-target.templates:14001
+msgid "Removing conflicting operating system files..."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#: ../partman-target.templates:15001
+#, fuzzy
+msgid "Do you want to return to the partitioner?"
+msgstr "ඔබට කොටස් කිරීම කරගෙන යාමට ඇවැසිද?"
+
+#. Type: boolean
+#. Description
+#: ../partman-target.templates:15001
+msgid ""
+"The file system on ${PARTITION} assigned to ${MOUNTPOINT} has not been "
+"marked for formatting.  Directories containing system files (/etc, /lib, /"
+"usr, /var, ...) that already exist under any defined mountpoint will be "
+"deleted during the install."
+msgstr ""
+
+#. Type: boolean
+#. Description
+#: ../partman-target.templates:15001
+msgid ""
+"Please ensure that you have backed up any critical data before installing."
+msgstr ""
