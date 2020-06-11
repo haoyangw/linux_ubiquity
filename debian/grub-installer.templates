@@ -264,6 +264,13 @@ Type: text
 # :sl2:
 _Description: Force GRUB installation to the EFI removable media path
 
+Template: grub-installer/timeout
+Type: text
+Description: for internal use; can be preseeded
+ Wait for the given number of seconds before proceeding with the boot process.
+ This makes it possible to leave time for invoking grub's menu in VMs where
+ it might take a little bit before you get access to the console.
+
 Template: grub-installer/force-efi-extra-removable
 Type: boolean
 Default: false
