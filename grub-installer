@@ -1089,6 +1089,10 @@ EOF
 			grub_install_params="$grub_install_params --force"
 		fi
 
+		if [ "$ARCH" = "amd64/efi" ] ; then
+		        grub_install_params="$grub_install_params --target x86_64-efi"
+                fi
+
 		CODE=0
 		case $ARCH:$grub_package in
 		    *:grub|*:grub-pc|*:grub-efi*|sparc:grub-ieee1275|ppc64el/*:grub-ieee1275)
