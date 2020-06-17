@@ -499,17 +499,7 @@ case $ARCH in
 	if [ -f /var/lib/partman/ignore_uefi ]; then
 		grub_package="grub-pc"
 	else
-		grub_package="grub-efi"
-		# Override the package choice if we can figure out the
-		# right package to use directly
-		if [ -f /sys/firmware/efi/fw_platform_size ] ; then
-			SIZE=$(cat /sys/firmware/efi/fw_platform_size)
-			if [ $SIZE -eq 64 ] ; then
-				grub_package="grub-efi-amd64-signed"
-			elif [ $SIZE -eq 32 ] ; then
-				grub_package="grub-efi-ia32"
-			fi
-		fi
+		grub_package="grub-efi-amd64-signed"
 		if [ ! -d /target/boot/efi ]; then
 			# No EFI System Partition, so presumably the partitioner
 			# believed this to be unnecessary, perhaps because we're
