@@ -32,9 +32,6 @@ endif
 check:
 	./check-manifest
 
-maintainer-clean:
-	rm -rf $(SOURCEDIR)
-
 build:
 	set -e; for package in $(PACKAGES); do \
 		if [ -d "$(SOURCEDIR)/$$package" ]; then \
@@ -51,7 +48,8 @@ clean:
 		fi; \
 	done
 	$(MAKE) -C $(SOURCEDIR)/console-setup/Keyboard clean
-	rm -f $(SOURCEDIR)/*.deb $(SOURCEDIR)/*.udeb
+	git restore $(SOURCEDIR)/console-setup || :
+	rm -f $(SOURCEDIR)/*.deb $(SOURCEDIR)/*.udeb $(SOURCEDIR)/*.ddeb
 	rm -f manifest.old
 	rm -rf udeb-control templates
 
