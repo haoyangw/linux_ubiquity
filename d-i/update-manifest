@@ -5,12 +5,6 @@
 
 set -e
 
-PACKAGES=$*
-
-if [ "$PACKAGES" = update ]; then
-	exit 0
-fi
-
 if [ -f manifest ]; then
 	mv manifest manifest.old
 elif ! [ -f manifest.old ]; then

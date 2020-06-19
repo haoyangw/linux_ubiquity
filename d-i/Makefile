@@ -20,8 +20,7 @@ update:
 		echo "You need dpkg-dev >= 1.14.8 installed to do this." >&2; \
 		exit 1; \
 	}
-	./get-sources update
-	./get-sources $(shell sort -u $(LISTDIR)/*)
+	./update-manifest
 	./update-control
 ifdef UPDATE_LOCAL
 	mv manifest.old manifest
