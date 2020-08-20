@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated with glade 3.22.2 -->
 <interface>
-  <requires lib="gtk+" version="2.16"/>
+  <requires lib="gtk+" version="3.20"/>
   <object class="GtkBox" id="stepUserInfo">
     <property name="visible">True</property>
     <property name="can_focus">False</property>
@@ -23,23 +24,27 @@
         <property name="visible">True</property>
         <property name="can_focus">False</property>
         <property name="border_width">20</property>
-        <property name="column_spacing">6</property>
         <property name="row_spacing">6</property>
+        <property name="column_spacing">6</property>
         <child>
           <object class="GtkLabel" id="fullname_label">
             <property name="visible">True</property>
             <property name="can_focus">False</property>
-            <property name="xalign">1</property>
             <property name="label" translatable="yes">Your name:</property>
+            <property name="xalign">1</property>
           </object>
+          <packing>
+            <property name="left_attach">0</property>
+            <property name="top_attach">0</property>
+          </packing>
         </child>
         <child>
           <object class="GtkLabel" id="username_label">
             <property name="visible">True</property>
             <property name="can_focus">False</property>
-            <property name="xalign">1</property>
             <property name="label" translatable="yes">Pick a username:</property>
             <property name="justify">right</property>
+            <property name="xalign">1</property>
           </object>
           <packing>
             <property name="left_attach">0</property>
@@ -50,9 +55,9 @@
           <object class="GtkLabel" id="password_label">
             <property name="visible">True</property>
             <property name="can_focus">False</property>
-            <property name="xalign">1</property>
             <property name="label" translatable="yes">Choose a password:</property>
             <property name="justify">right</property>
+            <property name="xalign">1</property>
           </object>
           <packing>
             <property name="left_attach">0</property>
@@ -63,9 +68,9 @@
           <object class="GtkLabel" id="verified_password_label">
             <property name="visible">True</property>
             <property name="can_focus">False</property>
-            <property name="xalign">1</property>
             <property name="label" translatable="yes">Confirm your password:</property>
             <property name="justify">right</property>
+            <property name="xalign">1</property>
           </object>
           <packing>
             <property name="left_attach">0</property>
@@ -84,8 +89,6 @@
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="receives_default">False</property>
-                <property name="use_action_appearance">False</property>
-                <property name="xalign">0</property>
                 <property name="draw_indicator">True</property>
                 <property name="group">login_pass</property>
               </object>
@@ -101,8 +104,6 @@
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="receives_default">False</property>
-                <property name="use_action_appearance">False</property>
-                <property name="xalign">0</property>
                 <property name="active">True</property>
                 <property name="draw_indicator">True</property>
               </object>
@@ -131,11 +132,10 @@
                 <property name="invisible_char">●</property>
                 <property name="activates_default">True</property>
                 <property name="width_chars">20</property>
-                <property name="invisible_char_set">True</property>
+                <signal name="changed" handler="info_loop" swapped="no"/>
                 <accessibility>
                   <relation type="labelled-by" target="password_label"/>
                 </accessibility>
-                <signal name="changed" handler="info_loop" swapped="no"/>
               </object>
               <packing>
                 <property name="expand">False</property>
@@ -146,9 +146,9 @@
             <child>
               <object class="GtkLabel" id="password_strength">
                 <property name="can_focus">False</property>
-                <property name="xalign">0</property>
                 <property name="label" translatable="yes">&lt;small&gt;&lt;span color="darkgreen"&gt;Strong password&lt;/span&gt;&lt;/small&gt;</property>
                 <property name="use_markup">True</property>
+                <property name="xalign">0</property>
               </object>
               <packing>
                 <property name="expand">False</property>
@@ -175,11 +175,10 @@
                 <property name="invisible_char">●</property>
                 <property name="activates_default">True</property>
                 <property name="width_chars">20</property>
-                <property name="invisible_char_set">True</property>
+                <signal name="changed" handler="info_loop" swapped="no"/>
                 <accessibility>
                   <relation type="labelled-by" target="verified_password_label"/>
                 </accessibility>
-                <signal name="changed" handler="info_loop" swapped="no"/>
               </object>
               <packing>
                 <property name="expand">False</property>
@@ -202,9 +201,9 @@
               <object class="GtkLabel" id="password_error_label">
                 <property name="visible">True</property>
                 <property name="can_focus">False</property>
-                <property name="xalign">0</property>
                 <property name="label" translatable="yes">&lt;small&gt;&lt;span color="darkred"&gt;You must enter a username&lt;/span&gt;&lt;/small&gt;</property>
                 <property name="use_markup">True</property>
+                <property name="xalign">0</property>
               </object>
               <packing>
                 <property name="expand">False</property>
@@ -230,10 +229,10 @@
                 <property name="invisible_char">•</property>
                 <property name="activates_default">True</property>
                 <property name="width_chars">40</property>
+                <signal name="changed" handler="info_loop" swapped="no"/>
                 <accessibility>
                   <relation type="labelled-by" target="fullname_label"/>
                 </accessibility>
-                <signal name="changed" handler="info_loop" swapped="no"/>
               </object>
               <packing>
                 <property name="expand">False</property>
@@ -255,6 +254,7 @@
           </object>
           <packing>
             <property name="left_attach">1</property>
+            <property name="top_attach">0</property>
           </packing>
         </child>
         <child>
@@ -270,10 +270,10 @@
                 <property name="invisible_char">•</property>
                 <property name="activates_default">True</property>
                 <property name="width_chars">15</property>
+                <signal name="changed" handler="info_loop" swapped="no"/>
                 <accessibility>
                   <relation type="labelled-by" target="username_label"/>
                 </accessibility>
-                <signal name="changed" handler="info_loop" swapped="no"/>
               </object>
               <packing>
                 <property name="expand">False</property>
@@ -296,10 +296,10 @@
               <object class="GtkLabel" id="username_error_label">
                 <property name="visible">True</property>
                 <property name="can_focus">False</property>
-                <property name="xalign">0</property>
                 <property name="label" translatable="yes">&lt;small&gt;&lt;span color="darkred"&gt;You must enter a username&lt;/span&gt;&lt;/small&gt;</property>
                 <property name="use_markup">True</property>
                 <property name="wrap">True</property>
+                <property name="xalign">0</property>
               </object>
               <packing>
                 <property name="expand">False</property>
@@ -343,11 +343,11 @@
                     <property name="visible">True</property>
                     <property name="can_focus">True</property>
                     <property name="invisible_char">•</property>
+                    <signal name="changed" handler="info_loop" swapped="no"/>
                     <accessibility>
                       <relation type="labelled-by" target="hostname_label"/>
                       <relation type="labelled-by" target="hostname_extra_label"/>
                     </accessibility>
-                    <signal name="changed" handler="info_loop" swapped="no"/>
                   </object>
                   <packing>
                     <property name="expand">False</property>
@@ -391,8 +391,8 @@
               <object class="GtkLabel" id="hostname_extra_label">
                 <property name="visible">True</property>
                 <property name="can_focus">False</property>
-                <property name="xalign">0</property>
                 <property name="label" translatable="yes">The name it uses when it talks to other computers.</property>
+                <property name="xalign">0</property>
                 <attributes>
                   <attribute name="scale" value="0.83333333333333304"/>
                 </attributes>
@@ -418,8 +418,8 @@
               <object class="GtkLabel" id="hostname_label">
                 <property name="visible">True</property>
                 <property name="can_focus">False</property>
-                <property name="xalign">1</property>
                 <property name="label" translatable="yes">Your computer's name:</property>
+                <property name="xalign">1</property>
               </object>
             </child>
           </object>
