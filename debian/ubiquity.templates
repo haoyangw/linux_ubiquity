@@ -656,14 +656,6 @@ Template: ubiquity/install/bootloader
 Type: text
 _Description: Configuring boot loader...
 
-Template: ubiquity/install/apt_clone_save
-Type: text
-_Description: Saving installed packages...
-
-Template: ubiquity/install/apt_clone_restore
-Type: text
-_Description: Restoring previously installed packages...
-
 Template: ubiquity/install/installing
 Type: text
 _Description: Installing additional packages...
@@ -762,13 +754,6 @@ _Description: Error copying bluetooth configuration
  An error occurred while copying the bluetooth settings.  The installation will
  continue, but the bluetooth configuration will have to be set up again in the
  installed system.
-
-Template: ubiquity/install/broken_apt_clone
-Type: error
-_Description: Error restoring installed applications
- An error occurred while restoring previously-installed applications.  The
- installation will continue, but you may have to manually reinstall some
- applications after the computer reboots.
 
 Template: ubiquity/install/md5_check
 Type: boolean
