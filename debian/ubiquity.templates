@@ -767,13 +767,6 @@ _Description: Error copying bluetooth configuration
  continue, but the bluetooth configuration will have to be set up again in the
  installed system.
 
-Template: ubiquity/install/broken_apt_clone
-Type: error
-_Description: Error restoring installed applications
- An error occurred while restoring previously-installed applications.  The
- installation will continue, but you may have to manually reinstall some
- applications after the computer reboots.
-
 Template: ubiquity/install/broken_active_directory
 Type: error
 _Description: Error configuring connection to Active Directory
@@ -1397,7 +1390,7 @@ Type: text
 # CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
 _Description: Reinstall ${CURDISTRO}
  Documents, music, and other personal files will be kept. Installed software
- will be kept where possible. System-wide settings will be cleared.
+ and system-wide settings will be cleared.
 
 Template: ubiquity/partitioner/multiple_os_format
 Type: text
@@ -1718,3 +1711,4 @@ _Description: That name already exists on the network.
 Template: ubiquity/text/domain_connection_error
 Type: text
 _Description: Failed to connect to domain.
+

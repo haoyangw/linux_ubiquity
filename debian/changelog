@@ -4,7 +4,12 @@ ubiquity (20.10.10) UNRELEASED; urgency=medium
   [ Jean-Baptiste Lallement ]
   * AD integration for GTK UI.
 
- -- Jean-Baptiste Lallement <jean-baptiste.lallement@ubuntu.com>  Tue, 25 Aug 2020 10:06:29 +0200
+  [Brian Murray]
+  * Do not try to keep installed software when reinstalling Ubuntu as the
+    process was error prone (LP: 1152399) and did not provide a quailty
+    experience. (LP: #1798369)
+
+ -- Brian Murray <brian@ubuntu.com>  Wed, 02 Sep 2020 11:39:49 -0700
 
 ubiquity (20.10.9) groovy; urgency=medium
 
