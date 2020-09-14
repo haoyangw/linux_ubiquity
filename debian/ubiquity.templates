@@ -771,9 +771,7 @@ Template: ubiquity/install/broken_active_directory
 Type: error
 _Description: Error configuring connection to Active Directory
  Sorry, Active Directory can't be set up at the moment. Once your system is up
- and running, visit
- <a href="https://discourse.ubuntu.com/t/service-sssd/11579">ubuntu.com/activedirectory</a>
- for help.
+ and running, visit help.ubuntu.com/activedirectory for help.
 
 Template: ubiquity/install/md5_check
 Type: boolean
@@ -1683,7 +1681,7 @@ _Description:
 Template: ubiquity/text/directory_testbutton
 Type: text
 _Description:
- Test connection
+ Test Connection
 
 Template: ubiquity/text/domain_user_label
 Type: text

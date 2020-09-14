@@ -446,6 +446,7 @@
                     <property name="visible">True</property>
                     <property name="can_focus">True</property>
                     <property name="receives_default">False</property>
+                    <property name="margin_top">6</property>
                     <property name="draw_indicator">True</property>
                     <signal name="toggled" handler="on_login_directory_toggled" swapped="no"/>
                   </object>
@@ -633,7 +634,7 @@
                 </child>
                 <child>
                   <object class="GtkButton" id="directory_testbutton">
-                    <property name="label" translatable="yes">Test connection</property>
+                    <property name="label" translatable="yes">Test Connection</property>
                     <property name="visible">True</property>
                     <property name="sensitive">False</property>
                     <property name="can_focus">True</property>
