@@ -7,6 +7,8 @@
 # Copyright (C) 2003 Software in the Public Interest, Inc.
 # This file is distributed under the same license as debian-installer.
 # Nima Sahraneshin <unix.nima@gmail.com>, 2018.
+# Seyed Hany Hosseini <hany1894@gmail.com>, 2020.
+# <soheilkhanalipur@tutanota.com>, 2020.
 #
 # Translations from iso-codes:
 #   Alastair McKinstry - further translations from ICU-3.0
@@ -23,9 +25,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fa\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
-"POT-Creation-Date: 2019-11-02 19:48+0100\n"
-"PO-Revision-Date: 2018-01-13 19:58+0000\n"
-"Last-Translator: nima sahraneshin <unix.nima@gmail.com>\n"
+"POT-Creation-Date: 2020-07-15 20:03+0300\n"
+"PO-Revision-Date: 2020-08-04 18:32+0000\n"
+"Last-Translator: Abbas Baharforoosh <abahar1996@gmail.com>\n"
 "Language-Team: Debian-l10n-persian <debian-l10n-persian@lists.debian.org>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
@@ -88,7 +90,6 @@ msgstr "# سایلیریک - زبان‌های غیر اسلاوی"
 #. :sl3:
 #: ../console-setup.templates:5001
 #, fuzzy
-#| msgid "# Cyrillic - non-Slavic languages"
 msgid ". Cyrillic - non-Slavic languages (for blind users)"
 msgstr "# سایلیریک - زبان‌های غیر اسلاوی"
 
@@ -104,7 +105,6 @@ msgstr "# سایلیریک - زبان‌های اسلاوی (همچنین بوس
 #. :sl3:
 #: ../console-setup.templates:5001
 #, fuzzy
-#| msgid "# Cyrillic - Slavic languages (also Bosnian and Serbian Latin)"
 msgid ". Cyrillic - Slavic languages (for blind users)"
 msgstr "# سایلیریک - زبان‌های اسلاوی (همچنین بوسنیایی و لاتین صربستانی)"
 
@@ -315,14 +315,13 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../console-setup.templates:8001
+#, fuzzy
 msgid ""
-"Please select the size of the font for the console.  For reference, the font "
-"used when the computer boots has size 8x16.  Some font sizes require the kbd "
-"console package (not console-tools) plus framebuffer."
+"Please select the size of the font for the console.  Some font sizes require "
+"framebuffer."
 msgstr ""
 "لطفاً اندازه قلم را برای کنسول لینوکس انتخاب نمائید. به عنوان مرجع،  قلمی که "
-"هنگام بوت‌شدن کامپیوتر استفاده شده است اندازهٔ ۸x۱۶ دارد. در برخی از اندازه‌های "
-"قلم به بسته kbd console (و نه console-tools) به علاوه freamebuffer نیاز است."
+"هنگام بوت‌شدن کامپیوتر استفاده شده است اندازهٔ ۸x۱۶ دارد."
 
 #. Type: select
 #. Description
@@ -819,7 +818,7 @@ msgstr "هر دو کلید Alt"
 #. :sl2:
 #: ../keyboard-configuration.templates:13002
 msgid "Key to function as AltGr:"
-msgstr "کلیدی که مانند AltGr عمل کند: "
+msgstr "کلیدی که مانند AltGr عمل کند:"
 
 #. Type: select
 #. Description
