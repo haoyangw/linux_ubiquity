@@ -1,4 +1,4 @@
-ubiquity (20.10.11) UNRELEASED; urgency=medium
+ubiquity (20.10.11) groovy; urgency=medium
 
   [ Jean-Baptiste Lallement ]
   * Remove popularity-contest.
@@ -7,7 +7,13 @@ ubiquity (20.10.11) UNRELEASED; urgency=medium
   [ Sebastien Bacher ]
   * Updated translations (LP: #1897444)
 
- -- Jean-Baptiste Lallement <jean-baptiste.lallement@ubuntu.com>  Fri, 09 Oct 2020 09:06:45 +0200
+  [ Dimitri John Ledkov ]
+  * oem-config.target: Correct name of the NetworkManager.service unit
+    (LP: #1665384)
+  * localechooser.patch: set my (Burmese) as the default Myanmar language.
+    (LP: #1872186)
+
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 14 Oct 2020 13:18:26 +0100
 
 ubiquity (20.10.10) groovy; urgency=medium
 
