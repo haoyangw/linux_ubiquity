@@ -859,7 +859,7 @@ def set_indicator_keymaps(lang):
         gsettings_stamp = os.path.join(
             '/home',
             os.getenv("SUDO_USER", os.getenv("USER", "root")),
-            '.local/share/gnome-desktop-settings/input-sources-converted')
+            '.local/share/gnome-settings-daemon/input-sources-converted')
         if os.path.exists(gsettings_stamp):
             os.remove(gsettings_stamp)
         gsettings.unset(*gsettings_sources)
