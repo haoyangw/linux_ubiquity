@@ -3,6 +3,7 @@
 	dh $@
 
 PACKAGE=localechooser
+DATAPACKAGE=localechooser-data
 
 ARCH=$(shell dpkg-architecture -qDEB_HOST_ARCH)
 
@@ -25,6 +26,12 @@ override_dh_install:
 	gzip -c debian/languagelist.data \
 		>debian/$(PACKAGE)/usr/share/localechooser/languagelist.data.gz
 	chmod 0644 debian/$(PACKAGE)/usr/share/localechooser/languagelist.data.gz
+ifneq (,$(filter $(DATAPACKAGE),$(shell dh_listpackages)))
+	cp -a debian/$(PACKAGE)/usr/share/localechooser/languagelist \
+	      debian/$(PACKAGE)/usr/share/localechooser/languagelist.data.gz \
+	      debian/$(DATAPACKAGE)/usr/share/localechooser/
+endif
+	install -m644 /usr/share/i18n/SUPPORTED debian/$(PACKAGE)/usr/share/localechooser/SUPPORTED
 
 override_dh_installdebconf:
 	dh_installdebconf

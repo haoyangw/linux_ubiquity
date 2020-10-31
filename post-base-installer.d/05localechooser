@@ -8,37 +8,15 @@ set -e
 # of the fact that locales is not yet installed).
 export IT_LANG_OVERRIDE=C
 
-log() {
-	logger -t localechooser "$@"
-}
-
-error() {
-	log "error: $@"
-}
-
-# If locale is invalid, add it to locale.gen
-add_if_invalid() {
-	local locale=$1
-
-	# Use LANG=C to avoid locale errors from perl
-	if LANG=C chroot /target /usr/sbin/validlocale "$locale" \
-	   >>/target/etc/locale.gen 2>/dev/null; then
-		# locale is valid and available
-		return 1
-	else
-		log "Adding locale '$locale'"
-	fi
-}
-
 
 db_get debian-installer/locale
 LOCALE="$RET"
 
 # Set locale to C if it has not yet been set
 # This can happen during e.g. s390 installs where localechooser is not run
-[ "$LOCALE" ] || LOCALE="C"
+[ "$LOCALE" ] || LOCALE="C.UTF-8"
 
-if [ "$LOCALE" != "C" ]; then
+if [ "$LOCALE" != "C" ] && [ "$LOCALE" != "C.UTF-8" ]; then
 	db_get debian-installer/language
 	LANGLIST="$RET"
 fi
@@ -50,30 +28,93 @@ fi
 
 LANGUAGE="${LOCALE%%_*}"
 
+LOCALE_TRANSLATIONS="$LOCALE"
+
+case ${LOCALE%%_*} in
+    pt|zh)
+	# In the special cases of Portuguese and Chinese, selecting a
+	# different location may imply a different dialect of the language.
+	# In such cases, make LANG reflect the selected language (for
+	# messages, character types, and collation) and make the other
+	# locale categories reflect the selected language.
+	db_get localechooser/languagelist
+	ORIG_LANGUAGE="$RET"
+	db_get debian-installer/country
+	COUNTRY="$RET"
+
+	if grep -q "^$ORIG_LANGUAGE;" /usr/share/localechooser/languagelist; then
+		SUPPORTEDLOCALES=/usr/share/localechooser/SUPPORTED
+		if [ ! -f "$SUPPORTEDLOCALES" ]; then
+			SUPPORTEDLOCALES=/usr/share/i18n/SUPPORTED
+		fi
+
+		LOCALE_TRANSLATIONS="$(grep "^$ORIG_LANGUAGE;" /usr/share/localechooser/languagelist | cut -d';' -f4)"
+		newlocale="$(echo "$LOCALE" | sed "s/_[A-Z][A-Z]*/_$COUNTRY/")"
+		if grep -q "^${newlocale%%[.@]*}[.@ ]" $SUPPORTEDLOCALES && \
+		   [ "$newlocale" != "$LOCALE_TRANSLATIONS" ]; then
+			LOCALE="$newlocale"
+			LANGLIST="$(grep "^$ORIG_LANGUAGE;" /usr/share/localechooser/languagelist | cut -d';' -f5)"
+		fi
+	fi
+	;;
+esac
+
 # Enable translations
-if [ "$LOCALE" != "C" ] || [ "$EXTRAS" ]; then
+if [ "$LOCALE" != "C" ] && [ "$LOCALE" != "C.UTF-8" ] || [ "$EXTRAS" ]; then
 	apt-install locales || true
 fi
+
+set_field () {
+	local file category value
+	file="$1"
+	category="$2"
+	value="$3"
+
+	if grep -qs "^#* *$category=" "$file"; then
+		sed -i "s,^#* *$category=.*,$category=\"$value\"," "$file"
+	else
+		echo "$category=\"$value\"" >> "$file"
+	fi
+}
 
 # Set global locale and language, and make sure the glibc locale is
 # generated.
 DESTFILE="/target/etc/default/locale"
 if [ -e $DESTFILE ]; then
-	sed -i 's/^# LANG=$/LANG=\"'"$LOCALE"'\"/' $DESTFILE
+	if grep -q '^LANG=' $DESTFILE; then
+		sed -i 's/^LANG=.*/LANG=\"'"$LOCALE_TRANSLATIONS"'\"/' $DESTFILE
+	elif grep -q '^# LANG=' $DESTFILE; then
+		sed -i 's/^# LANG=.*/LANG=\"'"$LOCALE_TRANSLATIONS"'\"/' $DESTFILE
+	else
+		echo "LANG=\"$LOCALE_TRANSLATIONS\"" >> $DESTFILE
+	fi
 	# We set LANGUAGE only if the languagelist is a list of
 	# languages with alternatives. Otherwise, setting it is useless
 	if echo "$LANGLIST" | grep -q ":"; then
-		sed -i 's/^# LANGUAGE=$/LANGUAGE=\"'"$LANGLIST"'\"/' $DESTFILE
+		if grep -q '^LANGUAGE=' $DESTFILE; then
+			sed -i 's/^LANGUAGE=.*/LANGUAGE=\"'"$LANGLIST"'\"/' $DESTFILE
+		elif grep -q '^# LANGUAGE=' $DESTFILE; then
+			sed -i 's/^# LANGUAGE=.*/LANGUAGE=\"'"$LANGLIST"'\"/' $DESTFILE
+		else
+			echo "LANGUAGE=\"$LANGLIST\"" >> $DESTFILE
+		fi
 	fi
 fi
 # Fallback in case the file wasn't provided by locales, or the format
 # changed.
 if [ ! -e "$DESTFILE" ] || ! grep -q '^LANG=' $DESTFILE; then
 	mkdir -p "${DESTFILE%/*}"
-	echo "LANG=\"$LOCALE\"" >> $DESTFILE
+	echo "LANG=\"$LOCALE_TRANSLATIONS\"" >> $DESTFILE
 	if echo "$LANGLIST" | grep -q ":"; then
 		echo "LANGUAGE=\"$LANGLIST\"" >> $DESTFILE
 	fi
+fi
+if [ "$LOCALE_TRANSLATIONS" != "$LOCALE" ]; then
+	for category in \
+		LC_NUMERIC LC_TIME LC_MONETARY LC_PAPER LC_NAME LC_ADDRESS \
+		LC_TELEPHONE LC_MEASUREMENT LC_IDENTIFICATION; do
+		set_field /target/etc/default/locale "$category" "$LOCALE"
+	done
 fi
 
 # For languages that have no chance to be displayed at the Linux console
@@ -93,35 +134,26 @@ if [ "$LEVEL" = "3" ] || [ "$LEVEL" = "4" ]; then
 	echo "# Installed by Debian Installer:" >>$ROOTPROFILE
 	echo "#  no localization for root because $LOCALE" >>$ROOTPROFILE
 	echo "#  cannot be properly displayed at the Linux console" >>$ROOTPROFILE
-	echo "LANG=C" >>$ROOTPROFILE
-	echo "LANGUAGE=C" >>$ROOTPROFILE
+	echo "LANG=C.UTF-8" >>$ROOTPROFILE
+	echo "LANGUAGE=C.UTF-8" >>$ROOTPROFILE
 fi
 
-# Generate selected locales that are not already valid
-if ([ "$LOCALE" != "C" ] || [ "$EXTRAS" ]) && \
-   [ -x /target/usr/sbin/validlocale ]; then
-	gen=""
-	if add_if_invalid "$LOCALE"; then
-		gen=1
-	fi
-	for loc in $EXTRAS; do
-		if [ "$loc" != "$LOCALE" ] && \
-		   add_if_invalid "$loc"; then
-			gen=1
-		fi
+locale_gen () {
+	local loc
+	for loc; do
+		# Create a skeleton locale-langpack subdirectory so that
+		# /usr/share/language-tools/language-options knows that this
+		# locale is supposed to have a meaningful existence.
+		mkdir -p "/target/usr/share/locale-langpack/${loc%_*}"
 	done
-	if [ "$gen" ]; then
-		if [ -x /target/usr/sbin/locale-gen ]; then
-			log "Generating added locales..."
-			log-output -t localechooser --pass-stdout \
-				chroot /target /usr/sbin/locale-gen \
-				--keep-existing > /dev/null
-		else
-			error "the command 'locale-gen' is not available"
-		fi
-	fi
-else
-	error "the command 'validlocale' is not available"
+	log-output -t localechooser chroot /target /usr/sbin/locale-gen "$@"
+}
+
+if [ "$LOCALE" != C ] && [ "$LOCALE" != "C.UTF-8" ]; then
+	locale_gen "$LOCALE" || true
+fi
+if [ "$EXTRAS" ]; then
+	locale_gen $EXTRAS || true
 fi
 
 exit 0

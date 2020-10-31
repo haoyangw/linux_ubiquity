@@ -14,7 +14,8 @@ bg;Bulgarian;Български;2;BG;bg_BG.UTF-8;;console-setup
 bo;Tibetan;བོད་ཡིག;4;IN;bo_IN;;
 # For C locale, set language to 'en' to make sure questions are "translated"
 # to English instead of showing codes.
-C;C;No localization;0;;C;en;
+C;C;No localization (ASCII);0;;C;en;
+C.UTF-8;C.UTF-8;No localization (UTF-8);0;;C.UTF-8;en;
 ca;Catalan;Català;1;ES;ca_ES.UTF-8;;console-setup
 # Special case for Chinese as the two flavours share the same ISO 639 code
 # Both will trigger countrychooser. Each will be the backup for the other
@@ -56,6 +57,7 @@ km;Khmer;ខ្មែរ;4;KH;km_KH;;
 kn;Kannada;ಕನ್ನಡ;4;IN;kn_IN;;
 ko;Korean;한국어;3;KR;ko_KR.UTF-8;;
 ku;Kurdish;Kurdî;2;TR;ku_TR.UTF-8;;console-setup
+ckb;Kurdish, Central;کوردیی ناوەندی;3;IQ;ckb_IQ;;
 #X ky;Kirghiz;Кыргызча;2;KG;ky_KG;;console-setup
 lo;Lao;ລາວ;3;LA;lo_LA;;console-setup
 lv;Latvian;Latviski;2;LV;lv_LV.UTF-8;;console-setup
@@ -71,8 +73,8 @@ ne;Nepali;नेपाली ;4;NP;ne_NP;;
 # of Skolelinux as a kind of reward to them..:-). They need to be able to
 # choose Sami as an option so that the Sami locale is set as default
 se_NO;Northern Sami;Sámegillii;1;NO;se_NO;se_NO:nb_NO:nb:no_NO:no:nn_NO:nn:da:sv:en;console-setup
-nb_NO;Norwegian Bokmaal;Norsk bokmål;1;NO;nb_NO.UTF-8;nb_NO:nb:no_NO:no:nn_NO:nn:da:sv:en;console-setup
-nn_NO;Norwegian Nynorsk;Norsk nynorsk;1;NO;nn_NO.UTF-8;nn_NO:nn:no_NO:no:nb_NO:nb:da:sv:en;console-setup
+nb_NO;Norwegian Bokmaal;Norsk bokmål;1;NO;nb_NO.UTF-8;nb_NO:nb:no_NO:no:nn_NO:nn:en;console-setup
+nn_NO;Norwegian Nynorsk;Norsk nynorsk;1;NO;nn_NO.UTF-8;nn_NO:nn:no_NO:no:nb_NO:nb:en;console-setup
 #X os;Ossetian;Ирон æвзаг;3;RU;os_RU;;console-setup
 oc;Occitan;Occitan;1;FR;oc_FR.UTF-8;;console-setup
 fa;Persian;فارسی;3;IR;fa_IR;;console-setup
@@ -87,6 +89,7 @@ ru;Russian;Русский;2;RU;ru_RU.UTF-8;;console-setup
 si;Sinhala;සිංහල;4;LK;si_LK;;
 sr;Serbian (Cyrillic);Српски;2;RS;sr_RS;;console-setup
 #X sr@latin;Serbian (Latin);Srpski;2;RS;sr_RS@latin;;console-setup
+szl;Silesian;Ślůnski;2;PL;szl_PL;;
 sk;Slovak;Slovenčina;2;SK;sk_SK.UTF-8;;console-setup
 sl;Slovenian;Slovenščina;2;SI;sl_SI.UTF-8;;console-setup
 es;Spanish;Español;1;ES;es_ES.UTF-8;;console-setup
