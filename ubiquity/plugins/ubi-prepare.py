@@ -73,6 +73,12 @@ class PreparePageBase(plugin.PluginUI):
         self.rst_title_text = i18n.get_string('rst_header', lang)
         return
 
+    def show_ubuntu_drivers_spinner(self):
+        return
+
+    def hide_ubuntu_drivers_spinner(self):
+        return
+
 
 class PageGtk(PreparePageBase):
     restricted_package_name = 'ubuntu-restricted-addons'
@@ -153,8 +159,22 @@ class PageGtk(PreparePageBase):
         self.controller.go_to_page(self.current_page)
         return True
 
+    def show_ubuntu_drivers_spinner(self):
+        frontend = self.controller._wizard
+        frontend.status_spinner.show()
+        frontend.status_spinner.start()
+        frontend.status_label.show()
+
+    def hide_ubuntu_drivers_spinner(self):
+        frontend = self.controller._wizard
+        frontend.status_spinner.hide()
+        frontend.status_spinner.stop()
+        frontend.status_label.hide()
+
     def plugin_on_next_clicked(self):
         if self.current_page != self.rst_page:
+            if self.get_use_nonfree():
+                self.show_ubuntu_drivers_spinner()
             return
 
         self.controller._wizard.do_reboot()
@@ -208,6 +228,11 @@ class PageGtk(PreparePageBase):
 
     def plugin_translate(self, lang):
         PreparePageBase.plugin_translate(self, lang)
+
+        frontend = self.controller._wizard
+        frontend.status_label.set_text(self.controller.get_string(
+            'ubiquity/text/preparing_ud_label', lang))
+
         release = misc.get_release()
 
         from gi.repository import Gtk
@@ -543,3 +568,7 @@ class Page(plugin.Plugin):
                         'ubiquity/nonfree_package',
                         self.ui.restricted_package_name)
         plugin.Plugin.ok_handler(self)
+
+    def cleanup(self):
+        self.ui.hide_ubuntu_drivers_spinner()
+        plugin.Plugin.cleanup(self)
