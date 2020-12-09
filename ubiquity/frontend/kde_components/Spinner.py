@@ -33,7 +33,7 @@ class Spinner(QtWidgets.QLabel):
         size = 22
         self.setFixedSize(size, size)
 
-        # XXX: pixmap() needs specification of the size of the pixmap to be 
+        # XXX: pixmap() needs specification of the size of the pixmap to be
         # exported and, per documentation, the resulting returned pixmap will
         # have dimentions smaller or equal (but never bigger) to those values.
         # Since this pixmap is a set of images we don't want to hard-code
