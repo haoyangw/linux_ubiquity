@@ -1,7 +1,12 @@
 ubiquity (21.04.4) UNRELEASED; urgency=medium
 
+  [ Łukasz 'sil2100' Zemczak ]
   * Provide some minimal user feedback on the UI when ubuntu-drivers is busy
     while running in the background. (LP: #1824905)
+
+  [ Gunnar Hjalmarsson ]
+  * d-i/patches/localechooser-post-base-installer.patch:
+    - Set nl (Dutch) as the default Belgian language (LP: #1907914)
 
  -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Fri, 30 Oct 2020 11:40:05 +0100
 
