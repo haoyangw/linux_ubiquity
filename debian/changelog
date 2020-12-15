@@ -1,5 +1,10 @@
 ubiquity (21.04.4) UNRELEASED; urgency=medium
 
+  [ Shih-Yuan Lee (FourDollars) ]
+  * set() has a random order when looping it that makes the failure of
+    dependencies issue random. Sort the list of package to make it predictable
+    and easier to diagnose dependency issues.
+
   [ Łukasz 'sil2100' Zemczak ]
   * Provide some minimal user feedback on the UI when ubuntu-drivers is busy
     while running in the background. (LP: #1824905)
