@@ -1,5 +1,9 @@
 ubiquity (21.04.4) UNRELEASED; urgency=medium
 
+  [ Jean-Baptiste Lallement ]
+  * Moved from deprecated sip4 to sip from PyQt5 (LP: #1903378) Thanks Rik
+    Mills for the references.
+
   [ Shih-Yuan Lee (FourDollars) ]
   * set() has a random order when looping it that makes the failure of
     dependencies issue random. Sort the list of package to make it predictable

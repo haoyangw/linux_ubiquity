@@ -37,9 +37,8 @@ import syslog
 import traceback
 
 # kde gui specifics
-import sip
-sip.setapi("QVariant", 1)
-from PyQt5 import QtCore, QtGui, QtWidgets, uic
+from PyQt5 import QtCore, QtGui, QtWidgets, uic, sip
+sip.enableautoconversion(QtCore.QVariant, False)
 
 from ubiquity import filteredcommand, i18n, misc, telemetry
 from ubiquity.components import partman_commit, install, plugininstall
