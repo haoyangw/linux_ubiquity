@@ -3,6 +3,7 @@ ubiquity (21.04.4) UNRELEASED; urgency=medium
   [ Jean-Baptiste Lallement ]
   * Moved from deprecated sip4 to sip from PyQt5 (LP: #1903378) Thanks Rik
     Mills for the references.
+  * Replaced deprecated module imp by importlib (LP: #1898494)
 
   [ Shih-Yuan Lee (FourDollars) ]
   * set() has a random order when looping it that makes the failure of
