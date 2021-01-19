@@ -1,7 +1,12 @@
 ubiquity (21.04.5) UNRELEASED; urgency=medium
 
+  [ Mauricio Faria de Oliveira ]
   * ubiquity/plugins/ubi-prepare.py: let the prepare page run in
     automatic mode to install 3rd party drivers. (LP: #1895351)
+
+  [ Iain Lane ]
+  * Drop all "from __future__ import print". This was kept 8 years ago when
+    porting to py3, because pyflakes required it at the time to work properly. 
 
  -- Mauricio Faria de Oliveira <mfo@canonical.com>  Wed, 13 Jan 2021 16:12:50 -0300
 
