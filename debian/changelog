@@ -7,6 +7,7 @@ ubiquity (21.04.5) UNRELEASED; urgency=medium
   [ Iain Lane ]
   * Drop all "from __future__ import print". This was kept 8 years ago when
     porting to py3, because pyflakes required it at the time to work properly. 
+  * ubiquity-dm: Set DISPLAY in the systemd environment for kubuntu too.
 
  -- Mauricio Faria de Oliveira <mfo@canonical.com>  Wed, 13 Jan 2021 16:12:50 -0300
 
