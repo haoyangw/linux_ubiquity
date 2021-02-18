@@ -27,13 +27,17 @@
 # Kumar Appaiah <kumar.appaiah@gmail.com>, 2008, 2011, 2012.
 # Sruthi Chandran <srud@openmailbox.org>, 2018.
 # Himanshu Awasthi <johim9493@gmail.com>, 2018.
+# KushagraKarira <kushagrakarira@gmail.com>, 2020, 2021.
+# षिखर् <dnitesigm@gmail.com>, 2020.
+# Indrani Roy <indrani@scriptek.co.in>, 2021.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer_packages_po_sublevel1_hi\n"
 "Report-Msgid-Bugs-To: console-setup@packages.debian.org\n"
 "POT-Creation-Date: 2020-10-28 20:01+0000\n"
-"PO-Revision-Date: 2020-05-27 08:41+0000\n"
-"Last-Translator: Sanket Pardhi <sanket002@gmail.com>\n"
+"PO-Revision-Date: 2021-01-23 12:32+0000\n"
+"Last-Translator: KushagraKarira <kushagrakarira@gmail.com>\n"
 "Language-Team: \n"
 "Language: hi\n"
 "MIME-Version: 1.0\n"
@@ -46,14 +50,14 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:2001
 msgid "Do not change the boot/kernel font"
-msgstr "बूट/कर्नल फॉन्ट न बदलें."
+msgstr "बूट / कर्नेल फ़ॉन्ट को न बदलें"
 
 #. Type: text
 #. Description
 #. :sl3:
 #: ../console-setup.templates:3001
 msgid "Let the system select a suitable font"
-msgstr "सिस्टम को स्वयं फांट आकार चुनने दें."
+msgstr "सिस्टम को एक उपयुक्त फ़ॉन्ट का चयन करने दें"
 
 #. Type: text
 #. Description
@@ -68,7 +72,7 @@ msgstr "मात्र framebuffer"
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid ". Arabic"
-msgstr "अरबी भाषा"
+msgstr ". अरबी भाषा"
 
 #. Type: select
 #. Choices
@@ -82,7 +86,7 @@ msgstr "# अर्मेनियाई"
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid "# Cyrillic - KOI8-R and KOI8-U"
-msgstr "सिरिलिक # - KOI8-R और KOI8-U"
+msgstr "# सिरिलिक - KOI8-R और KOI8-U"
 
 #. Type: select
 #. Choices
@@ -95,9 +99,8 @@ msgstr "# - सिरिलिक गैर स्लाव भाषाएँ"
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
-#, fuzzy
 msgid ". Cyrillic - non-Slavic languages (for blind users)"
-msgstr "# - सिरिलिक गैर स्लाव भाषाएँ"
+msgstr ". सिरिलिक - गैर-स्लाव भाषा (अंधे उपयोगकर्ताओं के लिए)"
 
 #. Type: select
 #. Choices
@@ -110,9 +113,8 @@ msgstr "# सिरिलिक - स्लाव भाषाएँ (बोस�
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
-#, fuzzy
 msgid ". Cyrillic - Slavic languages (for blind users)"
-msgstr "# सिरिलिक - स्लाव भाषाएँ (बोस्नियाई सर्बियाई लेटिन भी)"
+msgstr ". सिरिलिक - स्लाव भाषा (अंधे उपयोगकर्ताओं के लिए)"
 
 #. Type: select
 #. Choices
@@ -140,7 +142,7 @@ msgstr "# यूनानी"
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid ". Greek (for blind users)"
-msgstr ""
+msgstr ". ग्रीक (अंधे उपयोगकर्ताओं के लिए)"
 
 #. Type: select
 #. Choices
@@ -210,14 +212,14 @@ msgstr ". संयुक्त - लैटिन, सिरिलिक स्�
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid ". Combined - Latin; Slavic Cyrillic; Greek"
-msgstr "संयुक्त - लैटिन; स्लाव सिरिलिक, ग्रीक"
+msgstr ". संयुक्त - लैटिन; स्लाव सिरिलिक, ग्रीक"
 
 #. Type: select
 #. Choices
 #. :sl3:
 #: ../console-setup.templates:5001
 msgid ". Combined - Latin; Slavic and non-Slavic Cyrillic"
-msgstr "संयुक्त - लैटिन; स्लाव और गैर स्लाव सिरिलिक"
+msgstr ". संयुक्त - लैटिन; स्लाव और गैर स्लाव सिरिलिक"
 
 #. Type: select
 #. Choices
@@ -249,8 +251,8 @@ msgid ""
 "If you don't use a framebuffer, the choices that start with \".\" will "
 "reduce the number of available colors on the console."
 msgstr ""
-"फ्रेम बफर का उपयोग न करने से \".\" से शुरू होनें वाले वस्तुओंको चुनने से कंसोल पर रंगों की संख्या "
-"कम हो जाएगी."
+"यदि आप एक फ्रेम-बफ़र का उपयोग नहीं करते हैं, तो विकल्प जो \"से शुरू होता है।\" कंसोल पर "
+"उपलब्ध रंगों की संख्या को कम करेगा।"
 
 #. Type: select
 #. Description
@@ -260,7 +262,7 @@ msgstr ""
 #. :sl3:
 #: ../console-setup.templates:6001
 msgid "Font for the console:"
-msgstr "कंसोल के लिए फॉन्ट."
+msgstr "कंसोल के लिए फ़ॉन्ट:"
 
 #. Type: select
 #. Description
@@ -276,10 +278,10 @@ msgid ""
 "fatigue, though some symbols have a similar aspect which may be a problem "
 "for programmers."
 msgstr ""
-"\"VGA\" का रूप साधारण है और यह सामान्य  विदेशी लिपियों कोदिखाने में सक्रिय है. \"Fixed"
-"\" दिखने में सरल है, तथा यह अधिकविदेशी लिपियों को दिखने में सक्रिय है. \"Terminus\" आँखों "
-"के दुखने कोकम कर सकता है, पर इसमें कुछ अक्षरों में अंतर पहचानना मुश्किल होसकता है, जोकि "
-"प्रोग्रामर्स के लिए कठिनाइयां पेश कर सकता है."
+"\"वीजीए\" की पारंपरिक उपस्थिति है और इसमें अंतर्राष्ट्रीय लिपियों का मध्यम कवरेज है। "
+"\"फिक्स्ड\" में एक सरलीकृत उपस्थिति है और अंतर्राष्ट्रीय लिपियों का बेहतर कवरेज है। \"टर्मिनस"
+"\" आंखों की थकान को कम करने में मदद कर सकता है, हालांकि कुछ प्रतीकों में एक समान पहलू है "
+"जो प्रोग्रामर के लिए एक समस्या हो सकती है।"
 
 #. Type: select
 #. Description
@@ -320,13 +322,12 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../console-setup.templates:8001
-#, fuzzy
 msgid ""
 "Please select the size of the font for the console.  Some font sizes require "
 "framebuffer."
 msgstr ""
-"कृपया लिनक्स कंसोल के लिए फॉन्ट आकार चुनें. उदाहरणतः, कम्प्युटरके बूट के समय दिखने वाले फॉन्ट "
-"का आकार 8x16 है."
+"कृपया लिनक्स कंसोल के लिए फॉन्ट आकार चुनें. उदाहरणतः, कुछ फ़ॉन्ट आकारों में फ्रेमबफ़र की "
+"आवश्यकता होती है।"
 
 #. Type: select
 #. Description
@@ -355,14 +356,15 @@ msgstr "अन्य"
 #. :sl2:
 #: ../keyboard-configuration.templates:4001
 msgid "Keyboard model:"
-msgstr "कुंजीपटल मॉडल."
+msgstr "कीबोर्ड मॉडल:"
 
 #. Type: select
 #. Description
 #. :sl2:
 #: ../keyboard-configuration.templates:4001
+#, fuzzy
 msgid "Please select the model of the keyboard of this machine."
-msgstr "इस यन्त्र के कुंजीपटल का प्रकार चुनें."
+msgstr "इस यन्त्र के कीबोर्ड का प्रकार चुनें."
 
 #. Type: select
 #. Description
@@ -472,7 +474,7 @@ msgid ""
 "The current keyboard options in the configuration file /etc/default/keyboard "
 "are defined as XKBOPTIONS=\"${XKBOPTIONS}\"."
 msgstr ""
-"वर्त्तमान कुंजीपटल विकल्प कॉन्फ़िगरेशन फ़ैल /etc/default/keyboard मेंXKBOPTIONS="
+"वर्त्तमान कुंजीपटल विकल्प कॉन्फ़िगरेशन फ़ैल /etc/default/keyboard में XKBOPTIONS="
 "\"${XKBOPTIONS}\" दी गई हैं."
 
 #. Type: boolean
@@ -500,8 +502,8 @@ msgid ""
 "\"${XKBOPTIONS}\".  It is based on the currently defined language/region and "
 "the settings in /etc/X11/xorg.conf."
 msgstr ""
-"कुंजीपटल अभिन्यास के डिफाल्ट डिफाल्ट विकल्प XKBOPTIONS= \"${XKBOPTIONS}\"है. यह /etc/"
-"X11/xorg.conf में देश/स्थान की जानकारी पर आधारित है."
+"कीबोर्ड लेआउट के विकल्पों के लिए डिफ़ॉल्ट मान XKBOPTIONS = \"${XKBOPTIONS}\" है। यह "
+"वर्तमान में परिभाषित भाषा / क्षेत्र और /etc/X11/xorg.conf में सेटिंग्स पर आधारित है।"
 
 #. Type: boolean
 #. Description
@@ -653,14 +655,14 @@ msgstr "बाहिना ऑल्ट"
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Left Control"
-msgstr "बाहिना कन्ट्रोल"
+msgstr "बायाँ कंट्रोल"
 
 #. Type: select
 #. Choices
 #. :sl1:
 #: ../keyboard-configuration.templates:11001
 msgid "Left Shift"
-msgstr "बाहिना शिफ़्ट"
+msgstr "बायाँ शिफ़्ट"
 
 #. Type: select
 #. Choices
@@ -791,7 +793,7 @@ msgstr "कुंजीपटल का डिफॉल्ट अभिन्य
 #. :sl2:
 #: ../keyboard-configuration.templates:13001
 msgid "No AltGr key"
-msgstr "ऑल्ट-जीआर (AltGr) कुंजी नहीं."
+msgstr "कोई AltGr कुंजी नहीं"
 
 #. Type: select
 #. Choices
@@ -833,7 +835,7 @@ msgstr ""
 #. :sl2:
 #: ../keyboard-configuration.templates:14001
 msgid "No compose key"
-msgstr "कोई कम्पोज़ कुंजी नहीं."
+msgstr "कोई रचना नहीं कुंजी"
 
 #. Type: select
 #. Description
@@ -949,7 +951,7 @@ msgstr "बेल्जियाई"
 #. :sl1:
 #: ../keyboard-configuration.templates:16001
 msgid "Berber (Latin)"
-msgstr ""
+msgstr "हज्जाम (लैटिन)"
 
 #. Type: select
 #. Choices
