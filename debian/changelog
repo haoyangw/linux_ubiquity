@@ -1,5 +1,13 @@
 ubiquity (21.04.11) UNRELEASED; urgency=medium
 
+  [ Didier Roche ]
+  [ Jean-Baptiste Lallement ]
+  * Configure krb5 client so access to AD with GPO enabled works out of the
+    box after installation.
+  * Keep packages required for AD installed. When AD installation is selected
+    we want to keep all the packages used to make it work and remove them
+    otherwise.
+
   [ Dimitri John Ledkov ]
   * install_misc: refuse to install packages that have been marked for removal.
     This should generally fix issues we've been seeing with installations using
