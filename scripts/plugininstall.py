@@ -953,6 +953,7 @@ class Install(install_misc.InstallBase):
         """ Join Active Directory domain and enable pam_mkhomedir """
         use_directory = self.db.get('ubiquity/login_use_directory')
         if use_directory != 'true':
+            install_misc.record_removed(['adcli', 'krb5-config', 'realmd', 'sssd'], recursive=True)
             return
 
         from socket import gethostname
@@ -976,6 +977,7 @@ class Install(install_misc.InstallBase):
             if not self.join_domain(hostname_new, directory_domain, directory_user, directory_passwd):
                 self.db.input('critical', 'ubiquity/install/broken_active_directory')
                 self.db.go()
+            install_misc.record_removed(['adcli'], recursive=True)
         finally:
             for bind in binds:
                 misc.execute('umount', '-f', self.target + bind)
