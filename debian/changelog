@@ -12,9 +12,13 @@ ubiquity (21.04.11) UNRELEASED; urgency=medium
   * install_misc: refuse to install packages that have been marked for removal.
     This should generally fix issues we've been seeing with installations using
     the OEM metapackages.  (LP: #1914374)
-  * Merge netcfg 171 from Debain, fixes FTBFS.
+  * Merge netcfg 171 from Debian into ~ubuntu-installer repo, and subtree
+    pull it in.
+  * Automatic update of included source packages: netcfg 171ubuntu1
   * Build udebs with !noudeb profile set, to actually build with udebs.
   * Delete KeyboardNames.pl becuase it is annoying.
+  * Automatic update of included source packages.
+  * Properly drop dh-systemd build-dep from the d-i/update-control script.
 
  -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Mon, 08 Mar 2021 17:00:00 +0100
 
