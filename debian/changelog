@@ -1,4 +1,4 @@
-netcfg (1.171ubuntu1) UNRELEASED; urgency=medium
+netcfg (1.171ubuntu1) hirsute; urgency=medium
 
   * Merge from Debian unstable.  Remaining changes:
     - Set default hostname to 'ubuntu'.
@@ -45,7 +45,7 @@ netcfg (1.171ubuntu1) UNRELEASED; urgency=medium
       netcfg/do_not_use_netplan=true; otherwise they would have config written
       but nothing to apply it at boot.
 
- -- Dimitri John Ledkov <xnox@ubuntu.com>  Tue, 16 Mar 2021 23:40:19 +0000
+ -- Dimitri John Ledkov <xnox@ubuntu.com>  Wed, 17 Mar 2021 00:24:29 +0000
 
 netcfg (1.171) unstable; urgency=medium
 
