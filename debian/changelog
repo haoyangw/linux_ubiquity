@@ -12,6 +12,7 @@ ubiquity (21.04.11) UNRELEASED; urgency=medium
   * install_misc: refuse to install packages that have been marked for removal.
     This should generally fix issues we've been seeing with installations using
     the OEM metapackages.  (LP: #1914374)
+  * Merge netcfg 171 from Debain, fixes FTBFS.
 
  -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Mon, 08 Mar 2021 17:00:00 +0100
 
