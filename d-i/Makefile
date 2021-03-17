@@ -35,7 +35,7 @@ build:
 	set -e; for package in $(PACKAGES); do \
 		if [ -d "$(SOURCEDIR)/$$package" ]; then \
 			(cd "$(SOURCEDIR)/$$package" && \
-			 debian/rules build) || exit 1; \
+			 DEB_BUILD_PROFILES='!noudeb' debian/rules build) || exit 1; \
 		fi; \
 	done
 

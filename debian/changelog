@@ -13,6 +13,7 @@ ubiquity (21.04.11) UNRELEASED; urgency=medium
     This should generally fix issues we've been seeing with installations using
     the OEM metapackages.  (LP: #1914374)
   * Merge netcfg 171 from Debain, fixes FTBFS.
+  * Build udebs with !noudeb profile set, to actually build with udebs.
 
  -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Mon, 08 Mar 2021 17:00:00 +0100
 
