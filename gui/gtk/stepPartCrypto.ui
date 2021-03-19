@@ -20,7 +20,7 @@
     <property name="left-padding">24</property>
     <property name="right-padding">24</property>
     <child>
-      <!-- n-columns=3 n-rows=10 -->
+      <!-- n-columns=2 n-rows=10 -->
       <object class="GtkGrid" id="crypto_grid">
         <property name="visible">True</property>
         <property name="can-focus">False</property>
@@ -61,6 +61,7 @@
             <property name="halign">start</property>
             <property name="label" translatable="yes">Disk encryption protects your files in case you lose your computer. It requires you to enter a security key each time the computer starts up.</property>
             <property name="wrap">True</property>
+            <property name="max-width-chars">132</property>
             <property name="xalign">0</property>
           </object>
           <packing>
@@ -374,6 +375,7 @@
             <property name="halign">start</property>
             <property name="label" translatable="yes">A recovery key is generated and will be temporarily saved on the live system. You can select an alternate location. Save this file and keep it in a safe place elsewhere before rebooting. </property>
             <property name="wrap">True</property>
+            <property name="max-width-chars">132</property>
             <property name="xalign">0</property>
           </object>
           <packing>
@@ -496,36 +498,6 @@
             <property name="left-attach">0</property>
             <property name="top-attach">6</property>
           </packing>
-        </child>
-        <child>
-          <placeholder/>
-        </child>
-        <child>
-          <placeholder/>
-        </child>
-        <child>
-          <placeholder/>
-        </child>
-        <child>
-          <placeholder/>
-        </child>
-        <child>
-          <placeholder/>
-        </child>
-        <child>
-          <placeholder/>
-        </child>
-        <child>
-          <placeholder/>
-        </child>
-        <child>
-          <placeholder/>
-        </child>
-        <child>
-          <placeholder/>
-        </child>
-        <child>
-          <placeholder/>
         </child>
         <child>
           <placeholder/>
