@@ -11,6 +11,7 @@ XS-Debian-Vcs-Git: https://salsa.debian.org/installer-team/localechooser.git
 
 Package: localechooser
 Package-Type: udeb
+Build-Profiles: <!noudeb>
 Architecture: any
 Depends: cdebconf-udeb (>= 0.129)
 XB-Installer-Menu-Item: ${menuitemnum}
