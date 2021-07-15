@@ -221,6 +221,7 @@ class PageGtk(PageBase):
         self.recovery_key.set_icon_from_icon_name(Gtk.EntryIconPosition.SECONDARY, 'view-reveal-symbolic')
         # self.verified_recovery_key.modify_font(Pango.font_description_from_string('monospace'))
         self.verified_recovery_key.set_visibility(False)
+        self.recovery_key_location_warning.set_visible(False)
         self.enable_recovery_key(False)
 
     def on_link_clicked(self, widget, uri):
@@ -294,7 +295,6 @@ class PageGtk(PageBase):
             ('recovery_key_label', 'recovery_grid', 'left', 1, 1),
             ('verified_recovery_key_label', 'recovery_key_label', 'bottom', 1, 1),
             ('recovery_key_location_label', 'verified_recovery_key_label', 'bottom', 1, 1),
-            ('key_location_box', 'recovery_key_location_label', 'right', 1, 1),
             ('crypto_warning', 'recovery_key_location_label', 'bottom', 2, 1),
             ('crypto_extra_label', 'crypto_warning', 'bottom', 1, 1),
             ('crypto_overwrite_space', 'crypto_extra_label', 'right', 1, 1),
@@ -391,6 +391,9 @@ class PageGtk(PageBase):
             self.recovery_key_location.set_text(dialog.get_filename())
         dialog.destroy()
 
+        is_removable = misc.is_removable_device(self.recovery_key_location.get_text())
+        self.recovery_key_location_warning.set_visible(not is_removable)
+
     def on_recovery_key_generate_button(self, widget):
         self.generate_recovery_key()
 
@@ -413,6 +416,7 @@ class PageGtk(PageBase):
         self.verified_recovery_key_label.set_sensitive(enable)
         self.verified_recovery_key.set_sensitive(enable)
         self.recovery_key_location_label.set_sensitive(enable)
+        self.recovery_key_location_warning.set_sensitive(enable)
         self.recovery_key_location.set_sensitive(enable)
         self.recovery_key_button.set_sensitive(enable)
 
@@ -1136,7 +1140,7 @@ class PageGtk(PageBase):
                        'recovery_key_label',
                        'verified_recovery_key_label',
                        'recovery_key_location_label',
-                       'key_location_box']:
+                       'recovery_key_location_warning']:
             getattr(getattr(self, widget), action)()
 
     def show_overwrite_space(self, show_hide):

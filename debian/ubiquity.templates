@@ -1754,6 +1754,11 @@ Template: ubiquity/text/recovery_key_location_label
 Type: text
 _Description: Location:
 
+Template: ubiquity/text/recovery_key_location_warning
+Type: text
+_Description:
+ It is not recommended to store the key on a non removable device.
+
 Template: ubiquity/crypto_key
 Type: password
 _Description: Crypto key for LUKS + LVM
