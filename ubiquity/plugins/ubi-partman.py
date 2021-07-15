@@ -213,13 +213,10 @@ class PageGtk(PageBase):
         # Define a list to save grub imformation
         self.grub_options = []
 
-        # from gi.repository import Pango
-        # self.recovery_key.modify_font(Pango.font_description_from_string('monospace'))
         default_recovery_key_location = os.path.join(misc.get_live_user_home(), 'recovery.key')
         self.recovery_key_location.set_text(default_recovery_key_location)
         self.recovery_key.set_visibility(False)
         self.recovery_key.set_icon_from_icon_name(Gtk.EntryIconPosition.SECONDARY, 'view-reveal-symbolic')
-        # self.verified_recovery_key.modify_font(Pango.font_description_from_string('monospace'))
         self.verified_recovery_key.set_visibility(False)
         self.recovery_key_location_warning.set_visible(False)
         self.enable_recovery_key(False)
