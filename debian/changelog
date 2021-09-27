@@ -1,8 +1,16 @@
 ubiquity (21.10.6) UNRELEASED; urgency=medium
 
+  [ Didier Roche ]
+  * debian/ubiquity.templates: fix formatting of error message to not
+    contain markup
+
+  [ Olivier Tilloy ]
   * ubiquity/frontend/gtk_ui.py, ubiquity/misc.py, debian/control: use
     xdg-open instead of sensible-browser to open the release notes and
     other hyperlinks consistently (LP: #1945015)
+
+  [ Yuan-Chen Cheng ]
+  * bin/ubiquity: add pre-install hookdir for oem-config mode
 
  -- Olivier Tilloy <olivier.tilloy@canonical.com>  Mon, 27 Sep 2021 15:14:25 +0200
 
