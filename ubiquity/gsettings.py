@@ -39,7 +39,7 @@ def _sudo_wrapper(user):
     ]
     return [
         'sudo',
-        '--preserve-env={}'.format(','.join(preserve_env.join)),
+        '--preserve-env={}'.format(','.join(preserve_env)),
         '-H',
         '-u', user
     ]
