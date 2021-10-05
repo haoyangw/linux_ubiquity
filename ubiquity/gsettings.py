@@ -31,20 +31,6 @@ __pychecker__ = 'no-shadowbuiltin'
 _cached_gsettings_exists = None
 
 
-def _sudo_wrapper(user):
-    preserve_env = [
-        'DBUS_SESSION_BUS_ADDRESS',
-        'XDG_DATA_DIRS',
-        'XDG_RUNTIME_DIR',
-    ]
-    return [
-        'sudo',
-        '--preserve-env={}'.format(','.join(preserve_env)),
-        '-H',
-        '-u', user
-    ]
-
-
 def _gsettings_exists():
     global _cached_gsettings_exists
     if _cached_gsettings_exists is not None:
@@ -62,7 +48,7 @@ def get(schema, key, user=None):
         user = os.getenv("SUDO_USER", os.getenv("USER", "root"))
 
     subp = subprocess.Popen(
-        _sudo_wrapper(user) + ['gsettings', 'get', schema, key],
+        misc.sudo_wrapper(user) + ['gsettings', 'get', schema, key],
         stdout=subprocess.PIPE, stderr=subprocess.PIPE,
         preexec_fn=misc.drop_all_privileges, universal_newlines=True)
     value = subp.communicate()[0].rstrip('\n')
@@ -119,7 +105,8 @@ def set(schema, key, value, user=None):
         value = "true" if value else "false"
 
     subprocess.call(
-        _sudo_wrapper(user) + ['gsettings', 'set', schema, key, str(value)],
+        misc.sudo_wrapper(user) +
+        ['gsettings', 'set', schema, key, str(value)],
         preexec_fn=misc.drop_all_privileges)
 
 
@@ -139,5 +126,5 @@ def unset(schema, key, user=None):
         user = os.getenv("SUDO_USER", os.getenv("USER", "root"))
 
     subprocess.call(
-        _sudo_wrapper(user) + ['gsettings', 'reset', schema, key],
+        misc.sudo_wrapper(user) + ['gsettings', 'reset', schema, key],
         preexec_fn=misc.drop_all_privileges)
