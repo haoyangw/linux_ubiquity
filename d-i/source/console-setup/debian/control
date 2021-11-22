@@ -101,10 +101,7 @@ Description: font converter to generate console fonts from BDF source fonts
 
 Package: console-setup-udeb
 Section: debian-installer
-<<<<<<< HEAD
 Priority: optional
-=======
->>>>>>> 3f746887b72d276890a486732482b683d50e4cd2
 Depends: archdetect, cdebconf-udeb, kbd-udeb | kbdcontrol-udeb | hurd-udeb, cdebconf-newt-detect-keys, ${misc:Depends}
 Provides: keyboard-setup
 Architecture: all
@@ -174,10 +171,7 @@ Depends: ${misc:Depends}, kbd-udeb
 Architecture: all
 Description: Linux console fonts for Debian Installer
 Package-Type: udeb
-<<<<<<< HEAD
-=======
 Build-Profiles: <!noudeb>
->>>>>>> 3f746887b72d276890a486732482b683d50e4cd2
 
 Package: console-setup-linux-charmaps-udeb
 Section: debian-installer
@@ -185,7 +179,5 @@ Depends: ${misc:Depends}
 Architecture: all
 Description: Linux 8-bit charmaps for console-setup-udeb
 Package-Type: udeb
-<<<<<<< HEAD
-=======
 Build-Profiles: <!noudeb>
->>>>>>> 3f746887b72d276890a486732482b683d50e4cd2
+
