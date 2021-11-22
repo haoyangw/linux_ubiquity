@@ -5,14 +5,13 @@ Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 XSBC-Original-Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
 Uploaders: Anton Zinoviev <zinoviev@debian.org>
 Build-Depends-Indep: xkb-data (>= 1.6), locales-all, sharutils, keymapper
-Build-Depends: perl, debhelper (>= 9), po-debconf, libxml-parser-perl, bdfresize, liblocale-gettext-perl, dh-systemd
+Build-Depends: perl, debhelper (>= 9.20160709), po-debconf, libxml-parser-perl, bdfresize, liblocale-gettext-perl, dh-systemd
 Standards-Version: 3.9.1
 XS-Debian-Vcs-Browser: https://salsa.debian.org/installer-team/console-setup
 XS-Debian-Vcs-Git: https://salsa.debian.org/installer-team/console-setup.git
 Vcs-Bzr: http://bazaar.launchpad.net/~ubuntu-core-dev/console-setup/ubuntu
 
 Package: keyboard-configuration
-Section: utils
 Architecture: all
 Multi-Arch: foreign
 Depends: ${misc:Depends}, liblocale-gettext-perl
@@ -26,7 +25,6 @@ Description: system-wide keyboard preferences
  console or in X Window.
 
 Package: console-setup
-Section: utils
 Architecture: all
 Multi-Arch: foreign
 Pre-Depends: debconf (>= 1.5.34)
@@ -48,8 +46,6 @@ Description: console font and keymap setup program
  TerminusBold and TerminusBoldVGA.
 
 Package: console-setup-mini
-Section: utils
-Priority: optional
 Architecture: all
 Multi-Arch: foreign
 Recommends: kbd | console-tools
@@ -69,8 +65,6 @@ Description: console font and keymap setup program - reduced version for Linux
  storage space.
 
 Package: console-setup-linux
-Section: utils
-Priority: optional
 Architecture: all
 Multi-Arch: foreign
 Depends: kbd (>= 0.99-12) | console-tools (>= 1:0.2.3-16), keyboard-configuration (= ${source:Version}), ${misc:Depends}, init-system-helpers (>= 1.29~) | initscripts
@@ -84,8 +78,6 @@ Description: Linux specific part of console-setup
  8-bit charmaps.
 
 Package: bdf2psf
-Section: utils
-Priority: optional
 Architecture: all
 Multi-Arch: foreign
 Depends: perl, ${misc:Depends}
@@ -109,90 +101,91 @@ Description: font converter to generate console fonts from BDF source fonts
 
 Package: console-setup-udeb
 Section: debian-installer
+<<<<<<< HEAD
 Priority: optional
+=======
+>>>>>>> 3f746887b72d276890a486732482b683d50e4cd2
 Depends: archdetect, cdebconf-udeb, kbd-udeb | kbdcontrol-udeb | hurd-udeb, cdebconf-newt-detect-keys, ${misc:Depends}
 Provides: keyboard-setup
 Architecture: all
 Description: Configure the keyboard
  Keyboard configurator for Debian Installer based on console-setup
 Package-Type: udeb
+Build-Profiles: <!noudeb>
 XB-Installer-Menu-Item: 1200
 
 Package: console-setup-amiga-ekmap
 Provides: console-setup-ekmap
 Section: debian-installer
-Priority: optional
 Depends: ${misc:Depends}
 Architecture: all
 Description: encoded Linux keyboard layouts for Amiga keyboards
 Package-Type: udeb
+Build-Profiles: <!noudeb>
 
 Package: console-setup-ataritt-ekmap
 Provides: console-setup-ekmap
 Section: debian-installer
-Priority: optional
 Depends: ${misc:Depends}
 Architecture: all
 Description: encoded Linux keyboard layouts for Atari TT keyboards
 Package-Type: udeb
-
-Package: console-setup-macintoshold-ekmap
-Provides: console-setup-ekmap
-Section: debian-installer
-Priority: optional
-Depends: ${misc:Depends}
-Architecture: all
-Description: encoded Linux keyboard layouts for old-style Macintosh keyboards
-Package-Type: udeb
+Build-Profiles: <!noudeb>
 
 Package: console-setup-pc-ekmap
 Provides: console-setup-ekmap
 Section: debian-installer
-Priority: optional
 Depends: ${misc:Depends}
 Architecture: all
 Description: encoded Linux keyboard layouts for PC keyboards
 Package-Type: udeb
+Build-Profiles: <!noudeb>
 
 Package: console-setup-sun4-ekmap
 Provides: console-setup-ekmap
 Section: debian-installer
-Priority: optional
 Depends: ${misc:Depends}
 Architecture: all
 Description: encoded Linux keyboard layouts for Sun4 keyboards
 Package-Type: udeb
+Build-Profiles: <!noudeb>
 
 Package: console-setup-sun5-ekmap
 Provides: console-setup-ekmap
 Section: debian-installer
-Priority: optional
 Depends: ${misc:Depends}
 Architecture: all
 Description: encoded Linux keyboard layouts for Sun5 keyboards
 Package-Type: udeb
+Build-Profiles: <!noudeb>
 
 Package: console-setup-pc-ekbd
 Provides: console-setup-ekmap
 Section: debian-installer
-Priority: optional
 Depends: ${misc:Depends}
 Architecture: all
 Description: encoded FreeBSD keyboard layouts for PC keyboards
 Package-Type: udeb
+Build-Profiles: <!noudeb>
 
 Package: console-setup-linux-fonts-udeb
 Section: debian-installer
-Priority: optional
 Depends: ${misc:Depends}, kbd-udeb
 Architecture: all
 Description: Linux console fonts for Debian Installer
 Package-Type: udeb
+<<<<<<< HEAD
+=======
+Build-Profiles: <!noudeb>
+>>>>>>> 3f746887b72d276890a486732482b683d50e4cd2
 
 Package: console-setup-linux-charmaps-udeb
 Section: debian-installer
-Priority: optional
 Depends: ${misc:Depends}
 Architecture: all
 Description: Linux 8-bit charmaps for console-setup-udeb
 Package-Type: udeb
+<<<<<<< HEAD
+=======
+Build-Profiles: <!noudeb>
+>>>>>>> 3f746887b72d276890a486732482b683d50e4cd2
