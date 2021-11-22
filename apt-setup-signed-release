@@ -17,7 +17,7 @@ fi
 if [ "$ROOT" ] && [ "${sources_list#$ROOT/}" = "$sources_list" ]; then
 	# Generate a new temporary file that can be accessed by APT in the
 	# chroot.
-	file="$($chroot $ROOT tempfile)"
+	file="$($chroot $ROOT mktemp)"
 	cat "$sources_list" > "$ROOT$file"
 else
 	file="${sources_list#$ROOT}"

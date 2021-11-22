@@ -1,3 +1,11 @@
+apt-setup (1:0.157ubuntu3.1) UNRELEASED; urgency=medium
+
+  * apt-setup-verify,
+    apt-setup-signed-release:
+    - updated to fix tempfile use in code specific to ubuntu
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Mon, 22 Nov 2021 17:25:31 +0100
+
 apt-setup (1:0.157ubuntu3) jammy; urgency=medium
 
   [ Raphaël Hertzog ]
