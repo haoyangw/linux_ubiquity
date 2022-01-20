@@ -1,9 +1,14 @@
 ubiquity (22.04.4) UNRELEASED; urgency=medium
 
+  [ Brian Murray ]
   * debian/ubiquity.templates: capitalize Wi-Fi in multiple places so that is
     consistent throughout the installer.
 
- -- Brian Murray <brian@ubuntu.com>  Fri, 07 Jan 2022 11:28:10 -0800
+  [ Łukasz 'sil2100' Zemczak ]
+  * Add the ability to unhide passwords that are being typed-in during various
+    stages (GTK for now).
+
+ -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Thu, 20 Jan 2022 16:07:46 +0100
 
 ubiquity (22.04.3) jammy; urgency=medium
 
