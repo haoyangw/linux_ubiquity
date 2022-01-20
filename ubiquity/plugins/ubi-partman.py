@@ -308,6 +308,14 @@ class PageGtk(PageBase):
                                       width, height)
             widget.show()
 
+    def on_password_toggle_visibility(self, widget, icon_pos, event):
+        from gi.repository import Gtk
+        visibility = self.password.get_visibility()
+        self.password.set_visibility(not visibility)
+        self.verified_password.set_visibility(not visibility)
+        self.password.set_icon_from_icon_name(
+            Gtk.EntryIconPosition.SECONDARY, ('view-conceal-symbolic', 'view-reveal-symbolic')[visibility])
+
     def generate_recovery_key(self):
         if not self.recovery_key_enable.get_active():
             return

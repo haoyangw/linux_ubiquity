@@ -120,7 +120,11 @@
                 <property name="invisible-char">●</property>
                 <property name="activates-default">True</property>
                 <property name="width-chars">36</property>
+                <property name="secondary-icon-name">view-reveal-symbolic</property>
+                <property name="secondary-icon-tooltip-text" translatable="yes">  </property>
+                <property name="secondary-icon-tooltip-markup" translatable="yes">  </property>
                 <signal name="changed" handler="info_loop" swapped="no"/>
+                <signal name="icon-press" handler="on_password_toggle_visibility" swapped="no"/>
               </object>
               <packing>
                 <property name="left-attach">0</property>
