@@ -554,7 +554,7 @@ class PageKde(PageBase):
         self.controller = controller
 
         from PyQt5 import uic
-        from PyQt5.QtGui import QPixmap
+        from PyQt5.QtGui import QPixmap, QIcon
 
         self.plugin_widgets = uic.loadUi(
             '/usr/share/ubiquity/qt/stepUserSetup.ui')
@@ -587,17 +587,30 @@ class PageKde(PageBase):
         self.page.password_error_image.setPixmap(warningIcon)
         self.page.hostname_error_image.setPixmap(warningIcon)
 
+        self.page.show_password.setIcon(QIcon.fromTheme("password-show-off"))
+
         self.clear_errors()
 
         self.page.fullname.textChanged[str].connect(self.on_fullname_changed)
         self.page.username.textChanged[str].connect(self.on_username_changed)
         self.page.hostname.textChanged[str].connect(self.on_hostname_changed)
+        self.page.show_password.toggled.connect(self.on_show_password)
         # self.page.password.textChanged[str].connect(self.on_password_changed)
         # self.page.verified_password.textChanged[str].connect(
         #    self.on_verified_password_changed)
 
         self.page.password_debug_warning_label.setVisible(
             'UBIQUITY_DEBUG' in os.environ)
+
+    def on_show_password(self, state):
+        from PyQt5 import QtWidgets
+        from PyQt5.QtGui import QIcon
+
+        modes = (QtWidgets.QLineEdit.Password, QtWidgets.QLineEdit.Normal)
+        icons = ("password-show-off", "password-show-on")
+        self.page.password.setEchoMode(modes[state])
+        self.page.verified_password.setEchoMode(modes[state])
+        self.page.show_password.setIcon(QIcon.fromTheme(icons[state]))
 
     def on_fullname_changed(self):
         # If the user did not manually enter a username create one for him.
