@@ -138,7 +138,9 @@
                     <property name="invisible_char">●</property>
                     <property name="activates_default">True</property>
                     <property name="width_chars">20</property>
+                    <property name="secondary-icon-name">view-reveal-symbolic</property>
                     <signal name="changed" handler="info_loop" swapped="no"/>
+                    <signal name="icon-press" handler="on_password_toggle_visibility" swapped="no"/>
                     <accessibility>
                       <relation type="labelled-by" target="password_label"/>
                     </accessibility>

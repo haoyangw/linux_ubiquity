@@ -411,6 +411,14 @@ class PageGtk(PageBase):
 
         self.controller.allow_go_forward(complete)
 
+    def on_password_toggle_visibility(self, widget, icon_pos, event):
+        from gi.repository import Gtk
+        visibility = self.password.get_visibility()
+        self.password.set_visibility(not visibility)
+        self.verified_password.set_visibility(not visibility)
+        self.password.set_icon_from_icon_name(
+            Gtk.EntryIconPosition.SECONDARY, ('view-conceal-symbolic', 'view-reveal-symbolic')[visibility])
+
     def on_username_changed(self, widget):
         self.username_edited = (widget.get_text() != '')
 
