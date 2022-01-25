@@ -8,6 +8,12 @@ ubiquity (22.04.4) UNRELEASED; urgency=medium
   * Add the ability to unhide passwords that are being typed-in during various
     stages (GTK for now).
 
+  [ Rik Mills ]
+  * ubiquity-dm: Fix try/install screen for KDE. (LP: #1958120)
+    - Remove legacy KDE4 code now that the binary it tries to start was
+      removed in latest plasma release.
+    - Fix background wallpaper extension. png -> jpg
+
  -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Thu, 20 Jan 2022 16:07:46 +0100
 
 ubiquity (22.04.3) jammy; urgency=medium
