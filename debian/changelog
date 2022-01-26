@@ -3,6 +3,8 @@ ubiquity (22.04.4) UNRELEASED; urgency=medium
   [ Brian Murray ]
   * debian/ubiquity.templates: capitalize Wi-Fi in multiple places so that is
     consistent throughout the installer.
+  * tests/*: use a try except so EnvironmentVarGuard can be imported with
+    python3.9 or python3.10.
 
   [ Łukasz 'sil2100' Zemczak ]
   * Add the ability to unhide passwords that are being typed-in during various
@@ -14,7 +16,7 @@ ubiquity (22.04.4) UNRELEASED; urgency=medium
       removed in latest plasma release.
     - Fix background wallpaper extension. png -> jpg
 
- -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Thu, 20 Jan 2022 16:07:46 +0100
+ -- Brian Murray <brian@ubuntu.com>  Tue, 25 Jan 2022 17:18:16 -0800
 
 ubiquity (22.04.3) jammy; urgency=medium
 
