@@ -122,19 +122,15 @@ _Description: Enable source repositories in APT?
  you don't need this feature, you can disable those entries and save some
  bandwidth during "apt-get update" operations.
 
-# All services except partner are enabled by default to allow
-# preseeding; partner will be automatically disabled if non-free
-# software is disabled.  For convenience, preseeding apt-setup/partner
-# will automatically enable the respective service.
+# All services are enabled by default to allow preseeding.
 Template: apt-setup/services-select-ubuntu
 Type: multiselect
-Choices-C: security, partner
-# SEC_HOST, and PARTNER_HOST are host names (e.g.
-# security.ubuntu.com)
+Choices-C: security
+# SEC_HOST is a host name (e.g. security.ubuntu.com)
 # Translators: the *entire* string should be under 55 columns
 # including host name. In short, KEEP THIS SHORT and, yes, that's tricky
 # :sl2:
-__Choices: security updates (from ${SEC_HOST}), partner archive (from ${PARTNER_HOST}))
+__Choices: security updates (from ${SEC_HOST})
 Default: security
 # :sl2:
 _Description: Services to use:
@@ -143,9 +139,6 @@ _Description: Services to use:
  .
  Security updates help to keep your system secured against attacks. Enabling
  this service is strongly recommended.
- .
- The partner archive contains software provided by Canonical's partners as a
- service to Ubuntu users.
 
 Template: apt-setup/multiarch
 Type: string
