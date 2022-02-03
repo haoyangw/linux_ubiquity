@@ -1,14 +1,29 @@
-ubiquity (22.04.4) UNRELEASED; urgency=medium
+ubiquity (22.04.5) UNRELEASED; urgency=medium
+
+  * Add the ability to unhide passwords for the KDE frontend as well (follow
+    up to the GTK changes released before).
+
+ -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Thu, 03 Feb 2022 12:41:46 +0100
+
+ubiquity (22.04.4) jammy; urgency=medium
 
   [ Brian Murray ]
   * debian/ubiquity.templates: capitalize Wi-Fi in multiple places so that is
     consistent throughout the installer.
+  * tests/*: use a try except so EnvironmentVarGuard can be imported with
+    python3.9 or python3.10.
 
   [ Łukasz 'sil2100' Zemczak ]
   * Add the ability to unhide passwords that are being typed-in during various
-    stages (both for GTK and KDE).
+    stages (GTK for now).
 
- -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Fri, 21 Jan 2022 13:43:22 +0100
+  [ Rik Mills ]
+  * ubiquity-dm: Fix try/install screen for KDE. (LP: #1958120)
+    - Remove legacy KDE4 code now that the binary it tries to start was
+      removed in latest plasma release.
+    - Fix background wallpaper extension. png -> jpg
+
+ -- Brian Murray <brian@ubuntu.com>  Wed, 26 Jan 2022 11:35:06 -0800
 
 ubiquity (22.04.3) jammy; urgency=medium
 
