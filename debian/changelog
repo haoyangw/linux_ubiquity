@@ -1,7 +1,12 @@
 ubiquity (22.04.5) UNRELEASED; urgency=medium
 
+  [ Łukasz 'sil2100' Zemczak ]
   * Add the ability to unhide passwords for the KDE frontend as well (follow
     up to the GTK changes released before).
+
+  [ Steve Langasek ]
+  * Do not support setting up archive.canonical.com as a source; the partner
+    archive is now obsolete.  LP: #1959343.
 
  -- Łukasz 'sil2100' Zemczak <lukasz.zemczak@ubuntu.com>  Thu, 03 Feb 2022 12:41:46 +0100
 

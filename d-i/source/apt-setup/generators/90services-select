@@ -47,16 +47,8 @@ if ! db_get mirror/suite || [ -z "$RET" ]; then
 fi
 suite="$RET"
 
-if (! db_get apt-setup/restricted || [ "$RET" = false ]) && \
-   (! db_get apt-setup/multiverse || [ "$RET" = false ]); then
-	disable_service partner
-elif db_get apt-setup/partner && [ "$RET" = true ]; then
-	enable_service partner
-fi
-
 db_get apt-setup/security_host
 db_subst apt-setup/services-select-ubuntu SEC_HOST "$RET"
-db_subst apt-setup/services-select-ubuntu PARTNER_HOST archive.canonical.com
 
 db_input medium apt-setup/services-select-ubuntu || true
 if ! db_go; then
