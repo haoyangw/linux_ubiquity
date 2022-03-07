@@ -188,7 +188,6 @@ Package: ubiquity-frontend-debconf
 Architecture: any
 Depends: bogl-bterm (>= 0.1.18-2ubuntu4),
          debconf (>= 1.5.24ubuntu2) | cdebconf,
-         tasksel,
          ubiquity (= ${binary:Version}),
          ${misc:Depends},
          ${python3:Depends}
