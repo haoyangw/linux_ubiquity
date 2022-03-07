@@ -189,7 +189,9 @@ class PageGtk(plugin.PluginUI):
 
     def setup_page(self):
         # TODO Put a frame around the completion to add contrast (LP: # 605908)
+        from gi import require_version
         from gi.repository import Gtk, GLib
+        require_version('TimezoneMap', '1.0')
         from gi.repository import TimezoneMap
         self.tzdb = ubiquity.tz.Database()
         self.tzmap = TimezoneMap.TimezoneMap()
