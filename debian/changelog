@@ -5,6 +5,9 @@ ubiquity (22.04.8) UNRELEASED; urgency=medium
     1848Mb. (LP: #1959971)
   * After copying log files to /var/log/installer set the permissions to 0o640
     and change the group owner to adm.
+  * Resolve a crash in the KDE frontend when trying to install Kubuntu which
+    was caused by changes to division. Thanks to LP user Cyril for the patch.
+    (LP: #1963697)
 
  -- Brian Murray <brian@ubuntu.com>  Tue, 22 Mar 2022 09:54:56 -0700
 
