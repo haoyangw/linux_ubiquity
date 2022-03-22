@@ -1,3 +1,11 @@
+ubiquity (22.04.8) UNRELEASED; urgency=medium
+
+  * In partman-auto bump the minimum and maximum sizes for /boot partitions on
+    default, x86, and EFI platforms to a minium of 1024Mb and a maximum of
+    1848Mb. (LP: #1959971)
+
+ -- Brian Murray <brian@ubuntu.com>  Tue, 22 Mar 2022 09:54:56 -0700
+
 ubiquity (22.04.7) jammy; urgency=medium
 
   * Remove the support for selecting software with tasksel as that is no
