@@ -19,6 +19,7 @@
 # along with this program; if not, write to the Free Software
 # Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 
+import grp
 import gzip
 import io
 import itertools
@@ -1756,7 +1757,8 @@ class Install(install_misc.InstallBase):
                 if not misc.execute('cp', '-a', log_file, target_log_file):
                     syslog.syslog(syslog.LOG_ERR,
                                   'Failed to copy installation log file')
-                os.chmod(target_log_file, stat.S_IRUSR | stat.S_IWUSR)
+                os.chmod(target_log_file, 0o640)
+                os.chown(target_log_file, -1, grp.getgrnam('adm').gr_gid)
         media_info = '/cdrom/.disk/info'
         if os.path.isfile(media_info):
             try:
