@@ -32,7 +32,7 @@ class TimezoneMap(QtWidgets.QWidget):
         # load background pixmap
         self.imagePath = "/usr/share/ubiquity/pixmaps/timezone"
         self.pixmap = QtGui.QPixmap("%s/bg.png" % self.imagePath)
-        self.setMinimumSize(self.pixmap.size() // 2)
+        self.setMinimumSize(self.pixmap.size() / 2)
         self.setMaximumSize(self.pixmap.size())
         policy = QtWidgets.QSizePolicy(
             QtWidgets.QSizePolicy.Preferred,
