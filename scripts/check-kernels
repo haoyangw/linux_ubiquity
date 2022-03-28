@@ -115,7 +115,7 @@ if [ -z "$compatible" ] && [ -z "$install_new" ]; then
 	done
 fi
 
-OEM_KERNEL=linux-oem-20.04
+OEM_KERNEL=linux-oem-22.04
 wants_oem_kernel() {
 	if [ "$(apt-cache search -n "^${OEM_KERNEL}\$")" ]; then
         test -e /run/ubuntu-drivers-oem.autoinstall || return 1
