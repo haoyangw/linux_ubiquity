@@ -6,38 +6,46 @@ msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
-"POT-Creation-Date: 2020-10-01 17:47+0200\n"
+"POT-Creation-Date: 2022-03-28 22:31+0200\n"
 "PO-Revision-Date: 2020-11-16 20:13+0000\n"
 "Last-Translator: Svetoslav Stefanov <svetlisashkov@yahoo.com>\n"
 "Language-Team: American English <>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
 "X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
-"Language: \n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
+#, fuzzy
+#| msgid "Creating user..."
+msgid "Preparing ubuntu-drivers..."
+msgstr "Създаване на потребителя..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:4001
 msgid "Connecting..."
 msgstr "Свързване…"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:4001
+#: ../ubiquity.templates:5001
 msgid "Connection failed."
 msgstr "Връзката се разпадна."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:5001
+#: ../ubiquity.templates:6001
 msgid "Connected."
 msgstr "Връзката е установена."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:6001
+#: ../ubiquity.templates:7001
 msgid "Restart to Continue"
 msgstr "Рестартирайте, за да продължите"
 
@@ -46,19 +54,19 @@ msgstr "Рестартирайте, за да продължите"
 #. This is used as a window title.
 #. Type: text
 #. Description
-#: ../ubiquity.templates:7001 ../ubiquity.templates:185001
+#: ../ubiquity.templates:8001 ../ubiquity.templates:186001
 msgid "Install"
 msgstr "Инсталиране"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:8001
+#: ../ubiquity.templates:9001
 msgid "Install (OEM mode, for manufacturers only)"
 msgstr "Инсталиране (OEM режим, само за производители)"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:9001
+#: ../ubiquity.templates:10001
 msgid ""
 "You are installing in system manufacturer mode. Please enter a unique name "
 "for this batch of systems. This name will be saved on the installed system "
@@ -72,7 +80,7 @@ msgstr ""
 #. Description
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
 #. MEDIUM is a variable substituted into this string, and may be 'CD'
-#: ../ubiquity.templates:10001
+#: ../ubiquity.templates:11001
 msgid ""
 "You can try ${RELEASE} without making any changes to your computer, directly "
 "from this ${MEDIUM}."
@@ -83,7 +91,7 @@ msgstr ""
 #. Type: text
 #. Description
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:10001
+#: ../ubiquity.templates:11001
 msgid ""
 "Or if you're ready, you can install ${RELEASE} alongside (or instead of) "
 "your current operating system.  This shouldn't take too long."
@@ -95,20 +103,20 @@ msgstr ""
 #. Type: text
 #. Description
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:11001
+#: ../ubiquity.templates:12001
 msgid "Try ${RELEASE}"
 msgstr "Изпробвайте ${RELEASE}"
 
 #. Type: text
 #. Description
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:12001
+#: ../ubiquity.templates:13001
 msgid "Install ${RELEASE}"
 msgstr "Инсталиране ${RELEASE}"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:13001
+#: ../ubiquity.templates:14001
 msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
@@ -118,86 +126,86 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:14001
+#: ../ubiquity.templates:15001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
 msgstr ""
 "Можете да прочетете <a href=\"release-notes\">бележките към изданието</a>."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:15001
+#: ../ubiquity.templates:16001
 msgid "You may wish to <a href=\"update\">update this installer</a>."
 msgstr "Можете да <a href=\"update\">актуализирате инсталатора</a>."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:16001
+#: ../ubiquity.templates:17001
 msgid "Where are you?"
 msgstr "Къде се намирате?"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:17001
+#: ../ubiquity.templates:18001
 msgid "Keyboard layout"
 msgstr "Клавиатурна подредба"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:18001
+#: ../ubiquity.templates:19001
 msgid "Choose your keyboard layout:"
 msgstr "Изберете клавиатурна подредба:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:19001
+#: ../ubiquity.templates:20001
 msgid "Type here to test your keyboard"
 msgstr "Пишете тук, за да изпробвате вашата клавиатура"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:20001
+#: ../ubiquity.templates:21001
 msgid "Detect Keyboard Layout"
 msgstr "Засичане клавиатурната подредба"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:21001
+#: ../ubiquity.templates:22001
 msgid "Detect Keyboard Layout..."
 msgstr "Засичане на клавиатурната подредба..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:22001
+#: ../ubiquity.templates:23001
 msgid "Please press one of the following keys:"
 msgstr "Моля, натиснете един от следните клавиши:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:23001
+#: ../ubiquity.templates:24001
 msgid "Is the following key present on your keyboard?"
 msgstr "Следният клавиш има ли го на вашата клавиатура?"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:24001
+#: ../ubiquity.templates:25001
 msgid "Who are you?"
 msgstr "Кой сте Вие?"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:25001
+#: ../ubiquity.templates:26001
 msgid "Your name:"
 msgstr "Вашето име:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:26001
+#: ../ubiquity.templates:27001
 msgid "Pick a username:"
 msgstr "Изберете потребителско име:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:27001
+#: ../ubiquity.templates:28001
 msgid ""
 "&lt;small&gt;If more than one person will use this computer, you can set up "
 "multiple accounts after installation.&lt;/small&gt;"
@@ -207,33 +215,32 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:28001
+#: ../ubiquity.templates:29001
 msgid "Must start with a lower-case letter."
 msgstr "Наложително е да започва с малка буква."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:29001
-msgid ""
-"May only contain lower-case letters, digits, hyphens, and underscores."
+#: ../ubiquity.templates:30001
+msgid "May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Наложително е да съдържа само малки букви, цифри, тирета и долни черти."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:30001
+#: ../ubiquity.templates:31001
 msgid "Skip"
 msgstr "Пропускане"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:31001
+#: ../ubiquity.templates:32001
 msgid "Choose a password:"
 msgstr "Изберете парола:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:32001
+#: ../ubiquity.templates:33001
 msgid ""
 "&lt;small&gt;Enter the same password twice, so that it can be checked for "
 "typing errors.&lt;/small&gt;"
@@ -243,55 +250,55 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:33001
+#: ../ubiquity.templates:34001
 msgid "Password"
 msgstr "Парола"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:34001
+#: ../ubiquity.templates:35001
 msgid "Confirm password"
 msgstr "Потвърдете паролата"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:35001
+#: ../ubiquity.templates:36001
 msgid "Confirm your password:"
 msgstr "Повторете парола си:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:36001
+#: ../ubiquity.templates:37001
 msgid "Your computer's name:"
 msgstr "Името на вашия компютър:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:37001
+#: ../ubiquity.templates:38001
 msgid "The name it uses when it talks to other computers."
 msgstr "Името, което се използва при комуникация с други компютри."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:38001
+#: ../ubiquity.templates:39001
 msgid "Must be between 1 and 63 characters long."
 msgstr "Наложително е да бъде с дължина между 1 и 63 знака."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:39001
+#: ../ubiquity.templates:40001
 msgid "May only contain letters, digits, hyphens, and dots."
 msgstr "Наложително е да съдържа само букви, цифри, тирета и точки."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:40001
+#: ../ubiquity.templates:41001
 msgid "May not start or end with a hyphen."
 msgstr "Не би могло да започва или завършва с тире."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:41001
+#: ../ubiquity.templates:42001
 msgid "May not start or end with a dot, or contain the sequence \"..\"."
 msgstr ""
 "Не би могло да започва или завършва с точка или да съдържа последователност "
@@ -299,7 +306,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:42001
+#: ../ubiquity.templates:43001
 msgid "You are running in debugging mode. Do not use a valuable password!"
 msgstr ""
 "Системата е в режим за откриване на грешки. Не използвайте ценни за вас "
@@ -307,74 +314,86 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:43001
+#. Type: text
+#. Description
+#: ../ubiquity.templates:44001 ../ubiquity.templates:343001
 msgid "Passwords do not match"
 msgstr "Паролите не съвпадат"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:44001
+#. Type: text
+#. Description
+#: ../ubiquity.templates:45001 ../ubiquity.templates:344001
 msgid "Short password"
 msgstr "Кратка парола"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:45001
+#. Type: text
+#. Description
+#: ../ubiquity.templates:46001 ../ubiquity.templates:345001
 msgid "Weak password"
 msgstr "Слаба парола"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:46001
+#. Type: text
+#. Description
+#: ../ubiquity.templates:47001 ../ubiquity.templates:346001
 msgid "Fair password"
 msgstr "Приемлива парола"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:47001
+#. Type: text
+#. Description
+#: ../ubiquity.templates:48001 ../ubiquity.templates:347001
 msgid "Good password"
 msgstr "Добра парола"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:48001
+#. Type: text
+#. Description
+#: ../ubiquity.templates:49001 ../ubiquity.templates:348001
 msgid "Strong password"
 msgstr "Силна парола"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:49001
+#: ../ubiquity.templates:50001
 msgid "Log in automatically"
 msgstr "Автоматично влизане в системата"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:50001
+#: ../ubiquity.templates:51001
 msgid "Require my password to log in"
 msgstr "Изискване на парола при влизане"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:51001
+#: ../ubiquity.templates:52001
 msgid "Installation type"
 msgstr "Вид на инсталацията"
 
 #. Type: text
 #. Description
 #. SIZE is a variable substituted into this string, and may be '100 GB'
-#: ../ubiquity.templates:52001
+#: ../ubiquity.templates:53001
 msgid "Files (${SIZE})"
 msgstr "Файлове (${SIZE})"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:53001
+#: ../ubiquity.templates:54001
 msgid "Where would you like to install Kubuntu?"
 msgstr "Къде искате да инсталирате Kubuntu?"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:54001
+#: ../ubiquity.templates:55001
 msgid "Prepare partitions"
 msgstr "Подготовка на дисковите дялове"
 
@@ -382,7 +401,7 @@ msgstr "Подготовка на дисковите дялове"
 #. Description
 #. This is used as a button label, and should be translated as an action.
 #. Omit the [ ... ] from the translation.
-#: ../ubiquity.templates:55001
+#: ../ubiquity.templates:56001
 msgid "_Restart[ action ]"
 msgstr ""
 
@@ -390,31 +409,31 @@ msgstr ""
 #. Description
 #. This is used as a button label, and should be translated as an action.
 #. Omit the [ ... ] from the translation.
-#: ../ubiquity.templates:56001
+#: ../ubiquity.templates:57001
 msgid "_Install Now[ action ]"
 msgstr "_Инсталиране сега"
 
 #. Type: title
 #. Description
-#: ../ubiquity.templates:57001
+#: ../ubiquity.templates:58001
 msgid "Quit the installation?"
 msgstr "Излизане от инсталацията?"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:58001
+#: ../ubiquity.templates:59001
 msgid "Do you really want to quit the installation now?"
 msgstr "Наистина ли искате да преустановите инсталацията сега?"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:59001
+#: ../ubiquity.templates:60001
 msgid "Bootloader install failed"
 msgstr "Грешка при инсталиране на програмата за начално зареждане"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:60001
+#: ../ubiquity.templates:61001
 msgid ""
 "Sorry, an error occurred and it was not possible to install the bootloader "
 "at the specified location."
@@ -424,21 +443,21 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:61001
+#: ../ubiquity.templates:62001
 msgid "Choose a different device to install the bootloader on:"
 msgstr ""
 "Изберете друг диск, на който да се инсталира програмата за начално зареждане:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:62001
+#: ../ubiquity.templates:63001
 msgid "Continue without a bootloader."
 msgstr "Продължи без програмата за начално зареждане."
 
 #. Type: text
 #. Description
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:63001
+#: ../ubiquity.templates:64001
 msgid ""
 "You will need to manually install a bootloader in order to start ${RELEASE}."
 msgstr ""
@@ -447,49 +466,49 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:64001
+#: ../ubiquity.templates:65001
 msgid "Cancel the installation."
 msgstr "Отменяне инсталацията."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:65001
+#: ../ubiquity.templates:66001
 msgid "This may leave your computer unable to boot."
 msgstr "Ако направите това действие, компютърът няма да може да стартира."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:66001
+#: ../ubiquity.templates:67001
 msgid "How would you like to proceed?"
 msgstr "Какво искате да направите?"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:67001
+#: ../ubiquity.templates:68001
 msgid "_Skip"
 msgstr ""
 
 #. Type: title
 #. Description
-#: ../ubiquity.templates:68001
+#: ../ubiquity.templates:69001
 msgid "Installation Complete"
 msgstr "Инсталацията завърши"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:69001
+#: ../ubiquity.templates:70001
 msgid "Continue Testing"
 msgstr "Продължаване изпробването"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:70001
+#: ../ubiquity.templates:71001
 msgid "Restart Now"
 msgstr "Рестартиране сега"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:71001
+#: ../ubiquity.templates:72001
 msgid "Shutdown Now"
 msgstr "Изключване сега"
 
@@ -497,13 +516,13 @@ msgstr "Изключване сега"
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:73001 ../ubiquity.templates:74001
+#: ../ubiquity.templates:74001 ../ubiquity.templates:75001
 msgid "Installer crashed"
 msgstr "Инсталаторът се срина"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:75001
+#: ../ubiquity.templates:76001
 msgid ""
 "We're sorry; the installer crashed. After you close this window, we'll allow "
 "you to file a bug report using the integrated bug reporting tool. This will "
@@ -522,56 +541,56 @@ msgstr ""
 #. Type: text
 #. Description
 #. An indicator menu item.  The underscore goes before an accelerator key.
-#: ../ubiquity.templates:76001
+#: ../ubiquity.templates:77001
 msgid "_High Contrast"
 msgstr "_Висок контраст"
 
 #. Type: text
 #. Description
 #. An indicator menu item.  The underscore goes before an accelerator key.
-#: ../ubiquity.templates:77001
+#: ../ubiquity.templates:78001
 msgid "_Screen Reader"
 msgstr "_Екранен разказвач"
 
 #. Type: text
 #. Description
 #. An indicator menu item.  The underscore goes before an accelerator key.
-#: ../ubiquity.templates:78001
+#: ../ubiquity.templates:79001
 msgid "_Keyboard Modifiers"
 msgstr "_Клавишни модификатори"
 
 #. Type: text
 #. Description
 #. An indicator menu item.  The underscore goes before an accelerator key.
-#: ../ubiquity.templates:79001
+#: ../ubiquity.templates:80001
 msgid "_On-screen Keyboard"
 msgstr "_Екранна клавиатура"
 
 #. Type: text
 #. Description
 #. An action, displayed on a button or as a menu item.
-#: ../ubiquity.templates:80001
+#: ../ubiquity.templates:81001
 msgid "New Partition Table..."
 msgstr "Нова таблица с дялове..."
 
 #. Type: text
 #. Description
 #. An action, displayed on a button or as a menu item.
-#: ../ubiquity.templates:81001
+#: ../ubiquity.templates:82001
 msgid "Add..."
 msgstr "Добавяне..."
 
 #. Type: text
 #. Description
 #. An action, displayed on a button or as a menu item.
-#: ../ubiquity.templates:82001
+#: ../ubiquity.templates:83001
 msgid "Change..."
 msgstr "Променяне..."
 
 #. Type: text
 #. Description
 #. An action, displayed on a button or as a menu item.
-#: ../ubiquity.templates:83001
+#: ../ubiquity.templates:84001
 msgid "Delete"
 msgstr "Изтриване"
 
@@ -580,20 +599,20 @@ msgstr "Изтриване"
 #. An action, displayed on a button or as a menu item.
 #. Type: text
 #. Description
-#: ../ubiquity.templates:84001 ../ubiquity.templates:305001
+#: ../ubiquity.templates:85001 ../ubiquity.templates:306001
 msgid "Revert"
 msgstr "Връщане назад"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:85001
+#: ../ubiquity.templates:86001
 msgid "Recalculating partitions..."
 msgstr "Преизчисляване на дисковите дялове..."
 
 #. Type: text
 #. Description
 #. A column heading in the partitioner.
-#: ../ubiquity.templates:86001
+#: ../ubiquity.templates:87001
 msgid "Device"
 msgstr "Устройство"
 
@@ -601,28 +620,28 @@ msgstr "Устройство"
 #. Description
 #. A column heading in the partitioner. Indicates how the partition is to be
 #. used (ext2, swap, etc.).
-#: ../ubiquity.templates:87001
+#: ../ubiquity.templates:88001
 msgid "Type"
 msgstr "Вид"
 
 #. Type: text
 #. Description
 #. A column heading in the partitioner.
-#: ../ubiquity.templates:88001
+#: ../ubiquity.templates:89001
 msgid "Mount point"
 msgstr "Място на монтиране"
 
 #. Type: text
 #. Description
 #. A column heading in the partitioner.
-#: ../ubiquity.templates:89001
+#: ../ubiquity.templates:90001
 msgid "Format?"
 msgstr "Форматиране?"
 
 #. Type: text
 #. Description
 #. A column heading in the partitioner.
-#: ../ubiquity.templates:90001
+#: ../ubiquity.templates:91001
 msgid "Size"
 msgstr "Размер"
 
@@ -630,89 +649,89 @@ msgstr "Размер"
 #. Description
 #. A column heading in the partitioner. Indicates how much of the space on
 #. this partition is used by data.
-#: ../ubiquity.templates:91001
+#: ../ubiquity.templates:92001
 msgid "Used"
 msgstr "Използвано"
 
 #. Type: text
 #. Description
 #. A column heading in the partitioner.
-#: ../ubiquity.templates:92001
+#: ../ubiquity.templates:93001
 msgid "System"
 msgstr "Системно"
 
 #. Type: text
 #. Description
 #. Indicates unpartitioned free space on a disk.
-#: ../ubiquity.templates:93001
+#: ../ubiquity.templates:94001
 msgid "free space"
 msgstr "свободно пространство"
 
 #. Type: text
 #. Description
 #. Indicates that we do not know how much space is used on this partition.
-#: ../ubiquity.templates:94001
+#: ../ubiquity.templates:95001
 msgid "unknown"
 msgstr "неизвестно"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:95001
+#: ../ubiquity.templates:96001
 msgid "Create partition"
 msgstr "Създаване дял"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:96001
+#: ../ubiquity.templates:97001
 msgid "Size:"
 msgstr "Размер:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:97001
+#: ../ubiquity.templates:98001
 msgid "Beginning of this space"
 msgstr "Началото на това пространство"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:98001
+#: ../ubiquity.templates:99001
 msgid "End of this space"
 msgstr "Краят на това пространство"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:99001
+#: ../ubiquity.templates:100001
 msgid "Primary"
 msgstr "Главен"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:100001
+#: ../ubiquity.templates:101001
 msgid "Logical"
 msgstr "Логически"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:101001
+#: ../ubiquity.templates:102001
 msgid "Edit partition"
 msgstr "Редактиране пространство"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:102001
+#: ../ubiquity.templates:103001
 msgid "Edit a partition"
 msgstr "Редактиране дял"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:103001
+#: ../ubiquity.templates:104001
 msgid "Boot loader"
 msgstr "Зареждаща програма"
 
 #. Type: text
 #. Description
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:104001
+#: ../ubiquity.templates:105001
 msgid ""
 "Installation has finished.  You can continue testing ${RELEASE} now, but "
 "until you restart the computer, any changes you make or documents you save "
@@ -725,7 +744,7 @@ msgstr ""
 #. Type: text
 #. Description
 #. Translators, this text will appear on a button, so KEEP IT SHORT
-#: ../ubiquity.templates:105001
+#: ../ubiquity.templates:106001
 msgid "Go Back"
 msgstr "Връщане назад"
 
@@ -735,34 +754,34 @@ msgstr "Връщане назад"
 #. Type: text
 #. Description
 #. Translators, this text will appear on a button, so KEEP IT SHORT
-#: ../ubiquity.templates:106001 ../ubiquity.templates:109001
+#: ../ubiquity.templates:107001 ../ubiquity.templates:110001
 msgid "Continue"
 msgstr "Продължаване"
 
 #. Type: text
 #. Description
 #. Translators, this text will appear on a button, so KEEP IT SHORT
-#: ../ubiquity.templates:107001
+#: ../ubiquity.templates:108001
 msgid "Connect"
 msgstr "Свързване"
 
 #. Type: text
 #. Description
 #. Translators, this text will appear on a button, so KEEP IT SHORT
-#: ../ubiquity.templates:108001
+#: ../ubiquity.templates:109001
 msgid "Stop"
 msgstr "Спиране"
 
 #. Type: text
 #. Description
 #. Translators, this text will appear on a button, so KEEP IT SHORT
-#: ../ubiquity.templates:110001
+#: ../ubiquity.templates:111001
 msgid "Continue in UEFI mode"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:111001
+#: ../ubiquity.templates:112001
 msgid ""
 "Installation is complete. You need to restart the computer in order to use "
 "the new installation."
@@ -772,31 +791,31 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:112001
+#: ../ubiquity.templates:113001
 msgid "Verifying the installation configuration..."
 msgstr "Проверка на инсталационната конфигурация..."
 
 #. Type: title
 #. Description
-#: ../ubiquity.templates:113001
+#: ../ubiquity.templates:114001
 msgid "Installing system"
 msgstr "Инсталиране на операционната система"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:114001
+#: ../ubiquity.templates:115001
 msgid "Finding the distribution to copy..."
 msgstr "Откриване на дистрибуцията за копиране..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:116001
+#: ../ubiquity.templates:117001
 msgid "Copying files..."
 msgstr "Копиране на файловете..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:117001
+#: ../ubiquity.templates:118001
 msgid "Almost finished copying files..."
 msgstr "Копирането на файловете почти завърши..."
 
@@ -810,9 +829,9 @@ msgstr "Копирането на файловете почти завърши..
 #. Description
 #. Type: select
 #. Description
-#: ../ubiquity.templates:118001 ../ubiquity.templates:119001
-#: ../ubiquity.templates:120001 ../ubiquity.templates:121001
-#: ../ubiquity.templates:122001
+#: ../ubiquity.templates:119001 ../ubiquity.templates:120001
+#: ../ubiquity.templates:121001 ../ubiquity.templates:122001
+#: ../ubiquity.templates:123001
 msgid "Installation Failed"
 msgstr "Инсталацията е неуспешна"
 
@@ -824,15 +843,15 @@ msgstr "Инсталацията е неуспешна"
 #. Description
 #. Type: error
 #. Description
-#: ../ubiquity.templates:118001 ../ubiquity.templates:119001
-#: ../ubiquity.templates:120001 ../ubiquity.templates:121001
+#: ../ubiquity.templates:119001 ../ubiquity.templates:120001
+#: ../ubiquity.templates:121001 ../ubiquity.templates:122001
 msgid "The installer encountered an error copying files to the hard disk:"
 msgstr ""
 "Инсталаторът се натъкна на грешка при копиране на файловете на твърдия диск:"
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:118001
+#: ../ubiquity.templates:119001
 msgid ""
 "This is due to there being insufficient disk space for the install to "
 "complete on the target partition.  Please run the installer again and select "
@@ -843,7 +862,7 @@ msgstr ""
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:119001
+#: ../ubiquity.templates:120001
 msgid ""
 "This is often due to a faulty CD/DVD disk or drive. It may help to clean the "
 "CD/DVD, to burn the CD/DVD at a lower speed, or to clean the CD/DVD drive "
@@ -857,7 +876,7 @@ msgstr ""
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:120001
+#: ../ubiquity.templates:121001
 msgid ""
 "This is often due to a faulty hard disk. It may help to check whether the "
 "hard disk is old and in need of replacement, or to move the system to a "
@@ -875,7 +894,7 @@ msgstr ""
 #. Description
 #. This is used when there was an md5 mismatch during copying, meaning that
 #. the source file and destination file are not equal.
-#: ../ubiquity.templates:121001 ../ubiquity.templates:122001
+#: ../ubiquity.templates:122001 ../ubiquity.templates:123001
 msgid ""
 "This is often due to a faulty CD/DVD disk or drive, or a faulty hard disk. "
 "It may help to clean the CD/DVD, to burn the CD/DVD at a lower speed, to "
@@ -884,165 +903,165 @@ msgid ""
 "replacement, or to move the system to a cooler environment."
 msgstr ""
 "Това се случва често поради повреден CD/DVD диск или повреден твърд диск.  "
-"Може да помогне: почистване на CD/DVD инсталационния диск; записване на "
-"CD/DVD инсталационния диск на по-ниска скорост или почистване лещите на "
-"CD/DVD устройството (налични си комплекти за почистване в магазините за "
+"Може да помогне: почистване на CD/DVD инсталационния диск; записване на CD/"
+"DVD инсталационния диск на по-ниска скорост или почистване лещите на CD/DVD "
+"устройството (налични си комплекти за почистване в магазините за "
 "електроника), дали твърдият диск е стар и е необходимо да го замените или "
 "пък да преместите компютъра в по-студено помещение."
 
 #. Type: select
 #. Description
-#: ../ubiquity.templates:122001
+#: ../ubiquity.templates:123001
 msgid "The following file did not match its source copy on the CD/DVD:"
 msgstr "Следният файл не съвпада с изходното копие от CD/DVD:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:123001
+#: ../ubiquity.templates:124001
 msgid "Copying installation logs..."
 msgstr "Копиране на инсталационните журнали..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:124001
+#: ../ubiquity.templates:125001
 msgid "Configuring target system..."
 msgstr "Настройване на целевата система..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:125001
+#: ../ubiquity.templates:126001
 msgid "Configuring system locales..."
 msgstr "Конфигуриране на системните локализации..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:126001
+#: ../ubiquity.templates:127001
 msgid "Configuring apt..."
 msgstr "Конфигуриране на apt..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:127001
+#: ../ubiquity.templates:128001
 msgid "Configuring time zone..."
 msgstr "Конфигуриране на часовата зона..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:128001
+#: ../ubiquity.templates:129001
 msgid "Configuring keyboard..."
 msgstr "Настройване на клавиатурата..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:129001
+#: ../ubiquity.templates:130001
 msgid "Creating user..."
 msgstr "Създаване на потребителя..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:130001
+#: ../ubiquity.templates:131001
 msgid "Configuring hardware..."
 msgstr "Настройване на хардуера..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:131001
+#: ../ubiquity.templates:132001
 msgid "Installing third-party software..."
 msgstr "Инсталиране на приложения от трети страни..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:132001
+#: ../ubiquity.templates:133001
 msgid "Configuring network..."
 msgstr "Конфигуриране на мрежата..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:133001
+#: ../ubiquity.templates:134001
 msgid "Configuring boot loader..."
 msgstr "Конфигуриране на стартиращата програма..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:134001
+#: ../ubiquity.templates:135001
 msgid "Configuring Active Directory..."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:135001
+#: ../ubiquity.templates:136001
 msgid "Saving installed packages..."
 msgstr "Запазване на инсталираните пакети..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:136001
+#: ../ubiquity.templates:137001
 msgid "Restoring previously installed packages..."
 msgstr "Възстановяване на предишно инсталирани пакети..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:137001
+#: ../ubiquity.templates:138001
 msgid "Installing additional packages..."
 msgstr "Инсталиране на допълнителни пакети..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:138001
+#: ../ubiquity.templates:139001
 msgid "Checking for packages to install..."
 msgstr "Проверка за пакети за инсталация..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:139001
+#: ../ubiquity.templates:140001
 msgid "Removing extra packages..."
 msgstr "Премахване на допълнителните пакети..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:140001
+#: ../ubiquity.templates:141001
 msgid "Checking for packages to remove..."
 msgstr "Проверка на пакети за премахване..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:141001
+#: ../ubiquity.templates:142001
 msgid "Downloading packages (${TIME} remaining)..."
 msgstr "Изтегляне на пакетите (остават ${TIME})..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:142001
+#: ../ubiquity.templates:143001
 msgid "Downloading package lists..."
 msgstr "Изтегляне на списъка с пакети..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:143001
+#: ../ubiquity.templates:144001
 msgid "Downloading package lists (${TIME} remaining)..."
 msgstr "Изтегляне списъка на пакетите (остават ${TIME})..."
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:145001
+#: ../ubiquity.templates:146001
 msgid "Error installing ${PACKAGE}"
 msgstr "Грешка при инсталацията на ${PACKAGE}"
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:146001
+#: ../ubiquity.templates:147001
 msgid "Error removing ${PACKAGE}"
 msgstr "Грешка при премахването на ${PACKAGE}"
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:147001
+#: ../ubiquity.templates:148001
 msgid "Error while installing packages"
 msgstr "Грешка при инсталиране на пакетите"
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:147001
+#: ../ubiquity.templates:148001
 msgid "An error occurred while installing packages:"
 msgstr "Възникна грешка при инсталиране на пакетите:"
 
@@ -1050,7 +1069,7 @@ msgstr "Възникна грешка при инсталиране на пак�
 #. Description
 #. Type: error
 #. Description
-#: ../ubiquity.templates:147001 ../ubiquity.templates:148001
+#: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid "The following packages are in a broken state:"
 msgstr "Следните пакети са повредени:"
 
@@ -1058,15 +1077,15 @@ msgstr "Следните пакети са повредени:"
 #. Description
 #. Type: error
 #. Description
-#: ../ubiquity.templates:147001 ../ubiquity.templates:148001
+#: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in "
-"/var/log/syslog. The installer will try to continue anyway, but may fail at "
-"a later point, and will not be able to install or remove other packages "
-"(possibly including itself) from the installed system. You should first look "
-"for newer versions of your installer image, or failing that report the "
-"problem to your distributor."
+"in some of the packages listed above. More details may be found in /var/log/"
+"syslog. The installer will try to continue anyway, but may fail at a later "
+"point, and will not be able to install or remove other packages (possibly "
+"including itself) from the installed system. You should first look for newer "
+"versions of your installer image, or failing that report the problem to your "
+"distributor."
 msgstr ""
 "Това може да се дължи на стар инсталационен пакет или диск, или може да е "
 "грешка в някои от пакетите в горния списък. Допълнителни сведения могат да "
@@ -1079,25 +1098,25 @@ msgstr ""
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:148001
+#: ../ubiquity.templates:149001
 msgid "Error while removing packages"
 msgstr "Грешка при премахване на пакети"
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:148001
+#: ../ubiquity.templates:149001
 msgid "An error occurred while removing packages:"
 msgstr "Възникна грешка при премахването на пакетите:"
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:149001
+#: ../ubiquity.templates:150001
 msgid "Error copying network configuration"
 msgstr "Грешка при копиране на мрежовите настройки"
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:149001
+#: ../ubiquity.templates:150001
 msgid ""
 "An error occurred while copying the network settings.  The installation will "
 "continue, but the network configuration will have to be set up again in the "
@@ -1109,13 +1128,13 @@ msgstr ""
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:150001
+#: ../ubiquity.templates:151001
 msgid "Error copying bluetooth configuration"
 msgstr "Грешка при копирането на блутут конфигурацията"
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:150001
+#: ../ubiquity.templates:151001
 msgid ""
 "An error occurred while copying the bluetooth settings.  The installation "
 "will continue, but the bluetooth configuration will have to be set up again "
@@ -1127,45 +1146,74 @@ msgstr ""
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:151001
+#: ../ubiquity.templates:152001
 msgid "Error configuring connection to Active Directory"
 msgstr ""
 
 #. Type: error
 #. Description
-#: ../ubiquity.templates:151001
+#: ../ubiquity.templates:152001
 msgid ""
 "Sorry, Active Directory can't be set up at the moment. Once your system is "
 "up and running, visit help.ubuntu.com/activedirectory for help."
 msgstr ""
 
+#. Type: error
+#. Description
+#: ../ubiquity.templates:153001
+msgid "Error setting LUKS recovery key"
+msgstr ""
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:153001
+#, fuzzy
+#| msgid ""
+#| "An error occurred while copying the network settings.  The installation "
+#| "will continue, but the network configuration will have to be set up again "
+#| "in the installed system."
+msgid ""
+"An error occurred while setting the recovery key.  The installation will "
+"continue, but you may have to manually add the recovery key in the installed "
+"system with the command:"
+msgstr ""
+"При копирането на мрежовите настройки възникна грешка. Инсталацията ще "
+"продължи, но мрежовите настройки няма да бъдат зададени на инсталираната "
+"система."
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:153001
+msgid "cryptsetup luksAddKey device_name"
+msgstr ""
+
 #. Type: text
 #. Description
-#: ../ubiquity.templates:155001
+#: ../ubiquity.templates:157001
 msgid "Calculating files to skip copying..."
 msgstr "Изчисляване на файлове, които да не се копират..."
 
 #. Type: title
 #. Description
-#: ../ubiquity.templates:156001
+#: ../ubiquity.templates:158001
 msgid "Installing language packs"
 msgstr "Инсталиране на езиковите пакети"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:157001
+#: ../ubiquity.templates:159001
 msgid "Downloading language packs (${TIME} remaining)..."
 msgstr "Изтегляне на езиковите пакети (остават ${TIME})..."
 
 #. Type: boolean
 #. Description
-#: ../ubiquity.templates:166001
+#: ../ubiquity.templates:168001
 msgid "Failed to unmount partitions"
 msgstr "Грешка при демонтирането на дялове"
 
 #. Type: boolean
 #. Description
-#: ../ubiquity.templates:166001
+#: ../ubiquity.templates:168001
 msgid ""
 "The installer needs to commit changes to partition tables, but cannot do so "
 "because partitions on the following mount points could not be unmounted:"
@@ -1176,7 +1224,7 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../ubiquity.templates:166001
+#: ../ubiquity.templates:168001
 msgid "Please close any applications using these mount points."
 msgstr ""
 "Моля, затворете всички приложения, които може да ползват тези точки за "
@@ -1184,21 +1232,20 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../ubiquity.templates:166001
-msgid ""
-"Would you like the installer to try to unmount these partitions again?"
+#: ../ubiquity.templates:168001
+msgid "Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Желаете ли инсталаторът да направи повторен опит да отмонтира тези дялове?"
 
 #. Type: boolean
 #. Description
-#: ../ubiquity.templates:172001
+#: ../ubiquity.templates:174001
 msgid "Do you want to return to the partitioner?"
 msgstr "Искате ли да се върнете в програмата за редактиране на дялове?"
 
 #. Type: boolean
 #. Description
-#: ../ubiquity.templates:172001
+#: ../ubiquity.templates:174001
 msgid ""
 "Some of the partitions you created are too small.  Please make the following "
 "partitions at least this large:"
@@ -1208,7 +1255,7 @@ msgstr ""
 
 #. Type: boolean
 #. Description
-#: ../ubiquity.templates:172001
+#: ../ubiquity.templates:174001
 msgid ""
 "If you do not go back to the partitioner and increase the size of these "
 "partitions, the installation may fail."
@@ -1218,7 +1265,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:174001
+#: ../ubiquity.templates:176001
 msgid "System Configuration"
 msgstr "Системна настройка"
 
@@ -1226,25 +1273,19 @@ msgstr "Системна настройка"
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:175001 ../ubiquity.templates:258001
+#: ../ubiquity.templates:177001 ../ubiquity.templates:259001
 msgid "Welcome"
 msgstr "Добре дошли"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:176001
+#: ../ubiquity.templates:178001
 msgid "Network configuration"
 msgstr "Конфигуриране на мрежа"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:177001
-msgid "Software selection"
-msgstr "Избор на софтуер"
-
-#. Type: text
-#. Description
-#: ../ubiquity.templates:178001
+#: ../ubiquity.templates:179001
 msgid "Language"
 msgstr "Език"
 
@@ -1252,111 +1293,111 @@ msgstr "Език"
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:179001 ../ubiquity.templates:203001
+#: ../ubiquity.templates:180001 ../ubiquity.templates:204001
 msgid "Wireless"
 msgstr "Безжична връзка"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:180001
+#: ../ubiquity.templates:181001
 msgid "Software"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:181001
+#: ../ubiquity.templates:182001
 msgid "Timezone"
 msgstr "Часови пояс"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:182001
+#: ../ubiquity.templates:183001
 msgid "Keyboard"
 msgstr "Клавиатура"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:183001
+#: ../ubiquity.templates:184001
 msgid "Disk Setup"
 msgstr "Разделяне на диск"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:184001
+#: ../ubiquity.templates:185001
 msgid "User Info"
 msgstr "Информация за потребителя"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:186001
+#: ../ubiquity.templates:187001
 msgid "installation process"
 msgstr "инсталационен процес"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:188001
+#: ../ubiquity.templates:189001
 msgid "Checking for installer updates"
 msgstr "Проверка за актуализиран инсталатор"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:189001
+#: ../ubiquity.templates:190001
 msgid "Reading package information"
 msgstr "Четене на информацията за пакета"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:190001
+#: ../ubiquity.templates:191001
 msgid "Updating package information"
 msgstr "Актуализиране на информацията за пакета"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:191001
+#: ../ubiquity.templates:192001
 msgid "File ${INDEX} of ${TOTAL} at ${SPEED}/s"
 msgstr "Файл ${INDEX} от ${TOTAL} с ${SPEED}/с"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:192001
+#: ../ubiquity.templates:193001
 msgid "File ${INDEX} of ${TOTAL}"
 msgstr "Файл ${INDEX} от ${TOTAL}"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:193001
+#: ../ubiquity.templates:194001
 msgid "Installing update"
 msgstr "Инсталиране на актуализацията"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:194001
+#: ../ubiquity.templates:195001
 msgid "Error updating installer"
 msgstr "Грешка при актуализиране на инсталатора"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:194001
+#: ../ubiquity.templates:195001
 msgid "The installer encountered an error while trying to update itself:"
 msgstr "Възникна грешка при актуализиране на инсталатора:"
 
 #. Type: text
 #. Description
 #. Translated acronym for Universal Serial Bus.
-#: ../ubiquity.templates:195001
+#: ../ubiquity.templates:196001
 msgid "USB disk"
 msgstr "USB диск"
 
 #. Type: text
 #. Description
 #. Translated acronym for Compact Disc.
-#: ../ubiquity.templates:196001
+#: ../ubiquity.templates:197001
 msgid "CD"
 msgstr "CD"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:197001
+#: ../ubiquity.templates:198001
 msgid ""
 "Please choose the language to use for the install process. This language "
 "will be the default language for this computer."
@@ -1366,7 +1407,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:198001
+#: ../ubiquity.templates:199001
 msgid ""
 "Please choose the language used for the configuration process. This language "
 "will be the default language for this computer."
@@ -1378,13 +1419,13 @@ msgstr ""
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:199001 ../ubiquity.templates:200001
+#: ../ubiquity.templates:200001 ../ubiquity.templates:201001
 msgid "Installation failed"
 msgstr "Инсталацията е неуспешна."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:199001
+#: ../ubiquity.templates:200001
 msgid ""
 "The installer encountered an unrecoverable error.  A desktop session will "
 "now be run so that you may investigate the problem or try installing again."
@@ -1395,21 +1436,26 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:200001
+#: ../ubiquity.templates:201001
 msgid "The installer encountered an unrecoverable error and will now reboot."
 msgstr "Инсталаторът се натъкна на непоправима грешка и ще се презареди."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:202001
+#: ../ubiquity.templates:203001
 msgid "Updates and other software"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:204001
+#: ../ubiquity.templates:205001
+#, fuzzy
+#| msgid ""
+#| "Connecting this computer to a wi-fi network allows you to install third-"
+#| "party software, download updates, automatically detect your timezone, and "
+#| "install full support for your language."
 msgid ""
-"Connecting this computer to a wi-fi network allows you to install third-"
+"Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
@@ -1421,50 +1467,52 @@ msgstr ""
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:205001 ../ubiquity.templates:327001
+#: ../ubiquity.templates:206001 ../ubiquity.templates:328001
 msgid "Password:"
 msgstr "Парола:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:206001
+#: ../ubiquity.templates:207001
 msgid "Display password"
 msgstr "Покажи паролата"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:207001
-msgid "I don't want to connect to a wi-fi network right now"
+#: ../ubiquity.templates:208001
+#, fuzzy
+#| msgid "I don't want to connect to a wi-fi network right now"
+msgid "I don't want to connect to a Wi-Fi network right now"
 msgstr "Не искам да се свързвам с wi-fi мрежа сега"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:208001
+#: ../ubiquity.templates:209001
 msgid "Connect to this network"
 msgstr "Свързване с тази мрежа"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:214001
+#: ../ubiquity.templates:215001
 msgid "Select drive:"
 msgstr "Изберете устройство:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:215001
+#: ../ubiquity.templates:216001
 msgid "Allocate drive space by dragging the divider below:"
 msgstr ""
 "Разпределете пространството на устройството като влачите разделителя по-долу:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:216001
+#: ../ubiquity.templates:217001
 msgid "The entire disk will be used:"
 msgstr "Целият диск ще бъде използван:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:217001
+#: ../ubiquity.templates:218001
 #, no-c-format
 msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
@@ -1475,7 +1523,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:218001
+#: ../ubiquity.templates:219001
 msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
@@ -1485,7 +1533,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:219001
+#: ../ubiquity.templates:220001
 #, no-c-format
 msgid ""
 "%d partitions will be deleted, use the <a href=\"\">advanced partitioning "
@@ -1496,7 +1544,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:220001
+#: ../ubiquity.templates:221001
 msgid ""
 "1 partition will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
@@ -1506,85 +1554,85 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:221001
+#: ../ubiquity.templates:222001
 msgid "Split Largest Partition"
 msgstr "Раздели най-големия дял"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:223001
+#: ../ubiquity.templates:224001
 msgid "For best results, please ensure that this computer:"
 msgstr "За най-добри резултати, моля уверете се, че този компютър:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:224001
+#: ../ubiquity.templates:225001
 msgid "Sorry"
 msgstr ""
 
 #. Type: text
 #. Description
 #. RST means "Rapid Storage Technology". Don't translate it.
-#: ../ubiquity.templates:225001
+#: ../ubiquity.templates:226001
 msgid "Turn off RST"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:226001
+#: ../ubiquity.templates:227001
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a "
-"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
-msgstr ""
-
-#. Type: text
-#. Description
-#: ../ubiquity.templates:227001
-msgid "Turn off BitLocker"
+"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
+"com/rst</a>"
 msgstr ""
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:228001
+msgid "Turn off BitLocker"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:229001
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a "
-"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
+"\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 
 #. Type: text
 #. Description
 #. SIZE is a variable substituted into this string, and may be '3.7 GB'
 #. RELEASE is a variable substituted into this string, the Ubuntu flavor'
-#: ../ubiquity.templates:229001
+#: ../ubiquity.templates:230001
 msgid "You need at least ${SIZE} disk space to install ${RELEASE}."
 msgstr ""
 
 #. Type: text
 #. Description
 #. SIZE is a variable substituted into this string, and may be '3.7 GB'
-#: ../ubiquity.templates:230001
+#: ../ubiquity.templates:231001
 msgid "This computer has only ${SIZE}."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:231001
+#: ../ubiquity.templates:232001
 msgid "is plugged in to a power source"
 msgstr "е включен към електрическата мрежа"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:232001
+#: ../ubiquity.templates:233001
 msgid "is connected to the Internet"
 msgstr "е свързан към интернет"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:233001
+#: ../ubiquity.templates:234001
 msgid ""
 "This software is subject to license terms included with its documentation. "
 "Some is proprietary."
@@ -1592,7 +1640,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:234001
+#: ../ubiquity.templates:235001
 msgid ""
 "Install third-party software for graphics and Wi-Fi hardware and additional "
 "media formats"
@@ -1600,67 +1648,67 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:235001
+#: ../ubiquity.templates:236001
 msgid "Download updates while installing ${RELEASE}"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:236001
+#: ../ubiquity.templates:237001
 msgid "This saves time after installation."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:237001
+#: ../ubiquity.templates:238001
 msgid "Not available because there is no Internet connection."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:238001
+#: ../ubiquity.templates:239001
 msgid "What apps would you like to install to start with?"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:239001
+#: ../ubiquity.templates:240001
 msgid "Which applications would you like to start with?"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:240001
+#: ../ubiquity.templates:241001
 msgid "Minimal installation"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:241001
+#: ../ubiquity.templates:242001
 msgid "Web browser and basic utilities."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:242001
+#: ../ubiquity.templates:243001
 msgid "Web browser plus basic utilities and applications."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:243001
+#: ../ubiquity.templates:244001
 msgid "Normal installation"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:244001
+#: ../ubiquity.templates:245001
 msgid "Web browser, utilities, office software, games, and media players."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:245001
+#: ../ubiquity.templates:246001
 msgid ""
 "Web browser, utilities, office software, plus additional internet "
 "applications and media players."
@@ -1668,13 +1716,13 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:246001
+#: ../ubiquity.templates:247001
 msgid "Other options"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:247001
+#: ../ubiquity.templates:248001
 msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
@@ -1682,25 +1730,25 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:251001
+#: ../ubiquity.templates:252001
 msgid "Layout:"
 msgstr "Подредба:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:252001
+#: ../ubiquity.templates:253001
 msgid "Variant:"
 msgstr "Вариант:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:253001
+#: ../ubiquity.templates:254001
 msgid "Below is an image of your current layout:"
 msgstr "Отдолу има снимка на текущата подредба:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:254001
+#: ../ubiquity.templates:255001
 msgid ""
 "Select your location, so that the system can use appropriate display "
 "conventions for your country, fetch updates from sites close to you, and set "
@@ -1712,19 +1760,19 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:255001
+#: ../ubiquity.templates:256001
 msgid "Time Zone:"
 msgstr "Часова зона:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:256001
+#: ../ubiquity.templates:257001
 msgid "Region:"
 msgstr "Регион:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:257001
+#: ../ubiquity.templates:258001
 msgid "[type here to change]"
 msgstr "[пишете тук за промяна]"
 
@@ -1732,14 +1780,14 @@ msgstr "[пишете тук за промяна]"
 #. Description
 #. OS is a variable substituted into this string, and may be 'Windows 7'
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:260001
+#: ../ubiquity.templates:261001
 msgid "Replace ${OS} with ${DISTRO}"
 msgstr "Замени ${OS} с ${DISTRO}"
 
 #. Type: text
 #. Description
 #. OS is a variable substituted into this string, and may be 'Windows 7'
-#: ../ubiquity.templates:260001
+#: ../ubiquity.templates:261001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all of your "
 "${OS} programs, documents, photos, music, and any other files."
@@ -1752,7 +1800,7 @@ msgstr ""
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
 #. OS is a variable substituted into this string, and may be 'Windows 7'
-#: ../ubiquity.templates:261001
+#: ../ubiquity.templates:262001
 msgid "Install ${DISTRO} alongside ${OS}"
 msgstr "Инсталирай ${DISTRO} заедно с ${OS}"
 
@@ -1764,8 +1812,8 @@ msgstr "Инсталирай ${DISTRO} заедно с ${OS}"
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:261001 ../ubiquity.templates:262001
-#: ../ubiquity.templates:265001 ../ubiquity.templates:270001
+#: ../ubiquity.templates:262001 ../ubiquity.templates:263001
+#: ../ubiquity.templates:266001 ../ubiquity.templates:271001
 msgid ""
 "Documents, music, and other personal files will be kept. You can choose "
 "which operating system you want each time the computer starts up."
@@ -1778,20 +1826,20 @@ msgstr ""
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
 #. OS is a variable substituted into this string, and may be 'Windows 7'
-#: ../ubiquity.templates:262001
+#: ../ubiquity.templates:263001
 msgid "Install ${DISTRO} inside ${OS}"
 msgstr "Инсталирай ${DISTRO} вътре в ${OS}"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:263001
+#: ../ubiquity.templates:264001
 msgid "Something else"
 msgstr "Друг вариант"
 
 #. Type: text
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:263001
+#: ../ubiquity.templates:264001
 msgid ""
 "You can create or resize partitions yourself, or choose multiple partitions "
 "for ${DISTRO}."
@@ -1802,14 +1850,14 @@ msgstr ""
 #. Type: text
 #. Description
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:264001
+#: ../ubiquity.templates:265001
 msgid "Erase ${CURDISTRO} and reinstall"
 msgstr "Изтрий ${CURDISTRO} и преинсталирай"
 
 #. Type: text
 #. Description
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:264001
+#: ../ubiquity.templates:265001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your "
 "${CURDISTRO} programs, documents, photos, music, and any other files."
@@ -1822,7 +1870,7 @@ msgstr ""
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
 #. VER is a variable substituted into this string, and may be '11.04'
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:265001
+#: ../ubiquity.templates:266001
 msgid "Install ${DISTRO} ${VER} alongside ${CURDISTRO}"
 msgstr "Инсталирай ${DISTRO} ${VER} заедно с ${CURDISTRO}"
 
@@ -1832,13 +1880,13 @@ msgstr "Инсталирай ${DISTRO} ${VER} заедно с ${CURDISTRO}"
 #. Type: text
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:266001 ../ubiquity.templates:269001
+#: ../ubiquity.templates:267001 ../ubiquity.templates:270001
 msgid "Erase disk and install ${DISTRO}"
 msgstr "Изчисти диска и инсталирай ${DISTRO}"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:266001
+#: ../ubiquity.templates:267001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete any files on "
 "the disk."
@@ -1848,7 +1896,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:267001
+#: ../ubiquity.templates:268001
 msgid "Erase everything and reinstall"
 msgstr "Изчисти всичко и преинсталирай"
 
@@ -1856,7 +1904,7 @@ msgstr "Изчисти всичко и преинсталирай"
 #. Description
 #. OS is a variable substituted into this string, and may be 'Windows 7'
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:267001
+#: ../ubiquity.templates:268001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your "
 "programs, documents, photos, music, and other files in both ${OS} and "
@@ -1868,13 +1916,13 @@ msgstr ""
 #. Type: text
 #. Description
 #. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
-#: ../ubiquity.templates:268001
+#: ../ubiquity.templates:269001
 msgid "Reinstall ${CURDISTRO}"
 msgstr "Преинсталирай ${CURDISTRO}"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:268001
+#: ../ubiquity.templates:269001
 msgid ""
 "Documents, music, and other personal files will be kept. Installed software "
 "and system-wide settings will be cleared."
@@ -1882,7 +1930,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:269001
+#: ../ubiquity.templates:270001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your "
 "programs, documents, photos, music, and any other files in all operating "
@@ -1895,14 +1943,14 @@ msgstr ""
 #. Type: text
 #. Description
 #. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
-#: ../ubiquity.templates:270001
+#: ../ubiquity.templates:271001
 msgid "Install ${DISTRO} alongside them"
 msgstr "Инсталирай ${DISTRO} заедно с тях"
 
 #. Type: text
 #. Description
 #. OS is a variable substituted into this string, and may be 'Windows 7'
-#: ../ubiquity.templates:271001
+#: ../ubiquity.templates:272001
 msgid "This computer currently has ${OS} on it. What would you like to do?"
 msgstr ""
 "В момента на този компютър има инсталирана операционна система ${OS}. Какво "
@@ -1912,7 +1960,7 @@ msgstr ""
 #. Description
 #. OS1 is a variable substituted into this string, and may be 'Windows 7'
 #. OS2 is a variable substituted into this string, and may be 'Mac OS X'
-#: ../ubiquity.templates:272001
+#: ../ubiquity.templates:273001
 msgid ""
 "This computer currently has ${OS1} and ${OS2} on it. What would you like to "
 "do?"
@@ -1921,7 +1969,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:273001
+#: ../ubiquity.templates:274001
 msgid ""
 "This computer currently has multiple operating systems on it. What would you "
 "like to do?"
@@ -1931,7 +1979,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:274001
+#: ../ubiquity.templates:275001
 msgid ""
 "This computer currently has no detected operating systems. What would you "
 "like to do?"
@@ -1941,37 +1989,37 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:275001
+#: ../ubiquity.templates:276001
 msgid "Before:"
 msgstr "Преди:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:276001
+#: ../ubiquity.templates:277001
 msgid "After:"
 msgstr "След:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:277001
+#: ../ubiquity.templates:278001
 msgid "Encrypt the new ${RELEASE} installation for security"
 msgstr "Криптирай новото инсталиране на ${RELEASE} с цел за безопасност"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:278001
+#: ../ubiquity.templates:279001
 msgid "You will choose a security key in the next step."
 msgstr "Вие ще изберете ключът за защита при следващата стъпка."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:279001
+#: ../ubiquity.templates:280001
 msgid "Use LVM with the new ${RELEASE} installation"
 msgstr "Използвай LVM при новото инсталиране на ${RELEASE}"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:280001
+#: ../ubiquity.templates:281001
 msgid ""
 "This will set up Logical Volume Management. It allows taking snapshots and "
 "easier partition resizing."
@@ -1982,13 +2030,13 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:281001
+#: ../ubiquity.templates:282001
 msgid "Erase disk and use ZFS"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:282001
+#: ../ubiquity.templates:283001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your files "
 "on all operating systems."
@@ -1996,13 +2044,13 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:284001
+#: ../ubiquity.templates:285001
 msgid "Advanced Features"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:285001
+#: ../ubiquity.templates:286001
 msgid "None"
 msgstr ""
 
@@ -2010,55 +2058,55 @@ msgstr ""
 #. Description
 #. Type: text
 #. Description
-#: ../ubiquity.templates:286001 ../ubiquity.templates:288001
+#: ../ubiquity.templates:287001 ../ubiquity.templates:289001
 msgid "None selected"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:287001
+#: ../ubiquity.templates:288001
 msgid "Advanced features..."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:289001
+#: ../ubiquity.templates:290001
 msgid "LVM selected"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:290001
+#: ../ubiquity.templates:291001
 msgid "LVM and encryption selected"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:291001
+#: ../ubiquity.templates:292001
 msgid "ZFS selected"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:292001
+#: ../ubiquity.templates:293001
 msgid "ZFS and encryption selected"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:293001
+#: ../ubiquity.templates:294001
 msgid "Confirm the security key:"
 msgstr "Потвърдете ключа за защита:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:294001
+#: ../ubiquity.templates:295001
 msgid "Choose a security key:"
 msgstr "Изберете ключ за защита:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:295001
+#: ../ubiquity.templates:296001
 msgid ""
 "Disk encryption protects your files in case you lose your computer. It "
 "requires you to enter a security key each time the computer starts up."
@@ -2068,13 +2116,13 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:296001
+#: ../ubiquity.templates:297001
 msgid "Any files outside of ${RELEASE} will not be encrypted."
 msgstr "Всички файлове извън ${RELEASE} няма да бъдат криптирани."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:297001
+#: ../ubiquity.templates:298001
 msgid ""
 "<span foreground=\"darkred\">Warning:</span> If you lose this security key, "
 "all data will be lost. If you need to, write down your key and keep it in a "
@@ -2086,61 +2134,61 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:298001
+#: ../ubiquity.templates:299001
 msgid "For more security:"
 msgstr "За допълнителна сигурност:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:299001
+#: ../ubiquity.templates:300001
 msgid "Overwrite empty disk space"
 msgstr "Презаписване на празното пространство на диска"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:300001
+#: ../ubiquity.templates:301001
 msgid "The installation may take much longer."
 msgstr "Исталирането може да отнеме доста повече време."
 
 #. Type: text
 #. description
-#: ../ubiquity.templates:301001
+#: ../ubiquity.templates:302001
 msgid "LVM..."
 msgstr "LVM..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:302001
+#: ../ubiquity.templates:303001
 msgid "Volume groups:"
 msgstr "Групи от томове:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:303001
+#: ../ubiquity.templates:304001
 msgid "Encryption Options"
 msgstr "Настройки на криптирането"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:304001
+#: ../ubiquity.templates:305001
 msgid "Physical volumes:"
 msgstr "Физически томове:"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:306001
+#: ../ubiquity.templates:307001
 msgid "Encrypt this partition (LUKS)"
 msgstr "Криптиране на този раздел (LUKS)"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:307001
+#: ../ubiquity.templates:308001
 msgid "MB"
 msgstr "МБ"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:308001
+#: ../ubiquity.templates:309001
 msgid ""
 "Logical Volume Management (LVM) lets ${RELEASE} treat multiple physical "
 "volumes as a single volume."
@@ -2150,35 +2198,35 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:309001
+#: ../ubiquity.templates:310001
 msgid "Logical Volume Management"
 msgstr "Управление на логически дялове"
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:310001
+#: ../ubiquity.templates:311001
 msgid "Encryption options..."
 msgstr "Параметри за криптиране..."
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:311001
+#: ../ubiquity.templates:312001
 msgid "UEFI Secure Boot"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:312001
+#: ../ubiquity.templates:313001
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
-"which for this system includes hardware drivers for graphics and/or wi-fi "
+"which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:312001
+#: ../ubiquity.templates:313001
 msgid ""
 "After installation completes, Ubuntu will assist you in configuring UEFI "
 "Secure Boot. To ensure that this change is being made by you as an "
@@ -2188,7 +2236,7 @@ msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:312001
+#: ../ubiquity.templates:313001
 msgid ""
 "<span foreground=\"darkred\">Warning</span>: If you choose not to install "
 "these drivers, or if you proceed but do not confirm the password upon "
@@ -2198,105 +2246,184 @@ msgstr ""
 
 #. Type: password
 #. Description
-#: ../ubiquity.templates:313001
+#: ../ubiquity.templates:314001
 msgid "SecureBoot key for MokPW"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:314001
+#: ../ubiquity.templates:315001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
 msgstr ""
 
 #. Type: password
 #. Description
-#: ../ubiquity.templates:315001
+#: ../ubiquity.templates:316001
 msgid "Key to secure the keystore on ZFS installations"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:316001
+#: ../ubiquity.templates:317001
 msgid "Authenticate against a directory"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:317001
+#: ../ubiquity.templates:318001
 msgid "Active Directory domain name"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:318001
+#: ../ubiquity.templates:319001
 msgid "Administrator to join the domain"
 msgstr ""
 
 #. Type: password
 #. Description
-#: ../ubiquity.templates:319001
+#: ../ubiquity.templates:320001
 msgid "Administrator password to join the domain"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:320001
+#: ../ubiquity.templates:321001
 msgid "Use Active Directory"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:321001
+#: ../ubiquity.templates:322001
 msgid " You'll enter domain and other details in the next step."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:322001
+#: ../ubiquity.templates:323001
 msgid "Domain:"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:323001
+#: ../ubiquity.templates:324001
 msgid "You must enter a domain name"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:324001
+#: ../ubiquity.templates:325001
 msgid "Test Connection"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:325001
+#: ../ubiquity.templates:326001
 msgid "Domain Administrator:"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:326001
+#: ../ubiquity.templates:327001
 msgid "You must enter a user name"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:328001
+#: ../ubiquity.templates:329001
 msgid "Configure Active Directory"
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:329001
+#: ../ubiquity.templates:330001
 msgid "That name already exists on the network."
 msgstr ""
 
 #. Type: text
 #. Description
-#: ../ubiquity.templates:330001
+#: ../ubiquity.templates:331001
 msgid "Failed to connect to domain."
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:332001
+msgid "Enable recovery key:"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:333001
+msgid "Recovery key:"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:334001
+#, fuzzy
+#| msgid "Confirm the security key:"
+msgid "Confirm recovery key:"
+msgstr "Потвърдете ключа за защита:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:335001
+msgid "Display recovery key:"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:336001
+msgid ""
+"A recovery key is generated and will be temporarily saved on the live "
+"system. You can select an alternate location. Save this file and keep it in "
+"a safe place elsewhere before rebooting."
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:337001
+msgid "Location:"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:338001
+msgid "It is not recommended to store the key on a non removable device."
+msgstr ""
+
+#. Type: password
+#. Description
+#: ../ubiquity.templates:339001
+msgid "Crypto key for LUKS + LVM"
+msgstr ""
+
+#. Type: password
+#. Description
+#: ../ubiquity.templates:340001
+msgid "Recovery key for LUKS + LVM"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:341001
+#, fuzzy
+#| msgid "Confirm the security key:"
+msgid "Count not save recovery key:"
+msgstr "Потвърдете ключа за защита:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:341001
+msgid "${ERRORMSG}"
+msgstr ""
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:342001
+msgid "Enter recovery key filename"
 msgstr ""
 
 #. Type: title
@@ -2362,3 +2489,6 @@ msgstr ""
 #: ../oem-config.templates:3001
 msgid "Removing packages"
 msgstr "Премахване на пакети"
+
+#~ msgid "Software selection"
+#~ msgstr "Избор на софтуер"
