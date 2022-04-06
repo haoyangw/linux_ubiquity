@@ -1,13 +1,15 @@
-ubiquity (22.04.12) UNRELEASED; urgency=medium
+ubiquity (22.04.12) jammy; urgency=medium
 
   [ Gunnar Hjalmarsson ]
-  * Update the localechooser subtree from 2.89ubuntu3 
+  * Update the localechooser subtree from 2.89ubuntu3
     (lp: #1943768, #1966530)
+  * Automatic update of included source packages: localechooser
+    2.89ubuntu3.
 
   [ Dimitri John Ledkov ]
   * Switch kernel flavours [oem|hwe]-20.04 to [oem|hwe]-22.04.
 
- -- Sebastien Bacher <seb128@ubuntu.com>  Wed, 06 Apr 2022 10:37:03 +0200
+ -- Dimitri John Ledkov <dimitri.ledkov@canonical.com>  Wed, 06 Apr 2022 15:12:50 +0100
 
 ubiquity (22.04.11) jammy; urgency=medium
 
