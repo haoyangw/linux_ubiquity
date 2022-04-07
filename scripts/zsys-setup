@@ -573,7 +573,7 @@ EOF
 	echo "I: Marking ZFS utilities to be kept in the target system"
 	apt-install zfsutils-linux 2>/dev/null
 	apt-install zfs-initramfs 2>/dev/null
-	apt-install zsys 2>/dev/null
+	# apt-install zsys 2>/dev/null
 	apt-install cryptsetup 2>/dev/null
 	apt-install cryptsetup-initramfs 2>/dev/null
 
