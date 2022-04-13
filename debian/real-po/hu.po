@@ -7,24 +7,22 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2021-08-05 12:18+0000\n"
-"Last-Translator: Richard Somlói <ricsipontaz@gmail.com>\n"
-"Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
-"org>\n"
-"Language: \n"
+"PO-Revision-Date: 2022-03-29 09:29+0000\n"
+"Last-Translator: Úr Balázs <balazs@urbalazs.hu>\n"
+"Language-Team: Debian L10n Hungarian <debian-l10n-"
+"hungarian@lists.debian.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: \n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Felhasználó létrehozása…"
+msgstr "Ubuntu illesztőprogramok előkészítése…"
 
 #. Type: text
 #. Description
@@ -222,7 +220,8 @@ msgstr "Kisbetűvel kell kezdődnie."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Csak kisbetűket, számjegyeket, kötőjeleket és aláhúzásokat tartalmazhat."
 
@@ -1074,12 +1073,12 @@ msgstr "A következő csomagok törött állapotban vannak:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Ezt egy régi telepítő-lemezkép használata, vagy a fenti csomagok egyikének "
 "hibája okozhatja. További részletek a /var/log/syslog fájlban találhatók. A "
@@ -1156,24 +1155,19 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "Hiba a LUKS helyreállítási kulcs beállításakor"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"A hálózati beállítások másolása meghiúsult. A telepítés folytatódik, azonban "
-"elképzelhető, hogy a hálózati beállításait újra meg kell adnia a telepített "
-"rendszernek."
+"Hiba történt a helyreállítási kulcs beállításakor. A telepítés folytatódik, "
+"de előfordulhat, hogy kézzel kell hozzáadnia a helyreállítási kulcsot a "
+"telepített rendszeren az alábbi paranccsal:"
 
 #. Type: error
 #. Description
@@ -1220,12 +1214,14 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:168001
 msgid "Please close any applications using these mount points."
-msgstr "Zárjon be minden, a kérdéses csatolási pontokat használó alkalmazást."
+msgstr ""
+"Zárjon be minden, a kérdéses csatolási pontokat használó alkalmazást."
 
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Kívánja, hogy a telepítő újra megpróbálja leválasztani ezeket a partíciókat?"
 
@@ -1441,19 +1437,14 @@ msgstr "Frissítések és egyéb szoftverek"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"A számítógép Wi-Fi hálózathoz csatlakoztatása lehetővé teszi harmadik féltől "
-"származó szoftverek telepítését, frissítések letöltését, az időzóna "
-"automatikus felismerését és a teljes nyelvi támogatás telepítését."
+"A számítógép Wi-Fi-hálózathoz való csatlakoztatása lehetővé teszi harmadik "
+"féltől származó szoftverek telepítését, frissítések letöltését, az időzóna "
+"automatikus felismerését és a nyelv teljes körű támogatásának telepítését."
 
 #. Type: text
 #. Description
@@ -1472,10 +1463,8 @@ msgstr "Jelszó megjelenítése"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Most nem szeretnék Wi-Fi hálózathoz kapcsolódni"
+msgstr "Most nem szeretnék kapcsolódni Wi-Fi-hálózathoz"
 
 #. Type: text
 #. Description
@@ -1574,13 +1563,13 @@ msgstr "RST kikapcsolása"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Ezen a számítógépen aktív az Intel RST (Rapid Storage Technology) funkció. "
 "Az Ubuntu telepítése előtt kérjük kapcsolja ki. Útmutatásért nyissa meg ezt "
-"az oldalt telefonon vagy más eszközön: <a href=\"https://help.ubuntu.com/rst"
-"\"> help.ubuntu.com/rst </a>"
+"az oldalt telefonon vagy más eszközön: <a "
+"href=\"https://help.ubuntu.com/rst\"> help.ubuntu.com/rst </a>"
 
 #. Type: text
 #. Description
@@ -1594,13 +1583,13 @@ msgstr "BitLocker kikapcsolása"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Ezen a számítógépen engedélyezve van a Windows BitLocker titkosítás. Az "
 "Ubuntu telepítése előtt kérjük kapcsolja ki. Útmutatásért nyissa meg ezt az "
-"oldalt telefonon vagy más eszközön: <a href=\"https://help.ubuntu.com/"
-"bitlocker\"> help.ubuntu.com/bitlocker </a>"
+"oldalt telefonon vagy más eszközön: <a "
+"href=\"https://help.ubuntu.com/bitlocker\"> help.ubuntu.com/bitlocker </a>"
 
 #. Type: text
 #. Description
@@ -1975,7 +1964,8 @@ msgstr "Ezen a számítógépen jelenleg ${OS} van. Mi történjen vele?"
 msgid ""
 "This computer currently has ${OS1} and ${OS2} on it. What would you like to "
 "do?"
-msgstr "Ezen a számítógépen jelenleg ${OS1} és ${OS2} van. Mi történjen velük?"
+msgstr ""
+"Ezen a számítógépen jelenleg ${OS1} és ${OS2} van. Mi történjen velük?"
 
 #. Type: text
 #. Description
@@ -2227,23 +2217,18 @@ msgstr "UEFI biztonságos rendszerindítás"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"A telepítés részeként engedélyezte a harmadik féltől származó szoftverek "
-"használatát, amelyek ehhez a rendszerhez tartalmaznak grafikai és / vagy wi-"
-"fi hardver illesztőprogramokat. A rendszerben az UEFI Secure Boot is "
-"engedélyezve van. Az UEFI Secure Boot-ot konfigurálni kell ezen harmadik fél "
-"illesztőprogramjainak használatához."
+"Ön úgy döntött, hogy a telepítés részeként engedélyezi a harmadik féltől "
+"származó szoftvereket, amelyek ehhez a rendszerhez grafikus és/vagy Wi-Fi "
+"hardverhez tartozó hardver-illesztőprogramokat tartalmaznak. A rendszerén az "
+"UEFI biztonságos indítás is engedélyezve van. Az UEFI biztonságos indítást "
+"úgy kell beállítani, hogy lehetővé tegye a harmadik féltől származó "
+"illesztőprogramok használatát."
 
 #. Type: text
 #. Description
@@ -2297,7 +2282,7 @@ msgstr "ZFS telepítéseknél használt kulcstárhoz tartozó kulcs"
 #. Description
 #: ../ubiquity.templates:317001
 msgid "Authenticate against a directory"
-msgstr ""
+msgstr "Hitelesítés egy könyvtárral"
 
 #. Type: text
 #. Description
@@ -2382,27 +2367,25 @@ msgstr "Nem sikerült csatlakozni a tartományhoz."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Helyreállítási kulcs engedélyezése:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Helyreállítási kulcs:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "A biztonsági kulcs megerősítése:"
+msgstr "Helyreállítási kulcs megerősítése:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Helyreállítási kulcs megjelenítése:"
 
 #. Type: text
 #. Description
@@ -2412,50 +2395,51 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Egy helyreállítási kulcs lesz előállítva, amely átmenetileg az éles "
+"rendszeren lesz elmentve. Kiválaszthat egy másik helyet is. Az újraindítás "
+"előtt mentse el ezt a fájlt, és tartsa valamilyen más biztonságos helyen."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Hely:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
-msgstr ""
+msgstr "Nem ajánlott a kulcsot egy nem cserélhető eszközön tartani."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "A LUKS + LVM titkosítási kulcsa"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "A LUKS + LVM helyreállítási kulcsa"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "A biztonsági kulcs megerősítése:"
+msgstr "Nem sikerült elmenteni a helyreállítási kulcsot:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Adja meg a helyreállítási kulcs fájlnevét"
 
 #. Type: title
 #. Description
@@ -2523,3 +2507,27 @@ msgstr "Csomagok eltávolítása"
 
 #~ msgid "Software selection"
 #~ msgstr "Csomagok kiválasztása"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "A számítógép Wi-Fi hálózathoz csatlakoztatása lehetővé teszi harmadik féltől "
+#~ "származó szoftverek telepítését, frissítések letöltését, az időzóna "
+#~ "automatikus felismerését és a teljes nyelvi támogatás telepítését."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Most nem szeretnék Wi-Fi hálózathoz kapcsolódni"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "A telepítés részeként engedélyezte a harmadik féltől származó szoftverek "
+#~ "használatát, amelyek ehhez a rendszerhez tartalmaznak grafikai és / vagy wi-"
+#~ "fi hardver illesztőprogramokat. A rendszerben az UEFI Secure Boot is "
+#~ "engedélyezve van. Az UEFI Secure Boot-ot konfigurálni kell ezen harmadik fél "
+#~ "illesztőprogramjainak használatához."

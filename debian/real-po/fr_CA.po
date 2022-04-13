@@ -11,20 +11,18 @@ msgstr ""
 "PO-Revision-Date: 2020-11-16 20:08+0000\n"
 "Last-Translator: AO <Unknown>\n"
 "Language-Team: French (Canada) <fr_CA@li.org>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: \n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Création de l’utilisateur…"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -122,17 +120,17 @@ msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
 msgstr ""
-"Si vous le souhaitez, vous pouvez consulter lire les <a href=\"release-notes"
-"\">notes de version</a> ou  <a href=\"update\">mettre à jour ce programme "
-"d’installation</a>."
+"Si vous le souhaitez, vous pouvez consulter lire les <a href=\"release-"
+"notes\">notes de version</a> ou  <a href=\"update\">mettre à jour ce "
+"programme d’installation</a>."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:15001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
 msgstr ""
-"Si vous le souhaitez, vous pouvez consulter les <a href=\"release-notes"
-"\">notes de version</a>."
+"Si vous le souhaitez, vous pouvez consulter les <a href=\"release-"
+"notes\">notes de version</a>."
 
 #. Type: text
 #. Description
@@ -227,7 +225,8 @@ msgstr "Doit commencer par une lettre minuscule."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Ne peut comprendre que des lettres minuscules, des chiffres, des tirets et "
 "des traits de soulignement."
@@ -1088,12 +1087,12 @@ msgstr "Les paquets suivants sont brisés :"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Ceci peut être causé par l'utilisation d'une ancienne image de l'installeur, "
 "ou par à un bogue dans certains paquets listés ci-dessus. De plus amples "
@@ -1175,19 +1174,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Une erreur est survenue lors de la copie de la configuration du réseau. "
-"L’installation va continuer mais la configuration du réseau devra être "
-"refaite sur le système installé."
 
 #. Type: error
 #. Description
@@ -1239,7 +1230,8 @@ msgstr "Veuillez fermer toute application utilisant ces points de montage."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Souhaitez-vous que le programme d’installation ressaie de démonter ces "
 "partitions?"
@@ -1460,20 +1452,11 @@ msgstr "Mises à jour et autres logiciels"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Connecter cet ordinateur à un réseau Wi-Fi vous permet d’installer des "
-"logiciels tiers, de télécharger des mises à jour, de détecter "
-"automatiquement votre fuseau horaire et d’installer la prise en charge "
-"complète de votre langue."
 
 #. Type: text
 #. Description
@@ -1492,10 +1475,8 @@ msgstr "Afficher le mot de passe"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Je ne veux pas me connecter tout de suite à un réseau Wi-Fi"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1529,8 +1510,8 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%d partitions plus petites sont cachées. Utiliser <a href="
-"\"\">l’outil avancé de partitionnement</a> pour plus de contrôle</small>"
+"<small>%d partitions plus petites sont cachées. Utiliser <a "
+"href=\"\">l’outil avancé de partitionnement</a> pour plus de contrôle</small>"
 
 #. Type: text
 #. Description
@@ -1595,8 +1576,8 @@ msgstr "Désactiver RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Cet ordinateur utilise RST (technologie de stockage rapide d’Intel). Vous "
 "devez désactiver RST avant d’installer Ubuntu. Pour obtenir des "
@@ -1615,8 +1596,8 @@ msgstr "Désactiver BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Cet ordinateur utilise le chiffrement BitLocker de Windows. Vous devez "
 "désactiver BitLocker dans Windows avant d'installer Ubuntu. Pour obtenir des "
@@ -2036,7 +2017,8 @@ msgstr "Après :"
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Encrypt the new ${RELEASE} installation for security"
-msgstr "Chiffrer la nouvelle installation de ${RELEASE} pour plus de sécurité"
+msgstr ""
+"Chiffrer la nouvelle installation de ${RELEASE} pour plus de sécurité"
 
 #. Type: text
 #. Description
@@ -2250,22 +2232,12 @@ msgstr "Amorçage sécurisé UEFI « Secure Boot »"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Vous avez choisi d’installer des logiciels tiers, ce qui pour ce système "
-"comprend des pilotes de périphériques graphiques ou Wi-Fi. Le démarrage "
-"sécurisé UEFI est aussi activé sur votre système. Le démarrage sécurisé UEFI "
-"doit être configuré pour permettre l’utilisation de ces pilotes tiers."
 
 #. Type: text
 #. Description
@@ -2415,10 +2387,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Confirmer la clef de sécurité :"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2462,10 +2432,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Confirmer la clef de sécurité :"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2546,3 +2514,27 @@ msgstr "Suppression des paquets"
 
 #~ msgid "Software selection"
 #~ msgstr "Choix des logiciels"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Connecter cet ordinateur à un réseau Wi-Fi vous permet d’installer des "
+#~ "logiciels tiers, de télécharger des mises à jour, de détecter "
+#~ "automatiquement votre fuseau horaire et d’installer la prise en charge "
+#~ "complète de votre langue."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Je ne veux pas me connecter tout de suite à un réseau Wi-Fi"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Vous avez choisi d’installer des logiciels tiers, ce qui pour ce système "
+#~ "comprend des pilotes de périphériques graphiques ou Wi-Fi. Le démarrage "
+#~ "sécurisé UEFI est aussi activé sur votre système. Le démarrage sécurisé UEFI "
+#~ "doit être configuré pour permettre l’utilisation de ces pilotes tiers."

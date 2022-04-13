@@ -7,23 +7,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2021-03-30 11:14+0000\n"
-"Last-Translator: Jaume Villalba <javs@tinet.cat>\n"
+"PO-Revision-Date: 2022-03-30 10:05+0000\n"
+"Last-Translator: Walter Garcia-Fontes <walter.garcia@upf.edu>\n"
 "Language-Team: Catalan\n"
-"Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: ca\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "S'està creant un usuari..."
+msgstr "S'està preparant ubuntu-drivers"
 
 #. Type: text
 #. Description
@@ -221,7 +219,8 @@ msgstr "Ha de començar amb una lletra en minúscula."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Pot contenir lletres en minúscula, xifres, guionets i caràcters de "
 "subratllat."
@@ -300,7 +299,8 @@ msgstr "No pot començar ni acabar amb un guionet."
 #. Description
 #: ../ubiquity.templates:42001
 msgid "May not start or end with a dot, or contain the sequence \"..\"."
-msgstr "No pot començar ni acabar amb un punt, ni contenir la seqüència «..»."
+msgstr ""
+"No pot començar ni acabar amb un punt, ni contenir la seqüència «..»."
 
 #. Type: text
 #. Description
@@ -1076,12 +1076,12 @@ msgstr "Els paquets següents estan en un estat trencat:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Això pot ser degut al fet que s'estigui utilitzant una imatge d'instal·lació "
 "vella, o bé a un error en algun dels paquets llistats aquí sobre. Podeu "
@@ -1143,7 +1143,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:152001
 msgid "Error configuring connection to Active Directory"
-msgstr "S'ha produït un error en configurar la connexió amb el directori actiu"
+msgstr ""
+"S'ha produït un error en configurar la connexió amb el directori actiu"
 
 #. Type: error
 #. Description
@@ -1153,37 +1154,32 @@ msgid ""
 "up and running, visit help.ubuntu.com/activedirectory for help."
 msgstr ""
 "En aquest moment no es pot configurar el directori actiu. Per obtenir ajuda, "
-"visiteu la següent pàgina quan el sistema estigui en funcionament: help."
-"ubuntu.com/activedirectory"
+"visiteu la següent pàgina quan el sistema estigui en funcionament: "
+"help.ubuntu.com/activedirectory"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "S'ha produït un error que s'establi la clau de recuperació LUKS"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"S'ha produït un error en copiar els paràmetres de la xarxa. La instal·lació "
-"continuarà, però la xarxa s'haurà de tornar a configurar en el sistema "
-"instal·lat."
+"S'ha produït un error quan s'establia la clau de recuperació. La "
+"instal·lació continuarà, però potser haureu d'afegir manualment la clau de "
+"recuperació en el sistema instal·lat amb l'ordre:"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "cryptsetup luksAddKey device_name"
 
 #. Type: text
 #. Description
@@ -1228,7 +1224,8 @@ msgstr "Tanqueu les aplicacions que emprin aquests punts de muntatge:"
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Voleu que l'instal·lador provi de desmuntar aquestes particions una altra "
 "vegada?"
@@ -1446,19 +1443,15 @@ msgstr "Actualitzacions i altre programari"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Si connecteu aquest ordinador a una xarxa sense fil podreu instal·lar "
-"programari de tercers, baixar actualitzacions, detectar automàticament la "
-"zona horària i instal·lar una compatibilitat completa per al vostre idioma."
+"Si es connecta aquest ordinador a la xarxa Wi-Fi podreu instal·lar "
+"programari de tercers, descarregar actualitzacions, detectar automàticament "
+"la vostra zona horària i instal·lar el suport complet per a la vostra "
+"llengua."
 
 #. Type: text
 #. Description
@@ -1477,10 +1470,8 @@ msgstr "Mostra la contrasenya"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Ara mateix no vull connectar-me a una xarxa sense fils"
+msgstr "No vull connectar a la xarxa Wi-Fi en aquest moment"
 
 #. Type: text
 #. Description
@@ -1514,8 +1505,8 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>Hi ha %d particions més petites ocultes. Utilitzeu l'<a href="
-"\"\">eina de partiment avançada</a> per tenir-ne més control</small>"
+"<small>Hi ha %d particions més petites ocultes. Utilitzeu l'<a "
+"href=\"\">eina de partiment avançada</a> per tenir-ne més control</small>"
 
 #. Type: text
 #. Description
@@ -1558,7 +1549,8 @@ msgstr "Parteix la partició més gran"
 #. Description
 #: ../ubiquity.templates:224001
 msgid "For best results, please ensure that this computer:"
-msgstr "Per obtenir els millors resultats, assegureu-vos que aquest ordinador:"
+msgstr ""
+"Per obtenir els millors resultats, assegureu-vos que aquest ordinador:"
 
 #. Type: text
 #. Description
@@ -1579,14 +1571,14 @@ msgstr "Desactiva la RST."
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Aquest ordinador fa servir Intel RST (tecnologia d'emmagatzematge ràpid). "
 "Haureu de desactivar la RST abans d'instal·lar l'Ubuntu. Per obtenir les "
 "instruccions de com fer-ho, obriu el següent enllaç en un telèfon "
-"intel·ligent o un altre dispositiu:  <a href=\"https://help.ubuntu.com/rst"
-"\">help.ubuntu.com/rst</a>"
+"intel·ligent o un altre dispositiu:  <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1600,14 +1592,14 @@ msgstr "Desactiva el BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Aquest ordinador fa servir el sistema d'encriptació de Windows BitLocker. "
 "Haureu de desactivar el BitLocker a Windows abans d'instal·lar l'Ubuntu. Per "
 "obtenir les instruccions de com fer-ho, obriu el següent enllaç en un "
-"telèfon intel·ligent o un altre dispositiu: <a href=\"https://help.ubuntu."
-"com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+"telèfon intel·ligent o un altre dispositiu: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2238,23 +2230,16 @@ msgstr "Arrencada segura UEFI"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Heu escollit habilitar programari de tercers com a part de la vostra "
-"instaŀlació, que per aquest sistema inclou controladors de maquinari per "
-"gràfiques i/o maquinari de wi-fi. El vostre sistema també té el sistema UEFI "
-"habilitat. El UEFI Secure Boot s'ha de configurar per tal de permetre l'ús "
-"d'aquests controladors de tercers."
+"Heu escollit habilitar programari de tercers a la vostra instal·lació,  cosa "
+"que en aquest sistema inclou controladores per maquinari gràfic o Wi-Fi. El "
+"vostre sistema també té UEFI Secure Boot activat. S'ha de configurar UEFI "
+"Secure Boot per permetre l'ús d'aquests controladors de tercers."
 
 #. Type: text
 #. Description
@@ -2391,27 +2376,25 @@ msgstr "No s'ha pogut connectar al domini."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Habilita la clau de recuperació:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Clau de recuperació:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Confirmeu la clau de seguretat:"
+msgstr "Confirma la clau de recuperació:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Mostra la clau de recuperació:"
 
 #. Type: text
 #. Description
@@ -2421,50 +2404,51 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Es generarà una clau de recuperació i es desarà temporalment al sistema "
+"autònom. Podeu escollir una ubicació alternativa. Deseu aquest fitxer i "
+"manteniu-lo en un altre lloc segur abans de reiniciar."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Ubicació:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
-msgstr ""
+msgstr "No és recomanable arxivar la clau en un dispositiu no removible."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "Clau crypto per a LUKS + LVM"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "Clau de recuperació per a LUKS + LVM"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Confirmeu la clau de seguretat:"
+msgstr "No s'ha pogut desar la clau de recuperació:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Entreu el fitxer de la clau de recuperació"
 
 #. Type: title
 #. Description
@@ -2532,3 +2516,27 @@ msgstr "S'estan suprimint els paquets"
 
 #~ msgid "Software selection"
 #~ msgstr "Selecció de programari"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Si connecteu aquest ordinador a una xarxa sense fil podreu instal·lar "
+#~ "programari de tercers, baixar actualitzacions, detectar automàticament la "
+#~ "zona horària i instal·lar una compatibilitat completa per al vostre idioma."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Ara mateix no vull connectar-me a una xarxa sense fils"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Heu escollit habilitar programari de tercers com a part de la vostra "
+#~ "instaŀlació, que per aquest sistema inclou controladors de maquinari per "
+#~ "gràfiques i/o maquinari de wi-fi. El vostre sistema també té el sistema UEFI "
+#~ "habilitat. El UEFI Secure Boot s'ha de configurar per tal de permetre l'ús "
+#~ "d'aquests controladors de tercers."

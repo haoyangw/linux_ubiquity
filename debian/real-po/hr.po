@@ -7,23 +7,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2020-11-16 20:12+0000\n"
+"PO-Revision-Date: 2022-03-29 12:09+0000\n"
 "Last-Translator: gogo <trebelnik2@gmail.com>\n"
 "Language-Team: Croatian <lokalizacija@linux.hr>\n"
-"Language: hr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: hr\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Stvaranje korisnika..."
+msgstr "Pripremanje ubuntu upravljačkih programa..."
 
 #. Type: text
 #. Description
@@ -135,8 +133,8 @@ msgstr ""
 #: ../ubiquity.templates:16001
 msgid "You may wish to <a href=\"update\">update this installer</a>."
 msgstr ""
-"Možda biste htjeli <a href=\"update\">nadopuniti ovaj instalacijski program</"
-"a>."
+"Možda biste htjeli <a href=\"update\">nadopuniti ovaj instalacijski "
+"program</a>."
 
 #. Type: text
 #. Description
@@ -223,7 +221,8 @@ msgstr "Mora početi malim slovom."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "Smije sadržavati samo mala slova, znamenke, povlake i podvlake."
 
 #. Type: text
@@ -443,7 +442,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:62001
 msgid "Choose a different device to install the bootloader on:"
-msgstr "Odaberite drugi uređaj na kojeg želite instalirati učitača pokretanja:"
+msgstr ""
+"Odaberite drugi uređaj na kojeg želite instalirati učitača pokretanja:"
 
 #. Type: text
 #. Description
@@ -866,8 +866,8 @@ msgid ""
 "lens (cleaning kits are often available from electronics suppliers)."
 msgstr ""
 "Ovo je često posljedica neispravnog CD/DVD medija ili uređaja. Možete "
-"pokušati očistiti CD/DVD, snimiti ga manjom brzinom ili očistiti leće na CD/"
-"DVD uređaju."
+"pokušati očistiti CD/DVD, snimiti ga manjom brzinom ili očistiti leće na "
+"CD/DVD uređaju."
 
 #. Type: error
 #. Description
@@ -1073,20 +1073,20 @@ msgstr "Sljedeći paketi su oštećeni:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Mogući uzrok tome može biti stara slika instalacijskog programa ili greška u "
-"nekim iznad navedenim paketima. Više informacija možete pronaći u /var/log/"
-"syslog. Instalacijska procedura će svejedno pokušati nastaviti, no kasnije "
-"može biti neuspješna, te možda neće moći instalirati ili ukloniti ostale "
-"pakete (možda uključujući samu sebe). Najprije biste trebali provjeriti "
-"postoji li novija inačica vaše instalacijske slike. Ako ne uspijete pronaći "
-"novu inačicu, možete prijaviti problem vašem distributeru."
+"nekim iznad navedenim paketima. Više informacija možete pronaći u "
+"/var/log/syslog. Instalacijska procedura će svejedno pokušati nastaviti, no "
+"kasnije može biti neuspješna, te možda neće moći instalirati ili ukloniti "
+"ostale pakete (možda uključujući samu sebe). Najprije biste trebali "
+"provjeriti postoji li novija inačica vaše instalacijske slike. Ako ne "
+"uspijete pronaći novu inačicu, možete prijaviti problem vašem distributeru."
 
 #. Type: error
 #. Description
@@ -1157,24 +1157,19 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "Greška postavljanja LUKS ključa oporavka"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Greška je nastala pri kopiranju mrežnih postavki.  Instalacija će se "
-"nastaviti, no mrežno podešavanje će morati biti ponovno postavljeno na "
-"instaliranom sustavu."
+"Dogodila se greška pri postavljanju ključa oporavka. Instalacija će se "
+"nastaviti, ali ćete morati ručno dodati ključ oporavka u instalirani sustav "
+"pomoću naredbe:"
 
 #. Type: error
 #. Description
@@ -1226,7 +1221,8 @@ msgstr "Zatvorite aplikacije koje koriste ove točke montiranja."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Želite li da instalacijski program pokuša ponovno odmontirati ove particije?"
 
@@ -1444,19 +1440,14 @@ msgstr "Nadopune i ostali softver"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Povezivanje ovog računala s bežičnom mrežom omogućava instalaciju softvera "
-"treće strane, preuzimanje nadopuna, automatsko prepoznavanje vremenske zone "
-"i instalaciju potpune podrške za vaš jezik."
+"Povezivanje ovog računala s bežičnom mrežom omogućuje vam instalaciju "
+"softvera treće strane, preuzimanje nadopuna, automatsko otkrivanje vremenske "
+"zone i potpune instalacije podrške vešeg jezika."
 
 #. Type: text
 #. Description
@@ -1475,10 +1466,8 @@ msgstr "Prikaži lozinku"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Trenutno se ne želim povezati na bežičnu mrežu"
+msgstr "Trenutno se ne želim povezati s bežičnom mrežom"
 
 #. Type: text
 #. Description
@@ -1522,8 +1511,8 @@ msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>1 manja particija je skrivena. Za veću kontrolu upotrijebite <a href="
-"\"\">alat za napredno particioniranje</a></small>"
+"<small>1 manja particija je skrivena. Za veću kontrolu upotrijebite <a "
+"href=\"\">alat za napredno particioniranje</a></small>"
 
 #. Type: text
 #. Description
@@ -1533,8 +1522,8 @@ msgid ""
 "%d partitions will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"%d particija će biti obrisano, za veću kontrolu upotrijebite <a href="
-"\"\">alat za napredno particioniranje</a>"
+"%d particija će biti obrisano, za veću kontrolu upotrijebite <a "
+"href=\"\">alat za napredno particioniranje</a>"
 
 #. Type: text
 #. Description
@@ -1543,8 +1532,8 @@ msgid ""
 "1 partition will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"1 particija će biti obrisana, za veću kontrolu upotrijebite <a href="
-"\"\">alat za napredno particioniranje</a>"
+"1 particija će biti obrisana, za veću kontrolu upotrijebite <a "
+"href=\"\">alat za napredno particioniranje</a>"
 
 #. Type: text
 #. Description
@@ -1577,13 +1566,13 @@ msgstr "Isključi RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Ovo računalo koristi Intel RST (Rapid Storage Technology). Morate isključiti "
 "RST prije instalacije Ubuntua. Za daljnje upute, otvorite ovu stranicu na "
-"mobilnom telefonu ili na nekom drugom uređaju: <a href=\"https://help.ubuntu."
-"com/rst\">help.ubuntu.com/rst</a>"
+"mobilnom telefonu ili na nekom drugom uređaju: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1597,13 +1586,13 @@ msgstr "Isključi BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Ovo računalo koristi Windows BitLocker šifriranje. Morate isključiti "
 "BitLocker u Windowsima prije instalacije Ubuntua. Za daljnje upute, otvorite "
-"ovu stranicu na mobilnom telefonu ili nekom drugom uređaju: <a href="
-"\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+"ovu stranicu na mobilnom telefonu ili nekom drugom uređaju: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2230,23 +2219,17 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Odabrali ste omogućavanje softvera treće strane kao dijela vaše instalacije, "
-"što za ovaj sustav uključuje upravljačke programe za hardver bežične mreže i/"
-"ili grafike. Vaš sustav isto tako ima UEFI Secure Boot omogućen. UEFI Secure "
-"Boot mora biti podešen kako bi se ti UEFI Secure Boot upravljački programi "
-"treće strane mogli koristiti."
+"Odabrali ste omogućavanje softvera treće strane kao dijela svoje "
+"instalacije, što za ovaj sustav uključuje hardverske upravljačke programe za "
+"grafiku i/ili bežični hardver. Vaš sustav isto tako ima omogućen UEFI Secure "
+"Boot. UEFI Secure Boot mora biti podešen kako bi se mogli koristiti ovi "
+"upravljački programi treće strane."
 
 #. Type: text
 #. Description
@@ -2384,27 +2367,25 @@ msgstr "Neuspjelo povezivanje s domenom."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Omogući ključ oporavka:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Ključ oporavka:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Potvrdi sigurnosni ključ:"
+msgstr "Potvrdi ključ oporavka:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Prikaži ključ oporavka:"
 
 #. Type: text
 #. Description
@@ -2414,38 +2395,39 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Ključ oporavka je stvoren i privremeno će biti spremljen na live sustav. "
+"Možete odabrati i drugu lokaciju spremanja. Spremite ovu datoteku i čuvajte "
+"ju drugdje na sigurnom mjestu prije ponovnog pokretanja."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Lokacija:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
-msgstr ""
+msgstr "Nije preporučljivo spremanje ključa na neprijenosni uređaj."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "Ključ šifriranja za LUKS + ULU"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "Ključ oporavka za LUKS + ULU"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Potvrdi sigurnosni ključ:"
+msgstr "Nemoguće spremanje ključa obnove:"
 
 #. Type: text
 #. Description
@@ -2457,7 +2439,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Upiši naziv datoteke ključa obnove"
 
 #. Type: title
 #. Description
@@ -2522,5 +2504,29 @@ msgstr ""
 msgid "Removing packages"
 msgstr "Uklanjanje paketa"
 
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Trenutno se ne želim povezati na bežičnu mrežu"
+
 #~ msgid "Software selection"
 #~ msgstr "Odabir softvera"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Povezivanje ovog računala s bežičnom mrežom omogućava instalaciju softvera "
+#~ "treće strane, preuzimanje nadopuna, automatsko prepoznavanje vremenske zone "
+#~ "i instalaciju potpune podrške za vaš jezik."
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Odabrali ste omogućavanje softvera treće strane kao dijela vaše instalacije, "
+#~ "što za ovaj sustav uključuje upravljačke programe za hardver bežične mreže "
+#~ "i/ili grafike. Vaš sustav isto tako ima UEFI Secure Boot omogućen. UEFI "
+#~ "Secure Boot mora biti podešen kako bi se ti UEFI Secure Boot upravljački "
+#~ "programi treće strane mogli koristiti."

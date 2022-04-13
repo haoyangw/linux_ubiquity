@@ -7,23 +7,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2020-12-07 14:13+0000\n"
+"PO-Revision-Date: 2022-04-06 15:11+0000\n"
 "Last-Translator: Volkan Gezer <Unknown>\n"
 "Language-Team: Debian L10n Turkish <debian-l10n-turkish@lists.debian.org>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: \n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Kullanıcı oluşturuluyor..."
+msgstr "ubuntu-drivers hazırlanıyor..."
 
 #. Type: text
 #. Description
@@ -120,8 +118,8 @@ msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
 msgstr ""
-"<a href=\"release-notes\">Sürüm notlarını okumak</a> veya <a href=\"update"
-"\">bu kurucuyu güncellemek</a> isteyebilirsiniz."
+"<a href=\"release-notes\">Sürüm notlarını okumak</a> veya <a "
+"href=\"update\">bu kurucuyu güncellemek</a> isteyebilirsiniz."
 
 #. Type: text
 #. Description
@@ -221,7 +219,8 @@ msgstr "Küçük harfle başlamak zorunda."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "Sadece küçük harf, rakam, tire ve alt tire içerebilir."
 
 #. Type: text
@@ -304,7 +303,8 @@ msgstr "Noktayla başlayamaz ya da bitemez veya \"..\" dizilimini içeremez."
 #. Description
 #: ../ubiquity.templates:43001
 msgid "You are running in debugging mode. Do not use a valuable password!"
-msgstr "Hata ayıklama modunda çalışıyorsunuz. Değerli bir parola kullanmayın!"
+msgstr ""
+"Hata ayıklama modunda çalışıyorsunuz. Değerli bir parola kullanmayın!"
 
 #. Type: text
 #. Description
@@ -431,7 +431,8 @@ msgstr "Önyükleyici kurulumu başarısız oldu"
 msgid ""
 "Sorry, an error occurred and it was not possible to install the bootloader "
 "at the specified location."
-msgstr "Üzgünüz, bir hata oluştu ve belirtilen konumda önyükleyici kurulamadı."
+msgstr ""
+"Üzgünüz, bir hata oluştu ve belirtilen konumda önyükleyici kurulamadı."
 
 #. Type: text
 #. Description
@@ -1066,12 +1067,12 @@ msgstr "Aşağıdaki paketler bozuk halde:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Bu, eski bir kurucu kullanmanız veya yukarıda listelenen bazı paketlerdeki "
 "bir hata yüzünden olabilir. Detaylı bilgi, /var/log/syslog dosyasında "
@@ -1148,29 +1149,25 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "LUKS kurtarma anahtarı ayarlamasında hata"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Ağ ayarları kopyalanırken bir hata oluştu. Kurulum devam edecek, fakat ağ "
-"yapılandırmasının kurulu sistemde tekrar ayarlanması gerekecektir."
+"Kurtarma anahtarı ayarlanırken bir hata oluştu. Yükleme devam edecek, fakat "
+"kurtarma anahtarını kurulu sisteme aşağıdaki komutla elle eklemeniz "
+"gerekebilir:"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "cryptsetup luksAddKey cihaz_adi"
 
 #. Type: text
 #. Description
@@ -1216,7 +1213,8 @@ msgstr "Bu bağlama noktalarını kullan uygulamaları lütfen kapatın."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Kurucunun bu bölümlerin bağını yeniden kaldırmasını ister misiniz?"
 
 #. Type: boolean
@@ -1431,19 +1429,14 @@ msgstr "Güncellemeler ve diğer yazılımlar"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Bu bilgisayarı bir kablosuz bağlantı ağına bağlamak, size üçüncü parti "
-"uygulamaları kurma, güncellemeleri indirme, saat diliminizi otomatik olarak "
-"tespit etme ve diliniz için tam kurulum imkânı sağlar."
+"Bu bilgisayarı bir Wi-Fi ağına bağlamak, üçüncü taraf yazılım yüklemenizi, "
+"güncellemeleri indirmenizi, zaman diliminin otomatik olarak algılamasını ve "
+"yerel dil desteğinin tam olarak kurulmasını sağlar."
 
 #. Type: text
 #. Description
@@ -1462,10 +1455,8 @@ msgstr "Parolayı göster"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Şu anda bir kablosuz bağlantı ağına bağlanmak istemiyorum"
+msgstr "Şu anda bir Wi-Fi ağına bağlanmak istemiyorum"
 
 #. Type: text
 #. Description
@@ -1499,8 +1490,8 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%d adet daha küçük bölüm gizlendi, daha fazla kontrol için <a href="
-"\"\">ileri seviye bölümleme aracını</a> kullanınız</small>"
+"<small>%d adet daha küçük bölüm gizlendi, daha fazla kontrol için <a "
+"href=\"\">ileri seviye bölümleme aracını</a> kullanınız</small>"
 
 #. Type: text
 #. Description
@@ -1509,8 +1500,8 @@ msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>1 adet daha küçük bölüm gizlendi, daha fazla kontrol için <a href="
-"\"\">ileri seviye bölümleme aracını</a> kullanınız</small>"
+"<small>1 adet daha küçük bölüm gizlendi, daha fazla kontrol için <a "
+"href=\"\">ileri seviye bölümleme aracını</a> kullanınız</small>"
 
 #. Type: text
 #. Description
@@ -1564,13 +1555,14 @@ msgstr "RST'yi kapat"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Bu bilgisayar Intel RST (Rapid Storage Technology - Hızlı Depolama "
 "Teknolojisi) kullanmaktadır. Ubuntu kurulumundan önce RST'yi kapatmanız "
-"gerekmektedir. Talimatlar için bir telefon veya başka bir cihazdan <a href="
-"\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a> sayfasını açınız."
+"gerekmektedir. Talimatlar için bir telefon veya başka bir cihazdan <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a> sayfasını "
+"açınız."
 
 #. Type: text
 #. Description
@@ -1584,13 +1576,14 @@ msgstr "BitLocker'ı kapat"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Bu bilgisayar Windows BitLocker şifrelemesi kullanmaktadır. Ubuntu "
 "kurulumundan önce Windows'da BitLocker'ı kapatmanız gerekmektedir. "
-"Talimatlar için bir telefon veya başka bir cihazdan <a href=\"https://help."
-"ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a> sayfasını açınız."
+"Talimatlar için bir telefon veya başka bir cihazdan <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a> "
+"sayfasını açınız."
 
 #. Type: text
 #. Description
@@ -1598,7 +1591,8 @@ msgstr ""
 #. RELEASE is a variable substituted into this string, the Ubuntu flavor'
 #: ../ubiquity.templates:230001
 msgid "You need at least ${SIZE} disk space to install ${RELEASE}."
-msgstr "${RELEASE}'yu kurmak için asgari ${SIZE} disk alanına ihtiyacınız var."
+msgstr ""
+"${RELEASE}'yu kurmak için asgari ${SIZE} disk alanına ihtiyacınız var."
 
 #. Type: text
 #. Description
@@ -1697,7 +1691,8 @@ msgstr "Normal kurulum"
 #. Description
 #: ../ubiquity.templates:245001
 msgid "Web browser, utilities, office software, games, and media players."
-msgstr "Web tarayıcısı, araçlar, ofis yazılımı, oyunlar ve medya oynatıcıları."
+msgstr ""
+"Web tarayıcısı, araçlar, ofis yazılımı, oyunlar ve medya oynatıcıları."
 
 #. Type: text
 #. Description
@@ -2222,22 +2217,17 @@ msgstr "UEFI Güvenli Önyükleme"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Grafik ve/veya kablosuz bağlantı için donanım sürücülerinin dahil olduğu "
-"üçüncü parti yazılımları bu kurulum bir parçası olarak seçtiniz. Ayrıca "
-"sisteminizde UEFI Güvenli Önyükleme faal. UEFI Güvenli Önyükleme, bu üçüncü "
-"parti yazılımların kullanılmasına izin verilmesi için ayarlanmalıdır."
+"Bu sistem için grafik ve/veya Wi-Fi donanımı için donanım sürücüleri içeren, "
+"yüklemenizin bir parçası olarak üçüncü taraf yazılımı etkinleştirmeyi "
+"seçtiniz. Sisteminizde ayrıca UEFI Güvenli Önyükleme etkindir. UEFI Güvenli "
+"Önyükleme, bu üçüncü taraf sürücülerin kullanımına izin verecek şekilde "
+"yapılandırılmalıdır."
 
 #. Type: text
 #. Description
@@ -2375,27 +2365,25 @@ msgstr "Alana bağlanılamadı."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Kurtarma anahtarını etkinleştir:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Kurtarma anahtarı:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Güvenlik anahtarını onaylayın:"
+msgstr "Kurtarma anahtarını onayla:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Kurtarma anahtarını göster:"
 
 #. Type: text
 #. Description
@@ -2405,50 +2393,51 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Bir kurtarma anahtarı oluşturulur ve canlı sisteme geçici olarak kaydedilir. "
+"Alternatif bir konum seçebilirsiniz. Bu dosyayı kaydedin ve yeniden "
+"başlatmadan önce başka bir yerde güvenli bir yerde saklayın."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Konum:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
-msgstr ""
+msgstr "Anahtarın çıkarılabilir olmayan bir aygıtta saklanması önerilmez."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "LUKS + LVM için şifreleme anahtarı"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "LUKS + LVM için kurtarma anahtarı"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Güvenlik anahtarını onaylayın:"
+msgstr "Kurtarma anahtarını kaydedilemedi:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Kurtarma anahtarı dosya adını girin"
 
 #. Type: title
 #. Description
@@ -2516,3 +2505,26 @@ msgstr "Paketler kaldırılıyor"
 
 #~ msgid "Software selection"
 #~ msgstr "Yazılım seçimi"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Bu bilgisayarı bir kablosuz bağlantı ağına bağlamak, size üçüncü parti "
+#~ "uygulamaları kurma, güncellemeleri indirme, saat diliminizi otomatik olarak "
+#~ "tespit etme ve diliniz için tam kurulum imkânı sağlar."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Şu anda bir kablosuz bağlantı ağına bağlanmak istemiyorum"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Grafik ve/veya kablosuz bağlantı için donanım sürücülerinin dahil olduğu "
+#~ "üçüncü parti yazılımları bu kurulum bir parçası olarak seçtiniz. Ayrıca "
+#~ "sisteminizde UEFI Güvenli Önyükleme faal. UEFI Güvenli Önyükleme, bu üçüncü "
+#~ "parti yazılımların kullanılmasına izin verilmesi için ayarlanmalıdır."

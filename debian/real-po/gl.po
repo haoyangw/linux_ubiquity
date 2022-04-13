@@ -8,23 +8,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2020-11-16 20:13+0000\n"
+"PO-Revision-Date: 2022-03-31 10:35+0000\n"
 "Last-Translator: Xosé <Unknown>\n"
 "Language-Team: Galician <kde-i18n-doc@kde.org>\n"
-"Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: gl\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Creando o usuario..."
+msgstr "A preparar ubuntu-drivers..."
 
 #. Type: text
 #. Description
@@ -223,7 +221,8 @@ msgstr "Ten que comezar cunha minúscula."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "Só pode conter minúsculas, díxitos, guións e guións baixos."
 
 #. Type: text
@@ -1076,12 +1075,12 @@ msgstr "Os seguintes paquetes están rotos:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Isto pode ser debido a unha imaxe de instalación antiga ou a un erro nalgún "
 "dos paquetes listados arriba. Pode atopar máis detalles en /var/log/syslog. "
@@ -1153,37 +1152,32 @@ msgid ""
 "up and running, visit help.ubuntu.com/activedirectory for help."
 msgstr ""
 "Desculpe, mais non é posíbel configurar Active Diretory neste momento. Unha "
-"vez que o sistema estea en funcionamento, visite help.ubuntu.com/"
-"activedirectory para máis axuda."
+"vez que o sistema estea en funcionamento, visite "
+"help.ubuntu.com/activedirectory para máis axuda."
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "Erro ao definir a clave de recuperación de LUKS"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Produciuse un erro ao copiar a configuración da rede. A instalación "
-"continuará, pero a configuración da rede terá que ser creada de novo no "
-"sistema instalado."
+"Produciuse un erro ao definir a clave de recuperación. A instalación vai "
+"continuar mais pode que haxa que engadir manualmente a clave de recuperación "
+"no sistema instalado coa orde:"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "cryptsetup luksAddKey nome_do_dispositivo"
 
 #. Type: text
 #. Description
@@ -1230,7 +1224,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Desexa que o instalador tente desmontar de novo estas particións?"
 
 #. Type: boolean
@@ -1446,19 +1441,14 @@ msgstr "Actualizacións e outro software"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Ao conectar este equipo a unha rede sen fíos poderá instalar software de "
-"terceiros, descargar anovacións, detectar automaticamente o seu fuso horario "
-"e instalar asistencia completa para o seu idioma."
+"Conectar este computador a unha rede wifi permite instalar software de "
+"terceiros, descargar actualizacións, detectar o fuso horario automaticamente "
+"e instalar o seu idioma completamente."
 
 #. Type: text
 #. Description
@@ -1477,10 +1467,8 @@ msgstr "Mostrar o contrasinal"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Non desexo conectarme a unha rede sen fíos neste momento"
+msgstr "Non me quero conectar a unha rede wifi neste momento"
 
 #. Type: text
 #. Description
@@ -1514,9 +1502,9 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%d particións máis pequenas están ocultas; use a <a href="
-"\"\">ferramenta de particionamento avanzada</a> para ter maior control</"
-"small>"
+"<small>%d particións máis pequenas están ocultas; use a <a "
+"href=\"\">ferramenta de particionamento avanzada</a> para ter maior "
+"control</small>"
 
 #. Type: text
 #. Description
@@ -1580,13 +1568,13 @@ msgstr "Desactivar RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Este computador emprega RST de Intel (Tecnoloxía de Almacenamento Rápido). "
 "Hai que desactivar RST antes de instalar Ubuntu. Para as instrucións, abra "
-"esta páxina nun teléfono ou outro dispositivo: <a href=\"https://help.ubuntu."
-"com/rst\">help.ubuntu.com/rst</a>"
+"esta páxina nun teléfono ou outro dispositivo: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1600,13 +1588,13 @@ msgstr "Desactivar BitLockerEs"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Este computador emprega cifrado con BitLocker de Windows. Hai que desactivar "
 "o BitLocker en Windows antes de instalar Ubuntu. Para as instrucións, abra "
-"esta páxina nun teléfono ou outro dispositivo: <a href=\"https://help.ubuntu."
-"com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+"esta páxina nun teléfono ou outro dispositivo: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2237,22 +2225,16 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Escolleu activar software de terceiros como parte da instalación, o que, "
-"para este sistema, inclúe controladores de hardware para gráficos e/ou "
-"hardware de redes sen fíos. O sistema tamén ten activado Secure Boot de "
-"UEFI. Hai que configurar Secure Boot de UEFI para permitir o uso destes "
+"Escolleu habilitar o software de terceiros como parte da instalación, o que "
+"significa, para este sistema, controladores de hardware para gráficos e/ou "
+"hardware para wifi. O sistema tamén ten activado o Arranque Seguro con UEFI. "
+"Hai que configurar o Arranque Seguro con UEFI para permitir o uso destes "
 "controladores de terceiros."
 
 #. Type: text
@@ -2390,27 +2372,25 @@ msgstr "Non foi posíbel conectarse ao dominio."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Habilitar clave de recuperación:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Clave de recuperación:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Confirme a clave de seguranza:"
+msgstr "Confirme a clave de recuperación:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Mostrar clave de recuperación:"
 
 #. Type: text
 #. Description
@@ -2420,50 +2400,51 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Xérase unha clave de recuperación, que se garda temporalmente no sistema ao "
+"vivo. Pode seleccionar un lugar alternativo. Garde este ficheiro e consérveo "
+"nun lugar seguro noutro sitio antes de reiniciar."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Lugar:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
-msgstr ""
+msgstr "Non se recomenda almacenar a clave nun dispositivo non retirábel."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "Clave criptográfica para LUKS + LVM"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "Clave de recuperación para LUKS + LVM"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Confirme a clave de seguranza:"
+msgstr "Non foi posíbel gardar a clave de recuperación:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Introduza o nome de ficheiro da clave de recuperación"
 
 #. Type: title
 #. Description
@@ -2531,3 +2512,27 @@ msgstr "Eliminando paquetes"
 
 #~ msgid "Software selection"
 #~ msgstr "Selección de programas"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Ao conectar este equipo a unha rede sen fíos poderá instalar software de "
+#~ "terceiros, descargar anovacións, detectar automaticamente o seu fuso horario "
+#~ "e instalar asistencia completa para o seu idioma."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Non desexo conectarme a unha rede sen fíos neste momento"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Escolleu activar software de terceiros como parte da instalación, o que, "
+#~ "para este sistema, inclúe controladores de hardware para gráficos e/ou "
+#~ "hardware de redes sen fíos. O sistema tamén ten activado Secure Boot de "
+#~ "UEFI. Hai que configurar Secure Boot de UEFI para permitir o uso destes "
+#~ "controladores de terceiros."

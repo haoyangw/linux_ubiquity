@@ -7,23 +7,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2021-04-17 15:32+0000\n"
-"Last-Translator: Michael Kotsarinis <mk73628@gmail.com>\n"
+"PO-Revision-Date: 2022-04-12 18:49+0000\n"
+"Last-Translator: Simos Xenitellis  <Unknown>\n"
 "Language-Team: <en@li.org>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: \n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Δημιουργία χρήστη..."
+msgstr "Προετοιμασία του ubuntu-drivers..."
 
 #. Type: text
 #. Description
@@ -122,16 +120,16 @@ msgid ""
 "href=\"update\">update this installer</a>."
 msgstr ""
 "Ίσως θα θέλατε να διαβάσετε τις <a href=\"release-notes\">σημειώσεις "
-"έκδοσης</a> ή να <a href=\"update\">ενημερώσετε το πρόγραμμα εγκατάστασης</"
-"a>."
+"έκδοσης</a> ή να <a href=\"update\">ενημερώσετε το πρόγραμμα "
+"εγκατάστασης</a>."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:15001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
 msgstr ""
-"Ίσως θέλετε να διαβάσετε τις <a href=\"release-notes\">σημειώσεις έκδοσης</"
-"a>."
+"Ίσως θέλετε να διαβάσετε τις <a href=\"release-notes\">σημειώσεις "
+"έκδοσης</a>."
 
 #. Type: text
 #. Description
@@ -213,8 +211,8 @@ msgid ""
 "multiple accounts after installation.&lt;/small&gt;"
 msgstr ""
 "&lt;small&gt;Αν ο υπολογιστής χρησιμοποιείται από περισσότερα από ένα άτομα, "
-"τότε μπορείτε να δημιουργήσετε πολλαπλούς λογαριασμούς μετά την εγκατάταση."
-"&lt;/small&gt;"
+"τότε μπορείτε να δημιουργήσετε πολλαπλούς λογαριασμούς μετά την "
+"εγκατάταση.&lt;/small&gt;"
 
 #. Type: text
 #. Description
@@ -225,7 +223,8 @@ msgstr "Πρέπει να ξεκινά με πεζό γράμμα."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Μπορεί να περιέχει μόνο πεζά γράμματα, αριθμητικά ψηφία, παύλες και κάτω "
 "παύλες."
@@ -1089,12 +1088,12 @@ msgstr "Τα παρακάτω πακέτα είναι κατεστραμμένα
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Αυτό ίσως να οφείλεται στη χρήση παλαιότερης εικόνας του εγκαταστάτη ή σε "
 "σφάλμα σε κάποιο από τα πακέτα που αναφέρονται παραπάνω. Ίσως να υπάρχουν "
@@ -1174,30 +1173,25 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "Σφάλμα στην ρύθμιση του κλειδιού ανάκτησης LUKS"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Εμφανίστηκε σφάλμα κατά την αντιγραφή ρυθμίσεων δικτύου. Η εγκατάσταση θα "
-"συνεχιστεί, αλλά το δίκτυο θα πρέπει να ρυθμιστεί ξανά, στο εγκατεστημένο "
-"σύστημα."
+"Παρουσιάστηκε σφάλμα κατά τη ρύθμιση του κλειδιού ανάκτησης. Η εγκατάσταση "
+"θα συνεχίσει αλλά μπορεί να χρειαστεί να προσθέσετε εσείς το κλειδί "
+"ανάκτησης στο εγκατεστημένο σύστημα με την εντολή:"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "cryptsetup luksAddKey όνομα_συσκευής"
 
 #. Type: text
 #. Description
@@ -1244,7 +1238,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Θα θέλατε ο εγκαταστάτης να προσπαθήσει ξανά να αποπροσαρτήσει τις "
 "συγκεκριμένες κατατμήσεις;"
@@ -1464,20 +1459,15 @@ msgstr "Ενημερώσεις και άλλο λογισμικό"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Η σύνδεση αυτού του υπολογιστή μέσω ασυρμάτου δικτύου (Wi-Fi) σας επιτρέπει "
-"να εγκαταστήσετε λογισμικό τρίτων, να κατεβάσετε ενημερώσεις, να εντοπίσετε "
-"αυτόματα τη χρονική σας ζώνη και να εγκαταστήσετε πλήρη υποστήριξη για τη "
-"γλώσσα σας."
+"Η σύνδεση του υπολογιστή σας σε δίκτυο Wi-Fi επιτρέπει να εγκαταστήσετε "
+"λογισμικό τρίτων, να λάβετε ενημερώσεις λογισμικού, να να επιλεγεί αυτόματα "
+"η ζώνη ώρας και να εγκατασταθεί η πλήρως γλωσσική υποστήριξη για την γλώσσα "
+"σας."
 
 #. Type: text
 #. Description
@@ -1496,10 +1486,8 @@ msgstr "Εμφάνιση κωδικού πρόσβασης"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Δεν θέλω να συνδεθώ σε δίκτυο Wi-Fi αυτήν τη στιγμή."
+msgstr "Δεν θέλω να συνδεθώ τώρα σε δίκτυο Wi-Fi"
 
 #. Type: text
 #. Description
@@ -1533,8 +1521,9 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>Υπάρχουν %d μικρότερες κρυφές κατατμήσεις, χρησιμοποιήστε το <a href="
-"\"\">εργαλείο κατάτμησης για προχωρημένους</a> για περισσότερο έλεγχο</small>"
+"<small>Υπάρχουν %d μικρότερες κρυφές κατατμήσεις, χρησιμοποιήστε το <a "
+"href=\"\">εργαλείο κατάτμησης για προχωρημένους</a> για περισσότερο "
+"έλεγχο</small>"
 
 #. Type: text
 #. Description
@@ -1543,8 +1532,9 @@ msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>Υπάρχει 1 μικρότερη κρυφή κατάτμηση, χρησιμοποιήστε το <a href="
-"\"\">εργαλείο κατάτμησης για προχωρημένους</a> για περισσότερο έλεγχο</small>"
+"<small>Υπάρχει 1 μικρότερη κρυφή κατάτμηση, χρησιμοποιήστε το <a "
+"href=\"\">εργαλείο κατάτμησης για προχωρημένους</a> για περισσότερο "
+"έλεγχο</small>"
 
 #. Type: text
 #. Description
@@ -1598,13 +1588,13 @@ msgstr "Απενεργοποίηση του RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Αυτός ο υπολογιστής χρησιμοποιεί Intel RST (Rapid Storage Technology). "
 "Πρέπει να απενεργοποιήσετε το RST πριν την εγκατάσταση του Ubuntu. Για "
-"οδηγίες, ανοίξτε αυτή τη σελίδα σε κινητό ή άλλη συσκευή : <a href=\"https://"
-"help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
+"οδηγίες, ανοίξτε αυτή τη σελίδα σε κινητό ή άλλη συσκευή : <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1618,13 +1608,13 @@ msgstr "Απενεργοποίηση του BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Αυτός ο υπολογιστής χρησιμοποιεί κρυπτογράφηση Windows BitLocker. Πρέπει να "
 "απενεργοποιήσετε το BitLocker από τα  Windows πριν εγκαταστήσετε το Ubuntu. "
-"Για οδηγίες, ανοίξτε αυτή τη σελίδα σε κινητό ή άλλη συσκευή: <a href="
-"\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+"Για οδηγίες, ανοίξτε αυτή τη σελίδα σε κινητό ή άλλη συσκευή: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2260,23 +2250,17 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Επιλέξατε να ενεργοποιήσετε λογισμικό τρίτων κατασκευαστών κατά την "
-"εγκατάσταση, που για αυτό το σύστημα περιλαμβάνει οδηγούς συσκευών για "
-"κάρτες γραφικών και/ή κάρτες WiFi. Το σύστημά σας έχει ακόμα ενεργό το "
-"Secure Boot UEFI. Το Secure Boot UEFI πρέπει να ρυθμιστεί για να επιτρέψει "
-"τη χρήση αυτών των οδηγών συσκευών από τρίτους κατασκευαστές."
+"Επιλέξατε να ενεργοποιήσετε το λογισμικό τρίτων κατά την εγκατάσταση, που "
+"για αυτό το σύστημα περιλαμβάνει οδηγούς υλικού για την κάρτα γραφικών και/ή "
+"τον προσαρμογέα Wi-Fi. Το σύστημά σας έχει ενεργοποιημένο και το UEFI Secure "
+"Boot. Το UEFI Secure Boot πρέπει να ρυθμιστεί ώστε να επιτραπεί η χρήση των "
+"οδηγών υλικού τρίτων."
 
 #. Type: text
 #. Description
@@ -2416,27 +2400,25 @@ msgstr "Αποτυχία σύνδεσης στον τομέα."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Ενεργοποίηση κλειδιού ανάκτησης:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Κλειδί ανάκτησης:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Επιβεβαίωση κλειδιού ασφαλείας:"
+msgstr "Επιβεβαίωση κλειδιού ανάκτησης:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Εμφάνιση κλειδιού ανάκτησης:"
 
 #. Type: text
 #. Description
@@ -2446,50 +2428,53 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Ένα κλειδί ανάκτησης δημιουργείται και αποθηκεύεται προσωρινά σε αυτό το "
+"σύστημα live. Μπορείτε να επιλέξετε μια εναλλακτική τοποθεσία. Αποθηκεύστε "
+"το αρχείο και διατηρήστε το σε ένα ασφαλές σημείο κάπου αλλού πριν την "
+"επανεκκίνηση."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Τοποθεσία:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
 msgstr ""
+"Δεν συνιστάται να αποθηκεύσεται το κλειδί σε μη-αποσπώμενο αποθηκευτικό μέσο."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "Κλειδί κρυπτογράφησης για LUKS + LVM"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "Κλειδί ανάκτησης για LUKS + LVM"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Επιβεβαίωση κλειδιού ασφαλείας:"
+msgstr "Δεν μπόρεσε να αποθηκευτεί το κλειδί ανάκτησης:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Εισάγετε το όνομα αρχείου για το κλειδί ανάκτησης"
 
 #. Type: title
 #. Description
@@ -2557,3 +2542,28 @@ msgstr "Αφαίρεση πακέτων"
 
 #~ msgid "Software selection"
 #~ msgstr "Επιλογή λογισμικού"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Η σύνδεση αυτού του υπολογιστή μέσω ασυρμάτου δικτύου (Wi-Fi) σας επιτρέπει "
+#~ "να εγκαταστήσετε λογισμικό τρίτων, να κατεβάσετε ενημερώσεις, να εντοπίσετε "
+#~ "αυτόματα τη χρονική σας ζώνη και να εγκαταστήσετε πλήρη υποστήριξη για τη "
+#~ "γλώσσα σας."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Δεν θέλω να συνδεθώ σε δίκτυο Wi-Fi αυτήν τη στιγμή."
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Επιλέξατε να ενεργοποιήσετε λογισμικό τρίτων κατασκευαστών κατά την "
+#~ "εγκατάσταση, που για αυτό το σύστημα περιλαμβάνει οδηγούς συσκευών για "
+#~ "κάρτες γραφικών και/ή κάρτες WiFi. Το σύστημά σας έχει ακόμα ενεργό το "
+#~ "Secure Boot UEFI. Το Secure Boot UEFI πρέπει να ρυθμιστεί για να επιτρέψει "
+#~ "τη χρήση αυτών των οδηγών συσκευών από τρίτους κατασκευαστές."

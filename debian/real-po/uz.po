@@ -8,23 +8,21 @@ msgstr ""
 "Project-Id-Version: ubiquity\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2021-09-17 08:52+0000\n"
-"Last-Translator: Akbarkhon Variskhanov <Unknown>\n"
+"PO-Revision-Date: 2022-03-12 15:11+0000\n"
+"Last-Translator: Umidjon Almasov <umidjon@almasov.uz>\n"
 "Language-Team: Uzbek <uz@li.org>\n"
-"Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: uz\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Foydalanuvchi yaratilmoqda..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -224,7 +222,8 @@ msgstr "Kichik harf bilan boshlanishi shart."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Faqat kichik harflar, raqamlar, chiziqchalar va tagchiziqlardan iborat "
 "boʻlishi mumkin."
@@ -312,7 +311,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:43001
 msgid "You are running in debugging mode. Do not use a valuable password!"
-msgstr "Xatolarni tuzatish rejimida ishlayapsiz. Muhim paroldan foydalanmang!"
+msgstr ""
+"Xatolarni tuzatish rejimida ishlayapsiz. Muhim paroldan foydalanmang!"
 
 #. Type: text
 #. Description
@@ -1080,12 +1080,12 @@ msgstr "Quyidagi paketlar buzuq holatda:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Bu eski oʻrnatgich obrazidan foydalanish tufayli boʻlishi mumkin yoki "
 "yuqorida sanab oʻtilgan baʼzi paketlardagi bir xatolik tufayli bo'lishi "
@@ -1170,19 +1170,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Tarmoq sozlamalari koʻchirilayotganlarida bir xato yuz berdi. Oʻrnatish "
-"davom etadi, biroq tarmoq konfiguratsiyasi oʻrnatilgan tizimda yana "
-"oʻrnatilishi kerak boʻladi."
 
 #. Type: error
 #. Description
@@ -1236,7 +1228,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Oʻrnatgich ushbu boʻlimlarni yana demontaj qilib koʻrishini istaysizmi?"
 
@@ -1382,7 +1375,8 @@ msgstr "Oʻrnatgich yangilanayotganida xatolik"
 #. Description
 #: ../ubiquity.templates:195001
 msgid "The installer encountered an error while trying to update itself:"
-msgstr "Oʻrnatgich oʻzini yangilashga harakat qilayotganida xatoga duch keldi:"
+msgstr ""
+"Oʻrnatgich oʻzini yangilashga harakat qilayotganida xatoga duch keldi:"
 
 #. Type: text
 #. Description
@@ -1453,19 +1447,11 @@ msgstr "Yangilanishlar va boshqa dasturiy taʼminot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Bu kompyuterni wi-fi tarmoqqa ulash uchinchi tomon dasturiy taʼminotini "
-"oʻrnatish, yangilanishlarni yuklab olish, vaqt mintaqangizni avtomatik "
-"aniqlash va tilingiz to'liq qoʻllanishini oʻrnatishga imkon beradi."
 
 #. Type: text
 #. Description
@@ -1519,8 +1505,8 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%d ta kichikroq boʻlim yashirilgan, koʻproq kontrol uchun <a href="
-"\"\">ilgʻor boʻlish vositasi</a>dan foydalaning</small>"
+"<small>%d ta kichikroq boʻlim yashirilgan, koʻproq kontrol uchun <a "
+"href=\"\">ilgʻor boʻlish vositasi</a>dan foydalaning</small>"
 
 #. Type: text
 #. Description
@@ -1529,8 +1515,8 @@ msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>1 kichikroq boʻlim yashirilgan, koʻproq kontrol uchun <a href="
-"\"\">ilgʻor boʻlish vositasi</a>dan foydalaning</small>"
+"<small>1 kichikroq boʻlim yashirilgan, koʻproq kontrol uchun <a "
+"href=\"\">ilgʻor boʻlish vositasi</a>dan foydalaning</small>"
 
 #. Type: text
 #. Description
@@ -1586,8 +1572,8 @@ msgstr "RSTni oʻchirish"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Bu kompyuter Intel RSTdan, yaʼni \"Rapid Storage Technology\"dan "
 "foydalanadi. Ubuntuni oʻrnatishdan oldin RSTni oʻchirishingiz kerak. "
@@ -1606,14 +1592,14 @@ msgstr "BitLockerni oʻchirish"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Ushbu kompyuter “Windows BitLocker” shifrlashdan foydalanadi. Siz Ubuntuni "
 "oʻrnatishdan oldin Windowsdan “BitLocker”ni oʻchirishingiz kerak. "
 "Koʻrsatmalar uchun mana shu sahifani telefoningiz yoka boshqa qurilmangizdan "
-"oching: <a href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/"
-"bitlocker</a>"
+"oching: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -1776,9 +1762,9 @@ msgid ""
 "conventions for your country, fetch updates from sites close to you, and set "
 "the clock to the correct local time."
 msgstr ""
-"Tizim davlatingiz birliklarini to'g'ri ko'rsatishi uchun, sizga yaqinroq "
-"saytlardan yangilanishlarni olish uchun va soatga to'g'ri mahalliy vaqtni "
-"o'rnatish uchun joylashgan manzilingizni tanlang."
+"Tizim davlatingiz uchun mos ko‘rsatish qoidalaridan foydalanishi, sizga "
+"yaqin saytlardan yangilanishlarni olishi va soatni to‘g‘ri mahalliy vaqtga "
+"o‘rnatishi uchun joylashuvingizni tanlang."
 
 #. Type: text
 #. Description
@@ -2260,6 +2246,11 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
+"O'rnatish tugallangandan so'ng, Ubuntu sizga UEFI Secure Bootni sozlashda "
+"yordam beradi. Ushbu o'zgarish tajovuzkor tomonidan emas, balki vakolatli "
+"foydalanuvchi sifatida amalga oshirilayotganiga ishonch hosil qilish uchun "
+"siz hozir parolni tanlashingiz va o'zgartirishni tasdiqlash uchun qayta "
+"ishga tushirilgandan so'ng xuddi shu paroldan foydalanishingiz kerak."
 
 #. Type: text
 #. Description
@@ -2270,6 +2261,11 @@ msgid ""
 "reboot, Ubuntu will still be able to boot on your system but these third-"
 "party drivers will not be available for your hardware."
 msgstr ""
+"<span foreground=\"darkred\">Ogohlantirish</span>: Agar siz ushbu "
+"drayverlarni o'rnatmaslikni tanlasangiz yoki davom etsangiz, lekin qayta "
+"ishga tushirilgandan so'ng parolni tasdiqlamasangiz, Ubuntu hali ham "
+"tizimingizda yuklay oladi, lekin uchinchisi - partiya drayverlari sizning "
+"apparatingiz uchun mavjud bo'lmaydi."
 
 #. Type: password
 #. Description
@@ -2282,7 +2278,8 @@ msgstr "MokPW uchun SecureBoot kaliti"
 #: ../ubiquity.templates:315001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr "#%(partid)s boʻlimi %(parttype)s kabi %(partusage)s uchun ishlatiladi"
+msgstr ""
+"#%(partid)s boʻlimi %(parttype)s kabi %(partusage)s uchun ishlatiladi"
 
 #. Type: password
 #. Description
@@ -2312,7 +2309,7 @@ msgstr "Domenga qoʻshiladigan administrator"
 #. Description
 #: ../ubiquity.templates:320001
 msgid "Administrator password to join the domain"
-msgstr ""
+msgstr "Domenga kirish uchun administrator paroli"
 
 #. Type: text
 #. Description
@@ -2324,7 +2321,7 @@ msgstr "“Active Directory”dan foydalanish"
 #. Description
 #: ../ubiquity.templates:322001
 msgid " You'll enter domain and other details in the next step."
-msgstr ""
+msgstr " Keyingi bosqichda siz domen va boshqa maʼlumotlarni kiritasiz."
 
 #. Type: text
 #. Description
@@ -2389,10 +2386,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Xavfsizlik kalitini tasdiqlang:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2436,10 +2431,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Xavfsizlik kalitini tasdiqlang:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2520,3 +2513,27 @@ msgstr "Paketlarni olib tashlash"
 
 #~ msgid "Software selection"
 #~ msgstr "Dasturiy taʼminot tanlash"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Bu kompyuterni wi-fi tarmoqqa ulash uchinchi tomon dasturiy taʼminotini "
+#~ "oʻrnatish, yangilanishlarni yuklab olish, vaqt mintaqangizni avtomatik "
+#~ "aniqlash va tilingiz to'liq qoʻllanishini oʻrnatishga imkon beradi."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Men hozir Wi-Fi tarmog'iga ulanishni xohlamayman"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Siz oʻrnatishingizning bir qismi sifatida uchinchi tomon dasturiy "
+#~ "taʼminotini yoqishni tanladingiz, u ushbu tizim uchun grafik va/yoki Wi-Fi "
+#~ "uskunasi uchun apparat drayverlarini oʻz ichiga oladi. Tizimda UEFI Secure "
+#~ "Boot ham yoqilgan. UEFI Secure Boot ushbu uchinchi tomon drayverlaridan "
+#~ "foydalanishga ruxsat berish uchun sozlanishi kerak."

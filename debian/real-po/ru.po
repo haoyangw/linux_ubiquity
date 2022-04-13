@@ -10,20 +10,18 @@ msgstr ""
 "PO-Revision-Date: 2021-04-14 05:30+0000\n"
 "Last-Translator: Eugene Roskin <Unknown>\n"
 "Language-Team: Russian <debian-l10n-russian@lists.debian.org>\n"
-"Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: ru\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Создание пользователя..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -222,7 +220,8 @@ msgstr "Должен начинаться со строчной буквы."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Может содержать только строчные буквы, цифры, дефисы и символы подчёркивания."
 
@@ -1072,12 +1071,12 @@ msgstr "Эти пакеты повреждены:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Это могло случиться по причине использования устаревшего установочного "
 "образа или из-за ошибки в некоторых пакетах, перечисленных выше. Более "
@@ -1149,8 +1148,8 @@ msgid ""
 "up and running, visit help.ubuntu.com/activedirectory for help."
 msgstr ""
 "В настоящее время установка Active Directory не может быть произведена. Как "
-"только ваша система загрузится, посетите справочную страницу help.ubuntu.com/"
-"activedirectory."
+"только ваша система загрузится, посетите справочную страницу "
+"help.ubuntu.com/activedirectory."
 
 #. Type: error
 #. Description
@@ -1161,18 +1160,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Произошла ошибка при копировании настроек сети. Установка продолжится, но "
-"сеть придётся настроить ещё раз после установки системы."
 
 #. Type: error
 #. Description
@@ -1224,7 +1216,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Вы хотите, чтобы установщик еще раз попытался отключить эти разделы?"
 
 #. Type: boolean
@@ -1439,19 +1432,11 @@ msgstr "Обновления и другие программы"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Подключение этого компьютера к беспроводной сети позволяет устанавливать "
-"сторонние программы, загружать обновления, автоматически определять часовой "
-"пояс и установить полную поддержку вашего родного языка."
 
 #. Type: text
 #. Description
@@ -1470,10 +1455,8 @@ msgstr "Отображать пароль"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "На данный момент я не хочу подключатся к wifi-сети"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1573,13 +1556,13 @@ msgstr "Выключить RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Данный компьютер использует Intel RST (Rapid Storage Technology). Вам "
 "необходимо выключить RST, перед продолжением установки Ubuntu. Для получения "
-"справки, откройте эту страницу на телефоне или другом устройстве: <a href="
-"\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
+"справки, откройте эту страницу на телефоне или другом устройстве: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1593,8 +1576,8 @@ msgstr "Выключить BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Данный компьютер использует шифрование Windows BitLocker. Вам необходимо "
 "выключить BitLocker в Windows, перед продолжением установки Ubuntu. Для "
@@ -2227,23 +2210,12 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Вы решили включить стороннее программное обеспечение как часть вашей "
-"установки, которая для этой системы включает в себя аппаратные драйверы для "
-"графического и / или аппаратного обеспечения Wi-Fi. В вашей системе также "
-"включена безопасная загрузка UEFI. Безопасную загрузку UEFI необходимо "
-"настроить, чтобы разрешить использование этих сторонних драйверов."
 
 #. Type: text
 #. Description
@@ -2393,10 +2365,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Подтвердите ключ безопасности:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2440,10 +2410,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Подтвердите ключ безопасности:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2523,3 +2491,27 @@ msgstr "Удаление пакетов"
 
 #~ msgid "Software selection"
 #~ msgstr "Выбор программ"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Подключение этого компьютера к беспроводной сети позволяет устанавливать "
+#~ "сторонние программы, загружать обновления, автоматически определять часовой "
+#~ "пояс и установить полную поддержку вашего родного языка."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "На данный момент я не хочу подключатся к wifi-сети"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Вы решили включить стороннее программное обеспечение как часть вашей "
+#~ "установки, которая для этой системы включает в себя аппаратные драйверы для "
+#~ "графического и / или аппаратного обеспечения Wi-Fi. В вашей системе также "
+#~ "включена безопасная загрузка UEFI. Безопасную загрузку UEFI необходимо "
+#~ "настроить, чтобы разрешить использование этих сторонних драйверов."

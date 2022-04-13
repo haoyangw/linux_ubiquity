@@ -10,20 +10,18 @@ msgstr ""
 "PO-Revision-Date: 2020-11-16 20:09+0000\n"
 "Last-Translator: Daniel Nylander <yeager@ubuntu.com>\n"
 "Language-Team: Swedish <debian-l10n-swedish@lists.debian.org>\n"
-"Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: sv\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Skapar användare..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -222,7 +220,8 @@ msgstr "Måste börja med en gemen bokstav."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Får endast innehålla gemena bokstäver, siffror, bindestreck och understreck."
 
@@ -1076,12 +1075,12 @@ msgstr "Följande paket är i ett trasigt tillstånd:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Det här kan bero på användningen av en gammal installationsavbild, eller det "
 "kan bero på ett fel i några av de paket som listas ovan. Mer information kan "
@@ -1164,19 +1163,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Ett fel inträffade vid kopiering av nätverksinställningarna.  Installationen "
-"kommer att fortsätta men nätverkskonfigurationen måste konfigureras igen i "
-"det installerade systemet."
 
 #. Type: error
 #. Description
@@ -1228,7 +1219,8 @@ msgstr "Stäng de program som använder dessa monteringspunkter."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Vill du att installationsprogrammet ska försöka att avmontera dessa "
 "partitioner igen?"
@@ -1449,19 +1441,11 @@ msgstr "Uppdateringar och övriga program"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Anslut denna dator till ett trådlöst nätverk för att tillåta installation av "
-"tredjepartsprogram, hämtning av uppdateringar, automatisk identifiering av "
-"tidszoner samt installation av fullständigt stöd för ditt språk."
 
 #. Type: text
 #. Description
@@ -1480,10 +1464,8 @@ msgstr "Visa lösenord"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Jag vill inte ansluta till ett trådlöst nätverk just nu"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1582,13 +1564,13 @@ msgstr "Slå av RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Den här datorn använder Intel RST (Rapid Storage Technology). Du måste "
 "stänga av RST innan du installerar Ubuntu. För instruktioner, öppna den här "
-"sidan på en telefon eller annan enhet: <a href=\"https://help.ubuntu.com/rst"
-"\"> help.ubuntu.com/rst </a>"
+"sidan på en telefon eller annan enhet: <a "
+"href=\"https://help.ubuntu.com/rst\"> help.ubuntu.com/rst </a>"
 
 #. Type: text
 #. Description
@@ -1602,13 +1584,13 @@ msgstr "Slå av Bitlocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Den här datorn använder Windows BitLocker-kryptering. Du måste stänga av "
 "BitLocker i Windows innan du installerar Ubuntu. För instruktioner, öppna "
-"den här sidan på en telefon eller annan enhet: <a href=\"https://help.ubuntu."
-"com/bitlocker\"> help.ubuntu.com/bitlocker </a>"
+"den här sidan på en telefon eller annan enhet: <a "
+"href=\"https://help.ubuntu.com/bitlocker\"> help.ubuntu.com/bitlocker </a>"
 
 #. Type: text
 #. Description
@@ -2233,23 +2215,12 @@ msgstr "Secure Boot för UEFI"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Du har valt att aktivera mjukvara från tredjepart som en del av din "
-"installation vilket för det här systemet inkluderar hårdvarudrivrutiner för "
-"grafik och/eller wifi-hårdvara. Ditt system har även UEFI Secure Boot "
-"aktiverat. UEFI Secure Boot behöver vara konfigurerat att tillåta användning "
-"av dessa drivrutiner från tredjepart."
 
 #. Type: text
 #. Description
@@ -2399,10 +2370,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Bekräfta säkerhetsnyckeln:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2446,10 +2415,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Bekräfta säkerhetsnyckeln:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2517,9 +2484,9 @@ msgid ""
 "ask the end user various configuration questions the next time it boots."
 msgstr ""
 "När systemet är konfigurerat enligt dina önskemål kan du köra \"oem-config-"
-"prepare\". Det här gör att systemet tar bort den temporära användaren \"oem"
-"\" och ställer några olika konfigurationsfrågor till slutanvändaren nästa "
-"gång systemet startas upp."
+"prepare\". Det här gör att systemet tar bort den temporära användaren "
+"\"oem\" och ställer några olika konfigurationsfrågor till slutanvändaren "
+"nästa gång systemet startas upp."
 
 #. Type: text
 #. Description
@@ -2529,3 +2496,27 @@ msgstr "Tar bort paket"
 
 #~ msgid "Software selection"
 #~ msgstr "Programval"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Anslut denna dator till ett trådlöst nätverk för att tillåta installation av "
+#~ "tredjepartsprogram, hämtning av uppdateringar, automatisk identifiering av "
+#~ "tidszoner samt installation av fullständigt stöd för ditt språk."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Jag vill inte ansluta till ett trådlöst nätverk just nu"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Du har valt att aktivera mjukvara från tredjepart som en del av din "
+#~ "installation vilket för det här systemet inkluderar hårdvarudrivrutiner för "
+#~ "grafik och/eller wifi-hårdvara. Ditt system har även UEFI Secure Boot "
+#~ "aktiverat. UEFI Secure Boot behöver vara konfigurerat att tillåta användning "
+#~ "av dessa drivrutiner från tredjepart."

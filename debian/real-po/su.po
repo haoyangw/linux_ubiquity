@@ -8,23 +8,21 @@ msgstr ""
 "Project-Id-Version: ubiquity\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2021-02-17 03:54+0000\n"
+"PO-Revision-Date: 2022-04-09 07:43+0000\n"
 "Last-Translator: Ilham Nurwansah <ilhamnurwansah@gmail.com>\n"
 "Language-Team: Sundanese <su@li.org>\n"
-"Language: su\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: su\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Nyieun pamaké..."
+msgstr "Nyiapkeun driver ubuntu..."
 
 #. Type: text
 #. Description
@@ -128,7 +126,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:15001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
-msgstr "Anjeun mungkin hanya maca <a href=\"catetan-rulis\">catetan rilis</a>."
+msgstr ""
+"Anjeun mungkin hanya maca <a href=\"catetan-rulis\">catetan rilis</a>."
 
 #. Type: text
 #. Description
@@ -223,7 +222,8 @@ msgstr "Kudu dimimitian ku aksara leutik."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "Ngan meunang maké aksara leutik, angka, setrip, jeung setrip handap."
 
 #. Type: text
@@ -1071,12 +1071,12 @@ msgstr "Pakét ieu anu ruksak:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Ieu mungkin kajadian lantaran maké iméj pamasangan anu geus heubeul, atawa "
 "mungkin baé lantaran aya kutu (bug) dina sawatara pakét anu kadaftarkeun di "
@@ -1155,30 +1155,25 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "Kasalahan ngatur konci ngoméan LUKS"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Aya kasalahan waktu nyalin pangaturan jaringan. Pamasangan bakal "
-"dituluykeun, tapi merenahkeun jaringanana perlu diatur deui engké dina "
-"sistem anu geus dipasangkeun."
+"Aya kasalahan waktu ngatur konci pikeun ngoméan. Pamasangan bakal "
+"diteruskeun, tapi anjeun mungkin kudu konci pikeun ngoméan kalawan manual "
+"dina sisten anu geus dipasang maké paréntah:"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "cryptsetup luksAddKey device_name"
 
 #. Type: text
 #. Description
@@ -1223,7 +1218,8 @@ msgstr "Mangga tutup kabéh aplikasi anu maké titik muat ieu."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Naha anjeun hayang instaler nyobaan pikeun nutupan (unmount) partisi ieu "
 "deui?"
@@ -1442,19 +1438,15 @@ msgstr "Nganyarkeun jeung pakakas lemes séjén"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Nyambungkeun komputer ieu kana jaringan nirkabel ngamungkinkeun anjeun bisa "
-"masangkeun pakakas lemes pihak katilu, ngunjal apdét, mariksa sorangan "
-"wewengkon waktu, jeung masangkeun dukungan gembleng pikeun basa anjeun."
+"Nyambungkeun komputer ieu kana jaringan Wi-Fi ngijinkeun anjeun pikeun "
+"masangkeun pakakas lemes pihak katilu, ngunduh nganyaran (update), otomatis "
+"ngalacak wewengkon waktu anjeun, jeung masangkeun dukungan pinuh pikeun basa "
+"anjeun."
 
 #. Type: text
 #. Description
@@ -1473,10 +1465,8 @@ msgstr "Témbongkeun sandikecap"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Kuring embung nyambungkeun kana jaringan nirkabel ayeuna"
+msgstr "Kuring embung ngambungkeun kana jaringan Wi-Fi ayeuna"
 
 #. Type: text
 #. Description
@@ -1576,13 +1566,13 @@ msgstr "Pareuman RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Komputer ieu maké Intel RST (Rapid Storage Technology). Anjeun perlu "
 "mareuman RST saméméh masangkeun Ubuntu. Pikeun pituduh, buka kaca ieu dina "
-"telepon atawa parabot séjén: <a href=\"https://help.ubuntu.com/rst\">help."
-"ubuntu.com/rst</a>"
+"telepon atawa parabot séjén: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1596,13 +1586,13 @@ msgstr "Pareuman BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Komputer ieu maké énkripsi Windows BitLocker. Anjeun perlu mareuman "
 "BitLocker dina Windows saméméh masangkeun Ubuntu. Pikeun pituduh, buka kaca "
-"ieu dina telepon atawa parabot séjén: <a href=\"https://help.ubuntu.com/"
-"bitlocker\">help.ubuntu.com/bitlocker</a>"
+"ieu dina telepon atawa parabot séjén: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2230,23 +2220,17 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Anjeun geus milih pikeun ngahurungkeun pakakas lemes pihak katilu minangka "
-"bagian tina pamasangan, anu kaasup kana sistem ieu nyaéta driver pakakas "
-"teuas pikeun grafik jeung/atawa pakakas teuas wi-fi. UEFI Secure Boot dina "
-"sistem anjeun ogé geus dihurungkeun. UEFI Secure Boot perlu dikonfigurasi "
-"sangkan bisa maké driver pihak katilu ieu."
+"Anjeun geus milih pikeun ngijinan pakakas lemes pihak katilu minangkan "
+"bagian tina pamasangan anjeun, anu dina sistem ieu bakal nyartakeun driver "
+"pakakas teuas pikeun grafik jeung/atawa pakakas Wi-Fi. Sistem anjeun ogé "
+"ngijinan UEFI Secure Boot. UEFI Secure Boot perlu diatur sangkan ngijinan "
+"pamakéan driver pihak katilu."
 
 #. Type: text
 #. Description
@@ -2386,27 +2370,25 @@ msgstr "Gagal nyambungkeun kana domain."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Aktifkeun konci pikeun ngoméan:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Konci pikeun ngoméan:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Pastikeun konci kaamanan:"
+msgstr "Pastikeun konci pikeun ngoméan:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Témbongkeun konci pikeun ngoméan:"
 
 #. Type: text
 #. Description
@@ -2416,50 +2398,52 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Konci pikeun ngoméan geus dijieun sarta bakal saheulaanan disimpen dina "
+"sistem anu hirup. Anjeun bisa milih tempat séjén. Simpen berks ieu sarta "
+"simpen di tempat aman saméméh ngahurungkeun deui."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Tempat:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
 msgstr ""
+"Teu disarankeun nyimpeun koncina dina pakakas anu teu bisa dipindahtempatkeun"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "Konci kripto pikeun LUKS + LVM"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "Konci ngoméan pikeun LUKS + LVM"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Pastikeun konci kaamanan:"
+msgstr "Itungan teu nyimpen konci pikeun ngoméan:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "Copy text \t ${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Asupkeun ngaran berkas pikeun ngoméan"
 
 #. Type: title
 #. Description
@@ -2527,3 +2511,27 @@ msgstr "Mupus pakét"
 
 #~ msgid "Software selection"
 #~ msgstr "Pamilihan pakakas lemes"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Nyambungkeun komputer ieu kana jaringan nirkabel ngamungkinkeun anjeun bisa "
+#~ "masangkeun pakakas lemes pihak katilu, ngunjal apdét, mariksa sorangan "
+#~ "wewengkon waktu, jeung masangkeun dukungan gembleng pikeun basa anjeun."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Kuring embung nyambungkeun kana jaringan nirkabel ayeuna"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Anjeun geus milih pikeun ngahurungkeun pakakas lemes pihak katilu minangka "
+#~ "bagian tina pamasangan, anu kaasup kana sistem ieu nyaéta driver pakakas "
+#~ "teuas pikeun grafik jeung/atawa pakakas teuas wi-fi. UEFI Secure Boot dina "
+#~ "sistem anjeun ogé geus dihurungkeun. UEFI Secure Boot perlu dikonfigurasi "
+#~ "sangkan bisa maké driver pihak katilu ieu."

@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: ubiquity\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2021-01-26 07:45+0000\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"PO-Revision-Date: 2022-01-31 22:01+0000\n"
+"Last-Translator: Demian Araya <Unknown>\n"
 "Language-Team: Mapudungun <arn@li.org>\n"
-"Language: arn\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: arn\n"
 
 #. Type: text
 #. Description
@@ -28,19 +28,19 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:4001
 msgid "Connecting..."
-msgstr "Nülküwkeyüm..."
+msgstr "Nvwkvlelu.."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:5001
 msgid "Connection failed."
-msgstr "Welulkaley nülküwün."
+msgstr "Welulkaley nvwkvkvnun."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:6001
 msgid "Connected."
-msgstr "Nülküwküley."
+msgstr "Nvwkvlewey."
 
 #. Type: text
 #. Description
@@ -55,13 +55,13 @@ msgstr "Tukutuaymi ñi amuam"
 #. Description
 #: ../ubiquity.templates:8001 ../ubiquity.templates:186001
 msgid "Install"
-msgstr "Anümgepe"
+msgstr "Anvmgepe"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:9001
 msgid "Install (OEM mode, for manufacturers only)"
-msgstr ""
+msgstr "Anvmgepe (OEM reke, zewmamekelu mvten)"
 
 #. Type: text
 #. Description
@@ -81,6 +81,8 @@ msgid ""
 "You can try ${RELEASE} without making any changes to your computer, directly "
 "from this ${MEDIUM}."
 msgstr ""
+"Pepi pvneaymi ${RELEASE} ixo kakvnukenolu tami azkvnuwe, femkvnuay tvfaci "
+"${MEDIUM}."
 
 #. Type: text
 #. Description
@@ -90,20 +92,22 @@ msgid ""
 "Or if you're ready, you can install ${RELEASE} alongside (or instead of) "
 "your current operating system.  This shouldn't take too long."
 msgstr ""
+"Kam pepi xokifimi mi anvmkvnuael ${RELEASE} tami fanten mew mvleci "
+"pepilkvzawelkelu egu (kam kisu fey).  Abvñmayafuy ñi femkvnugeafel."
 
 #. Type: text
 #. Description
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
 #: ../ubiquity.templates:12001
 msgid "Try ${RELEASE}"
-msgstr "Püneaymi ${RELEASE}"
+msgstr "Pvneaymi ${RELEASE}"
 
 #. Type: text
 #. Description
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
 #: ../ubiquity.templates:13001
 msgid "Install ${RELEASE}"
-msgstr "Anümgepe ${RELEASE}"
+msgstr "Anvmgepe ${RELEASE}"
 
 #. Type: text
 #. Description
@@ -129,49 +133,49 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:17001
 msgid "Where are you?"
-msgstr "Chew müleymi?"
+msgstr "Cew mvleymi?"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:18001
 msgid "Keyboard layout"
-msgstr ""
+msgstr "Pvtaftuwe"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:19001
 msgid "Choose your keyboard layout:"
-msgstr ""
+msgstr "Zujige tami pvtaftuwe ñi azkvnugen:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:20001
 msgid "Type here to test your keyboard"
-msgstr "Faw pütaftuaymi ñi pekeayüm mi pütaftuwe"
+msgstr "Faw pvtaftuaymi ñi kimgeam ti pvtaftuwe ñi femgen"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:21001
 msgid "Detect Keyboard Layout"
-msgstr ""
+msgstr "Kimgen Pvtaftuwe Azkvnugen"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:22001
 msgid "Detect Keyboard Layout..."
-msgstr ""
+msgstr "Kimgen Pvtaftuwe Azkvnugen..."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:23001
 msgid "Please press one of the following keys:"
-msgstr ""
+msgstr "Pvtaftuge kiñe:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:24001
 msgid "Is the following key present on your keyboard?"
-msgstr ""
+msgstr "Tami pvtaftuwe niey tvfaci wirin?"
 
 #. Type: text
 #. Description
@@ -183,13 +187,13 @@ msgstr "Iney am ta eymi?"
 #. Description
 #: ../ubiquity.templates:26001
 msgid "Your name:"
-msgstr "Tami üy:"
+msgstr "Tami vy:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:27001
 msgid "Pick a username:"
-msgstr ""
+msgstr "Tuge pvnefe ñi vy"
 
 #. Type: text
 #. Description
@@ -198,30 +202,33 @@ msgid ""
 "&lt;small&gt;If more than one person will use this computer, you can set up "
 "multiple accounts after installation.&lt;/small&gt;"
 msgstr ""
+"&lt;small&gt;kake ce konle tvfaci azkvnuwe mew fey kake kuenta pepi "
+"zewmayaymi rupan anvmkvnugen.&lt;/small&gt;"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:29001
 msgid "Must start with a lower-case letter."
-msgstr ""
+msgstr "Mvley ñi jituael kiñe pvci wirin."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
-msgstr ""
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
+msgstr "Re pepi nieafuy pvci wirin, rakin, wifwirin, ka naq wifwirin."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:31001
 msgid "Skip"
-msgstr ""
+msgstr "Femnon"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:32001
 msgid "Choose a password:"
-msgstr ""
+msgstr "Zujige nvlawe"
 
 #. Type: text
 #. Description
@@ -235,55 +242,56 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:34001
 msgid "Password"
-msgstr ""
+msgstr "Nvlawe"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:35001
 msgid "Confirm password"
-msgstr ""
+msgstr "Ka wirintukege"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:36001
 msgid "Confirm your password:"
-msgstr ""
+msgstr "Ka wirintukege mi nvlawe:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:37001
 msgid "Your computer's name:"
-msgstr "Tami azkünuwe ñi üy"
+msgstr "Tami azkvnuwe ñi vy:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:38001
 msgid "The name it uses when it talks to other computers."
-msgstr "Ci üy nielu petu zügukey kake azkünuwe egün."
+msgstr "Ci vy nielu petu nvwkvlekey kake azkvnuwe egvn."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:39001
 msgid "Must be between 1 and 63 characters long."
-msgstr ""
+msgstr "Mvley ñi nieael kiñe wirin rume, 63 kutv."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:40001
 msgid "May only contain letters, digits, hyphens, and dots."
-msgstr ""
+msgstr "Re pepi nieafuy wirin, rakin, wifwirin, ka gvler."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:41001
 msgid "May not start or end with a hyphen."
-msgstr ""
+msgstr "Pepi jitulayay ka pepi aflayay wifwirin mew."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:42001
 msgid "May not start or end with a dot, or contain the sequence \"..\"."
 msgstr ""
+"Pepi jitulayay ka pepi aflayay gvler mew, ka fey pepi nielayafuy \"..\""
 
 #. Type: text
 #. Description
@@ -297,7 +305,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:44001 ../ubiquity.templates:343001
 msgid "Passwords do not match"
-msgstr ""
+msgstr "Xvrkvlelaygu"
 
 #. Type: text
 #. Description
@@ -305,7 +313,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:45001 ../ubiquity.templates:344001
 msgid "Short password"
-msgstr ""
+msgstr "Pvci nvlawe"
 
 #. Type: text
 #. Description
@@ -313,7 +321,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:46001 ../ubiquity.templates:345001
 msgid "Weak password"
-msgstr ""
+msgstr "Yafvluwnolu nvlawe"
 
 #. Type: text
 #. Description
@@ -321,7 +329,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:47001 ../ubiquity.templates:346001
 msgid "Fair password"
-msgstr ""
+msgstr "Eja kvme nvlawe"
 
 #. Type: text
 #. Description
@@ -329,7 +337,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:48001 ../ubiquity.templates:347001
 msgid "Good password"
-msgstr ""
+msgstr "Kvme nvlawe"
 
 #. Type: text
 #. Description
@@ -337,44 +345,44 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:49001 ../ubiquity.templates:348001
 msgid "Strong password"
-msgstr ""
+msgstr "Yafvntuku nvlawe"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:50001
 msgid "Log in automatically"
-msgstr ""
+msgstr "Kisu konvmuwvn"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:51001
 msgid "Require my password to log in"
-msgstr ""
+msgstr "Wirintukuken nvlawe konalu"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:52001
 msgid "Installation type"
-msgstr ""
+msgstr "Cumgeci anvmgen"
 
 #. Type: text
 #. Description
 #. SIZE is a variable substituted into this string, and may be '100 GB'
 #: ../ubiquity.templates:53001
 msgid "Files (${SIZE})"
-msgstr "Chemkün küf (${SIZE})"
+msgstr "Eltukawvn (${SIZE})"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:54001
 msgid "Where would you like to install Kubuntu?"
-msgstr "Chew am küpa anümkeaymi Kubuntu?"
+msgstr "Cem am kvpa anvmpeaymi Kubuntu?"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:55001
 msgid "Prepare partitions"
-msgstr ""
+msgstr "Eluwael wvzkan"
 
 #. Type: text
 #. Description
@@ -382,7 +390,7 @@ msgstr ""
 #. Omit the [ ... ] from the translation.
 #: ../ubiquity.templates:56001
 msgid "_Restart[ action ]"
-msgstr ""
+msgstr "_Jitutuael[ action ]"
 
 #. Type: text
 #. Description
@@ -390,7 +398,7 @@ msgstr ""
 #. Omit the [ ... ] from the translation.
 #: ../ubiquity.templates:57001
 msgid "_Install Now[ action ]"
-msgstr ""
+msgstr "_Azo Anvmgen[ action ]"
 
 #. Type: title
 #. Description
@@ -442,43 +450,43 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:65001
 msgid "Cancel the installation."
-msgstr ""
+msgstr "Kaxvtuge anvmvn"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:66001
 msgid "This may leave your computer unable to boot."
-msgstr ""
+msgstr "Tami azkvnuwe pepi tukuwelayay"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:67001
 msgid "How would you like to proceed?"
-msgstr ""
+msgstr "Cemkvnupeafimi?"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:68001
 msgid "_Skip"
-msgstr ""
+msgstr "_Kakelu"
 
 #. Type: title
 #. Description
 #: ../ubiquity.templates:69001
 msgid "Installation Complete"
-msgstr "Komküley anümün"
+msgstr "Komkvley anvmvn"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:70001
 msgid "Continue Testing"
-msgstr ""
+msgstr "Pvnelekayalu"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:71001
 msgid "Restart Now"
-msgstr ""
+msgstr "Azo Jitutun"
 
 #. Type: text
 #. Description
@@ -545,7 +553,7 @@ msgstr ""
 #. An action, displayed on a button or as a menu item.
 #: ../ubiquity.templates:82001
 msgid "Add..."
-msgstr ""
+msgstr "Pvñamtun..."
 
 #. Type: text
 #. Description
@@ -559,7 +567,7 @@ msgstr ""
 #. An action, displayed on a button or as a menu item.
 #: ../ubiquity.templates:84001
 msgid "Delete"
-msgstr ""
+msgstr "Liftun"
 
 #. Type: text
 #. Description
@@ -568,7 +576,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:85001 ../ubiquity.templates:306001
 msgid "Revert"
-msgstr ""
+msgstr "Wvñoeltun"
 
 #. Type: text
 #. Description
@@ -581,7 +589,7 @@ msgstr ""
 #. A column heading in the partitioner.
 #: ../ubiquity.templates:87001
 msgid "Device"
-msgstr ""
+msgstr "Cemkvn"
 
 #. Type: text
 #. Description
@@ -589,7 +597,7 @@ msgstr ""
 #. used (ext2, swap, etc.).
 #: ../ubiquity.templates:88001
 msgid "Type"
-msgstr ""
+msgstr "Xokiñ"
 
 #. Type: text
 #. Description
@@ -610,7 +618,7 @@ msgstr ""
 #. A column heading in the partitioner.
 #: ../ubiquity.templates:91001
 msgid "Size"
-msgstr ""
+msgstr "Fenten"
 
 #. Type: text
 #. Description
@@ -618,82 +626,82 @@ msgstr ""
 #. this partition is used by data.
 #: ../ubiquity.templates:92001
 msgid "Used"
-msgstr ""
+msgstr "Pvnegelu"
 
 #. Type: text
 #. Description
 #. A column heading in the partitioner.
 #: ../ubiquity.templates:93001
 msgid "System"
-msgstr ""
+msgstr "Pepilkvzawelkelu"
 
 #. Type: text
 #. Description
 #. Indicates unpartitioned free space on a disk.
 #: ../ubiquity.templates:94001
 msgid "free space"
-msgstr ""
+msgstr "pvnegenolu"
 
 #. Type: text
 #. Description
 #. Indicates that we do not know how much space is used on this partition.
 #: ../ubiquity.templates:95001
 msgid "unknown"
-msgstr ""
+msgstr "kimgelay"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:96001
 msgid "Create partition"
-msgstr ""
+msgstr "Zewmayael wvzkan"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:97001
 msgid "Size:"
-msgstr ""
+msgstr "Fenten:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:98001
 msgid "Beginning of this space"
-msgstr ""
+msgstr "Tvfaci wejin ñi jitun"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:99001
 msgid "End of this space"
-msgstr ""
+msgstr "Tvfaci wejin ñi af"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:100001
 msgid "Primary"
-msgstr ""
+msgstr "Wvnen"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:101001
 msgid "Logical"
-msgstr ""
+msgstr "Inan"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:102001
 msgid "Edit partition"
-msgstr ""
+msgstr "Kvmeelvn wvzkan"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:103001
 msgid "Edit a partition"
-msgstr ""
+msgstr "Kvmeelvn kiñe wvzkan"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:104001
 msgid "Boot loader"
-msgstr ""
+msgstr "Tukun pvrampeyvm"
 
 #. Type: text
 #. Description
@@ -710,7 +718,7 @@ msgstr ""
 #. Translators, this text will appear on a button, so KEEP IT SHORT
 #: ../ubiquity.templates:106001
 msgid "Go Back"
-msgstr ""
+msgstr "Wvñokan"
 
 #. Type: text
 #. Description
@@ -720,14 +728,14 @@ msgstr ""
 #. Translators, this text will appear on a button, so KEEP IT SHORT
 #: ../ubiquity.templates:107001 ../ubiquity.templates:110001
 msgid "Continue"
-msgstr ""
+msgstr "Amupe"
 
 #. Type: text
 #. Description
 #. Translators, this text will appear on a button, so KEEP IT SHORT
 #: ../ubiquity.templates:108001
 msgid "Connect"
-msgstr ""
+msgstr "Nvwkvkvnun"
 
 #. Type: text
 #. Description
@@ -741,7 +749,7 @@ msgstr ""
 #. Translators, this text will appear on a button, so KEEP IT SHORT
 #: ../ubiquity.templates:111001
 msgid "Continue in UEFI mode"
-msgstr ""
+msgstr "Amupe UEFI mew"
 
 #. Type: text
 #. Description
@@ -750,6 +758,7 @@ msgid ""
 "Installation is complete. You need to restart the computer in order to use "
 "the new installation."
 msgstr ""
+"Komkvley anvmvn, mvley ñi jitutuael tami azkvnuwe mi pvneael ñi we femgen."
 
 #. Type: text
 #. Description
@@ -761,7 +770,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:114001
 msgid "Installing system"
-msgstr ""
+msgstr "Anvmkvley pepilkvzawelkelu"
 
 #. Type: text
 #. Description
@@ -795,7 +804,7 @@ msgstr ""
 #: ../ubiquity.templates:121001 ../ubiquity.templates:122001
 #: ../ubiquity.templates:123001
 msgid "Installation Failed"
-msgstr ""
+msgstr "Welulkaley Anvmvn"
 
 #. Type: error
 #. Description
@@ -900,7 +909,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:130001
 msgid "Creating user..."
-msgstr ""
+msgstr "Zewmaley pvnekelu..."
 
 #. Type: text
 #. Description
@@ -1025,12 +1034,12 @@ msgstr ""
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 
 #. Type: error
@@ -1151,7 +1160,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 
 #. Type: boolean
@@ -1470,8 +1480,8 @@ msgstr ""
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 
 #. Type: text
@@ -1486,8 +1496,8 @@ msgstr ""
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 
 #. Type: text

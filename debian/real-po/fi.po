@@ -7,23 +7,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2020-11-16 20:10+0000\n"
-"Last-Translator: Jiri Grönroos <Unknown>\n"
+"PO-Revision-Date: 2022-04-01 10:54+0000\n"
+"Last-Translator: Timo Jyrinki <Unknown>\n"
 "Language-Team: Finnish <debian-l10n-finnish@lists.debian.org>\n"
-"Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: fi\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Luodaan käyttäjää..."
+msgstr "Valmistellaan ubuntu-drivers..."
 
 #. Type: text
 #. Description
@@ -127,7 +125,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:15001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
-msgstr "Voit halutessasi lukea <a href=\"release-notes\">julkaisumuistion</a>."
+msgstr ""
+"Voit halutessasi lukea <a href=\"release-notes\">julkaisumuistion</a>."
 
 #. Type: text
 #. Description
@@ -221,7 +220,8 @@ msgstr "Aloitettava pienellä kirjaimella."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Saa sisältää vain pieniä kirjaimia, numeroita sekä ala- ja väliviivoja."
 
@@ -1071,12 +1071,12 @@ msgstr "Seuraavat paketit ovat rikkinäisessä tilassa:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Tämä voi johtua vanhasta asentimesta tai virheestä jossain luetelluista "
 "paketeista. Lisätietoja saattaa olla tiedostossa /var/log/syslog. "
@@ -1154,30 +1154,25 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "Virhe asetettaessa LUKS-palautusavainta"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Verkkoasetuksia kopioitaessa tapahtui virhe. Asennus jatkuu, mutta "
-"verkkoasetukset joudutaan mahdollisesti tekemään uudelleen asennuksen "
-"jälkeen."
+"Palautusavainta asettaessa tapahtui virhe. Asennus jatkuu, mutta sinun on "
+"mahdollisesti lisättävä palautusavain asennettuun järjestelmään seuraavalla "
+"komennolla:"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "cryptsetup luksAddKey device_name"
 
 #. Type: text
 #. Description
@@ -1222,7 +1217,8 @@ msgstr "Sulje kaikki sovellukset, jotka käyttävät näitä liitoskohtia."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Haluatko asennusohjelman yrittävän osioiden irrottamista uudelleen?"
 
 #. Type: boolean
@@ -1439,21 +1435,14 @@ msgstr "Päivitykset ja muut ohjelmistot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Tietokoneen yhdistäminen langattomaan WLAN-verkkoon mahdollistaa täyden "
-"kielituen asentamisen jo asennusvaiheessa. Lisäksi toimiva verkkoyhteys "
-"mahdollistaa automaattiset päivitysten lataamiset, aikavyöhykkeen "
-"tunnistamisen sekä mahdollisten kolmansien osapuolten sovellusten "
-"asentamisen."
+"Tämän tietokoneen yhdistäminen wifi-verkkoon mahdollistaa kolmansien "
+"osapuolten ohjelmistojen asentamisen, päivitysten lataamisen, aikavyöhykkeen "
+"automaattisen havaitsemisen ja valitsemasi kielen täyden tuen asentamisen."
 
 #. Type: text
 #. Description
@@ -1472,10 +1461,8 @@ msgstr "Näytä salasana"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "En halua yhdistää langattomaan verkkoon juuri nyt"
+msgstr "En halua yhdistää wifi-verkkoon juuri nyt"
 
 #. Type: text
 #. Description
@@ -1574,13 +1561,13 @@ msgstr "Sammuta RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Tämä tietokone käyttää Intel RST:tä (Rapid Storage Technology). Sinun tulee "
 "sammuttaa RST, ennen kuin asennat Ubuntun. Lue ohjeet esimerkiksi "
-"puhelimellasi tai jollain toisella laitteella: <a href=\"https://help.ubuntu."
-"com/rst\">help.ubuntu.com/rst</a>"
+"puhelimellasi tai jollain toisella laitteella: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1594,13 +1581,13 @@ msgstr "Sammuta BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Tämä tietokone käyttää Windowsin BitLocker-salausta. Sinun tulee sammuttaa "
 "BitLocker, ennen kuin asennat Ubuntun. Lue ohjeet esimerkiksi puhelimellasi "
-"tai jollain toisella laitteella: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"tai jollain toisella laitteella: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2237,23 +2224,17 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Valitsit kolmansien osapuolten ohjelmistojen käyttöönoton asennuksen "
-"yhteydessä. Se sisältää tämän järjestelmän osalta laiteajurit "
-"näytönohjaimelle ja/tai langattomalle verkkoyhteydelle. Järjestelmässäsi on "
-"myös UEFI Secure Boot -ominaisuus käytössä. UEFI Secure Boot tulee "
-"määrittää, jotta nämä kolmansien osapuolten ajurit sallitaan."
+"Kolmannen osapuolen ohjelmistojen asentaminen on valittu. Nämä ohjelmistot "
+"sisältävät tälle järjestelmälle laiteajurit näytönohjaimelle ja/tai wifi-"
+"laitteelle. Järjestelmässä on myös käytössä UEFI Secure Boot. UEFI Secure "
+"Boot -turvajärjestelmän asetukset tulee määrittää, jotta näitä kolmannen "
+"osapuolen ajureita voidaan käyttää."
 
 #. Type: text
 #. Description
@@ -2390,27 +2371,25 @@ msgstr "Toimialueeseen yhdistäminen epäonnistui."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Ota palautusavain käyttöön:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Palautusavain:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Vahvista salausavain:"
+msgstr "Vahvista palautusavain:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Näytä palautusavain:"
 
 #. Type: text
 #. Description
@@ -2420,50 +2399,54 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Palautusavain luodaan ja se tallennetaan väliaikaisesti live-järjestelmään. "
+"Voit valita vaihtoehtoisen sijainnin. Tallenna tämä tiedosto ja säilytä se "
+"turvallisessa paikassa toisaalla, ennen kuin käynnistät tietokoneen "
+"uudelleen."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Sijainti:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
 msgstr ""
+"Avainta ei suositella tallennettavaksi kiinteästi tietokoneeseen liitetylle "
+"massamuistilaitteelle."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "Salausavain LUKS:ille + LVM:lle"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "Palautusavain LUKS:ille + LVM:lle"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Vahvista salausavain:"
+msgstr "Palautusavainta ei voi tallentaa:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Kirjoita palautusavaimen tiedoston nimi"
 
 #. Type: title
 #. Description
@@ -2530,3 +2513,29 @@ msgstr "Poistetaan paketteja"
 
 #~ msgid "Software selection"
 #~ msgstr "Ohjelmistovalinnat"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Tietokoneen yhdistäminen langattomaan WLAN-verkkoon mahdollistaa täyden "
+#~ "kielituen asentamisen jo asennusvaiheessa. Lisäksi toimiva verkkoyhteys "
+#~ "mahdollistaa automaattiset päivitysten lataamiset, aikavyöhykkeen "
+#~ "tunnistamisen sekä mahdollisten kolmansien osapuolten sovellusten "
+#~ "asentamisen."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "En halua yhdistää langattomaan verkkoon juuri nyt"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Valitsit kolmansien osapuolten ohjelmistojen käyttöönoton asennuksen "
+#~ "yhteydessä. Se sisältää tämän järjestelmän osalta laiteajurit "
+#~ "näytönohjaimelle ja/tai langattomalle verkkoyhteydelle. Järjestelmässäsi on "
+#~ "myös UEFI Secure Boot -ominaisuus käytössä. UEFI Secure Boot tulee "
+#~ "määrittää, jotta nämä kolmansien osapuolten ajurit sallitaan."

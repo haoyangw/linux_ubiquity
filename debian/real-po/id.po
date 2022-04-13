@@ -10,20 +10,18 @@ msgstr ""
 "PO-Revision-Date: 2021-04-19 12:32+0000\n"
 "Last-Translator: Dirgita <Unknown>\n"
 "Language-Team: Bahasa Indonesia <debian-l10n-id@gurame.fisika.ui.ac.id>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: \n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Membuat pengguna..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -121,16 +119,16 @@ msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
 msgstr ""
-"Anda mungkin tertarik untuk membaca <a href=\"release-notes\">catatan rilis</"
-"a> atau <a href=\"update\">memutakhiran instaler ini</a>."
+"Anda mungkin tertarik untuk membaca <a href=\"release-notes\">catatan "
+"rilis</a> atau <a href=\"update\">memutakhiran instaler ini</a>."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:15001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
 msgstr ""
-"Anda mungkin tertarik untuk membaca <a href=\"release-notes\">catatan rilis</"
-"a>."
+"Anda mungkin tertarik untuk membaca <a href=\"release-notes\">catatan "
+"rilis</a>."
 
 #. Type: text
 #. Description
@@ -224,7 +222,8 @@ msgstr "Harus dimulai dengan huruf kecil."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Hanya boleh mengandung huruf kecil, angka, tanda hubung dan garis bawah."
 
@@ -278,7 +277,8 @@ msgstr "Nama komputer Anda:"
 #. Description
 #: ../ubiquity.templates:38001
 msgid "The name it uses when it talks to other computers."
-msgstr "Nama tersebut dipakai ketika saat berkomunikasi dengan komputer lain."
+msgstr ""
+"Nama tersebut dipakai ketika saat berkomunikasi dengan komputer lain."
 
 #. Type: text
 #. Description
@@ -303,8 +303,8 @@ msgstr "Tidak boleh dimulai atau diakhiri dengan tanda hubung."
 #: ../ubiquity.templates:42001
 msgid "May not start or end with a dot, or contain the sequence \"..\"."
 msgstr ""
-"Tidak boleh dimulai atau diakhiri dengan titik, atau mengandung urutan \".."
-"\"."
+"Tidak boleh dimulai atau diakhiri dengan titik, atau mengandung urutan "
+"\"..\"."
 
 #. Type: text
 #. Description
@@ -899,8 +899,8 @@ msgid ""
 "electronics suppliers), to check whether the hard disk is old and in need of "
 "replacement, or to move the system to a cooler environment."
 msgstr ""
-"Hal ini sering disebabkan adanya kesalahan pada cakram atau penggerak CD/"
-"DVD, atau kesalahan pada hard disk. Coba bersihkan keping CD/DVD, bakar "
+"Hal ini sering disebabkan adanya kesalahan pada cakram atau penggerak "
+"CD/DVD, atau kesalahan pada hard disk. Coba bersihkan keping CD/DVD, bakar "
 "dengan kecepatan rendah, bersihkan lensa penggerak CD/DVD (peralatan "
 "pembersih dapat dibeli di toko elektronik), serta periksa juga apakah hard "
 "disk milik Anda sudah tua dan perlu diganti, atau pindahkan sistem pada "
@@ -1077,16 +1077,16 @@ msgstr "Paket-paket berikut dalam kondisi rusak:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Ini mungkin disebabkan oleh instaler yang telah tua, atau karena bug pada "
-"beberapa paket tersebut. Informasi lebih lanjut mungkin dapat dilihat pada /"
-"var/log/syslog. Instaler akan mencoba melanjutkan, tapi mungkin akan gagal "
+"beberapa paket tersebut. Informasi lebih lanjut mungkin dapat dilihat pada "
+"/var/log/syslog. Instaler akan mencoba melanjutkan, tapi mungkin akan gagal "
 "pada tahap selanjutnya, serta tidak akan mampu memasang atau menghapus paket "
 "lain (mungkin termasuk dirinya sendiri) dari sistem yang telah dipasang. "
 "Pertama-tama, Anda harus mencari instaler versi terbaru, atau melaporkan "
@@ -1165,19 +1165,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Terjadi galat ketika menyalin pengaturan jaringan. Instalasi akan berlanjut, "
-"tapi konfigurasi jaringan harus diatur kembali pada sistem yang telah "
-"terpasang."
 
 #. Type: error
 #. Description
@@ -1228,7 +1220,8 @@ msgstr "Tutuplah semua aplikasi yang memakai titik kait tersebut."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Coba untuk melepaskaitan kembali?"
 
 #. Type: boolean
@@ -1445,19 +1438,11 @@ msgstr "Pembaruan dan perangkat lunak lain"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Menyambungkan komputer ini ke jaringan wi-fi memungkinkan Anda memasang "
-"perangkat lunak pihak ketiga, mengunduh pemutakhiran, mendeteksi zona waktu "
-"Anda secara otomatis, dan memasang dukungan penuh atas bahasa Anda."
 
 #. Type: text
 #. Description
@@ -1476,10 +1461,8 @@ msgstr "Tampilkan kata sandi"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Saya tidak mau menyambung ke jaringan wi-fi saat ini"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1513,8 +1496,9 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%d partisi yang lebih kecil tersembunyi, gunakan <a href="
-"\"\">perkakas pemartisian tingkat lanjut</a> untuk pengendalian lebih</small>"
+"<small>%d partisi yang lebih kecil tersembunyi, gunakan <a "
+"href=\"\">perkakas pemartisian tingkat lanjut</a> untuk pengendalian "
+"lebih</small>"
 
 #. Type: text
 #. Description
@@ -1578,13 +1562,13 @@ msgstr "Matikan RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Komputer ini memakai Intel RST (Rapid Storage Technology). Anda perlu "
 "mematikan RST sebelum memasang Ubuntu. Untuk instruksi, buka halaman ini "
-"pada telepon atau peranti lain: <a href=\"https://help.ubuntu.com/rst\">help."
-"ubuntu.com/rst</a>"
+"pada telepon atau peranti lain: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1598,13 +1582,13 @@ msgstr "Matikan BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Komputer ini memakai enkripsi BitLocker Windows. Anda perlu mematikan "
 "BitLocker di Windows sebelum memasang Ubuntu. Untuk instruksi, buka halaman "
-"ini pada telepon atau peranti lain: <a href=\"https://help.ubuntu.com/"
-"bitlocker\">help.ubuntu.com/bitlocker</a>"
+"ini pada telepon atau peranti lain: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -1981,7 +1965,8 @@ msgstr "Komputer ini memiliki ${OS}. Apa yang ingin Anda lakukan?"
 msgid ""
 "This computer currently has ${OS1} and ${OS2} on it. What would you like to "
 "do?"
-msgstr "Komputer ini memiliki ${OS1} dan ${OS2}. Apa yang ingin Anda lakukan?"
+msgstr ""
+"Komputer ini memiliki ${OS1} dan ${OS2}. Apa yang ingin Anda lakukan?"
 
 #. Type: text
 #. Description
@@ -2232,23 +2217,12 @@ msgstr "Secure Boot UEFI"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Anda telah memilih untuk menghidupkan perangkat lunak pihak ketiga sebagai "
-"bagian dari pemasangan Anda, yang bagi sistem ini termasuk driver perangkat "
-"keras grafis dan/atau Wi-Fi. Sistem Anda juga memiliki Boot Aman UEFI yang "
-"diaktifkan. Boot Aman UEFI perlu diatur agar dapat bekerja dengan driver "
-"pihak ketiga ini."
 
 #. Type: text
 #. Description
@@ -2332,7 +2306,8 @@ msgstr "Gunakan Direktori Aktif"
 #. Description
 #: ../ubiquity.templates:322001
 msgid " You'll enter domain and other details in the next step."
-msgstr " Anda akan memasukkan domain dan detail lainnya di langkah berikutnya."
+msgstr ""
+" Anda akan memasukkan domain dan detail lainnya di langkah berikutnya."
 
 #. Type: text
 #. Description
@@ -2397,10 +2372,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Konfirmasi kunci keamanan:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2444,10 +2417,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Konfirmasi kunci keamanan:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2526,3 +2497,27 @@ msgstr "Menghapus paket"
 
 #~ msgid "Software selection"
 #~ msgstr "Pilihan perangkat lunak"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Menyambungkan komputer ini ke jaringan wi-fi memungkinkan Anda memasang "
+#~ "perangkat lunak pihak ketiga, mengunduh pemutakhiran, mendeteksi zona waktu "
+#~ "Anda secara otomatis, dan memasang dukungan penuh atas bahasa Anda."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Saya tidak mau menyambung ke jaringan wi-fi saat ini"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Anda telah memilih untuk menghidupkan perangkat lunak pihak ketiga sebagai "
+#~ "bagian dari pemasangan Anda, yang bagi sistem ini termasuk driver perangkat "
+#~ "keras grafis dan/atau Wi-Fi. Sistem Anda juga memiliki Boot Aman UEFI yang "
+#~ "diaktifkan. Boot Aman UEFI perlu diatur agar dapat bekerja dengan driver "
+#~ "pihak ketiga ini."

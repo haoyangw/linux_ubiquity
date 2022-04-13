@@ -8,23 +8,21 @@ msgstr ""
 "Project-Id-Version: ubiquity\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2020-11-16 20:12+0000\n"
-"Last-Translator: Thet Htoo <Unknown>\n"
+"PO-Revision-Date: 2022-04-05 12:23+0000\n"
+"Last-Translator: Wint Theingi Aung <Unknown>\n"
 "Language-Team: Burmese <my@li.org>\n"
-"Language: my\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: my\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "အသုံးပြုသူ ဖန်တီးနေပါသည်..."
+msgstr "ubuntu-drivers ပြင်ဆင်နေသည်..."
 
 #. Type: text
 #. Description
@@ -36,13 +34,13 @@ msgstr "ချိတ်ဆက်နေပါသည်"
 #. Description
 #: ../ubiquity.templates:5001
 msgid "Connection failed."
-msgstr ""
+msgstr "ချိတ်ဆက်မှု မအောင်မြင်ပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:6001
 msgid "Connected."
-msgstr "Connected ။"
+msgstr "ချိတ်ဆက်ထားသည်။"
 
 #. Type: text
 #. Description
@@ -73,9 +71,10 @@ msgid ""
 "for this batch of systems. This name will be saved on the installed system "
 "and can be used to help with bug reports."
 msgstr ""
-"သင် ထုတ်လုပ်သူများစနစ်နှင့် စနစ်ထည့်သွင်းနေပါသည်။ ကျေးဇူးပြု၍ သီးသန့်နာမည်တစ်ခု ဤစနစ်အတွက် ပေးပါ။ "
-"ဤနာမည်သည် ထည့်သွင်းထားသော စနစ်အတွင်း သိမ်းထားမည်ဖြစ်ပြီး အခြား ချို့ယွင်းချက် တင်ပြချက်များတွင် "
-"အသုံးပြုနိုင်မည် ဖြစ်ပါသည်။"
+"သင် ထုတ်လုပ်သူများစနစ်နှင့် စနစ်ထည့်သွင်းနေပါသည်။ ကျေးဇူးပြု၍ "
+"သီးသန့်နာမည်တစ်ခု ဤစနစ်အတွက် ပေးပါ။ ဤနာမည်သည် ထည့်သွင်းထားသော စနစ်အတွင်း "
+"သိမ်းထားမည်ဖြစ်ပြီး အခြား ချို့ယွင်းချက် တင်ပြချက်များတွင် အသုံးပြုနိုင်မည် "
+"ဖြစ်ပါသည်။"
 
 #. Type: text
 #. Description
@@ -85,7 +84,9 @@ msgstr ""
 msgid ""
 "You can try ${RELEASE} without making any changes to your computer, directly "
 "from this ${MEDIUM}."
-msgstr "သင့် ကွန်ပျူတာကို ပြောင်းလဲမှု မပြုလုပ်ဘဲ ${RELEASE} ကို ${MEDIUM} မှတိုက်ရိုက် အသုံးပြုနိုင်ပါသည်။"
+msgstr ""
+"သင့် ကွန်ပျူတာကို ပြောင်းလဲမှု မပြုလုပ်ဘဲ ${RELEASE} ကို ${MEDIUM} "
+"မှတိုက်ရိုက် အသုံးပြုနိုင်ပါသည်။"
 
 #. Type: text
 #. Description
@@ -95,8 +96,9 @@ msgid ""
 "Or if you're ready, you can install ${RELEASE} alongside (or instead of) "
 "your current operating system.  This shouldn't take too long."
 msgstr ""
-"သို့မဟုတ် သင်အဆင်သင့်ဖြစ်လျှင် ${RELEASE} ကို သင့် လုပ်ဆောင်မှုစနစ်နှင့် အပြိုင် သို့မဟုတ် အစားထိုး၍ "
-"ထည့်သွင်းနိုင်ပါသည်။ ဤအရာမှာ အချိန်ကြာမြင့်မည် မဟုတ်ပါ။"
+"သို့မဟုတ် သင်အဆင်သင့်ဖြစ်လျှင် ${RELEASE} ကို သင့် လုပ်ဆောင်မှုစနစ်နှင့် "
+"အပြိုင် သို့မဟုတ် အစားထိုး၍ ထည့်သွင်းနိုင်ပါသည်။ ဤအရာမှာ အချိန်ကြာမြင့်မည် "
+"မဟုတ်ပါ။"
 
 #. Type: text
 #. Description
@@ -119,20 +121,24 @@ msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
 msgstr ""
-"သင်<a href=\"release-notes\">ထုတ်ဝေမှု မှတ်ချက်များ</a>ကို ဖတ်နိုင်ပါသည်။ သို့မဟုတ် <a href="
-"\"update\">ဤ ထည့်သွင်းမှုဆော့ဝဲကို နောက်ဆုံးအဆင့်သို့မြှင့်ပါ</a>"
+"သင်<a href=\"release-notes\">ထုတ်ဝေမှု မှတ်ချက်များ</a>ကို ဖတ်နိုင်ပါသည်။ "
+"သို့မဟုတ် <a href=\"update\">ဤ ထည့်သွင်းမှုဆော့ဝဲကို "
+"နောက်ဆုံးအဆင့်သို့မြှင့်ပါ</a>"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:15001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
-msgstr "သင်<a href=\"release-notes\">ထုတ်ဝေမှု မှတ်ချက်များ</a>ကို ဖတ်နိုင်ပါသည်။"
+msgstr ""
+"သင်<a href=\"release-notes\">ထုတ်ဝေမှု မှတ်ချက်များ</a>ကို ဖတ်နိုင်ပါသည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:16001
 msgid "You may wish to <a href=\"update\">update this installer</a>."
-msgstr "သင် <a href=\"update\">ဤ ထည့်သွင်းမှုဆော့ဝဲကို နောက်ဆုံးအဆင့်သို့မြှင့်နိုင်ပါသည်</a>"
+msgstr ""
+"သင် <a href=\"update\">ဤ ထည့်သွင်းမှုဆော့ဝဲကို "
+"နောက်ဆုံးအဆင့်သို့မြှင့်နိုင်ပါသည်</a>"
 
 #. Type: text
 #. Description
@@ -207,6 +213,9 @@ msgid ""
 "&lt;small&gt;If more than one person will use this computer, you can set up "
 "multiple accounts after installation.&lt;/small&gt;"
 msgstr ""
+"&lt;သေးငယ်သော&gt; လူတစ်ဦးထက်ပို၍ ဤကွန်ပျူတာကို အသုံးပြုမည်ဆိုပါက "
+"ထည့်သွင်းပြီးနောက် အကောင့်များစွာကို "
+"သင်ထည့်သွင်းနိုင်ပါသည်။&lt;/သေးငယ်သော&gt;"
 
 #. Type: text
 #. Description
@@ -217,7 +226,8 @@ msgstr "စာလုံးသေးနှင့်စပါ"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "စာလုံးသေး၊နံပါတ်၊hyphen နှင့် underscores များသာသုံးပါ"
 
 #. Type: text
@@ -239,8 +249,9 @@ msgid ""
 "&lt;small&gt;Enter the same password twice, so that it can be checked for "
 "typing errors.&lt;/small&gt;"
 msgstr ""
-"&lt;small&gt;နှစ်ကြိမ်တူညီသော password ကိုရိုက်ထည့်ပါကအမှားများကိုရိုက်ထည့်မှစစ်ဆေးနိုင်ပါတယ်ဒါကြောင့် ။"
-"&lt;/small&gt;"
+"&lt;small&gt;နှစ်ကြိမ်တူညီသော password "
+"ကိုရိုက်ထည့်ပါကအမှားများကိုရိုက်ထည့်မှစစ်ဆေးနိုင်ပါတယ်ဒါကြောင့် "
+"။&lt;/small&gt;"
 
 #. Type: text
 #. Description
@@ -300,7 +311,9 @@ msgstr "အစစာလုံးအား \"..\" များ၊ အစက်မ
 #. Description
 #: ../ubiquity.templates:43001
 msgid "You are running in debugging mode. Do not use a valuable password!"
-msgstr "သင် အမှားပြင်ဆင်မှုစနစ်တွင် အလုပ်လုပ်နေပါသည်။ အသုံးဝင်သော စကားဝှက်ကို အသုံးမပြုပါနှင့်။"
+msgstr ""
+"သင် အမှားပြင်ဆင်မှုစနစ်တွင် အလုပ်လုပ်နေပါသည်။ အသုံးဝင်သော စကားဝှက်ကို "
+"အသုံးမပြုပါနှင့်။"
 
 #. Type: text
 #. Description
@@ -379,7 +392,7 @@ msgstr "ဖိုင် (${SIZE})"
 #. Description
 #: ../ubiquity.templates:54001
 msgid "Where would you like to install Kubuntu?"
-msgstr ""
+msgstr "Kubuntu ကို မည်သည့်နေရာတွင် တပ်ဆင်လိုပါသနည်း။"
 
 #. Type: text
 #. Description
@@ -393,7 +406,7 @@ msgstr "အခန်းကန့်ရန်  ပြင်ဆင်သည်"
 #. Omit the [ ... ] from the translation.
 #: ../ubiquity.templates:56001
 msgid "_Restart[ action ]"
-msgstr ""
+msgstr "__ပြန်လည်စတင်ပါ[လုပ်ဆောင်ချက်]"
 
 #. Type: text
 #. Description
@@ -428,13 +441,15 @@ msgid ""
 "Sorry, an error occurred and it was not possible to install the bootloader "
 "at the specified location."
 msgstr ""
-"ဝမ်းနည်းပါသည်။ ချို့ယွင်းချက်တစ်ခု တွေ့ရှိ၍ သတ်မှတ်ထားသော နေရာတွင် စနစ်စတင်ရန်ဆွဲယူမှုကို ထည့်သွင်းရန် မဖြစ်နိုင်ပါ။"
+"ဝမ်းနည်းပါသည်။ ချို့ယွင်းချက်တစ်ခု တွေ့ရှိ၍ သတ်မှတ်ထားသော နေရာတွင် "
+"စနစ်စတင်ရန်ဆွဲယူမှုကို ထည့်သွင်းရန် မဖြစ်နိုင်ပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:62001
 msgid "Choose a different device to install the bootloader on:"
-msgstr "စနစ်စတင်ရန် ဆွဲယူမှုကို ထည့်သွင်းရန် အခြား ကိရိယာတစ်ခုကို ရွေးချယ်ပါ :"
+msgstr ""
+"စနစ်စတင်ရန် ဆွဲယူမှုကို ထည့်သွင်းရန် အခြား ကိရိယာတစ်ခုကို ရွေးချယ်ပါ :"
 
 #. Type: text
 #. Description
@@ -448,7 +463,9 @@ msgstr "စနစ်စတင်ရန် ဆွဲယူမှုမပါဘ�
 #: ../ubiquity.templates:64001
 msgid ""
 "You will need to manually install a bootloader in order to start ${RELEASE}."
-msgstr "${RELEASE} ကို စတင်ရန် သင်ကိုယ်တိုင် စနစ်စတင်ရန် ဆွဲယူမှုကို ထည့်သွင်းပေးရန် လိုအပ်ပါသည်။"
+msgstr ""
+"${RELEASE} ကို စတင်ရန် သင်ကိုယ်တိုင် စနစ်စတင်ရန် ဆွဲယူမှုကို ထည့်သွင်းပေးရန် "
+"လိုအပ်ပါသည်။"
 
 #. Type: text
 #. Description
@@ -472,7 +489,7 @@ msgstr "မည်ကဲ့သို့ ရှေ့ဆက်လုပ်ဆေ�
 #. Description
 #: ../ubiquity.templates:68001
 msgid "_Skip"
-msgstr ""
+msgstr "_Sကျော်မည်"
 
 #. Type: title
 #. Description
@@ -548,7 +565,7 @@ msgstr "_Keyboard Modifiers"
 #. An indicator menu item.  The underscore goes before an accelerator key.
 #: ../ubiquity.templates:80001
 msgid "_On-screen Keyboard"
-msgstr ""
+msgstr "_ကွန်ပျူတာမျက်နှာပြင်ပေါ်မှ ကီးဘုတ်"
 
 #. Type: text
 #. Description
@@ -674,13 +691,13 @@ msgstr "အရွယ်အစား"
 #. Description
 #: ../ubiquity.templates:98001
 msgid "Beginning of this space"
-msgstr ""
+msgstr "ဤနေရာ၏အစ"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:99001
 msgid "End of this space"
-msgstr ""
+msgstr "ဤနေရာ၏အဆုံး"
 
 #. Type: text
 #. Description
@@ -721,8 +738,9 @@ msgid ""
 "until you restart the computer, any changes you make or documents you save "
 "will not be preserved."
 msgstr ""
-"စနစ်ထည့်သွင်းမှု ပြီးစီးပါပြီ။ ${RELEASE} ကို စမ်းသပ်မှု ဆက်လုပ်လုပ်ဆောင်နိုင်ပါသည်။ သို့သော် ကွန်ပျူတာကို "
-"ပြန်လည် စတင်မှုမပြုလုပ်ခင် သင့် စာရွက်စာတမ်းများကို ပြုပြင်မှုများ ပြလုပ်ထားလျှင် သိမ်းထားပေးမည်မဟုတ်ပါ။"
+"စနစ်ထည့်သွင်းမှု ပြီးစီးပါပြီ။ ${RELEASE} ကို စမ်းသပ်မှု "
+"ဆက်လုပ်လုပ်ဆောင်နိုင်ပါသည်။ သို့သော် ကွန်ပျူတာကို ပြန်လည် စတင်မှုမပြုလုပ်ခင် "
+"သင့် စာရွက်စာတမ်းများကို ပြုပြင်မှုများ ပြလုပ်ထားလျှင် သိမ်းထားပေးမည်မဟုတ်ပါ။"
 
 #. Type: text
 #. Description
@@ -760,7 +778,7 @@ msgstr "ရပ်မည်"
 #. Translators, this text will appear on a button, so KEEP IT SHORT
 #: ../ubiquity.templates:111001
 msgid "Continue in UEFI mode"
-msgstr ""
+msgstr "UEFI မုဒ်တွင် ဆက်လက်လုပ်ဆောင်ပါ။"
 
 #. Type: text
 #. Description
@@ -769,7 +787,8 @@ msgid ""
 "Installation is complete. You need to restart the computer in order to use "
 "the new installation."
 msgstr ""
-"စနစ်ထည့်သွင်းမှု ပြီးစီးပါပြီ။ သင့်အနေဖြင့် ထည့်သွင်းခြင်းအသစ်အသုံးပြုနိုင်ရန် အမိန့်တစ်ခုအနေဖြင့် ကွန်ပျူတာအား "
+"စနစ်ထည့်သွင်းမှု ပြီးစီးပါပြီ။ သင့်အနေဖြင့် "
+"ထည့်သွင်းခြင်းအသစ်အသုံးပြုနိုင်ရန် အမိန့်တစ်ခုအနေဖြင့် ကွန်ပျူတာအား "
 "ပြန်လည်စတင်ရန် လိုအပ်သည်။"
 
 #. Type: text
@@ -839,8 +858,9 @@ msgid ""
 "complete on the target partition.  Please run the installer again and select "
 "a larger partition to install into."
 msgstr ""
-"သတ်မှတ်ထားသော အကန့်တွင် စနစ်ထည့်သွင်းရန် နေရာလွတ် လုံလောက်မှု မရှိခြင်းကြောင့် ဖြစ်ပါသည်။ ပိုမိုကြီးမားသော "
-"အကန့်ကို ရွေးချယ်၍ စနစ်ထည့်သွင်းမှုကို ပြန်လည် စတင်ပါ။"
+"သတ်မှတ်ထားသော အကန့်တွင် စနစ်ထည့်သွင်းရန် နေရာလွတ် လုံလောက်မှု "
+"မရှိခြင်းကြောင့် ဖြစ်ပါသည်။ ပိုမိုကြီးမားသော အကန့်ကို ရွေးချယ်၍ "
+"စနစ်ထည့်သွင်းမှုကို ပြန်လည် စတင်ပါ။"
 
 #. Type: error
 #. Description
@@ -850,9 +870,11 @@ msgid ""
 "CD/DVD, to burn the CD/DVD at a lower speed, or to clean the CD/DVD drive "
 "lens (cleaning kits are often available from electronics suppliers)."
 msgstr ""
-"CD/DVD သို့မဟုတ် drive ချို့ယွင်းချက်ကြောင့်လည်း ဖြစ်တတ်ပါသည်။ CD/DVDကို သန့်ရှင်းမှု ပြုလုပ်ခြင်း၊ CD/"
-"DVD ကို အမြန်နှုန်း လျော့ချ၍ ကူးယူခြင်း သို့မဟုတ် CD/DVD ၏ မှန်ဘီလူးကို သန့်ရှင်းခြင်း(သန့်ရှင်းရေး "
-"ကိရိယာများ လျှပ်စစ်ပစ်စည်း အရောင်းဆိုင်များတွင် ရရှိနိုင်ပါသည်) ဖြင့် ဖြေရှင်းနိုင်ပါသည်။"
+"CD/DVD သို့မဟုတ် drive ချို့ယွင်းချက်ကြောင့်လည်း ဖြစ်တတ်ပါသည်။ CD/DVDကို "
+"သန့်ရှင်းမှု ပြုလုပ်ခြင်း၊ CD/DVD ကို အမြန်နှုန်း လျော့ချ၍ ကူးယူခြင်း "
+"သို့မဟုတ် CD/DVD ၏ မှန်ဘီလူးကို သန့်ရှင်းခြင်း(သန့်ရှင်းရေး ကိရိယာများ "
+"လျှပ်စစ်ပစ်စည်း အရောင်းဆိုင်များတွင် ရရှိနိုင်ပါသည်) ဖြင့် "
+"ဖြေရှင်းနိုင်ပါသည်။"
 
 #. Type: error
 #. Description
@@ -862,9 +884,10 @@ msgid ""
 "hard disk is old and in need of replacement, or to move the system to a "
 "cooler environment."
 msgstr ""
-"hard disk ချို့ယွင်းချက်ကြောင့်လည်း ဖြစ်တတ်ပါသည်။ hard disk သည် ဟောင်းနွမ်းနေခြင်း ရှိမရှိ "
-"စစ်ဆေးခြင်း လဲလှယ်ရန် လိုအပ်မှု ရှိမရှိ စစ်ဆေးခြင်း သို့မဟုတ် စနစ်ကို ပိုမို အေးမြသော ပတ်ဝန်းကျင်သို့ "
-"ရွေ့ပြောင်းရန် လိုအပ်မှု ရှိမရှိ စစ်ဆေးရန် လိုအပ်ပါသည်။"
+"hard disk ချို့ယွင်းချက်ကြောင့်လည်း ဖြစ်တတ်ပါသည်။ hard disk သည် "
+"ဟောင်းနွမ်းနေခြင်း ရှိမရှိ စစ်ဆေးခြင်း လဲလှယ်ရန် လိုအပ်မှု ရှိမရှိ "
+"စစ်ဆေးခြင်း သို့မဟုတ် စနစ်ကို ပိုမို အေးမြသော ပတ်ဝန်းကျင်သို့ ရွေ့ပြောင်းရန် "
+"လိုအပ်မှု ရှိမရှိ စစ်ဆေးရန် လိုအပ်ပါသည်။"
 
 #. Type: error
 #. Description
@@ -882,12 +905,14 @@ msgid ""
 "electronics suppliers), to check whether the hard disk is old and in need of "
 "replacement, or to move the system to a cooler environment."
 msgstr ""
-"CD/DVD သို့မဟုတ် drive ချို့ယွင်းချက်ကြောင့်လည်း ဖြစ်တတ်ပါသည်။ CD/DVDကို သန့်ရှင်းမှု ပြုလုပ်ခြင်း၊ CD/"
-"DVD ကို အမြန်နှုန်း လျော့ချ၍ ကူးယူခြင်း သို့မဟုတ် CD/DVD ၏ မှန်ဘီလူးကို သန့်ရှင်းခြင်း(သန့်ရှင်းရေး "
-"ကိရိယာများ လျှပ်စစ်ပစ်စည်း အရောင်းဆိုင်များတွင် ရရှိနိုင်ပါသည်) ဖြင့် ဖြေရှင်းနိုင်ပါသည်။hard disk "
-"ချို့ယွင်းချက်ကြောင့်လည်း ဖြစ်တတ်ပါသည်။ hard disk သည် ဟောင်းနွမ်းနေခြင်း ရှိမရှိ စစ်ဆေးခြင်း လဲလှယ်ရန် "
-"လိုအပ်မှု ရှိမရှိ စစ်ဆေးခြင်း သို့မဟုတ် စနစ်ကို ပိုမို အေးမြသော ပတ်ဝန်းကျင်သို့ ရွေ့ပြောင်းရန် လိုအပ်မှု ရှိမရှိ "
-"စစ်ဆေးရန် လိုအပ်ပါသည်။"
+"CD/DVD သို့မဟုတ် drive ချို့ယွင်းချက်ကြောင့်လည်း ဖြစ်တတ်ပါသည်။ CD/DVDကို "
+"သန့်ရှင်းမှု ပြုလုပ်ခြင်း၊ CD/DVD ကို အမြန်နှုန်း လျော့ချ၍ ကူးယူခြင်း "
+"သို့မဟုတ် CD/DVD ၏ မှန်ဘီလူးကို သန့်ရှင်းခြင်း(သန့်ရှင်းရေး ကိရိယာများ "
+"လျှပ်စစ်ပစ်စည်း အရောင်းဆိုင်များတွင် ရရှိနိုင်ပါသည်) ဖြင့် "
+"ဖြေရှင်းနိုင်ပါသည်။hard disk ချို့ယွင်းချက်ကြောင့်လည်း ဖြစ်တတ်ပါသည်။ hard "
+"disk သည် ဟောင်းနွမ်းနေခြင်း ရှိမရှိ စစ်ဆေးခြင်း လဲလှယ်ရန် လိုအပ်မှု ရှိမရှိ "
+"စစ်ဆေးခြင်း သို့မဟုတ် စနစ်ကို ပိုမို အေးမြသော ပတ်ဝန်းကျင်သို့ ရွေ့ပြောင်းရန် "
+"လိုအပ်မှု ရှိမရှိ စစ်ဆေးရန် လိုအပ်ပါသည်။"
 
 #. Type: select
 #. Description
@@ -965,7 +990,7 @@ msgstr "စနစ်စတင်ရန် ဆွဲယူမှု ပြင်�
 #. Description
 #: ../ubiquity.templates:135001
 msgid "Configuring Active Directory..."
-msgstr ""
+msgstr "Active Directory အား ပြင်ဆင်သတ်မှတ်နေသည်..."
 
 #. Type: text
 #. Description
@@ -1060,19 +1085,21 @@ msgstr "အောက်ပါ အစုအဝေးများတွင် ပ�
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
-"ဤသို့တွေ့ရှိရသည်မှာ ဟောင်းနွမ်းနေသော ထည့်သွင်းမှုပုံရိပ်ကို အသုံးပြုခြင်း သို့မဟုတ် အထက်ပါ စာရင်းထဲမှ "
-"အစုအဝေးများထဲမှ အချို့တွင် မှားယွင်းနေသည်များ ပါဝင်နေသောကြောင့် ဖြစ်နိုင်ပါသည်။ /var/log/syslog "
-"တွင် အသေးစိတ်များ တွေ့ရှိနိုင်ပါသည်။ မည်သို့ပင်ဖြစ်စေ စနစ်ထည့်သွင်းမှု ဆက်လက်လုပ်ဆောင်ပါမည်။ သို့သော် နောက်ပိုင်းတွင် "
-"အောင်မြင်မှုမရှိသည်ကို တွေ့ရနိုင်ပြီး အခြား အစုအဝေးများ ထည့်သွင်းရန် သို့မဟုတ် ဖယ်ရှားရန် မလုပ်ဆောင်နိုင်ဘဲ "
-"ရှိပါလိမ့်မည်။ စနစ်ထည့်သွင်းမှု ပုံရိပ်အသစ်ကို ဦးစွာ ရှာဖွေသင့်ပါသည်။ သို့မဟုတ် သင့်ဖြန့်ချိသူထံသို့ မအောင်မြင်မှုအကြောင်း "
-"တင်ပြမှု ပြုလုပ်ပါ။"
+"ဤသို့တွေ့ရှိရသည်မှာ ဟောင်းနွမ်းနေသော ထည့်သွင်းမှုပုံရိပ်ကို အသုံးပြုခြင်း "
+"သို့မဟုတ် အထက်ပါ စာရင်းထဲမှ အစုအဝေးများထဲမှ အချို့တွင် မှားယွင်းနေသည်များ "
+"ပါဝင်နေသောကြောင့် ဖြစ်နိုင်ပါသည်။ /var/log/syslog တွင် အသေးစိတ်များ "
+"တွေ့ရှိနိုင်ပါသည်။ မည်သို့ပင်ဖြစ်စေ စနစ်ထည့်သွင်းမှု ဆက်လက်လုပ်ဆောင်ပါမည်။ "
+"သို့သော် နောက်ပိုင်းတွင် အောင်မြင်မှုမရှိသည်ကို တွေ့ရနိုင်ပြီး အခြား "
+"အစုအဝေးများ ထည့်သွင်းရန် သို့မဟုတ် ဖယ်ရှားရန် မလုပ်ဆောင်နိုင်ဘဲ "
+"ရှိပါလိမ့်မည်။ စနစ်ထည့်သွင်းမှု ပုံရိပ်အသစ်ကို ဦးစွာ ရှာဖွေသင့်ပါသည်။ "
+"သို့မဟုတ် သင့်ဖြန့်ချိသူထံသို့ မအောင်မြင်မှုအကြောင်း တင်ပြမှု ပြုလုပ်ပါ။"
 
 #. Type: error
 #. Description
@@ -1100,8 +1127,9 @@ msgid ""
 "continue, but the network configuration will have to be set up again in the "
 "installed system."
 msgstr ""
-"ကွန်ယက်ချိန်ညှိမှုများ ကူးယူနေစဉ် ချို့ယွင်းချက်တစ်ခု တွေ့ရှိရပါသည်။ စနစ်ထည့်သွင်းမှု ဆက်လက်လုပ်ဆောင်ပါမည်။ သို့သော် "
-"ကွန်ယက်ချိန်ညှိမှုများ ထည့်သွင်းလိုက်သော စနစ်တွင် ထပ်မံတည်ဆောက်မှု ပြုလုပ်ရပါမည်။"
+"ကွန်ယက်ချိန်ညှိမှုများ ကူးယူနေစဉ် ချို့ယွင်းချက်တစ်ခု တွေ့ရှိရပါသည်။ "
+"စနစ်ထည့်သွင်းမှု ဆက်လက်လုပ်ဆောင်ပါမည်။ သို့သော် ကွန်ယက်ချိန်ညှိမှုများ "
+"ထည့်သွင်းလိုက်သော စနစ်တွင် ထပ်မံတည်ဆောက်မှု ပြုလုပ်ရပါမည်။"
 
 #. Type: error
 #. Description
@@ -1117,15 +1145,15 @@ msgid ""
 "will continue, but the bluetooth configuration will have to be set up again "
 "in the installed system."
 msgstr ""
-"bluetooth ပြင်ဆင်ချက်များကူးယူးရာတွင် ချို့ယွင်းချက်ဖြစ်ပွားပါသည်။ ထည့်သွင်းမှုအား "
-"ဆက်လက်လုပ်ဆောင်သွားမည်ဖြစ်ပြီး bluetooth ချိန်ညှိမှုများအား ထည့်သွင်းပြီး စနစ်တွင် ပြန်လည် "
-"ချိန်ညှိပေးရမည်ဖြစ်သည်"
+"bluetooth ပြင်ဆင်ချက်များကူးယူးရာတွင် ချို့ယွင်းချက်ဖြစ်ပွားပါသည်။ "
+"ထည့်သွင်းမှုအား ဆက်လက်လုပ်ဆောင်သွားမည်ဖြစ်ပြီး bluetooth ချိန်ညှိမှုများအား "
+"ထည့်သွင်းပြီး စနစ်တွင် ပြန်လည် ချိန်ညှိပေးရမည်ဖြစ်သည်"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:152001
 msgid "Error configuring connection to Active Directory"
-msgstr ""
+msgstr "Active Directory သို့ စီစဉ်ချိတ်ဆက်ရာတွင် အမှားအယွင်းရှိနေသည်။"
 
 #. Type: error
 #. Description
@@ -1134,34 +1162,33 @@ msgid ""
 "Sorry, Active Directory can't be set up at the moment. Once your system is "
 "up and running, visit help.ubuntu.com/activedirectory for help."
 msgstr ""
+"ဝမ်းနည်းပါသည်။ Active Directory အား လောလောဆယ် စနစ်ထည့်သွင်း၍မရပါ။ သင့်စနစ် "
+"စတင်လည်ပတ်သည်နှင့် အကူအညီအတွက် help.ubuntu.com/activedirectory သို့ "
+"ဝင်ရောက်ကြည့်ရှုပါ။"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "LUKS Recovery Key ဆက်တင်အမှားအယွင်း"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"ကွန်ယက်ချိန်ညှိမှုများ ကူးယူနေစဉ် ချို့ယွင်းချက်တစ်ခု တွေ့ရှိရပါသည်။ စနစ်ထည့်သွင်းမှု ဆက်လက်လုပ်ဆောင်ပါမည်။ သို့သော် "
-"ကွန်ယက်ချိန်ညှိမှုများ ထည့်သွင်းလိုက်သော စနစ်တွင် ထပ်မံတည်ဆောက်မှု ပြုလုပ်ရပါမည်။"
+"Recovery Key သတ်မှတ်ရာတွင် အမှားအယွင်းတစ်ခု ဖြစ်ပေါ်ခဲ့သည်။ "
+"ထည့်သွင်းခြင်းမှာ ဆက်လက်လုပ်ဆောင်နေမည်ဖြစ်သော်လည်း ထည့်သွင်းထားသည့်စနစ်တွင် "
+"Recovery Key ကို Command ဖြင့် သင်ကိုယ်တိုင်ထည့်သွင်းရပါမည်-"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "cryptsetup luksAddKey device_name"
 
 #. Type: text
 #. Description
@@ -1194,20 +1221,24 @@ msgid ""
 "The installer needs to commit changes to partition tables, but cannot do so "
 "because partitions on the following mount points could not be unmounted:"
 msgstr ""
-"အခန်းအကန့်ဇယားကို စနစ်ထည့်သွင်းမှုမှ ပြောင်းလဲမှု ပြုလုပ်ရန် လိုအပ်ပါသည်။ သို့သော် ထိုကဲ့သို့မလုပ်နိုင်၍ အောက်ပါ "
-"တပ်ဆင်ထားသော တပ်ဆင်ရမည့်အမှတ်ရှိ အခန်းအကန့်ကို ဖြုတ်ချမှု မပြုလုပ်နိုင်ပါ။"
+"အခန်းအကန့်ဇယားကို စနစ်ထည့်သွင်းမှုမှ ပြောင်းလဲမှု ပြုလုပ်ရန် လိုအပ်ပါသည်။ "
+"သို့သော် ထိုကဲ့သို့မလုပ်နိုင်၍ အောက်ပါ တပ်ဆင်ထားသော တပ်ဆင်ရမည့်အမှတ်ရှိ "
+"အခန်းအကန့်ကို ဖြုတ်ချမှု မပြုလုပ်နိုင်ပါ။"
 
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
 msgid "Please close any applications using these mount points."
-msgstr "တပ်ဆင်ရမည့်အမှတ်ရှိ အသုံးပြုနေသော ဆော့ဝဲများကို ကျေးဇူးပြု၍ ပိတ်လိုက်ပါ"
+msgstr ""
+"တပ်ဆင်ရမည့်အမှတ်ရှိ အသုံးပြုနေသော ဆော့ဝဲများကို ကျေးဇူးပြု၍ ပိတ်လိုက်ပါ"
 
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
-msgstr "စနစ်ထည့်သွင်းမှုမှ ဤ အခန်းအကန့်များကို ထပ်မံ ဖြုတ်ချရန် ပြုလုပ်စေလိုပါသလား။"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
+msgstr ""
+"စနစ်ထည့်သွင်းမှုမှ ဤ အခန်းအကန့်များကို ထပ်မံ ဖြုတ်ချရန် ပြုလုပ်စေလိုပါသလား။"
 
 #. Type: boolean
 #. Description
@@ -1222,8 +1253,8 @@ msgid ""
 "Some of the partitions you created are too small.  Please make the following "
 "partitions at least this large:"
 msgstr ""
-"သင် ဖန်တီးထားသော အခန်းအကန့်အချို့မှာ အလွန် သေးငယ်ပါသည်။ ကျေးဇူးပြု၍ အောက်ပါ အခန်းအကန့်များကို "
-"အနည်းဆုံး ဤမျှ ကြီးအောင် ပြုလုပ်ပါ:"
+"သင် ဖန်တီးထားသော အခန်းအကန့်အချို့မှာ အလွန် သေးငယ်ပါသည်။ ကျေးဇူးပြု၍ အောက်ပါ "
+"အခန်းအကန့်များကို အနည်းဆုံး ဤမျှ ကြီးအောင် ပြုလုပ်ပါ:"
 
 #. Type: boolean
 #. Description
@@ -1232,8 +1263,8 @@ msgid ""
 "If you do not go back to the partitioner and increase the size of these "
 "partitions, the installation may fail."
 msgstr ""
-"သင် အခန်းကန့်သည့် နေရာသို့ ပြန်သွား၍ ဤ အခန်းအကန့်၏ အရွယ်အစားကို ပိုမိုကြီးမားအောင် မပြုလုပ်လျှင် "
-"စနစ်ထည့်သွင်းမှု အောင်မြင်မည်မဟုတ်ပါ။"
+"သင် အခန်းကန့်သည့် နေရာသို့ ပြန်သွား၍ ဤ အခန်းအကန့်၏ အရွယ်အစားကို "
+"ပိုမိုကြီးမားအောင် မပြုလုပ်လျှင် စနစ်ထည့်သွင်းမှု အောင်မြင်မည်မဟုတ်ပါ။"
 
 #. Type: text
 #. Description
@@ -1273,7 +1304,7 @@ msgstr "ကြိုးမဲ့"
 #. Description
 #: ../ubiquity.templates:181001
 msgid "Software"
-msgstr ""
+msgstr "ဆော့ဖ်ဝဲလ်"
 
 #. Type: text
 #. Description
@@ -1351,7 +1382,9 @@ msgstr "အသစ်ထွက်ရှိမှု ထည့်သွင်း�
 #. Description
 #: ../ubiquity.templates:195001
 msgid "The installer encountered an error while trying to update itself:"
-msgstr "အသစ်ထွက်ရှိမှုများ ကိုယ်တိုင် ထည့်သွင်းရာတွင် ချို့ယွင်းချက် တစ်ခု တွေ့ရှိရပါသည်။"
+msgstr ""
+"အသစ်ထွက်ရှိမှုများ ကိုယ်တိုင် ထည့်သွင်းရာတွင် ချို့ယွင်းချက် တစ်ခု "
+"တွေ့ရှိရပါသည်။"
 
 #. Type: text
 #. Description
@@ -1374,8 +1407,8 @@ msgid ""
 "Please choose the language to use for the install process. This language "
 "will be the default language for this computer."
 msgstr ""
-"ကျေးဇူးပြု၍ စနစ်ထည့်သွင်းမှု လုပ်ငန်းစဉ်အတွက် ဘာသာစကား ရွေးချယ်ပါ။ ၎င်း ရွေးချယ်မှုသည် ဤ ကွန်ပျူတာအတွက် "
-"ပုံမှန် ဘာသာစကား ဖြစ်ပါလိမ့်မည်။"
+"ကျေးဇူးပြု၍ စနစ်ထည့်သွင်းမှု လုပ်ငန်းစဉ်အတွက် ဘာသာစကား ရွေးချယ်ပါ။ ၎င်း "
+"ရွေးချယ်မှုသည် ဤ ကွန်ပျူတာအတွက် ပုံမှန် ဘာသာစကား ဖြစ်ပါလိမ့်မည်။"
 
 #. Type: text
 #. Description
@@ -1384,8 +1417,8 @@ msgid ""
 "Please choose the language used for the configuration process. This language "
 "will be the default language for this computer."
 msgstr ""
-"ကျေးဇူးပြု၍ ပြင်ဆင်ချိန်ညှိမှုများအတွက် ဘာသာစကား ရွေးချယ်ပါ။ ၎င်း ရွေးချယ်မှုသည် ဤ ကွန်ပျူတာအတွက် ပုံမှန် "
-"ဘာသာစကား ဖြစ်ပါလိမ့်မည်။"
+"ကျေးဇူးပြု၍ ပြင်ဆင်ချိန်ညှိမှုများအတွက် ဘာသာစကား ရွေးချယ်ပါ။ ၎င်း "
+"ရွေးချယ်မှုသည် ဤ ကွန်ပျူတာအတွက် ပုံမှန် ဘာသာစကား ဖြစ်ပါလိမ့်မည်။"
 
 #. Type: text
 #. Description
@@ -1402,37 +1435,36 @@ msgid ""
 "The installer encountered an unrecoverable error.  A desktop session will "
 "now be run so that you may investigate the problem or try installing again."
 msgstr ""
-"ထည့်သွင်းနေစဉ် ပြန်လည် မပြင်ဆင်နိုင်သော ချို့ယွင်းချက်တစ်ခု တွေ့ရှိရပါသည်။ desktop session အလုပ်လုပ်၍ "
-"ပြဿနာကို ရှာဖွေရန် သို့မဟုတ် ထပ်မံထည့်သွင်းရန် ပြုလုပ်ပါမည်။"
+"ထည့်သွင်းနေစဉ် ပြန်လည် မပြင်ဆင်နိုင်သော ချို့ယွင်းချက်တစ်ခု တွေ့ရှိရပါသည်။ "
+"desktop session အလုပ်လုပ်၍ ပြဿနာကို ရှာဖွေရန် သို့မဟုတ် ထပ်မံထည့်သွင်းရန် "
+"ပြုလုပ်ပါမည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:201001
 msgid "The installer encountered an unrecoverable error and will now reboot."
-msgstr "စနစ်ထည့်သွင်းမှုမှ ပြန်လည် မပြင်ဆင်နိုင်သော ချို့ယွင်းချက် တစ်ခု တွေ့ရှိရ၍ စက်ကို ပြန်လည် စတင်ရပါမည်။"
+msgstr ""
+"စနစ်ထည့်သွင်းမှုမှ ပြန်လည် မပြင်ဆင်နိုင်သော ချို့ယွင်းချက် တစ်ခု တွေ့ရှိရ၍ "
+"စက်ကို ပြန်လည် စတင်ရပါမည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:203001
 msgid "Updates and other software"
-msgstr ""
+msgstr "Updates နှင့် အခြားဆော့ဖ်ဝဲများ"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"ဤကွန်ပြူတာအား wi-fi ကွန်ယက်ဖြင့် ချိတ်ဆက်ခြင်းအားဖြင့် သင့်အား တတိယ−ကြားခံ software "
-"များထည့်သွင်းခြင်း၊ update များအား ရယူသိမ်းဆည်းခြင်း၊ သင့်ဒေသစံတော်ချိန်အား အလိုလျောက် ရှာဖွေ "
-"မှတ်သားခြင်း နှင့် သင့်ဘာသာစကားအား အပြည့်အစုံထည့်သွင်း အသုံးပြနိုင်ခြင်းတို့ လုပ်ဆောင်နိုင်မည်ဖြစ်သည်။"
+"ဤကွန်ပျူတာအား Wi-Fi ကွန်ရက်တစ်ခုသို့ ချိတ်ဆက်ခြင်းသည် "
+"ပြင်ပဆော့ဖ်ဝဲထည့်သွင်းနိုင်ခြင်း၊ အပ်ဒိတ်များဒေါင်းလုဒ်လုပ်လုပ်နိုင်ခြင်း၊ "
+"သင့်အချိန်ဇုန်ကို အလိုအလျောက်သိရှိနိုင်စေခြင်းနှင့် သင့်ဘာသာစကားအတွက် "
+"အပြည့်အဝထည့်သွင်းနိုင်စေခြင်းတို့ကို ဆောင်ရွက်နိုင်စေမည်ဖြစ်ပါသည်။"
 
 #. Type: text
 #. Description
@@ -1451,10 +1483,8 @@ msgstr "စကားဝှက်ပြမည်"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "လောလောဆယ် wi-fi ကွန်ယက်နှင့်ချိတ်ဆက်မှု မလုပ်လိုသေးပါ"
+msgstr "ကျွန်ုပ်သည် ယခုအချိန်တွင် Wi-Fi ကွန်ရက်သို့ မချိတ်ဆက်ချင်ပါ။"
 
 #. Type: text
 #. Description
@@ -1488,8 +1518,9 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>ပိုင်းကန့်ထားသော အပိုင်းသေး %d ခုအား ဖျောက်ထားပါသည်။ ပိုမိုထိန်းချုပ်ဆောင်ရွက်နိုင်ရန် အတွက်<a "
-"href=\"\">အဆင့်မြင့် ပိုင်းကန့်သည့် ကိရိယာ</a> အားအသုံးပြုပါ။</small>"
+"<small>ပိုင်းကန့်ထားသော အပိုင်းသေး %d ခုအား ဖျောက်ထားပါသည်။ "
+"ပိုမိုထိန်းချုပ်ဆောင်ရွက်နိုင်ရန် အတွက်<a href=\"\">အဆင့်မြင့် "
+"ပိုင်းကန့်သည့် ကိရိယာ</a> အားအသုံးပြုပါ။</small>"
 
 #. Type: text
 #. Description
@@ -1498,8 +1529,9 @@ msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>ပိုင်းကန့်ထားသော အပိုင်းသေး ၁ ခုအား ဖျောက်ထားပါသည်။ ပိုမိုထိန်းချုပ်ဆောင်ရွက်နိုင်ရန် အတွက်<a "
-"href=\"\">အဆင့်မြင့် ပိုင်းကန့်သည့် ကိရိယာ</a> အားအသုံးပြုပါ။</small>"
+"<small>ပိုင်းကန့်ထားသော အပိုင်းသေး ၁ ခုအား ဖျောက်ထားပါသည်။ "
+"ပိုမိုထိန်းချုပ်ဆောင်ရွက်နိုင်ရန် အတွက်<a href=\"\">အဆင့်မြင့် "
+"ပိုင်းကန့်သည့် ကိရိယာ</a> အားအသုံးပြုပါ။</small>"
 
 #. Type: text
 #. Description
@@ -1509,7 +1541,8 @@ msgid ""
 "%d partitions will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"%d အကန့်များ ဖျက်ပစ်ပါမည်၊ ပိုမိုထိန်းချုပ်ရန်<a href=\"\">အဆင့်မြင့် အခန်းကန့်ဆော့ဝဲ</a> ကို အသုံးပြုပါ"
+"%d အကန့်များ ဖျက်ပစ်ပါမည်၊ ပိုမိုထိန်းချုပ်ရန်<a href=\"\">အဆင့်မြင့် "
+"အခန်းကန့်ဆော့ဝဲ</a> ကို အသုံးပြုပါ"
 
 #. Type: text
 #. Description
@@ -1518,7 +1551,8 @@ msgid ""
 "1 partition will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"အကန့် တစ်ခု ဖျက်ပစ်ပါမည်၊ ပိုမိုထိန်းချုပ်ရန်<a href=\"\">အဆင့်မြင့် အခန်းကန့်ဆော့ဝဲ</a> ကို အသုံးပြုပါ"
+"အကန့် တစ်ခု ဖျက်ပစ်ပါမည်၊ ပိုမိုထိန်းချုပ်ရန်<a href=\"\">အဆင့်မြင့် "
+"အခန်းကန့်ဆော့ဝဲ</a> ကို အသုံးပြုပါ"
 
 #. Type: text
 #. Description
@@ -1530,20 +1564,21 @@ msgstr "အကြီးဆုံး အကန့်ကို ကန့်သတ�
 #. Description
 #: ../ubiquity.templates:224001
 msgid "For best results, please ensure that this computer:"
-msgstr "အကောင်းဆုံးရလဒ်ရရိရန်၊  သင့်ကွန်ပျူတာကို အောက်ပါ တို့ကို သေချာရန် ပြုလုပ်ပါ :"
+msgstr ""
+"အကောင်းဆုံးရလဒ်ရရိရန်၊  သင့်ကွန်ပျူတာကို အောက်ပါ တို့ကို သေချာရန် ပြုလုပ်ပါ :"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:225001
 msgid "Sorry"
-msgstr ""
+msgstr "ဝမ်းနည်းပါသည်။"
 
 #. Type: text
 #. Description
 #. RST means "Rapid Storage Technology". Don't translate it.
 #: ../ubiquity.templates:226001
 msgid "Turn off RST"
-msgstr ""
+msgstr "RST အား ပိတ်ပါ။"
 
 #. Type: text
 #. Description
@@ -1551,15 +1586,19 @@ msgstr ""
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
+"ဤကွန်ပျူတာသည် Intel RST (Rapid Storage Technology) ကို အသုံးပြုထားသည်။ "
+"Ubuntu မထည့်သွင်းမီ RST ပိတ်ထားရန်လိုအပ်သည်။ ညွှန်ကြားချက်များအတွက် ဖုန်း "
+"သို့မဟုတ် အခြားစက်ပစ္စည်းတစ်ခုပေါ်တွင် ဤစာမျက်နှာကိုဖွင့်ပါ-  <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:228001
 msgid "Turn off BitLocker"
-msgstr ""
+msgstr "BitLocker အား ပိတ်ပါ။"
 
 #. Type: text
 #. Description
@@ -1567,9 +1606,14 @@ msgstr ""
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
+"ဤကွန်ပျူတာသည် Windows BitLocker encryption ကို အသုံးပြုသည်။ Ubuntu "
+"မထည့်သွင်းမီ Windows တွင် BitLocker ကိုပိတ်ရန်လိုအပ်သည်။ "
+"ညွှန်ကြားချက်များအတွက် ဖုန်း သို့မဟုတ် အခြားစက်ပစ္စည်းတစ်ခုပေါ်တွင် "
+"ဤစာမျက်နှာကိုဖွင့်ပါ- <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -1578,13 +1622,14 @@ msgstr ""
 #: ../ubiquity.templates:230001
 msgid "You need at least ${SIZE} disk space to install ${RELEASE}."
 msgstr ""
+"${RELEASE} ထည့်သွင်းရန် သင်သည် အနည်းဆုံး ${SIZE} disk space လိုအပ်ပါသည်။"
 
 #. Type: text
 #. Description
 #. SIZE is a variable substituted into this string, and may be '3.7 GB'
 #: ../ubiquity.templates:231001
 msgid "This computer has only ${SIZE}."
-msgstr ""
+msgstr "ဤကွန်ပျူတာတွင် ${SIZE} သာရှိသည်။"
 
 #. Type: text
 #. Description
@@ -1605,6 +1650,8 @@ msgid ""
 "This software is subject to license terms included with its documentation. "
 "Some is proprietary."
 msgstr ""
+"ဤဆော့ဖ်ဝဲသည် ၎င်း၏စာရွက်စာတမ်းများပါ၀င်သော လိုင်စင်စည်းကမ်းချက်များအား "
+"လိုက်နာထားပါသည်။ တချို့မှာ သီးသန့်ရှိပါသည်။"
 
 #. Type: text
 #. Description
@@ -1613,66 +1660,70 @@ msgid ""
 "Install third-party software for graphics and Wi-Fi hardware and additional "
 "media formats"
 msgstr ""
+"Graphics နှင့် Wi-Fi Hardware နှင့် အပိုမီဒီယာ Formats အတွက် third-party "
+"ဆော့ဖ်ဝဲအား ထည့်သွင်းပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:236001
 msgid "Download updates while installing ${RELEASE}"
-msgstr ""
+msgstr "${RELEASE} ထည့်သွင်းနေစဉ် Updates အား Download လုပ်ပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:237001
 msgid "This saves time after installation."
-msgstr ""
+msgstr "၎င်းသည် ထည့်သွင်းပြီးနောက် အချိန်သက်သာစေသည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:238001
 msgid "Not available because there is no Internet connection."
-msgstr ""
+msgstr "အင်တာနက်ချိတ်ဆက်မှု မရှိသောကြောင့် မရနိုင်ပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:239001
 msgid "What apps would you like to install to start with?"
-msgstr ""
+msgstr "စတင်ရန် မည်သည့် Apps ကို ထည့်သွင်းလိုသနည်း။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:240001
 msgid "Which applications would you like to start with?"
-msgstr ""
+msgstr "မည်သည့် Applications ဖြင့် စတင်လိုသနည်း။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:241001
 msgid "Minimal installation"
-msgstr ""
+msgstr "အနည်းဆုံးထည့်သွင်းခြင်း"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:242001
 msgid "Web browser and basic utilities."
-msgstr ""
+msgstr "Web ရှာဖွေမှုနှင့် အခြေခံ Utilities။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:243001
 msgid "Web browser plus basic utilities and applications."
-msgstr ""
+msgstr "Web ရှာဖွေမှုအပါအဝင် အခြေခံ Utilities နှင့် အက်ပလီကေးရှင်းများ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:244001
 msgid "Normal installation"
-msgstr ""
+msgstr "ပုံမှန်ထည့်သွင်းခြင်း"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:245001
 msgid "Web browser, utilities, office software, games, and media players."
 msgstr ""
+"Web ရှာဖွေမှု၊ Utilities၊ ရုံးသုံးဆော့ဖ်ဝဲရ်၊ ဂိမ်းများနှင့် "
+"မီဒီယာဖွင့်ရန်များ။"
 
 #. Type: text
 #. Description
@@ -1681,12 +1732,14 @@ msgid ""
 "Web browser, utilities, office software, plus additional internet "
 "applications and media players."
 msgstr ""
+"Web ရှာဖွေမှု၊ Utilities၊ ရုံးသုံးဆော့ဖ်ဝဲရ်၊ "
+"အပိုဆောင်းအင်တာနက်အက်ပလီကေးရှင်းများနှင့် မီဒီယာဖွင့်ရန်များ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:247001
 msgid "Other options"
-msgstr ""
+msgstr "အခြားရွေးချယ်စရာများ"
 
 #. Type: text
 #. Description
@@ -1695,6 +1748,9 @@ msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
 msgstr ""
+"Third-party drivers ထည့်သွင်းရာတွင် Secure Boot ကို ပြင်ဆင်သတ်မှတ်ရန် "
+"လိုအပ်သည်။ ၎င်းကို လုပ်ဆောင်ရန် သင်သည် ယခုလုံခြုံရေးကီးကို ရွေးချယ်ပြီး "
+"စနစ်ပြန်လည်စတင်သည့်အခါ ၎င်းကိုထည့်သွင်းရန် လိုအပ်သည်။"
 
 #. Type: text
 #. Description
@@ -1722,8 +1778,9 @@ msgid ""
 "conventions for your country, fetch updates from sites close to you, and set "
 "the clock to the correct local time."
 msgstr ""
-"သင့်နိုင်ငံ၏ သင့်လျော်သော လုပ်ငန်းစဉ်လာများကို ပြသနိုင်ရန်၊ သင်နှင့် နီးစပ်သော  sites များကို ပြသနိုင်ရန်၊ "
-"သင့်ဒေသအချိန်ကို သတ်မှတ်ရန် သင့်တည်နေရာကို ရွေးချယ်ပါ။"
+"သင့်နိုင်ငံ၏ သင့်လျော်သော လုပ်ငန်းစဉ်လာများကို ပြသနိုင်ရန်၊ သင်နှင့် "
+"နီးစပ်သော  sites များကို ပြသနိုင်ရန်၊ သင့်ဒေသအချိန်ကို သတ်မှတ်ရန် "
+"သင့်တည်နေရာကို ရွေးချယ်ပါ။"
 
 #. Type: text
 #. Description
@@ -1784,8 +1841,9 @@ msgid ""
 "Documents, music, and other personal files will be kept. You can choose "
 "which operating system you want each time the computer starts up."
 msgstr ""
-"စာရွက်စာတမ်းများ၊ ဂီတနှင့် အခြား တစ်ကိုယ်ရေ ဖိုင်များကို ထိန်းသိမ်းထားပါမည်။ သင့်ကွန်ပျူတာ "
-"စတင်သ့ည့်အချိန်တိုင်း မည်သည့် အလုပ်လုပ်ဆောင်မှု စနစ်ဆိုသည်ကို ရွေးချယ်နိုင်ပါသည်။"
+"စာရွက်စာတမ်းများ၊ ဂီတနှင့် အခြား တစ်ကိုယ်ရေ ဖိုင်များကို ထိန်းသိမ်းထားပါမည်။ "
+"သင့်ကွန်ပျူတာ စတင်သ့ည့်အချိန်တိုင်း မည်သည့် အလုပ်လုပ်ဆောင်မှု စနစ်ဆိုသည်ကို "
+"ရွေးချယ်နိုင်ပါသည်။"
 
 #. Type: text
 #. Description
@@ -1809,8 +1867,9 @@ msgid ""
 "You can create or resize partitions yourself, or choose multiple partitions "
 "for ${DISTRO}."
 msgstr ""
-"သင်ကိုယ်တိုင် အခန်းအကန့်များ ဖန်တီးခြင်း၊ အရွယ်အစားပြောင်းလဲခြင်းများ ပြုလုပ်နိုင်ပါသည်။ သို့မဟုတ် "
-"${DISTRO} အတွက် များပြားသော အခန်းအကန့်များ ရွေးချယ်နိုင်ပါသည်။"
+"သင်ကိုယ်တိုင် အခန်းအကန့်များ ဖန်တီးခြင်း၊ အရွယ်အစားပြောင်းလဲခြင်းများ "
+"ပြုလုပ်နိုင်ပါသည်။ သို့မဟုတ် ${DISTRO} အတွက် များပြားသော အခန်းအကန့်များ "
+"ရွေးချယ်နိုင်ပါသည်။"
 
 #. Type: text
 #. Description
@@ -1893,6 +1952,9 @@ msgid ""
 "Documents, music, and other personal files will be kept. Installed software "
 "and system-wide settings will be cleared."
 msgstr ""
+"စာရွက်စာတမ်းများ၊ ဂီတနှင့် အခြားကိုယ်ရေးကိုယ်တာဖိုင်များအား "
+"သိမ်းဆည်းထားမည်ဖြစ်သည်။ ထည့်သွင်းထားသော ဆော့ဖ်ဝဲနှင့် "
+"စနစ်တစ်ခုလုံးရှိသတ်မှတ်ချက်များအား ရှင်းလင်းပါမည်။"
 
 #. Type: text
 #. Description
@@ -1918,7 +1980,8 @@ msgstr "${DISTRO} ကို ၎င်းတို့နှင့်အတူ ထ
 #. OS is a variable substituted into this string, and may be 'Windows 7'
 #: ../ubiquity.templates:272001
 msgid "This computer currently has ${OS} on it. What would you like to do?"
-msgstr "ဤကွန်ပျဓတာတွင် လက်ရှိ ${OS} ရှိနေပါသည်။ သင်မည်သို့ လုပ်ဆောင်လိုပါသလဲ။"
+msgstr ""
+"ဤကွန်ပျဓတာတွင် လက်ရှိ ${OS} ရှိနေပါသည်။ သင်မည်သို့ လုပ်ဆောင်လိုပါသလဲ။"
 
 #. Type: text
 #. Description
@@ -1928,7 +1991,9 @@ msgstr "ဤကွန်ပျဓတာတွင် လက်ရှိ ${OS} ရ�
 msgid ""
 "This computer currently has ${OS1} and ${OS2} on it. What would you like to "
 "do?"
-msgstr "ဤကွန်ပျူတာတွင် လက်ရှိ  ${OS1} နှင့် ${OS2} ရှိနေပါသည်။ သင်မည်သို့ လုပ်ဆောင်လိုပါသလဲ။"
+msgstr ""
+"ဤကွန်ပျူတာတွင် လက်ရှိ  ${OS1} နှင့် ${OS2} ရှိနေပါသည်။ သင်မည်သို့ "
+"လုပ်ဆောင်လိုပါသလဲ။"
 
 #. Type: text
 #. Description
@@ -1936,7 +2001,9 @@ msgstr "ဤကွန်ပျူတာတွင် လက်ရှိ  ${OS1} �
 msgid ""
 "This computer currently has multiple operating systems on it. What would you "
 "like to do?"
-msgstr "ဤကွန်ပျူတာတွင် အလုပ်လုပ်ဆောင်မှုစနစ် အများအပြား ရှိနေပါသည်။ သင်မည်သို့ လုပ်ဆောင်လိုပါသလဲ။"
+msgstr ""
+"ဤကွန်ပျူတာတွင် အလုပ်လုပ်ဆောင်မှုစနစ် အများအပြား ရှိနေပါသည်။ သင်မည်သို့ "
+"လုပ်ဆောင်လိုပါသလဲ။"
 
 #. Type: text
 #. Description
@@ -1944,7 +2011,9 @@ msgstr "ဤကွန်ပျူတာတွင် အလုပ်လုပ်�
 msgid ""
 "This computer currently has no detected operating systems. What would you "
 "like to do?"
-msgstr "ဤကွန်ပျူတာတွင် အလုပ်လုပ်ဆောင်မှု စနစ် တွေ့ရှိခြင်း မရှိပါ။ သင်မည်သို့ လုပ်ဆောင်လိုပါသလဲ။"
+msgstr ""
+"ဤကွန်ပျူတာတွင် အလုပ်လုပ်ဆောင်မှု စနစ် တွေ့ရှိခြင်း မရှိပါ။ သင်မည်သို့ "
+"လုပ်ဆောင်လိုပါသလဲ။"
 
 #. Type: text
 #. Description
@@ -1962,7 +2031,7 @@ msgstr "ပြီးနောက် -"
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Encrypt the new ${RELEASE} installation for security"
-msgstr ""
+msgstr "လုံခြုံရေးအတွက် ${RELEASE} အသစ်ထည့်သွင်းခြင်းအား Encrypt လုပ်ပါ။"
 
 #. Type: text
 #. Description
@@ -1974,7 +2043,7 @@ msgstr "သင်မယ့်ခြေလှမ်းအတွက်လုံခ
 #. Description
 #: ../ubiquity.templates:280001
 msgid "Use LVM with the new ${RELEASE} installation"
-msgstr ""
+msgstr "${RELEASE} အသစ်ထည့်သွင်းခြင်းဖြင့် LVM အား သုံးပါ။"
 
 #. Type: text
 #. Description
@@ -1983,12 +2052,15 @@ msgid ""
 "This will set up Logical Volume Management. It allows taking snapshots and "
 "easier partition resizing."
 msgstr ""
+"၎င်းတွင် Logical Volume Management အား ထည့်သွင်းပါမည်။ ၎င်းသည် "
+"လျှပ်တစ်ပြက်ရိုက်ချက်များနှင့် အပိုင်းတို့အား အရွယ်အစားပြောင်းရာတွင် "
+"ပိုမိုလွယ်ကူစေသည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:282001
 msgid "Erase disk and use ZFS"
-msgstr ""
+msgstr "Disk ဖျက်ပြီး ZFS ကို သုံးပါ။"
 
 #. Type: text
 #. Description
@@ -1997,18 +2069,20 @@ msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your files "
 "on all operating systems."
 msgstr ""
+"<span foreground=\"darkred\">သတိပေးချက်-</span> ၎င်းသည် "
+"လည်ပတ်မှုစနစ်အားလုံးရှိ သင့်ဖိုင်အားလုံးကို ဖျက်ပစ်မည်ဖြစ်သည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "Advanced Features"
-msgstr ""
+msgstr "အဆင့်မြင့်အင်္ဂါရပ်များ"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:286001
 msgid "None"
-msgstr ""
+msgstr "တစ်ခုမှမဟုတ်"
 
 #. Type: text
 #. Description
@@ -2016,49 +2090,49 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:287001 ../ubiquity.templates:289001
 msgid "None selected"
-msgstr ""
+msgstr "တစ်ခုမှမရွေးချယ်ပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:288001
 msgid "Advanced features..."
-msgstr ""
+msgstr "အဆင့်မြင့်အင်္ဂါရပ်များ..."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:290001
 msgid "LVM selected"
-msgstr ""
+msgstr "LVM ကို ရွေးချယ်ထားသည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:291001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "LVM နှင့် encryption ကို ရွေးချယ်ထားသည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:292001
 msgid "ZFS selected"
-msgstr ""
+msgstr "ZFS ကို ရွေးချယ်ထားသည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:293001
 msgid "ZFS and encryption selected"
-msgstr ""
+msgstr "ZFS နှင့် encryption ကို ရွေးချယ်ထားသည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:294001
 msgid "Confirm the security key:"
-msgstr ""
+msgstr "လုံခြုံရေးကီးကို အတည်ပြုပါ-"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:295001
 msgid "Choose a security key:"
-msgstr ""
+msgstr "လုံခြုံရေးကီးကို ရွေးပါ-"
 
 #. Type: text
 #. Description
@@ -2067,6 +2141,9 @@ msgid ""
 "Disk encryption protects your files in case you lose your computer. It "
 "requires you to enter a security key each time the computer starts up."
 msgstr ""
+"သင့်ကွန်ပျူတာ ပျောက်ဆုံးသွားသောအခါတွင် Disk encryption က သင့်ဖိုင်များအား "
+"ကာကွယ်ပေးသည်။ ကွန်ပျူတာစတင်ချိန်တိုင်း လုံခြုံရေးကီးတစ်ခု ထည့်သွင်းရန် "
+"လိုအပ်ပါသည်။"
 
 #. Type: text
 #. Description
@@ -2082,12 +2159,15 @@ msgid ""
 "all data will be lost. If you need to, write down your key and keep it in a "
 "safe place elsewhere."
 msgstr ""
+"<span foreground=\"darkred\">သတိပေးချက်-</span> ဤလုံခြုံရေးကီး "
+"ဆုံးရှုံးသွားပါက အချက်အလက်အားလုံး ဆုံးရှုံးသွားပါမည်။ လိုအပ်ပါက သင့်ကီးကို "
+"ရေးမှတ်ပြီး အခြားလုံခြုံသောနေရာတွင် သိမ်းထားပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:299001
 msgid "For more security:"
-msgstr ""
+msgstr "ပိုမိုလုံခြုံရေးအတွက် -"
 
 #. Type: text
 #. Description
@@ -2163,7 +2243,7 @@ msgstr "encryption ကိုရွေးချယ်စရာ ..."
 #. Description
 #: ../ubiquity.templates:312001
 msgid "UEFI Secure Boot"
-msgstr ""
+msgstr "UEFI Secure Boot"
 
 #. Type: text
 #. Description
@@ -2184,6 +2264,11 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
+"ထည့်သွင်းပြီးသွားပါက Ubuntu သည် UEFI Secure Boot ကို စီစဉ်သတ်မှတ်ရာတွင် "
+"ကူညီပေးပါမည်။ ဤပြောင်းလဲမှုကို တိုက်ခိုက်သူမဟုတ်ဘဲ "
+"ခွင့်ပြုထားသည့်အသုံးပြုသူတစ်ဦးအနေဖြင့် သင်ပြုလုပ်ထားကြောင်း သေချာစေရန်အတွက် "
+"စကားဝှက်တစ်ခုကို ယခုရွေးချယ်ရမည်ဖြစ်ပြီး ပြန်လည်စတင်ပြီးနောက် "
+"အပြောင်းအလဲကိုအတည်ပြုရန်အတွက် တူညီသောစကားဝှက်ကို အသုံးပြုရမည်ဖြစ်သည်။"
 
 #. Type: text
 #. Description
@@ -2194,133 +2279,139 @@ msgid ""
 "reboot, Ubuntu will still be able to boot on your system but these third-"
 "party drivers will not be available for your hardware."
 msgstr ""
+"<span foreground=\"darkred\">သတိပေးချက်</span>- ဤ drivers အား "
+"မထည့်သွင်းရန်ရွေးချယ်ပါက သို့မဟုတ် ပြန်လည်စတင်ချိန်တွင် စကားဝှက်ကို "
+"အတည်မပြုပါက Ubuntu သည် သင့်စနစ်တွင် စတင်အသုံးပြုနိုင်ဆဲဖြစ်သော်လည်း ဤ Third-"
+"party drivers မှာ သင်၏ ဟာ့ဒ်ဝဲရ်အတွက် ရရှိနိုင်မည်မဟုတ်ပါ။"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:314001
 msgid "SecureBoot key for MokPW"
-msgstr ""
+msgstr "MokPW အတွက် SecureBoot ကီး"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:315001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "%(partusage)s အတွက် %(parttype)s အဖြစ် အပိုင်းခွဲ #%(partid)s"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:316001
 msgid "Key to secure the keystore on ZFS installations"
-msgstr ""
+msgstr "ZFS ထည့်သွင်းမှုများတွင် keystore ကို လုံခြုံစေရန် ကီး"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:317001
 msgid "Authenticate against a directory"
-msgstr ""
+msgstr "ဖိုင်လမ်းညွှန်ကိုဆန့်ကျင်သည့် ခွင့်ပြုချက်"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:318001
 msgid "Active Directory domain name"
-msgstr ""
+msgstr "ဒိုမိန်းအမည်နှင့် လုပ်ဆောင်နေသောဖိုင်လမ်းညွှန်"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:319001
 msgid "Administrator to join the domain"
-msgstr ""
+msgstr "ဒိုမိန်းတွင် ပါဝင်ရန် စီမံခန့်ခွဲသူ"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:320001
 msgid "Administrator password to join the domain"
-msgstr ""
+msgstr "ဒိုမိန်းတွင်ပါဝင်ရန် စီမံခန့်ခွဲသူ စကားဝှက်"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:321001
 msgid "Use Active Directory"
-msgstr ""
+msgstr "လုပ်ဆောင်နေသောဖိုင်လမ်းညွှန်ကို အသုံးပြုပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:322001
 msgid " You'll enter domain and other details in the next step."
 msgstr ""
+" နောက်တစ်ဆင့်တွင် သင်သည် ဒိုမိန်းနှင့် အခြားအသေးစိတ်အချက်အလက်များကို "
+"ထည့်သွင်းရပါမည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:323001
 msgid "Domain:"
-msgstr ""
+msgstr "ဒိုမိန်း -"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:324001
 msgid "You must enter a domain name"
-msgstr ""
+msgstr "ဒိုမိန်းအမည်တစ်ခု ထည့်သွင်းရပါမည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:325001
 msgid "Test Connection"
-msgstr ""
+msgstr "စမ်းသပ်ချိတ်ဆက်မှု"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:326001
 msgid "Domain Administrator:"
-msgstr ""
+msgstr "ဒိုမိန်းစီမံခန့်ခွဲသူ -"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:327001
 msgid "You must enter a user name"
-msgstr ""
+msgstr "အသုံးပြုသူအမည်ကို ထည့်သွင်းရပါမည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:329001
 msgid "Configure Active Directory"
-msgstr ""
+msgstr "လုပ်ဆောင်နေသောဖိုင်လမ်းညွှန်အား စီစဉ်သတ်မှတ်သည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:330001
 msgid "That name already exists on the network."
-msgstr ""
+msgstr "ထိုအမည်သည် ကွန်ရက်ပေါ်တွင် ရှိနှင့်ပြီးဖြစ်သည်။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:331001
 msgid "Failed to connect to domain."
-msgstr ""
+msgstr "ဒိုမိန်းသို့ ချိတ်ဆက်၍မရပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Recovery Key ကို ဖွင့်ပါ -"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Recovery key:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
 msgid "Confirm recovery key:"
-msgstr ""
+msgstr "Recovery Key ကို အတည်ပြုပါ -"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Recovery key ကို ပြသပါ -"
 
 #. Type: text
 #. Description
@@ -2330,30 +2421,34 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Recovery key တစ်ခုကို ထုတ်ပေးပြီး တိုက်ရိုက်စနစ်တွင် "
+"ယာယီသိမ်းဆည်းထားမည်ဖြစ်သည်။ အစားထိုးတည်နေရာကို သင်ရွေးချယ်နိုင်ပါသည်။ "
+"ဤဖိုင်ကို သိမ်းဆည်းပြီး ပြန်လည်စတင်ခြင်းမပြုမီ အခြားလုံခြုံသောနေရာတွင် ထားပါ။"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "တည်နေရာ-"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
 msgstr ""
+"ကီးကို ဖြုတ်တပ်၍မရသောစက်တွင် သိမ်းဆည်းရန်အတွက် အကြံပြုထားခြင်း မရှိပါ။"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "LUKS + LVM အတွက် Crypto ကီး"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "LUKS + LVM အတွက် Recovery key"
 
 #. Type: text
 #. Description
@@ -2365,13 +2460,13 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Recovery key ဖိုင်အမည်ကို ထည့်ပါ။"
 
 #. Type: title
 #. Description
@@ -2413,8 +2508,9 @@ msgid ""
 "administrative privileges using 'sudo'. You will then be able to make any "
 "additional modifications you require to the system."
 msgstr ""
-"သင် စနစ် အသစ်သို့ စတင်လိုက်လျှင်၊ သင်ရွေးချယ်ထားသော စကားဝှက်နှင့် 'oem' အသုံးပြုသူသို့ log in လုပ်နိုင်ပါသည်။ "
-"ဤအသုံးပြုသူသည်  'sudo' ကို အသုံးပြု၍ စီမံအုပ်ချုပ်သူ၏ အခွင့်အရေးများလည်း ရရှိပါမည်။ သင့်စနစ်အတွက် လိုအပ်သော "
+"သင် စနစ် အသစ်သို့ စတင်လိုက်လျှင်၊ သင်ရွေးချယ်ထားသော စကားဝှက်နှင့် 'oem' "
+"အသုံးပြုသူသို့ log in လုပ်နိုင်ပါသည်။ ဤအသုံးပြုသူသည်  'sudo' ကို အသုံးပြု၍ "
+"စီမံအုပ်ချုပ်သူ၏ အခွင့်အရေးများလည်း ရရှိပါမည်။ သင့်စနစ်အတွက် လိုအပ်သော "
 "ပြင်ဆင်မှုများကို ပြုလုပ်နိုင်ပါသည်။"
 
 #. Type: text
@@ -2425,9 +2521,10 @@ msgid ""
 "prepare'. This will cause the system to delete the temporary 'oem' user and "
 "ask the end user various configuration questions the next time it boots."
 msgstr ""
-"သင်ကျေနပ်သည်အထိ ပြင်ဆင်ချိန်ညှိမှုများ ပြုလုပ်ပြီးလျှင် 'oem-config-prepare' ကို လုပ်ဆောင်ပါ။ "
-"ဤသို့လုပ်ဆောင်ခြင်းဖြင့် 'oem' အသုံးပြုသူကို ယာယီ ဖျက်သိမ်းပြီး နောက်တစ်ခါ စတင်လျှင် များပြားသော "
-"ချိန်ညှိမှု မေးခွန်းများကို အဆုံးသတ် အသုံးပြုသူသို့ မေးမြန်းပါလိမ့်မည်။"
+"သင်ကျေနပ်သည်အထိ ပြင်ဆင်ချိန်ညှိမှုများ ပြုလုပ်ပြီးလျှင် 'oem-config-prepare' "
+"ကို လုပ်ဆောင်ပါ။ ဤသို့လုပ်ဆောင်ခြင်းဖြင့် 'oem' အသုံးပြုသူကို ယာယီ "
+"ဖျက်သိမ်းပြီး နောက်တစ်ခါ စတင်လျှင် များပြားသော ချိန်ညှိမှု မေးခွန်းများကို "
+"အဆုံးသတ် အသုံးပြုသူသို့ မေးမြန်းပါလိမ့်မည်။"
 
 #. Type: text
 #. Description
@@ -2437,3 +2534,28 @@ msgstr "ဆော့ဖ်ဝဲလ်ဖိုင်ထုပ်များ �
 
 #~ msgid "Software selection"
 #~ msgstr "ဆော့ဝဲ ရွေးချယ်မှု"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "ဤကွန်ပြူတာအား wi-fi ကွန်ယက်ဖြင့် ချိတ်ဆက်ခြင်းအားဖြင့် သင့်အား တတိယ−ကြားခံ "
+#~ "software များထည့်သွင်းခြင်း၊ update များအား ရယူသိမ်းဆည်းခြင်း၊ "
+#~ "သင့်ဒေသစံတော်ချိန်အား အလိုလျောက် ရှာဖွေ မှတ်သားခြင်း နှင့် သင့်ဘာသာစကားအား "
+#~ "အပြည့်အစုံထည့်သွင်း အသုံးပြနိုင်ခြင်းတို့ လုပ်ဆောင်နိုင်မည်ဖြစ်သည်။"
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "လောလောဆယ် wi-fi ကွန်ယက်နှင့်ချိတ်ဆက်မှု မလုပ်လိုသေးပါ"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "ဂရပ်ဖစ် နှင့်/သို့မဟုတ် wi-fi ဟာ့ဒ်ဝဲရ်အတွက် ဟာ့ဒ်ဝဲရ် drivers ပါ၀င်သည့် "
+#~ "ဤစနစ်အတွက် သင်၏ထည့်သွင်းမှု၏ တစ်စိတ်တစ်ပိုင်းအနေဖြင့် third-party "
+#~ "ဆော့ဖ်ဝဲရ်ဖွင့်ရန် သင်ရွေးချယ်ထားသည်။ သင့်စနစ်တွင် UEFI Secure Boot ကိုလည်း "
+#~ "ဖွင့်ထားသည်။ ဤ third-party drivers အသုံးပြုခွင့်ပြုရန် UEFI Secure Boot အား "
+#~ "configure စီစဉ်သတ်မှတ်ရန် လိုအပ်ပါသည်။"

@@ -11,20 +11,18 @@ msgstr ""
 "PO-Revision-Date: 2020-11-29 16:29+0000\n"
 "Last-Translator: tasutlelli17 <Unknown>\n"
 "Language-Team: Kabyle <kab@li.org>\n"
-"Language: kab\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: kab\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Asnulfu n useqdac..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -222,7 +220,8 @@ msgstr "Isefk ad yebdu s usekkil amecṭuḥ."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Yezmer ad igber anagar isekkilen imeẓyanen, izwilen, ijerriḍen n tuqqna "
 "akked ijerriḍen n uderrer."
@@ -289,7 +288,8 @@ msgstr "Isefk ad isɛu gar 1 akked 63 n isekkilen di teɣzi."
 #. Description
 #: ../ubiquity.templates:40001
 msgid "May only contain letters, digits, hyphens, and dots."
-msgstr "Yezmer ad igber isekkilen, izwilen, ijerriḍen n tuqqna akked tenqiḍin."
+msgstr ""
+"Yezmer ad igber isekkilen, izwilen, ijerriḍen n tuqqna akked tenqiḍin."
 
 #. Type: text
 #. Description
@@ -458,7 +458,8 @@ msgstr "Kemmel war bootloader."
 #: ../ubiquity.templates:64001
 msgid ""
 "You will need to manually install a bootloader in order to start ${RELEASE}."
-msgstr "Tesriḍ ad tesbeddeḍ s ufus bootloader iwakken ad tsekkreḍ ${RELEASE}."
+msgstr ""
+"Tesriḍ ad tesbeddeḍ s ufus bootloader iwakken ad tsekkreḍ ${RELEASE}."
 
 #. Type: text
 #. Description
@@ -896,11 +897,11 @@ msgid ""
 "replacement, or to move the system to a cooler environment."
 msgstr ""
 "Sebba n wayagi di tegti d aḍebsi CD/DVD neɣ aḍebsi aquran ixesren, iwakken "
-"ad tefruḍ ugur-agi tzemreḍ add tsefḍeḍ aḍebsi CD/DVD, ad tserɣeḍ aḍebsi CD/"
-"DVD s urured anadday, neɣ ad tsefḍeḍ tiniltiyin n yiɣeɣri n CD/DVD (ttawilat "
-"n wesfaḍ wejden ɣer yimzenzuyen n dduzan ilikṭrunanen), tzemreḍ daɣen ad "
-"tmuqleḍ ma yella aḍebsi aquran d aqbur u yesra ad yettwabeddel, neɣ ad "
-"tesmuttiḍ anagraw ɣer twennaḍ isemḍen ugar."
+"ad tefruḍ ugur-agi tzemreḍ add tsefḍeḍ aḍebsi CD/DVD, ad tserɣeḍ aḍebsi "
+"CD/DVD s urured anadday, neɣ ad tsefḍeḍ tiniltiyin n yiɣeɣri n CD/DVD "
+"(ttawilat n wesfaḍ wejden ɣer yimzenzuyen n dduzan ilikṭrunanen), tzemreḍ "
+"daɣen ad tmuqleḍ ma yella aḍebsi aquran d aqbur u yesra ad yettwabeddel, neɣ "
+"ad tesmuttiḍ anagraw ɣer twennaḍ isemḍen ugar."
 
 #. Type: select
 #. Description
@@ -1073,12 +1074,12 @@ msgstr "Ikemmusen-agi atenad deg waddad yeṛẓen:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Ayagi yezmer ad d-yekk seg useqdec n tugna taqburt n usbedday, neɣ seg ubug "
 "di kra n yikemmusen i d-yettwabdren uksawen-agi. Tzemreḍ ad tafeḍ ugar n "
@@ -1161,18 +1162,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Teḍra-d tuccḍa deg uenɣal n yiɣewwaren n uzeḍḍa. Asbeddi ad ikemmel, maca "
-"tawila n uzeḍḍa isefk ad tettusbadu tikkelt-nniḍen deg unagraw n usbeddi."
 
 #. Type: error
 #. Description
@@ -1224,7 +1218,8 @@ msgstr "Ttxil-k m mdel isnasen isseqdacen tanqiḍt-agi n userkeb."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Tebɣiḍ iwakken asbedday ad iɛreḍ ad yekkes tikkelt-nniḍen iḥricen-agi ?"
 
@@ -1441,19 +1436,11 @@ msgstr "Ileqman akked iseɣẓanen-nniḍen"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Ma teqqneḍ aselki-agi ɣer uzeḍḍa wi-fi ad tizmireḍ ad tesbeddeḍ isnasen n "
-"wis kraḍ, ad tsidreḍ ileqman, ad d-tafeḍ s wudem awurman tamennaḍt tasragant "
-"inek, yerna ad tesbeddeḍ tadhelt tummidt i tutlayt-inek."
 
 #. Type: text
 #. Description
@@ -1472,10 +1459,8 @@ msgstr "Sken-d awal n uɛeddi"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Ur bγiγ ara ad qqneγ γer uzeṭṭa n wi-fi akka tura"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1574,13 +1559,13 @@ msgstr "Sens RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Aselkim-agi isseqdac RST (Rapid Storage Technology). Isefk ad tsenseḍ "
 "RSTsend asbeddi n UBUNTU. I tannaḍin, ldi asebter-agi deg usawal neɣ deg "
-"yibenk-nniḍen: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</"
-"a>"
+"yibenk-nniḍen: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1594,13 +1579,13 @@ msgstr "Sens BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Aselkim-agi isseqdac awgelhen BitLocker n Windows. Ahat isefk ad tsenseḍ "
 "BitLocker di Windows send ad tesbeddeḍ Ubuntu. I tanaḍin, ldi asebter-agi "
-"deg usawal neɣ deg yibenk-nniḍen: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"deg usawal neɣ deg yibenk-nniḍen: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2224,22 +2209,12 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Tferneḍ ad teremdeḍ iseɣẓanen n wis kraḍ am uḥric n usbeddi-inek, ayen ara "
-"yeseddun i unagraw-agi imeɣriyen i wudlifen akked/neɣ warrum n wi-fi. "
-"Anagraw-inek m yesɛa daɣen Boot UEFI aɣelsan yermed. Boot UEFI aɣelsan yesra "
-"ad yettuswel akken ad isireg aseqdec n yimeɣriyen-agi n wis kraḍ."
 
 #. Type: text
 #. Description
@@ -2388,10 +2363,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Sentem tasarut n tɣellist:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2435,10 +2408,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Sentem tasarut n tɣellist:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2517,3 +2488,26 @@ msgstr "Tukksa n ikemmusen"
 
 #~ msgid "Software selection"
 #~ msgstr "Tafrayt n iseɣẓanen"
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Ur bγiγ ara ad qqneγ γer uzeṭṭa n wi-fi akka tura"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Ma teqqneḍ aselki-agi ɣer uzeḍḍa wi-fi ad tizmireḍ ad tesbeddeḍ isnasen n "
+#~ "wis kraḍ, ad tsidreḍ ileqman, ad d-tafeḍ s wudem awurman tamennaḍt tasragant "
+#~ "inek, yerna ad tesbeddeḍ tadhelt tummidt i tutlayt-inek."
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Tferneḍ ad teremdeḍ iseɣẓanen n wis kraḍ am uḥric n usbeddi-inek, ayen ara "
+#~ "yeseddun i unagraw-agi imeɣriyen i wudlifen akked/neɣ warrum n wi-fi. "
+#~ "Anagraw-inek m yesɛa daɣen Boot UEFI aɣelsan yermed. Boot UEFI aɣelsan yesra "
+#~ "ad yettuswel akken ad isireg aseqdec n yimeɣriyen-agi n wis kraḍ."

@@ -11,20 +11,18 @@ msgstr ""
 "PO-Revision-Date: 2020-11-16 20:09+0000\n"
 "Last-Translator: Elvis Krumholcs <krumholcs@gmail.com>\n"
 "Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
-"Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: lv\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Izveido lietotāja kontu..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -223,7 +221,8 @@ msgstr "Jāsākas ar mazo burtu."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Drīkst saturēt tikai mazos burtus, ciparus, defisi un pasvītrojuma zīmi."
 
@@ -301,7 +300,8 @@ msgstr "Nedrīkst sākties vai beigties ar defisi."
 #. Description
 #: ../ubiquity.templates:42001
 msgid "May not start or end with a dot, or contain the sequence \"..\"."
-msgstr "Nedrīkst sākties vai beigties ar punktu vai saturēt fragmentu \"..\"."
+msgstr ""
+"Nedrīkst sākties vai beigties ar punktu vai saturēt fragmentu \"..\"."
 
 #. Type: text
 #. Description
@@ -400,7 +400,7 @@ msgstr "Nodalījumu sagatavošana"
 #. Omit the [ ... ] from the translation.
 #: ../ubiquity.templates:56001
 msgid "_Restart[ action ]"
-msgstr ""
+msgstr "Pā_rstartēt"
 
 #. Type: text
 #. Description
@@ -481,7 +481,7 @@ msgstr "Kā vēlaties turpināt?"
 #. Description
 #: ../ubiquity.templates:68001
 msgid "_Skip"
-msgstr ""
+msgstr "Izlai_st"
 
 #. Type: title
 #. Description
@@ -976,7 +976,7 @@ msgstr "Konfigurē palaidēju..."
 #. Description
 #: ../ubiquity.templates:135001
 msgid "Configuring Active Directory..."
-msgstr ""
+msgstr "Konfigurē aktīvo direktoriju..."
 
 #. Type: text
 #. Description
@@ -1071,19 +1071,20 @@ msgstr "Šīs pakotnes ir bojātas:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Tā varētu gadīties, ja izmantojat vecu instalatora programmu, vai arī kādā "
-"no instalējamajām pakotnēm ir kļūda. Papildu informācija atrodama /var/log/"
-"syslog žurnāla datnē. Instalators mēģinās tomēr turpināt, bet darba gaitā "
-"var rasties kļūmes un, iespējams, vairs neizdosies instalēt vai noņemt citas "
-"pakotnes. Vispirms vajadzētu pārbaudīt, vai nav pieejama jaunāka instalatora "
-"versija, un, ja tādas nav, nosūtīt kļūdas paziņojumu izplatītājam."
+"no instalējamajām pakotnēm ir kļūda. Papildu informācija atrodama "
+"/var/log/syslog žurnāla datnē. Instalators mēģinās tomēr turpināt, bet darba "
+"gaitā var rasties kļūmes un, iespējams, vairs neizdosies instalēt vai noņemt "
+"citas pakotnes. Vispirms vajadzētu pārbaudīt, vai nav pieejama jaunāka "
+"instalatora versija, un, ja tādas nav, nosūtīt kļūdas paziņojumu "
+"izplatītājam."
 
 #. Type: error
 #. Description
@@ -1135,7 +1136,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:152001
 msgid "Error configuring connection to Active Directory"
-msgstr ""
+msgstr "Kļūda, konfigurējot savienojoties ar aktīvo direktoriju"
 
 #. Type: error
 #. Description
@@ -1144,6 +1145,8 @@ msgid ""
 "Sorry, Active Directory can't be set up at the moment. Once your system is "
 "up and running, visit help.ubuntu.com/activedirectory for help."
 msgstr ""
+"Diemžēl šobrīd nevar iestatīt aktīvo direktoriju. Kad sistēma ir palaista, "
+"apmeklējiet help.ubuntu.com/activedirectory, lai iegūtu palīdzību."
 
 #. Type: error
 #. Description
@@ -1154,18 +1157,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Kopējot tīkla iestatījumus, gadījusies kļūda. Instalēšana turpināsies, bet "
-"tīkla konfigurāciju vajadzēs iestatīt instalētajā sistēmā no jauna."
 
 #. Type: error
 #. Description
@@ -1218,7 +1214,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Vai vēlaties, lai instalators mēģinātu vēlreiz atmontēt nodalījumus?"
 
 #. Type: boolean
@@ -1432,19 +1429,11 @@ msgstr "Atjauninājumi un cita programmatūra"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Savienojums ar bezvadu tīklu ļaus instalēt trešās puses programmatūru, "
-"lejupielādēt atjauninājumus, automātiski noteikt laika joslu un instalēt "
-"pilnu atbalstu jūsu valodai."
 
 #. Type: text
 #. Description
@@ -1463,10 +1452,8 @@ msgstr "Attēlot paroli"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Es šobrīd nevēlos pieslēgties bezvadu tīklam"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1544,7 +1531,8 @@ msgstr "Sadalīt lielāko nodalījumu"
 #. Description
 #: ../ubiquity.templates:224001
 msgid "For best results, please ensure that this computer:"
-msgstr "Vislabākie rezultāti sagaidāmi, ja datoram izpildīsies šie nosacījumi:"
+msgstr ""
+"Vislabākie rezultāti sagaidāmi, ja datoram izpildīsies šie nosacījumi:"
 
 #. Type: text
 #. Description
@@ -1557,7 +1545,7 @@ msgstr "Piedodiet"
 #. RST means "Rapid Storage Technology". Don't translate it.
 #: ../ubiquity.templates:226001
 msgid "Turn off RST"
-msgstr ""
+msgstr "Izslēgt RST"
 
 #. Type: text
 #. Description
@@ -1565,15 +1553,19 @@ msgstr ""
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
+"Šis dators izmanto Intel RST (Rapid Storage Technology).  Jums jāizslēdz RST "
+"pirms varat instalēt Ubuntu. Lai uzzinātu, kā to izdarīt, atveriet šo lapu "
+"uz tālruņa vai kādas citas ierīces: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:228001
 msgid "Turn off BitLocker"
-msgstr ""
+msgstr "Izslēgt BitLocker"
 
 #. Type: text
 #. Description
@@ -1581,9 +1573,13 @@ msgstr ""
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
+"Šis dators izmanto Windows BitLocker šifrēšanu.  Jums uz Windows jāizslēdz "
+"BitLocker pirms varat instalēt Ubuntu. Lai uzzinātu, kā to izdarīt, atveriet "
+"šo lapu uz tālruņa vai kādas citas ierīces: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -1717,6 +1713,9 @@ msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
 msgstr ""
+"Lai instalētu trešās puses draiverus, jākonfigurē Secure Boot. Lai to "
+"izdarītu, jums tagad jāizvēlas drošības atslēga un tā jāievada, kad sistēma "
+"pārstartējas."
 
 #. Type: text
 #. Description
@@ -1918,6 +1917,8 @@ msgid ""
 "Documents, music, and other personal files will be kept. Installed software "
 "and system-wide settings will be cleared."
 msgstr ""
+"Dokumenti, mūzika un citas personīgās datnes tiks paturētas. Instalētā "
+"programmatūra un sistēmas iestatījumi tiks dzēsti."
 
 #. Type: text
 #. Description
@@ -1961,7 +1962,8 @@ msgstr "Uz šī datora pašlaik ir ${OS1} un ${OS2}. Ko vēlaties darīt?"
 msgid ""
 "This computer currently has multiple operating systems on it. What would you "
 "like to do?"
-msgstr "Uz šī datora pašlaik ir vairākas operētājsistēmas. Ko vēlaties darīt?"
+msgstr ""
+"Uz šī datora pašlaik ir vairākas operētājsistēmas. Ko vēlaties darīt?"
 
 #. Type: text
 #. Description
@@ -2015,7 +2017,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:282001
 msgid "Erase disk and use ZFS"
-msgstr ""
+msgstr "Dzēst disku un izmantot ZFS"
 
 #. Type: text
 #. Description
@@ -2024,18 +2026,20 @@ msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your files "
 "on all operating systems."
 msgstr ""
+"<span foreground=\"darkred\">Brīdinājums:</span> Tas dzēsīs visas jūsu "
+"datnes uz visām operētājsistēmām."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:285001
 msgid "Advanced Features"
-msgstr ""
+msgstr "Paplašinātās iespējas"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:286001
 msgid "None"
-msgstr ""
+msgstr "Nekas"
 
 #. Type: text
 #. Description
@@ -2043,37 +2047,37 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:287001 ../ubiquity.templates:289001
 msgid "None selected"
-msgstr ""
+msgstr "Nekas nav izvēlēts"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:288001
 msgid "Advanced features..."
-msgstr ""
+msgstr "Paplašinātās iespējas..."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:290001
 msgid "LVM selected"
-msgstr ""
+msgstr "Izvēlēts LVM"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:291001
 msgid "LVM and encryption selected"
-msgstr ""
+msgstr "Izvēlēts LVM un šifrēšana"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:292001
 msgid "ZFS selected"
-msgstr ""
+msgstr "Izvēlēts ZFS"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:293001
 msgid "ZFS and encryption selected"
-msgstr ""
+msgstr "Izvēlēts ZFS un šifrēšana"
 
 #. Type: text
 #. Description
@@ -2216,6 +2220,10 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
+"Kad instalēšana būs pabeigta, Ubuntu jums palīdzēs konfigurēt UEFI Secure "
+"Boot. Lai pārliecinātos, ka izmaiņas veic pilnvarots lietotājs, nevis "
+"uzbrucējs, jums tagad jāizvēlas parole un tad pēc pārstartēšanas jāizmanto "
+"tā pati parole, lai apstiprinātu izmaiņas."
 
 #. Type: text
 #. Description
@@ -2242,97 +2250,97 @@ msgstr "SecureBoot atslēga MokPW"
 #: ../ubiquity.templates:315001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "nodalījums #%(partid)s kā %(parttype)s izmantojums: %(partusage)s"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:316001
 msgid "Key to secure the keystore on ZFS installations"
-msgstr ""
+msgstr "Atslēga, ar ko aizargāt atslēgu krātuvi uz ZFS instalācijas"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:317001
 msgid "Authenticate against a directory"
-msgstr ""
+msgstr "Autentificēties pret direktoriju"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:318001
 msgid "Active Directory domain name"
-msgstr ""
+msgstr "Aktīvās direktorijas domēna nosaukums"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:319001
 msgid "Administrator to join the domain"
-msgstr ""
+msgstr "Administrators, lai pievienotos domēnam"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:320001
 msgid "Administrator password to join the domain"
-msgstr ""
+msgstr "Administratora parole, lai pievienotos domēnam"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:321001
 msgid "Use Active Directory"
-msgstr ""
+msgstr "Izmantot aktīvo direktoriju"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:322001
 msgid " You'll enter domain and other details in the next step."
-msgstr ""
+msgstr " Nākamajā solī jums jāievada domēns un cita informācija."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:323001
 msgid "Domain:"
-msgstr ""
+msgstr "Domēns:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:324001
 msgid "You must enter a domain name"
-msgstr ""
+msgstr "Jums jāievada domēna nosaukums"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:325001
 msgid "Test Connection"
-msgstr ""
+msgstr "Pārbaudīt savienojumu"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:326001
 msgid "Domain Administrator:"
-msgstr ""
+msgstr "Domēna administrators:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:327001
 msgid "You must enter a user name"
-msgstr ""
+msgstr "Jums jāievada lietotājvārds"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:329001
 msgid "Configure Active Directory"
-msgstr ""
+msgstr "Konfigurēt aktīvo direktoriju"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:330001
 msgid "That name already exists on the network."
-msgstr ""
+msgstr "Šāds nosaukums tīklā jau eksistē."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:331001
 msgid "Failed to connect to domain."
-msgstr ""
+msgstr "Neizdevās savienoties ar domēnu."
 
 #. Type: text
 #. Description
@@ -2349,10 +2357,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Apstipriniet drošības atslēgu:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2396,10 +2402,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Apstipriniet drošības atslēgu:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2479,3 +2483,26 @@ msgstr "Noņem pakotnes"
 
 #~ msgid "Software selection"
 #~ msgstr "Programmatūras atlase"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Savienojums ar bezvadu tīklu ļaus instalēt trešās puses programmatūru, "
+#~ "lejupielādēt atjauninājumus, automātiski noteikt laika joslu un instalēt "
+#~ "pilnu atbalstu jūsu valodai."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Es šobrīd nevēlos pieslēgties bezvadu tīklam"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Jūs izvēlējāties instalācijā ieslēgt trešo pušu programmatūru, kas šajā "
+#~ "sistēmā iekļauj aparatūras draiverus grafikas un/vai wi-fi aparatūrai. Jūsu "
+#~ "sistēmā ir arī ieslēgts UEFI Secure Boot. UEFI Secure Boot jānokonfigurē tā, "
+#~ "lai būtu atļauti trešo pušu draiveri."

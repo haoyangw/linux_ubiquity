@@ -7,23 +7,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2020-11-16 20:10+0000\n"
+"PO-Revision-Date: 2022-04-06 15:15+0000\n"
 "Last-Translator: Alan Mortensen <alanmortensen.am@gmail.com>\n"
 "Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
-"Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: da\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Opretter bruger..."
+msgstr "Forbereder ubuntu-drivers ..."
 
 #. Type: text
 #. Description
@@ -134,7 +132,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:16001
 msgid "You may wish to <a href=\"update\">update this installer</a>."
-msgstr "Du har mulighed for at <a href=\"update\">opdatere installationen</a>."
+msgstr ""
+"Du har mulighed for at <a href=\"update\">opdatere installationen</a>."
 
 #. Type: text
 #. Description
@@ -221,7 +220,8 @@ msgstr "Skal starte med et lille bogstav."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "Må kun indeholde små bogstaver, tal,  bindestreger og bundstreg."
 
 #. Type: text
@@ -897,8 +897,8 @@ msgid ""
 "replacement, or to move the system to a cooler environment."
 msgstr ""
 "Dette skyldes ofte en fejlbehæftet CD/DVD-skive eller -drev eller en "
-"fejlbehæftet harddisk. Det kan hjælpe at rense CD/DVD'en, at brænde CD/"
-"DVD'en ved en lavere hastighed, at rense linsen i CD/DVD-drevet (rensesæt "
+"fejlbehæftet harddisk. Det kan hjælpe at rense CD/DVD'en, at brænde "
+"CD/DVD'en ved en lavere hastighed, at rense linsen i CD/DVD-drevet (rensesæt "
 "kan oftest anskaffes ved elektronik- eller radioforhandlere), at tjekke om "
 "harddisken er gammel og trænger til udskiftning eller prøve at flytte "
 "systemet til køligere omgivelser."
@@ -1074,12 +1074,12 @@ msgstr "Følgende pakker er i en beskadiget tilstand:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Dette kan skyldes, at du bruger et gammelt installationsaftryk, eller at der "
 "er en fejl i nogle af pakkerne, som er listet ovenfor. Yderligere detaljer "
@@ -1142,7 +1142,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:152001
 msgid "Error configuring connection to Active Directory"
-msgstr "Fejl under konfigurering af forbindelsen til Active Directory ..."
+msgstr "Fejl under konfigurering af forbindelsen til Active Directory"
 
 #. Type: error
 #. Description
@@ -1151,37 +1151,32 @@ msgid ""
 "Sorry, Active Directory can't be set up at the moment. Once your system is "
 "up and running, visit help.ubuntu.com/activedirectory for help."
 msgstr ""
-"Beklager, men Active Directory kan ikke opsættes i øjeblikket. Gå til help."
-"ubuntu.com/activedirectory for hjælp, når dit system er oppe at køre."
+"Beklager, men Active Directory kan ikke opsættes i øjeblikket. Gå til "
+"help.ubuntu.com/activedirectory for hjælp, når dit system er oppe at køre."
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "Fejl under indstilling af LUKS-genoprettelsesnøgle"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Der opstod en fejl under kopiering af netværksindstillingerne. "
-"Installationen vil fortsætte, men netværkskonfigurationen skal oprettes igen "
-"under det installerede system."
+"Der opstod en fejl under indstillingen af genoprettelsesnøglen. "
+"Installationen fortsætter, men du skal muligvis tilføje genoprettelsesnøglen "
+"manuelt i det installerede system med kommandoen:"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "cryptsetup luksAddKey enhedsnavn"
 
 #. Type: text
 #. Description
@@ -1227,7 +1222,8 @@ msgstr "Luk venligst alle programmer, som bruger disse monteringspunkter."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Ønsker du at installationsprogrammet skal prøve at afmontere disse "
 "partitioner igen?"
@@ -1447,17 +1443,12 @@ msgstr "Opdateringer og andre programmer"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Hvis du forbinder computeren til et trådløst netværk, kan du installere "
+"Forbinder du computeren til et trådløst netværk, kan du installere "
 "tredjepartsprogrammer, hente opdateringer, automatisk få bestemt din "
 "tidszone samt installere fuld understøttelse for dit sprog."
 
@@ -1478,8 +1469,6 @@ msgstr "Vis adgangskode"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
 msgstr "Jeg vil ikke forbinde til et trådløst netværk lige nu"
 
@@ -1580,13 +1569,13 @@ msgstr "Slå RST fra"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Denne computer bruger Intel RST (Rapid Storage Technology). Du skal slå RST "
 "fra, før du installerer Ubuntu. Åbn denne side på en telefon eller en anden "
-"enhed for vejledning: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"enhed for vejledning: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1600,13 +1589,13 @@ msgstr "Slå BitLocker fra"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Denne computer bruger Windows BitLocker-kryptering. Du skal slå BitLocker "
 "fra i Windows, før du installerer Ubuntu. Åbn denne side på en telefon eller "
-"en anden enhed for vejledning: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"en anden enhed for vejledning: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2231,22 +2220,17 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Du har valgt at medtage tredjepartsprogrammer som en del af din "
-"installation, hvilket for dette system inkluderer drivere til grafikkort og/"
-"eller trådløst netværkskort. UEFI Secure Boot er aktiveret på dit system. "
-"UEFI Secure Boot skal konfigureres for at tredjepartsdriverne kan bruges."
+"Du har valgt at aktivere tredjepartsprogrammer som en del af din "
+"installation, hvilket for dette system omfatter hardwaredrivere til grafik- "
+"og/eller wi-fi-hardware. UEFI Secure Boot er aktiveret på dit system. UEFI "
+"Secure Boot skal konfigureres for at tillade brugen af disse drivere fra "
+"tredjeparter."
 
 #. Type: text
 #. Description
@@ -2384,27 +2368,25 @@ msgstr "Kunne ikke forbinde til domænet."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Aktivér genoprettelsesnøgle:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Genoprettelsesnøgle:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Bekræft sikkerhedsnøglen:"
+msgstr "Bekræft genoprettelsesnøgle:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Vis genoprettelsesnøgle:"
 
 #. Type: text
 #. Description
@@ -2414,50 +2396,52 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Der genereres en genoprettelsesnøgle, som gemmes midlertidigt på det kørende "
+"system. Du kan vælge en anden placering. Gem denne fil og opbevar den "
+"sikkert andetsteds, før du genstarter."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Placering:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
 msgstr ""
+"Det kan ikke anbefales at gemme nøglen på en enhed, der ikke kan flyttes."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "Krypteringsnøgle til LUKS + LVM"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "Genoprettelsesnøgle til LUKS + LVM"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Bekræft sikkerhedsnøglen:"
+msgstr "Kunne ikke gemme genoprettelsesnøgle:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Indtast genoprettelsesnøglens filnavn"
 
 #. Type: title
 #. Description
@@ -2522,5 +2506,28 @@ msgstr ""
 msgid "Removing packages"
 msgstr "Fjerner pakker"
 
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Jeg vil ikke forbinde til et trådløst netværk lige nu"
+
 #~ msgid "Software selection"
 #~ msgstr "Programvalg"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Hvis du forbinder computeren til et trådløst netværk, kan du installere "
+#~ "tredjepartsprogrammer, hente opdateringer, automatisk få bestemt din "
+#~ "tidszone samt installere fuld understøttelse for dit sprog."
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Du har valgt at medtage tredjepartsprogrammer som en del af din "
+#~ "installation, hvilket for dette system inkluderer drivere til grafikkort "
+#~ "og/eller trådløst netværkskort. UEFI Secure Boot er aktiveret på dit system. "
+#~ "UEFI Secure Boot skal konfigureres for at tredjepartsdriverne kan bruges."

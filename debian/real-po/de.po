@@ -7,23 +7,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2020-11-16 20:09+0000\n"
-"Last-Translator: Torsten Franz <Unknown>\n"
+"PO-Revision-Date: 2022-04-10 13:24+0000\n"
+"Last-Translator: Robert Ernst <Unknown>\n"
 "Language-Team: Debian German <debian-l10n-german@lists.debian.org>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: \n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Benutzer wird hinzugefügt …"
+msgstr "Bereite Ubuntu-Treiber vor …"
 
 #. Type: text
 #. Description
@@ -224,7 +222,8 @@ msgstr "Es muss mit einem Kleinbuchstaben beginnen."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Es darf nur Kleinbuchstaben, Zahlen, Bindestriche und Unterstriche enthalten."
 
@@ -1086,12 +1085,12 @@ msgstr "Die folgenden Pakete sind defekt:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Der Fehler könnte durch die Verwendung eines veralteten "
 "Installationsprogramms verursacht worden sein oder aufgrund eines Fehlers in "
@@ -1172,30 +1171,26 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "Fehler beim Setzen der LUKS-Wiederherstellungsschlüssel"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Beim Kopieren der Netzwerkeinstellungen ist ein Fehler aufgetreten. Die "
-"Installation wird fortgesetzt, aber die Netzwerkeinstellungen müssen im neu "
-"installierten System neu eingerichtet werden."
+"Ein Fehler ist beim Setzen der Wiederherstellungsschlüssel aufgetreten. Die "
+"Installation wird fortgesetzt aber es kann sein, dass Sie die "
+"Wiederherstellungsschlüssel manuell dem System mit der Eingabeaufforderung "
+"hinzufügen müssen:"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "Verschlüsselungsfehler bei der Initialisierung des Gerätenamens"
 
 #. Type: text
 #. Description
@@ -1242,7 +1237,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Möchten Sie, dass das Installationsprogramm erneut versucht, die Partitionen "
 "auszuhängen?"
@@ -1463,20 +1459,15 @@ msgstr "Aktualisierungen und andere Software"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Das Verbinden dieses Rechners mit einem Funknetzwerk erlaubt es Ihnen, "
-"Anwendungen von Drittanbietern zu installieren, Aktualisierungen "
-"herunterzuladen, Ihre Zeitzone automatisch zu ermitteln und eine "
-"vollständige Sprachunterstützung zu installieren."
+"Indem Sie den Rechner mit einem Wi-Fi-Netzwerk verbinden, können sie "
+"Anwendungen von Dritten installieren, Aktualisierungen herunterladen, "
+"automatisch Ihre Zeitzone erkennen und die vollständige Unterstützung Ihrer "
+"Sprache erhalten."
 
 #. Type: text
 #. Description
@@ -1495,10 +1486,8 @@ msgstr "Kennwort anzeigen"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Ich möchte mich jetzt nicht mit einem Funknetzwerk verbinden"
+msgstr "Ich möchte mich jetzt nicht mit dem Wi-Fi-Netzwerk verbinden"
 
 #. Type: text
 #. Description
@@ -1534,8 +1523,9 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%d kleinere Partitionen werden versteckt, verwenden Sie das <a href="
-"\"\">erweiterte Partitionierungswerkzeug</a> für weitere Optionen</small>"
+"<small>%d kleinere Partitionen werden versteckt, verwenden Sie das <a "
+"href=\"\">erweiterte Partitionierungswerkzeug</a> für weitere "
+"Optionen</small>"
 
 #. Type: text
 #. Description
@@ -1544,8 +1534,9 @@ msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>1 kleinere Partition wird versteckt, verwenden Sie das <a href="
-"\"\">erweiterte Partitionierungswerkzeug</a> für weitere Optionen</small>"
+"<small>1 kleinere Partition wird versteckt, verwenden Sie das <a "
+"href=\"\">erweiterte Partitionierungswerkzeug</a> für weitere "
+"Optionen</small>"
 
 #. Type: text
 #. Description
@@ -1600,13 +1591,13 @@ msgstr "RST ausschalten"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Dieser Rechner verwendet Intel RST (Rapid Storage Technology). RST muss "
 "ausgeschaltet werden um Ubuntu installieren zu können. Für Anweisungen die "
-"Seite auf einem anderen Gerät oder Smartphone öffnen: <a href=\"https://help."
-"ubuntu.com/rst\">help.ubuntu.com/rst</a>"
+"Seite auf einem anderen Gerät oder Smartphone öffnen: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1620,13 +1611,13 @@ msgstr "BitLocker ausschalten"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Dieser Rechner verwendet Windows BitLocker Verschlüsselung. BitLocker muss "
 "ausgeschaltet werden um Ubuntu installieren zu können. Für Anweisungen die "
-"Seite auf einem anderen Gerät oder Smartphone öffnen: <a href=\"https://help."
-"ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+"Seite auf einem anderen Gerät oder Smartphone öffnen: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2259,23 +2250,18 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Sie haben sich dafür entschieden, Drittanbietersoftware als Teil Ihrer "
-"Installation zu aktivieren, die für dieses System Hardwaretreiber für "
-"Grafiken und/oder Wi-Fi-Hardware enthält. Auf Ihrem System ist auch UEFI "
-"Secure Boot aktiviert. UEFI Secure Boot muss konfiguriert werden, um die "
-"Verwendung dieser Treiber von Drittanbietern zu ermöglichen."
+"Sie haben Software von Dritten als Teil Ihrer Installation gewählt, welches "
+"für dieses System Hardware-Treiber für Grafikkarten und/oder Wi-Fi-"
+"Netzwerkgeräte beinhaltet. Ihr System hat ebenfalls UEFI Secure Boot "
+"(Systemstart von nur vertrauenswürdiger Software) aktiviert. UEFI Secure "
+"Boot muss so eingestellt werden, dass es den Start solcher Treiber von "
+"Dritten erlaubt."
 
 #. Type: text
 #. Description
@@ -2413,27 +2399,25 @@ msgstr "Das Verbinden mit der Domäne ist gescheitert."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Aktivierung des Wiederherstellungsschlüssel:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Wiederherstellungsschlüssel:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Bitte den Sicherheitsschlüssel bestätigen:"
+msgstr "Bestätigen Sie den Wiederherstellungsschlüssel:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Anzeige des Wiederherstellungsschlüssels:"
 
 #. Type: text
 #. Description
@@ -2443,50 +2427,54 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Ein Wiederherstellungsschlüssel wurde generiert und übergangsweise auf dem "
+"Live-System gespeichert. Sie können einen alternativen Speicherort "
+"auswählen. Sichern Sie diese Datei und bewahren diese an einem sicheren "
+"Platz auf bevor Sie das System neu starten."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Speicherort:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
 msgstr ""
+"Es wird nicht empfohlen den Schlüssel auf ein nicht-tragbares Gerät zu "
+"speichern."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "Schlüssel für LUKS + LVM"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "Wiederherstellungsschlüssel für LUKS + LVM"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Bitte den Sicherheitsschlüssel bestätigen:"
+msgstr "Konnte den Wiederherstellungsschlüssel nicht speichern:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Geben Sie den Dateinamen der Schlüsseldatei an"
 
 #. Type: title
 #. Description
@@ -2552,5 +2540,30 @@ msgstr ""
 msgid "Removing packages"
 msgstr "Pakete werden entfernt"
 
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Das Verbinden dieses Rechners mit einem Funknetzwerk erlaubt es Ihnen, "
+#~ "Anwendungen von Drittanbietern zu installieren, Aktualisierungen "
+#~ "herunterzuladen, Ihre Zeitzone automatisch zu ermitteln und eine "
+#~ "vollständige Sprachunterstützung zu installieren."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Ich möchte mich jetzt nicht mit einem Funknetzwerk verbinden"
+
 #~ msgid "Software selection"
 #~ msgstr "Programmauswahl"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Sie haben sich dafür entschieden, Drittanbietersoftware als Teil Ihrer "
+#~ "Installation zu aktivieren, die für dieses System Hardwaretreiber für "
+#~ "Grafiken und/oder Wi-Fi-Hardware enthält. Auf Ihrem System ist auch UEFI "
+#~ "Secure Boot aktiviert. UEFI Secure Boot muss konfiguriert werden, um die "
+#~ "Verwendung dieser Treiber von Drittanbietern zu ermöglichen."

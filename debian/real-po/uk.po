@@ -11,20 +11,18 @@ msgstr ""
 "PO-Revision-Date: 2020-11-16 20:10+0000\n"
 "Last-Translator: Yuri Chornoivan <yurchor@gmail.com>\n"
 "Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
-"Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: uk\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Створення запису користувача…"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -121,8 +119,8 @@ msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
 msgstr ""
-"Можливо, Ви бажаєте прочитати <a href=\"release-notes\">примітки до випуску</"
-"a> або <a href=\"update\">оновити цей встановлювач</a>."
+"Можливо, Ви бажаєте прочитати <a href=\"release-notes\">примітки до "
+"випуску</a> або <a href=\"update\">оновити цей встановлювач</a>."
 
 #. Type: text
 #. Description
@@ -223,7 +221,8 @@ msgstr "Повинно починатися малою літерою."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "Може містити лише малі літери, цифри, дефіси та підкреслення."
 
 #. Type: text
@@ -307,7 +306,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:43001
 msgid "You are running in debugging mode. Do not use a valuable password!"
-msgstr "Ви працюєте у режимі налагодження. Не використовуйте важливих паролів!"
+msgstr ""
+"Ви працюєте у режимі налагодження. Не використовуйте важливих паролів!"
 
 #. Type: text
 #. Description
@@ -1073,12 +1073,12 @@ msgstr "Наступні пакунки пошкоджені:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Це могло статися через використання застарілого образу програми для "
 "встановлення, або внаслідок помилки у деяких пакунках, вказаних вище. "
@@ -1163,19 +1163,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"При копіюванні мережевих налаштувань виникла помилка. Встановлення буде "
-"продовжено, але після його завершення буде необхідно встановити налаштування "
-"мережі знову."
 
 #. Type: error
 #. Description
@@ -1228,7 +1220,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Бажаєте, щоб програма для встановлення спробувала розмонтувати ці розділи ще "
 "раз?"
@@ -1446,19 +1439,11 @@ msgstr "Оновлення та інше програмне забезпечен
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Під’єднання цього комп’ютера до мережі wi-fi допускає встановлення "
-"стороннього програмного забезпечення, завантаження оновлень, автоматичне "
-"визначення Вашого часового поясу та встановлення повної підтримки Вашої мови."
 
 #. Type: text
 #. Description
@@ -1477,10 +1462,8 @@ msgstr "Показувати пароль"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Я не волію під'єднуватися до wi-fi мережі зараз"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1579,8 +1562,8 @@ msgstr "Вимкніть RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "На цьому комп'ютері використано Intel RST (Rapid Storage Technology або "
 "технологію швидкого сховища). Вам слід вимкнути RST, перш ніж встановлювати "
@@ -1599,13 +1582,13 @@ msgstr "Вимкніть BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "На цьому комп'ютері використано шифрування Windows BitLocker. Вам слід "
 "вимкнути BitLocker у Windows, перш ніж встановлювати Ubuntu. Щоб отримати "
-"настанови, відкрийте цю сторінку на телефоні або іншому пристрої: <a href="
-"\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+"настанови, відкрийте цю сторінку на телефоні або іншому пристрої: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2236,23 +2219,12 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Як частину встановлення, вами увімкнено стороннє програмне забезпечення, яке "
-"для цієї системи складається із драйверів для графічної картки та/або "
-"мікросхем wi-fi. Крім того, у вашій системі увімкнено UEFI Secure Boot. Щоб "
-"ви могли скористатися сторонніми драйверами, слід налаштувати UEFI Secure "
-"Boot належним чином."
 
 #. Type: text
 #. Description
@@ -2295,7 +2267,8 @@ msgstr "Ключ SecureBoot для MokPW"
 #: ../ubiquity.templates:315001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr "розділ #%(partid)s як %(parttype)s використовується для %(partusage)s"
+msgstr ""
+"розділ #%(partid)s як %(parttype)s використовується для %(partusage)s"
 
 #. Type: password
 #. Description
@@ -2402,10 +2375,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Підтвердіть ключ захисту:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2449,10 +2420,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Підтвердіть ключ захисту:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2532,3 +2501,27 @@ msgstr "Вилучення пакунків"
 
 #~ msgid "Software selection"
 #~ msgstr "Вибір програм"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Під’єднання цього комп’ютера до мережі wi-fi допускає встановлення "
+#~ "стороннього програмного забезпечення, завантаження оновлень, автоматичне "
+#~ "визначення Вашого часового поясу та встановлення повної підтримки Вашої мови."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Я не волію під'єднуватися до wi-fi мережі зараз"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Як частину встановлення, вами увімкнено стороннє програмне забезпечення, яке "
+#~ "для цієї системи складається із драйверів для графічної картки та/або "
+#~ "мікросхем wi-fi. Крім того, у вашій системі увімкнено UEFI Secure Boot. Щоб "
+#~ "ви могли скористатися сторонніми драйверами, слід налаштувати UEFI Secure "
+#~ "Boot належним чином."

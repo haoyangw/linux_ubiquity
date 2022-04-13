@@ -11,20 +11,18 @@ msgstr ""
 "PO-Revision-Date: 2020-11-16 20:11+0000\n"
 "Last-Translator: ورکنومی <Unknown>\n"
 "Language-Team: Pashto <ps@li.org>\n"
-"Language: ps\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: ps\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "کارن پنځول کېږي..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -222,7 +220,8 @@ msgstr "هرومرو له کوچني توري سره پیل شي."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "يوازې کولای شي چې کوچني توري، ګڼې، نښلووني او لاندكرښكه ولري."
 
 #. Type: text
@@ -244,8 +243,8 @@ msgid ""
 "&lt;small&gt;Enter the same password twice, so that it can be checked for "
 "typing errors.&lt;/small&gt;"
 msgstr ""
-"&lt;small&gt;یو تېرنويی دوه ځلې ور دننه کړئ، ترڅو د ليکنو تېروتنو مخنيوی وشي."
-"&lt;/small&gt;"
+"&lt;small&gt;یو تېرنويی دوه ځلې ور دننه کړئ، ترڅو د ليکنو تېروتنو مخنيوی "
+"وشي.&lt;/small&gt;"
 
 #. Type: text
 #. Description
@@ -1070,20 +1069,20 @@ msgstr "لاندني بنډلونه په وران شوي انکړ کښې دي:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "دا ښايي چې د لګاند د یوه زوړ انځور د کارولو له کبله شوی وي، یا په پاسه ښودل "
-"شويو ځينو بنډلونو کښې د ستونزې له کبله وي. نورې سپړنې تاسې په /var/log/"
-"syslog کښې موندلی شئ. که څه هم لګاند به د پایولو هڅه وکړي، خو کېدای شي چې "
-"وروسته په کوم یو پړاو کښې نابریالی شي، او بیا به له لګول شوي غونډال نه و نه "
-"شي کړی چې بنډلونه ولګوي یا يې ړنګ کړي (خپله د لګاند په ګډون). تاسې لومړی "
-"کولای شئ چې د لګاند د انځور نوي بڼو لپاره وګورئ، یا که هغه هم کار و نه کړي "
-"نو تاسې دا ستونزه خپل وېشګر ته ور په ګوته کړئ."
+"شويو ځينو بنډلونو کښې د ستونزې له کبله وي. نورې سپړنې تاسې په "
+"/var/log/syslog کښې موندلی شئ. که څه هم لګاند به د پایولو هڅه وکړي، خو کېدای "
+"شي چې وروسته په کوم یو پړاو کښې نابریالی شي، او بیا به له لګول شوي غونډال نه "
+"و نه شي کړی چې بنډلونه ولګوي یا يې ړنګ کړي (خپله د لګاند په ګډون). تاسې "
+"لومړی کولای شئ چې د لګاند د انځور نوي بڼو لپاره وګورئ، یا که هغه هم کار و نه "
+"کړي نو تاسې دا ستونزه خپل وېشګر ته ور په ګوته کړئ."
 
 #. Type: error
 #. Description
@@ -1154,18 +1153,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"د جال امستنې لمېسلو پر مهال يوه تېروتنه رامنځته شوه. لګونه به پایول شي، خو "
-"جال سازونه به بیا په لګول شوي غونډال کښې امستل وغواړي."
 
 #. Type: error
 #. Description
@@ -1216,7 +1208,8 @@ msgstr "مهرباني وکړئ، هغه ټول کاریالونه بند کړئ
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "غواړئ چې لګاند د دې وېشنو بیا نادرولو هڅه وکړي؟"
 
 #. Type: boolean
@@ -1430,19 +1423,11 @@ msgstr "اوسمهاليزونه او نور ساوتري"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"د دې سولګر له یوه واې-فاې جال سره نښلول به تاسې ته د ٣م-ګړو ساوترو لګولو، "
-"اوسمهاليزونو رالېښلو، په خپلکارې توګه د مهال سيمې موندلو او ستاسې د ژبې "
-"لپاره د بشپړ ملاتړ لګولو پرېښله درکړي."
 
 #. Type: text
 #. Description
@@ -1461,10 +1446,8 @@ msgstr "تېرنويی ښودل"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "زه اوس نه غواړم چې له یوه واې-فاې جال سره ونښلېږم"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1519,8 +1502,8 @@ msgid ""
 "%d partitions will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"%d وېشنې به ړنګې شي، د نور موټنيوي لپاره د <a href=\"\">وېشنې بريونلی توک</"
-"a> وکاروئ"
+"%d وېشنې به ړنګې شي، د نور موټنيوي لپاره د <a href=\"\">وېشنې بريونلی "
+"توک</a> وکاروئ"
 
 #. Type: text
 #. Description
@@ -1563,13 +1546,13 @@ msgstr "RST بندول"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "دا سولګر اېنټېل RST (چټک زېرمې ټېکنالوجي) کاروي. تاسې اړ یاست چې د اوبونټو د "
 "لګولو نه مخکې RST بنده کړئ. د چارښودنې لپاره، دا پاڼه پر یو لرغږون یا بلې "
-"کومې وزلې باندې پرانيځئ: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"کومې وزلې باندې پرانيځئ: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1583,13 +1566,13 @@ msgstr "بېټلاکر بندول"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "دا سولګر وېنډوز بېټلاکر کوډییزونه کاروي. تاسې اړ یاست چې د اوبونټو د لګولو "
 "نه مخکې بېټلاکر پر وېنډوز باندې بند کړئ. د چارښودنې لپاره، دا پاڼه پر یو "
-"لرغږون یا بلې کومې وزلې باندې پرانيځئ: <a href=\"https://help.ubuntu.com/"
-"bitlocker\">help.ubuntu.com/bitlocker</a>"
+"لرغږون یا بلې کومې وزلې باندې پرانيځئ: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -2205,22 +2188,12 @@ msgstr "UEFI خوندي پیلون"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"تاسې د ٣م-ګړو ساوترو چارندول، د لګونې یوه برخه ټاکلې ده، کوم چې په دې غونډال "
-"کښې د کښنيزونو او/یا واې-فاې هډوتري لپاره چلاندونه لري. ستاسې د غونډال UEFI "
-"خوندي پیلون هم چارنده دی. UEFI خوندي پیلون سازونې ته اړتیا لري تر څو د ٣م-"
-"ګړو چلاندونو کارولو ته پرېښله ورکړي."
 
 #. Type: text
 #. Description
@@ -2370,10 +2343,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "د خونديتوب کيلي باوريیل:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2417,10 +2388,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "د خونديتوب کيلي باوريیل:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2499,3 +2468,26 @@ msgstr "بنډلونه لېرې کېږي"
 
 #~ msgid "Software selection"
 #~ msgstr "ساوتري ټاکنه"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "د دې سولګر له یوه واې-فاې جال سره نښلول به تاسې ته د ٣م-ګړو ساوترو لګولو، "
+#~ "اوسمهاليزونو رالېښلو، په خپلکارې توګه د مهال سيمې موندلو او ستاسې د ژبې "
+#~ "لپاره د بشپړ ملاتړ لګولو پرېښله درکړي."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "زه اوس نه غواړم چې له یوه واې-فاې جال سره ونښلېږم"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "تاسې د ٣م-ګړو ساوترو چارندول، د لګونې یوه برخه ټاکلې ده، کوم چې په دې غونډال "
+#~ "کښې د کښنيزونو او/یا واې-فاې هډوتري لپاره چلاندونه لري. ستاسې د غونډال UEFI "
+#~ "خوندي پیلون هم چارنده دی. UEFI خوندي پیلون سازونې ته اړتیا لري تر څو د ٣م-"
+#~ "ګړو چلاندونو کارولو ته پرېښله ورکړي."

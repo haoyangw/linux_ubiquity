@@ -7,23 +7,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2020-11-16 20:11+0000\n"
-"Last-Translator: Florind Murtezi <Unknown>\n"
+"PO-Revision-Date: 2022-01-30 00:08+0000\n"
+"Last-Translator: Vilson Gjeci <vilsongjeci@gmail.com>\n"
 "Language-Team: Debian L10n Albanian <debian-l10n-albanian@lists.debian.org>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: \n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Duke krijuar përdoruesin..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -121,16 +119,16 @@ msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
 msgstr ""
-"Ju mund të dëshironi të lexoni <a href=\"release-notes\">shënimet e nisjes</"
-"a> ose <a href=\"update\">të përditësoni këtë instalues</a>."
+"Ju mund të dëshironi të lexoni <a href=\"release-notes\">shënimet e "
+"nisjes</a> ose <a href=\"update\">të përditësoni këtë instalues</a>."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:15001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
 msgstr ""
-"Ju mund të dëshironi të lexoni <a href=\"release-notes\">shënimet e nisjes</"
-"a>."
+"Ju mund të dëshironi të lexoni <a href=\"release-notes\">shënimet e "
+"nisjes</a>."
 
 #. Type: text
 #. Description
@@ -155,7 +153,7 @@ msgstr "Planimetria e tastierës"
 #. Description
 #: ../ubiquity.templates:19001
 msgid "Choose your keyboard layout:"
-msgstr "Zgjidhni planimetrinë e tastirës suaj:"
+msgstr "Zgjidhni llojin e tastierës suaj:"
 
 #. Type: text
 #. Description
@@ -167,7 +165,7 @@ msgstr "Shtypni këtu për të testuar tastierën tuaj"
 #. Description
 #: ../ubiquity.templates:21001
 msgid "Detect Keyboard Layout"
-msgstr "Dallo Llojin e Tastierës"
+msgstr "Kërko llojin e tastierës"
 
 #. Type: text
 #. Description
@@ -213,7 +211,7 @@ msgid ""
 "multiple accounts after installation.&lt;/small&gt;"
 msgstr ""
 "&lt;small&gt;Nëse më tepër se një person do ta përdorë këtë kompjuter, ju "
-"und të vendosni shumë llogari pas instalimit.&lt;/small&gt;"
+"mund të vendosni shumë llogari pas instalimit.&lt;/small&gt;"
 
 #. Type: text
 #. Description
@@ -224,7 +222,8 @@ msgstr "Duhet të nisë me një gërmë të vogël."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Mund të përmbajë vetëm gërma të vogla, shifra, vija ndarëse dhe nënvija."
 
@@ -303,8 +302,8 @@ msgstr "Nuk mund të fillojë apo të përfundojë me një vijë."
 #: ../ubiquity.templates:42001
 msgid "May not start or end with a dot, or contain the sequence \"..\"."
 msgstr ""
-"Nuk mund të ffilojë ose të përfundojë me një pikë, ose të ketë sekuencën \".."
-"\"."
+"Nuk mund të fillojë ose të përfundojë me një pikë, ose të ketë sekuencën "
+"\"..\"."
 
 #. Type: text
 #. Description
@@ -981,7 +980,7 @@ msgstr "Duke konfiguruar Boot loader..."
 #. Description
 #: ../ubiquity.templates:135001
 msgid "Configuring Active Directory..."
-msgstr ""
+msgstr "Konfiguro shtegun aktiv..."
 
 #. Type: text
 #. Description
@@ -1076,12 +1075,12 @@ msgstr "Paketat e mëposhtme janë të dëmtuara:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Kjo mund të ketë ndodhur për shkak të përdorimit të një instaluesi të "
 "vjetër, ose për shkak të ndonjë defekti në paketat e mësipërme. Më tepër "
@@ -1143,7 +1142,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:152001
 msgid "Error configuring connection to Active Directory"
-msgstr ""
+msgstr "Gabim në konfigurimin e shtegut aktiv"
 
 #. Type: error
 #. Description
@@ -1152,6 +1151,9 @@ msgid ""
 "Sorry, Active Directory can't be set up at the moment. Once your system is "
 "up and running, visit help.ubuntu.com/activedirectory for help."
 msgstr ""
+"Më vjen keq, shtegu aktiv nuk mund të punohet tani. Pasi sistemi juaj të "
+"jete ndezur dhe duke punuar, vizitoni help.ubuntu.com/activedirectory për "
+"ndihmë."
 
 #. Type: error
 #. Description
@@ -1162,19 +1164,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Ndodhi një gabim gjatë kopjimit të parametrave të rrjetit. Instalimi do të "
-"vazhdojë, por konfigurimi i rrjetit duhet të rivendoset në sistemin e "
-"instaluar."
 
 #. Type: error
 #. Description
@@ -1225,7 +1219,8 @@ msgstr "Ju lutemi mbyllni çdo aplikim që po i përdor këto pika hyrjeje."
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Doni që instaluesi të përpiqet t'i përdorë këto particione përsëri?"
 
 #. Type: boolean
@@ -1444,20 +1439,11 @@ msgstr "Përditësime dhe programe të tjera"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Lidhja e këtij kompjuteri me një rrjet wi-fi ju lejon që të instaloni "
-"programe të palëve të treta, të shkarkoni përditësime, të dalloni "
-"automatikisht zonën tuaj kohore dhe të instaloni mbështetje të plotë për "
-"gjuhën tuaj."
 
 #. Type: text
 #. Description
@@ -1476,10 +1462,8 @@ msgstr "Shfaqe fjalëkalimin"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Nuk dua të lidhem me rrjetin wi-fi për momentin"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1578,13 +1562,13 @@ msgstr "Fike RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Ky kompjuter përdor Intel RST (Rapid Storage Technology). Ju duhet të fikni "
 "RST para se të instaloni Ubuntu. Për udhëzime, hapeni këtë faqe në një "
-"telefon ose pajisje tjetër: <a href=\"https://help.ubuntu.com/rst\"> help."
-"ubuntu.com/rst </a>"
+"telefon ose pajisje tjetër: <a href=\"https://help.ubuntu.com/rst\"> "
+"help.ubuntu.com/rst </a>"
 
 #. Type: text
 #. Description
@@ -1598,13 +1582,13 @@ msgstr "Fikeni Bitlocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Ky kompjuter përdor kriptimin e Windows BitLocker. Ju duhet të fikni "
 "BitLocker në Windows para se të instaloni Ubuntu. Për udhëzime, hapni këtë "
-"faqe në një telefon ose pajisje tjetër: <a href=\"https://help.ubuntu.com/"
-"bitlocker\"> help.ubuntu.com/bitlocker </a>"
+"faqe në një telefon ose pajisje tjetër: <a "
+"href=\"https://help.ubuntu.com/bitlocker\"> help.ubuntu.com/bitlocker </a>"
 
 #. Type: text
 #. Description
@@ -1943,6 +1927,8 @@ msgid ""
 "Documents, music, and other personal files will be kept. Installed software "
 "and system-wide settings will be cleared."
 msgstr ""
+"Dokumentet, muzika dhe skedarët e tjerë personal do të ruhen. Programet e "
+"rregjistruara dhe konfigurimet e gjithë sistemit do të pastrohen."
 
 #. Type: text
 #. Description
@@ -2047,7 +2033,7 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:282001
 msgid "Erase disk and use ZFS"
-msgstr ""
+msgstr "Fshije diskun dhe përdor ZFS"
 
 #. Type: text
 #. Description
@@ -2056,6 +2042,8 @@ msgid ""
 "<span foreground=\"darkred\">Warning:</span> This will delete all your files "
 "on all operating systems."
 msgstr ""
+"<span foreground=\"darkred\">Warning:</span> Kjo do të fshijë gjithë "
+"skedarët tuaj ne sistemin operativ."
 
 #. Type: text
 #. Description
@@ -2105,7 +2093,7 @@ msgstr "ZfS e selektuare"
 #. Description
 #: ../ubiquity.templates:293001
 msgid "ZFS and encryption selected"
-msgstr ""
+msgstr "ZFS dhe enkriptimi te zgjedhur"
 
 #. Type: text
 #. Description
@@ -2232,23 +2220,12 @@ msgstr "UEFI Secure Boot"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Ju keni zgjedhur te mundesoni programin e paleve te treta si pjese e "
-"instalimit tuaje, i cili per kete sistem perfshine hardware per progamet e "
-"grafikes dhe/ose wi-fi. Sistemi juaje ka te mundesuare UEFI Ndezjen e "
-"Sigurt. UEFI Ndezja e Sigurt ka nevoje te konfigurohet qe te lejoje "
-"perdorimin e programeve te paleve te treta."
 
 #. Type: text
 #. Description
@@ -2297,91 +2274,92 @@ msgstr "pjesa #%(partid)s as %(parttype)s perdorur per %(partusage)s"
 #. Description
 #: ../ubiquity.templates:316001
 msgid "Key to secure the keystore on ZFS installations"
-msgstr ""
+msgstr "Çelësi për të siguruar keystore në instalimet e ZFS"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:317001
 msgid "Authenticate against a directory"
-msgstr ""
+msgstr "Verteto kundrejt një shtego"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:318001
 msgid "Active Directory domain name"
-msgstr ""
+msgstr "Emri i zotëruesit të shtegut aktiv"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:319001
 msgid "Administrator to join the domain"
-msgstr ""
+msgstr "Administratori ti bashkohet zotëruesit"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:320001
 msgid "Administrator password to join the domain"
-msgstr ""
+msgstr "Fjalëkalimi i administratorit ti bashkohet zotëruesit"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:321001
 msgid "Use Active Directory"
-msgstr ""
+msgstr "Përdor shtegun aktiv"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:322001
 msgid " You'll enter domain and other details in the next step."
 msgstr ""
+" Do te plotësosh një zoterues dhe detaje të tjera ne hapin e ardhshëm."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:323001
 msgid "Domain:"
-msgstr ""
+msgstr "Zotërues:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:324001
 msgid "You must enter a domain name"
-msgstr ""
+msgstr "Duhet të plotësoni një emër zotëruesi"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:325001
 msgid "Test Connection"
-msgstr ""
+msgstr "Testo Lidhjen"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:326001
 msgid "Domain Administrator:"
-msgstr ""
+msgstr "Administratori i Zoëruesit:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:327001
 msgid "You must enter a user name"
-msgstr ""
+msgstr "Duhet të plotësoni një emër përdoruesi"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:329001
 msgid "Configure Active Directory"
-msgstr ""
+msgstr "Konfiguro shtegun aktiv"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:330001
 msgid "That name already exists on the network."
-msgstr ""
+msgstr "Ky emër ekziston në rrjet."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:331001
 msgid "Failed to connect to domain."
-msgstr ""
+msgstr "Dështoi lidhja me zotëruesin."
 
 #. Type: text
 #. Description
@@ -2398,10 +2376,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Knfirmo çelësin e sigurisë:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2445,10 +2421,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Knfirmo çelësin e sigurisë:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2527,3 +2501,28 @@ msgstr "Duke hequr paketat"
 
 #~ msgid "Software selection"
 #~ msgstr "Përzgjedhja e programeve"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Lidhja e këtij kompjuteri me një rrjet wi-fi ju lejon që të instaloni "
+#~ "programe të palëve të treta, të shkarkoni përditësime, të dalloni "
+#~ "automatikisht zonën tuaj kohore dhe të instaloni mbështetje të plotë për "
+#~ "gjuhën tuaj."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Nuk dua të lidhem me rrjetin wi-fi për momentin"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Ju keni zgjedhur te mundesoni programin e paleve te treta si pjese e "
+#~ "instalimit tuaje, i cili per kete sistem perfshine hardware per progamet e "
+#~ "grafikes dhe/ose wi-fi. Sistemi juaje ka te mundesuare UEFI Ndezjen e "
+#~ "Sigurt. UEFI Ndezja e Sigurt ka nevoje te konfigurohet qe te lejoje "
+#~ "perdorimin e programeve te paleve te treta."

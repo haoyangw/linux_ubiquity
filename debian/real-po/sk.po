@@ -10,20 +10,18 @@ msgstr ""
 "PO-Revision-Date: 2020-11-16 20:13+0000\n"
 "Last-Translator: helix84 <Unknown>\n"
 "Language-Team: Slovak <sk-i18n@lists.linux.sk>\n"
-"Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: sk\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Vytvára sa používateľ..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -220,7 +218,8 @@ msgstr "Musí začínať malým písmenom."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "Môže obsahovať len malé písmená, číslice, pomlčky a podtržníky."
 
 #. Type: text
@@ -438,7 +437,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:62001
 msgid "Choose a different device to install the bootloader on:"
-msgstr "Vyberte iné zariadenie, na ktoré chcete nainštalovať zavádzač systému:"
+msgstr ""
+"Vyberte iné zariadenie, na ktoré chcete nainštalovať zavádzač systému:"
 
 #. Type: text
 #. Description
@@ -1068,12 +1068,12 @@ msgstr "Nasledovné balíky sú v stave pokazené:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Táto chyba mohla nastať kvôli použitiu starej verzie inštalátora alebo kvôli "
 "chybe v niektorom z balíčkov vypísaných vyššie. Ďalšie podrobnosti môžete "
@@ -1154,18 +1154,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Pri kopírovaní nastavenia siete nastala chyba. Inštalácia bude pokračovať, "
-"ale na nainštalovanom systéme budete musieť znova nastaviť sieť."
 
 #. Type: error
 #. Description
@@ -1217,7 +1210,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Chcete, aby sa inštalátor opäť pokúsil tieto oblasti odpojiť?"
 
 #. Type: boolean
@@ -1431,19 +1425,11 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Pripojenie tohto počítača k sieti Wi-Fi vám umožní nainštalovať softvér od "
-"tretích strán, sťahovať aktualizácie, automaticky zistiť vaše časové pásmo a "
-"nainštalovať úplnú podporu vášho jazyka."
 
 #. Type: text
 #. Description
@@ -1462,10 +1448,8 @@ msgstr "Zobraziť heslo"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Nechcem sa teraz pripojiť pomocou wifi siete"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1520,8 +1504,8 @@ msgid ""
 "%d partitions will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"%d oblastí bude zmazaných, lepšiu kontrolu dosiahnete použitím <a href="
-"\"\">pokročilého rozdeľovacieho nástroja</a>"
+"%d oblastí bude zmazaných, lepšiu kontrolu dosiahnete použitím <a "
+"href=\"\">pokročilého rozdeľovacieho nástroja</a>"
 
 #. Type: text
 #. Description
@@ -1530,8 +1514,8 @@ msgid ""
 "1 partition will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"1 oblasť bude zmazaná, lepšiu kontrolu dosiahnete použitím <a href="
-"\"\">pokročilého rozdeľovacieho nástroja</a>"
+"1 oblasť bude zmazaná, lepšiu kontrolu dosiahnete použitím <a "
+"href=\"\">pokročilého rozdeľovacieho nástroja</a>"
 
 #. Type: text
 #. Description
@@ -1564,8 +1548,8 @@ msgstr ""
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 
 #. Type: text
@@ -1580,8 +1564,8 @@ msgstr ""
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 
 #. Type: text
@@ -2346,10 +2330,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Potvrďte bezpečnostný kľúč:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2393,10 +2375,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Potvrďte bezpečnostný kľúč:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2475,3 +2455,15 @@ msgstr "Odstraňujú sa balíky"
 
 #~ msgid "Software selection"
 #~ msgstr "Výber softvéru"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Pripojenie tohto počítača k sieti Wi-Fi vám umožní nainštalovať softvér od "
+#~ "tretích strán, sťahovať aktualizácie, automaticky zistiť vaše časové pásmo a "
+#~ "nainštalovať úplnú podporu vášho jazyka."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Nechcem sa teraz pripojiť pomocou wifi siete"

@@ -11,20 +11,18 @@ msgstr ""
 "PO-Revision-Date: 2020-11-16 20:13+0000\n"
 "Last-Translator: Yurek Hinz <yurekh@yahoo.com>\n"
 "Language-Team: Kashubian <csb@li.org>\n"
-"Language: csb\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: csb\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Dodôwanié brëkòwnika..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -128,7 +126,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:15001
 msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
-msgstr "Mòżesz przeczëtac <a href=\"release-notes\">wëdowiédzã ò wëdôwkù</a> ."
+msgstr ""
+"Mòżesz przeczëtac <a href=\"release-notes\">wëdowiédzã ò wëdôwkù</a> ."
 
 #. Type: text
 #. Description
@@ -219,7 +218,8 @@ msgstr "Mùszi nacząc sã małą lëterą."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Mòże zamëkac w se blóã môłé lëterë, cyfrë, łączniczi ë pòdsztëchnienia."
 
@@ -451,7 +451,8 @@ msgstr "Biéj dali bez startowi programë."
 #: ../ubiquity.templates:64001
 msgid ""
 "You will need to manually install a bootloader in order to start ${RELEASE}."
-msgstr "Je nót rãczno winstalowac startową programã dlô zrëszeniô ${RELEASE}."
+msgstr ""
+"Je nót rãczno winstalowac startową programã dlô zrëszeniô ${RELEASE}."
 
 #. Type: text
 #. Description
@@ -1056,12 +1057,12 @@ msgstr "Paczétë niżi są w stónie ùszkòdzeniô:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Mòże tak bëc bez brëkòwanié stôrégò òbrazu jinstalatora abò téż feli w "
 "jednym z paczétów wëżi. Wicy detalów mòże nalézc w katalogù /var/log/syslog. "
@@ -1138,19 +1139,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Pòkôza sã fela kòpérowaniô nastôwów sécowi kònfigùracëji. Instalacëjô bãdze "
-"robionô dali, równak nót bãdze nowé skònfigùrowanié sécë we winstalowóny "
-"systemie."
 
 #. Type: error
 #. Description
@@ -1202,7 +1195,8 @@ msgstr "Proszã zamknąc wszëtczé programë brëkùjącé tich pùnktów mònt
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Chcesz bë instalownik spróbòwôł òdmòntowac ne particëje znowa?"
 
 #. Type: boolean
@@ -1416,19 +1410,11 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Sparłãczenié negò kòmpùtra z sécą wi-fi ùmòżliwi jinstalacjã dodatkòwégò "
-"softwôra, pòbranié zaktualnieniów, wëkrëcé  zonë czasowi ë wjistalowanié "
-"fulnégò wspiarcô dlô Twòjégò jãzëka."
 
 #. Type: text
 #. Description
@@ -1447,10 +1433,8 @@ msgstr "Wëskrzëni parolã"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Nie parłãczë terô z bezkablową sécą"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1505,8 +1489,8 @@ msgid ""
 "%d partitions will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"%d particjów bãdze rëmniątëch, ùżëjë <a href=\"\">zaawansowónëch nôrzãdzów</"
-"a> dlô wiãkszi kòntrolë"
+"%d particjów bãdze rëmniątëch, ùżëjë <a href=\"\">zaawansowónëch "
+"nôrzãdzów</a> dlô wiãkszi kòntrolë"
 
 #. Type: text
 #. Description
@@ -1547,8 +1531,8 @@ msgstr ""
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 
 #. Type: text
@@ -1563,8 +1547,8 @@ msgstr ""
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 
 #. Type: text
@@ -2417,3 +2401,15 @@ msgstr "Rëmanié paczétów"
 
 #~ msgid "Software selection"
 #~ msgstr "Wëbiérk softwôrë"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Sparłãczenié negò kòmpùtra z sécą wi-fi ùmòżliwi jinstalacjã dodatkòwégò "
+#~ "softwôra, pòbranié zaktualnieniów, wëkrëcé  zonë czasowi ë wjistalowanié "
+#~ "fulnégò wspiarcô dlô Twòjégò jãzëka."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Nie parłãczë terô z bezkablową sécą"

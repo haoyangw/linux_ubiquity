@@ -12,20 +12,18 @@ msgstr ""
 "PO-Revision-Date: 2020-11-16 20:10+0000\n"
 "Last-Translator: Cédric VALMARY (Tot en òc) <cvalmary@yahoo.fr>\n"
 "Language-Team: Tot En Òc\n"
-"Language: oci\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: oci\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Creacion d'un utilizaire..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -87,8 +85,8 @@ msgid ""
 "You can try ${RELEASE} without making any changes to your computer, directly "
 "from this ${MEDIUM}."
 msgstr ""
-"Podètz ensajar ${RELEASE} sens cambiar res a vòstre ordenador, dirèctament "
-"dempuèi aqueste ${MEDIUM}."
+"Podètz ensajar ${RELEASE} sens cambiar res a vòstre ordenador, dirèctament a "
+"partir d’aqueste ${MEDIUM}."
 
 #. Type: text
 #. Description
@@ -99,7 +97,7 @@ msgid ""
 "your current operating system.  This shouldn't take too long."
 msgstr ""
 "O se sètz prèst, podètz installar ${RELEASE} al costat (o a la plaça) de "
-"vòstre sistèma operatiu actual. Aquò deuriá pas prene gaire de temps."
+"vòstre sistèma operatiu actual. Aquò deuriá pas prendre gaire de temps."
 
 #. Type: text
 #. Description
@@ -122,8 +120,9 @@ msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
 msgstr ""
-"Eventualament, podètz <a href=\"update\">metre a jorn aqueste installador</"
-"a> o legir las <a href=\"release-notes\">nòtas de publicacion</a>."
+"Eventualament, podètz <a href=\"update\">metre a jorn aqueste "
+"installador</a> o legir las <a href=\"release-notes\">nòtas de "
+"publicacion</a>."
 
 #. Type: text
 #. Description
@@ -138,8 +137,8 @@ msgstr ""
 #: ../ubiquity.templates:16001
 msgid "You may wish to <a href=\"update\">update this installer</a>."
 msgstr ""
-"Eventualament, podètz <a href=\"update\">metre a jorn aqueste installador</"
-"a>."
+"Eventualament, podètz <a href=\"update\">metre a jorn aqueste "
+"installador</a>."
 
 #. Type: text
 #. Description
@@ -215,8 +214,8 @@ msgid ""
 "multiple accounts after installation.&lt;/small&gt;"
 msgstr ""
 "&lt;small&gt;Se mantuna persona son susceptiblas d'utilizar aqueste "
-"ordenador, podètz configurar mantun compte aprèp l'installacion.&lt;/"
-"small&gt;"
+"ordenador, podètz configurar mantun compte aprèp "
+"l'installacion.&lt;/small&gt;"
 
 #. Type: text
 #. Description
@@ -227,7 +226,8 @@ msgstr "Deu començar per una letra minuscula."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Pòt pas conténer que de letras minusculas, de chifras, de jonhents e de "
 "caractèrs de soslinhament."
@@ -450,7 +450,8 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:62001
 msgid "Choose a different device to install the bootloader on:"
-msgstr "Causir un autre periferic sul qual installar lo cargador d'amorsatge :"
+msgstr ""
+"Causir un autre periferic sul qual installar lo cargador d'amorsatge :"
 
 #. Type: text
 #. Description
@@ -508,7 +509,7 @@ msgstr "Contunhar a testar"
 #. Description
 #: ../ubiquity.templates:71001
 msgid "Restart Now"
-msgstr "Tornar amodar ara"
+msgstr "Reaviar ara"
 
 #. Type: text
 #. Description
@@ -1084,12 +1085,12 @@ msgstr "Los paquets seguents son corromputs :"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Aquò pòt èsser degut a l'utilizacion d'un imatge ancian de l'installador, o "
 "alara a un bug dins d'unes paquets listats çaijós. De detalhs mai amples se "
@@ -1172,19 +1173,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Una error s'es produita al moment de la còpia de la configuracion de la ret. "
-"L'installacion va contunhar, mas caldrà tornar configurar la ret sul sistèma "
-"installat."
 
 #. Type: error
 #. Description
@@ -1237,7 +1230,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr ""
 "Voliatz que lo programa d'installacion ensage un còp de mai lo desmontatge "
 "d'aquestas particions ?"
@@ -1384,7 +1378,8 @@ msgstr "Error al moment de la mesa a jorn de l'installador"
 #. Description
 #: ../ubiquity.templates:195001
 msgid "The installer encountered an error while trying to update itself:"
-msgstr "L'installador a rencontrat una error en ensajant de se metre a jorn :"
+msgstr ""
+"L'installador a rencontrat una error en ensajant de se metre a jorn :"
 
 #. Type: text
 #. Description
@@ -1456,19 +1451,11 @@ msgstr "Mesas a jorn e autres logicials"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"La connexion d'aqueste ordenador a una ret Wi-Fi vos permet d'installar de "
-"logicials tèrçes, de telecargar de mesas a jorn, de detectar automaticament "
-"vòstre fus orari, e d'installar la presa en carga completa per vòstra lenga."
 
 #. Type: text
 #. Description
@@ -1487,10 +1474,8 @@ msgstr "Afichar lo senhal"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Me vòli pas connectar a una ret hi-fi pel moment"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1524,8 +1509,9 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%d particions mai pichonas son escondudas, utilizatz l'<a href="
-"\"\">aisina de particionament avançat</a>  per mai de contraròtle</small>"
+"<small>%d particions mai pichonas son escondudas, utilizatz l'<a "
+"href=\"\">aisina de particionament avançat</a>  per mai de "
+"contraròtle</small>"
 
 #. Type: text
 #. Description
@@ -1534,8 +1520,9 @@ msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>Una particion mai pichona es escondudas, utilizatz l'<a href="
-"\"\">aisina de particionament avançat</a>  per mai de contraròtle</small>"
+"<small>Una particion mai pichona es escondudas, utilizatz l'<a "
+"href=\"\">aisina de particionament avançat</a>  per mai de "
+"contraròtle</small>"
 
 #. Type: text
 #. Description
@@ -1589,13 +1576,13 @@ msgstr "Desactivar RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Aqueste ordenador utiliza Intel RST (Rapid Storage Technology). Vos cal "
 "desactivar RST abans d’installar Ubuntu. Per las consignas, dobrissètz "
-"aquesta pagina sus un mobil o un autre periferic : <a href=\"https://help."
-"ubuntu.com/rst\">help.ubuntu.com/rst</a>"
+"aquesta pagina sus un mobil o un autre periferic : <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1609,13 +1596,13 @@ msgstr "Desactivar BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Aqueste ordenador utiliza lo chiframent Windows BitLocker. Vos cal "
 "desactivar Windows BitLocker  abans d’installar Ubuntu. Per las consignas, "
-"dobrissètz aquesta pagina sus un mobil o un autre periferic : <a href="
-"\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+"dobrissètz aquesta pagina sus un mobil o un autre periferic : <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -1980,7 +1967,8 @@ msgstr "Installar ${DISTRO} conjuntament"
 #. OS is a variable substituted into this string, and may be 'Windows 7'
 #: ../ubiquity.templates:272001
 msgid "This computer currently has ${OS} on it. What would you like to do?"
-msgstr "${OS} es actualament installat sus aqueste ordenador. Qué volètz far ?"
+msgstr ""
+"${OS} es actualament installat sus aqueste ordenador. Qué volètz far ?"
 
 #. Type: text
 #. Description
@@ -2051,7 +2039,7 @@ msgid ""
 "This will set up Logical Volume Management. It allows taking snapshots and "
 "easier partition resizing."
 msgstr ""
-"Aquò va configurar lo gestionari de volums logics. Permet de prene de "
+"Aquò va configurar lo gestionari de volums logics. Permet de prendre de "
 "capturas (snapshots) e de redimensionar mai aisidament las particions."
 
 #. Type: text
@@ -2246,23 +2234,12 @@ msgstr "Secure Boot UEFI"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Avètz causit d’activar los logicials tèrces coma part de vòstra "
-"installacion, çò que per aqueste sistèma inclutz de pilòts materials pel "
-"grafic e/o wi-fi. Vòstre sistèma a tanben UEFI Secure Boot activat. UEFI "
-"Secure Boot activat requerís una configuracion per permetre l’utilizacion de "
-"pilòts tèrces."
 
 #. Type: text
 #. Description
@@ -2411,10 +2388,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Confirmatz la clau de seguretat :"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2458,10 +2433,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Confirmatz la clau de seguretat :"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2542,3 +2515,27 @@ msgstr "Supression dels paquets"
 
 #~ msgid "Software selection"
 #~ msgstr "Seleccion de logicials"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "La connexion d'aqueste ordenador a una ret Wi-Fi vos permet d'installar de "
+#~ "logicials tèrçes, de telecargar de mesas a jorn, de detectar automaticament "
+#~ "vòstre fus orari, e d'installar la presa en carga completa per vòstra lenga."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Me vòli pas connectar a una ret hi-fi pel moment"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Avètz causit d’activar los logicials tèrces coma part de vòstra "
+#~ "installacion, çò que per aqueste sistèma inclutz de pilòts materials pel "
+#~ "grafic e/o wi-fi. Vòstre sistèma a tanben UEFI Secure Boot activat. UEFI "
+#~ "Secure Boot activat requerís una configuracion per permetre l’utilizacion de "
+#~ "pilòts tèrces."

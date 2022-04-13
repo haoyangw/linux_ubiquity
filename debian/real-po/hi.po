@@ -10,20 +10,18 @@ msgstr ""
 "PO-Revision-Date: 2021-05-02 20:36+0000\n"
 "Last-Translator: Amrit Anand <anandamrit174@gmail.com>\n"
 "Language-Team: Hindi <debian-in-workers@lists.alioth.debian.org>\n"
-"Language: hi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: hi\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "प्रयोक्ता बना रहा है..."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -72,8 +70,9 @@ msgid ""
 "for this batch of systems. This name will be saved on the installed system "
 "and can be used to help with bug reports."
 msgstr ""
-"आप यह संस्थापना तंत्र निर्माता पद्धति में कर रहे ह. कृपया इस समूह के तंत्रों को अनूठा नाम दे. "
-"संस्थापित तंत्र पर यह नाम सुरक्षित रहेगा एवं आपको बाद मे बग की रपट भेजने मे काम आएगा."
+"आप यह संस्थापना तंत्र निर्माता पद्धति में कर रहे हैं. कृपया इस समूह के "
+"तंत्रों को अनूठा नाम दे. संस्थापित तंत्र पर यह नाम सुरक्षित रहेगा एवं आपको "
+"बाद में बग रिपोर्ट भेजने के काम आएगा."
 
 #. Type: text
 #. Description
@@ -84,8 +83,8 @@ msgid ""
 "You can try ${RELEASE} without making any changes to your computer, directly "
 "from this ${MEDIUM}."
 msgstr ""
-"आप इस्तेमाल करें ${RELEASE}, बिना अपने कम्प्युटर में कोई बदलाव किये, सीधे इस ${MEDIUM} "
-"द्वारा।"
+"आप इस्तेमाल करें ${RELEASE}, बिना अपने कम्प्युटर में कोई बदलाव किये, सीधे इस "
+"${MEDIUM} द्वारा।"
 
 #. Type: text
 #. Description
@@ -95,15 +94,15 @@ msgid ""
 "Or if you're ready, you can install ${RELEASE} alongside (or instead of) "
 "your current operating system.  This shouldn't take too long."
 msgstr ""
-"या फिर अगर आप इच्छुक हो तो आप ${RELEASE} को अपने वर्तमान आपरेटिंग सिस्टम के साथ (या "
-"उसके स्थान पर) संस्थापित कर सकते हैं| इसमें अधिक समय नही लगना चाहिए|"
+"या यदि आप इच्छुक हों, तो आप ${RELEASE} को अपने वर्तमान ऑपरेटिंग सिस्टम के "
+"साथ (या उसके स्थान पर) संस्थापित कर सकते हैं. इसमें अधिक समय नही लगना चाहिए."
 
 #. Type: text
 #. Description
 #. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
 #: ../ubiquity.templates:12001
 msgid "Try ${RELEASE}"
-msgstr "${RELEASE} को परखे"
+msgstr "${RELEASE} को परखें"
 
 #. Type: text
 #. Description
@@ -119,8 +118,8 @@ msgid ""
 "You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
 "href=\"update\">update this installer</a>."
 msgstr ""
-"आप <a href=\"प्रकाशित-सूचना\">प्रकाशित सूचना</a> या <a href=\"अद्यतन\">संस्थापक का "
-"अद्यतन</a> को पढ़ना चाहेंगे."
+"आप <a href=\"प्रकाशित-सूचना\">प्रकाशित सूचना</a> या <a "
+"href=\"अद्यतन\">संस्थापक का अद्यतन</a> को पढ़ना चाहेंगे."
 
 #. Type: text
 #. Description
@@ -207,8 +206,8 @@ msgid ""
 "&lt;small&gt;If more than one person will use this computer, you can set up "
 "multiple accounts after installation.&lt;/small&gt;"
 msgstr ""
-"&lt;small&gt;यदि इस कम्पयुटर  का प्रयोग एक से अधिक लोग करेंगे तो आप स्थापना के पश्चात "
-"एकाधिक खाते खोल सकते हैं . &lt;/small&gt;"
+"&lt;small&gt;यदि इस कम्पयुटर  का प्रयोग एक से अधिक लोग करेंगे तो आप स्थापना "
+"के पश्चात एकाधिक खाते खोल सकते हैं . &lt;/small&gt;"
 
 #. Type: text
 #. Description
@@ -219,7 +218,8 @@ msgstr "लोअरकेस अक्षर के साथ शुरू ह�
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr "केवल लोअरकेस अक्षरों, अंकों, हाइफ़न, और अंडरस्कोर हो सकतॆ है."
 
 #. Type: text
@@ -241,7 +241,8 @@ msgid ""
 "&lt;small&gt;Enter the same password twice, so that it can be checked for "
 "typing errors.&lt;/small&gt;"
 msgstr ""
-"&lt;small&gt;शब्दकूट को दोबारा डालें ताकि टंकक त्रुटीयां जांची जा सकें .&lt;/small&gt;"
+"&lt;small&gt;शब्दकूट को दोबारा डालें ताकि टंकक त्रुटीयां जांची जा सकें "
+".&lt;/small&gt;"
 
 #. Type: text
 #. Description
@@ -296,13 +297,15 @@ msgstr "एक हायफ़न के साथ शुरू या समा
 #: ../ubiquity.templates:42001
 msgid "May not start or end with a dot, or contain the sequence \"..\"."
 msgstr ""
-"एक बिंदु के साथ शुरू या समाप्त नहीं हो सकता है, और ना ही अनुक्रम \"..\" होना चहिए."
+"एक बिंदु के साथ शुरू या समाप्त नहीं हो सकता है, और ना ही अनुक्रम \"..\" होना "
+"चहिए."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:43001
 msgid "You are running in debugging mode. Do not use a valuable password!"
-msgstr "आप दोषमुक्ति पद्धति चला रहे है. किसी महत्वपूर्ण शब्दकूट के चुनाव ना करे."
+msgstr ""
+"आप दोषमुक्ति पद्धति चला रहे है. किसी महत्वपूर्ण शब्दकूट के चुनाव ना करे."
 
 #. Type: text
 #. Description
@@ -430,7 +433,8 @@ msgid ""
 "Sorry, an error occurred and it was not possible to install the bootloader "
 "at the specified location."
 msgstr ""
-"क्षमा करें, त्रुटि आ गया है जिससे निर्दिष्ट स्थान पर बूटलोडर को संस्थापित करना संभव नहीं है।"
+"क्षमा करें, त्रुटि आ गया है जिससे निर्दिष्ट स्थान पर बूटलोडर को संस्थापित "
+"करना संभव नहीं है।"
 
 #. Type: text
 #. Description
@@ -474,7 +478,7 @@ msgstr "किस तरह आगे बढ़ाना चाहते है?
 #. Description
 #: ../ubiquity.templates:68001
 msgid "_Skip"
-msgstr ""
+msgstr "छोड़ें (_S)"
 
 #. Type: title
 #. Description
@@ -518,10 +522,11 @@ msgid ""
 "details will be sent to our bug tracker and a developer will attend to the "
 "problem as soon as possible."
 msgstr ""
-"हम क्षमा चाहते हैं, क्योंकि संस्थापक ध्वंस हो गया है । इस विन्डो को बंद करने के बाद हम आपको "
-"एकीकृत बग रिर्पोटींग साधन के द्वारा बग रिर्पोट करने देंगे । यह आपके तंत्र तथा अद्यतन "
-"प्रक्रीया के बारे में जानकारी एकत्रित करेगा । यह विवरण हमारे बग ट्रैकर को भेजा जायेगा तथा "
-"कोई एक विकासक, शिघ्रातिशिघ्र  इस समस्या पर ध्यान देगा ।"
+"हम क्षमा चाहते हैं, क्योंकि संस्थापक ध्वंस हो गया है । इस विन्डो को बंद करने "
+"के बाद हम आपको एकीकृत बग रिर्पोटींग साधन के द्वारा बग रिर्पोट करने देंगे । "
+"यह आपके तंत्र तथा अद्यतन प्रक्रीया के बारे में जानकारी एकत्रित करेगा । यह "
+"विवरण हमारे बग ट्रैकर को भेजा जायेगा तथा कोई एक विकासक, शिघ्रातिशिघ्र  इस "
+"समस्या पर ध्यान देगा ।"
 
 #. Type: text
 #. Description
@@ -722,9 +727,9 @@ msgid ""
 "until you restart the computer, any changes you make or documents you save "
 "will not be preserved."
 msgstr ""
-"संस्थापन समाप्त हुआ| आप अब ${RELEASE} की जाँच जारी रख सकते हैं, परंतु जब तक आप कम्प्यूटर "
-"को पुन:आरंभ नहीं करेंगे आपके द्वारा किया गया कोई बदलाव या बनाए हुए कोई दस्तावेज़ संग्रहित "
-"नही होंगे|"
+"संस्थापन समाप्त हुआ| आप अब ${RELEASE} की जाँच जारी रख सकते हैं, परंतु जब तक "
+"आप कम्प्यूटर को पुन:आरंभ नहीं करेंगे आपके द्वारा किया गया कोई बदलाव या बनाए "
+"हुए कोई दस्तावेज़ संग्रहित नही होंगे|"
 
 #. Type: text
 #. Description
@@ -771,8 +776,8 @@ msgid ""
 "Installation is complete. You need to restart the computer in order to use "
 "the new installation."
 msgstr ""
-"संस्थापना पूरा हो चुका है. नई संस्थापना का इस्तेमाल करने के लिए आपको कम्प्यूटर पुनःआरंभ करना "
-"होगा."
+"संस्थापना पूरा हो चुका है. नई संस्थापना का इस्तेमाल करने के लिए आपको "
+"कम्प्यूटर पुनःआरंभ करना होगा."
 
 #. Type: text
 #. Description
@@ -841,8 +846,8 @@ msgid ""
 "complete on the target partition.  Please run the installer again and select "
 "a larger partition to install into."
 msgstr ""
-"इसका कारण निर्दिष्ट विभाजन पर संस्थापना पूर्ण हेतु डिस्क स्थान अपर्याप्त है. कृपया संस्थापक "
-"को पुनः चलाएं तथा संस्थापना हेतु पहले से बड़ा विभाजन चुनें."
+"इसका कारण निर्दिष्ट विभाजन पर संस्थापना पूर्ण हेतु डिस्क स्थान अपर्याप्त है. "
+"कृपया संस्थापक को पुनः चलाएं तथा संस्थापना हेतु पहले से बड़ा विभाजन चुनें."
 
 #. Type: error
 #. Description
@@ -852,9 +857,10 @@ msgid ""
 "CD/DVD, to burn the CD/DVD at a lower speed, or to clean the CD/DVD drive "
 "lens (cleaning kits are often available from electronics suppliers)."
 msgstr ""
-"यह प्रायः सीडी/डीवीडी डिस्क या ड्राइव की गड़ब़ड़ी से होता है. सीडी/डीवीडी को साफ "
-"करने, सीडी/डीवीडी को धीमी गति से बर्न करने या सीडी/डीवीडी ड्राइव लेंस को साफ करने पर "
-"लाभ हो सकता है (सफाई करने का समान इलेक्टाँनिक आपुर्तिकर्ता के पास उपलब्ध रहता है)"
+"यह प्रायः सीडी/डीवीडी डिस्क या ड्राइव की गड़ब़ड़ी से होता है. सीडी/डीवीडी को "
+"साफ करने, सीडी/डीवीडी को धीमी गति से बर्न करने या सीडी/डीवीडी ड्राइव लेंस को "
+"साफ करने पर लाभ हो सकता है (सफाई करने का समान इलेक्टाँनिक आपुर्तिकर्ता के "
+"पास उपलब्ध रहता है)"
 
 #. Type: error
 #. Description
@@ -864,8 +870,9 @@ msgid ""
 "hard disk is old and in need of replacement, or to move the system to a "
 "cooler environment."
 msgstr ""
-"यह प्रायः हार्ड डिस्क की गड़ब़ड़ी से होता है. जाँच करें हार्ड डिस्क पुराना तो नहीं है कहीं "
-"इसको बदलने की जरुरत तो नही है या अपने तंत्र को ठंडे वातावरण में ले जाएं."
+"यह प्रायः हार्ड डिस्क की गड़ब़ड़ी से होता है. जाँच करें हार्ड डिस्क पुराना "
+"तो नहीं है कहीं इसको बदलने की जरुरत तो नही है या अपने तंत्र को ठंडे वातावरण "
+"में ले जाएं."
 
 #. Type: error
 #. Description
@@ -883,11 +890,12 @@ msgid ""
 "electronics suppliers), to check whether the hard disk is old and in need of "
 "replacement, or to move the system to a cooler environment."
 msgstr ""
-"यह प्रायः खराब सीडी/डीवीडी डिस्क या ड्राइव या खराब हार्ड डिस्क की वजह से होता है. "
-"सीडी/डीवीडी को साफ करने, सीडी/डीवीडी को धीमी गति से बर्न करने या सीडी/डीवीडी "
-"ड्राइव लेंस को साफ करने (साफ करने का समान प्रायः इलेक्टाँनिक आपुर्तिकर्ता के पास उपलब्ध "
-"रहता है), या फिर जाँच करे की आपका हार्ड डिस्क पुराना तो नहीं है कहीं इसे बदलने की "
-"आवश्यकता तो नहीं है या अपने तंत्र को ठंडे वातावरण में ले जाने पर लाभ हो सकता है."
+"यह प्रायः खराब सीडी/डीवीडी डिस्क या ड्राइव या खराब हार्ड डिस्क की वजह से "
+"होता है. सीडी/डीवीडी को साफ करने, सीडी/डीवीडी को धीमी गति से बर्न करने या "
+"सीडी/डीवीडी ड्राइव लेंस को साफ करने (साफ करने का समान प्रायः इलेक्टाँनिक "
+"आपुर्तिकर्ता के पास उपलब्ध रहता है), या फिर जाँच करे की आपका हार्ड डिस्क "
+"पुराना तो नहीं है कहीं इसे बदलने की आवश्यकता तो नहीं है या अपने तंत्र को "
+"ठंडे वातावरण में ले जाने पर लाभ हो सकता है."
 
 #. Type: select
 #. Description
@@ -1060,19 +1068,20 @@ msgstr "निम्नलिखित पैकेज विकृत है।
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
-"यह स्थिति पुराने संस्थापक प्रतिबिम्ब के इस्तेमाल के कारण हो सकती है, या उपरोक्त पैकेज में बग "
-"की वजह से भी ऐसा हो सकता है. अधिक जानकारी आपको /var/log/syslog से प्राप्त हो सकती "
-"है. फ़िर भी संस्थापक संथापना की प्रक्रिया को जारी रखेगा पर आगे जा कर यह प्रक्रिया असफल "
-"भी सकती है और आगे की संस्थापना बाधित हो सकती है या संस्थापित तंत्र से अन्य पैकेज (स्वंय को "
-"समाहित करते हुए) को हटा सकता है . आप पहले संथापक प्रतिबिम्ब के नविनतम संस्करण का उपयोग "
-"करें या असफल होने पर आपके वितरक को इसका रिपोर्ट करें."
+"यह स्थिति पुराने संस्थापक प्रतिबिम्ब के इस्तेमाल के कारण हो सकती है, या "
+"उपरोक्त पैकेज में बग की वजह से भी ऐसा हो सकता है. अधिक जानकारी आपको "
+"/var/log/syslog से प्राप्त हो सकती है. फ़िर भी संस्थापक संथापना की प्रक्रिया "
+"को जारी रखेगा पर आगे जा कर यह प्रक्रिया असफल भी सकती है और आगे की संस्थापना "
+"बाधित हो सकती है या संस्थापित तंत्र से अन्य पैकेज (स्वंय को समाहित करते हुए) "
+"को हटा सकता है . आप पहले संथापक प्रतिबिम्ब के नविनतम संस्करण का उपयोग करें "
+"या असफल होने पर आपके वितरक को इसका रिपोर्ट करें."
 
 #. Type: error
 #. Description
@@ -1100,8 +1109,8 @@ msgid ""
 "continue, but the network configuration will have to be set up again in the "
 "installed system."
 msgstr ""
-"नेटवर्क विन्यास की प्रतिलिपि के दौरान त्रुटि पाई गई. संस्थापन चालू रहेगा लेकिन नेटवर्क "
-"विन्यास संस्थापित तंत्र में पुनः किया जा सकता है."
+"नेटवर्क विन्यास की प्रतिलिपि के दौरान त्रुटि पाई गई. संस्थापन चालू रहेगा "
+"लेकिन नेटवर्क विन्यास संस्थापित तंत्र में पुनः किया जा सकता है."
 
 #. Type: error
 #. Description
@@ -1117,14 +1126,14 @@ msgid ""
 "will continue, but the bluetooth configuration will have to be set up again "
 "in the installed system."
 msgstr ""
-"एक त्रुटि आई जब ब्लूटूथ सेटिंग्स की प्रतिलिपि बन रही थी. स्थापना जारी रहेगा, लेकिन ब्लूटूथ "
-"कॉन्फ़िगरेशन को फिर से स्थापित प्रणाली में स्थापित किया जऎगा."
+"एक त्रुटि आई जब ब्लूटूथ सेटिंग्स की प्रतिलिपि बन रही थी. स्थापना जारी रहेगा, "
+"लेकिन ब्लूटूथ कॉन्फ़िगरेशन को फिर से स्थापित प्रणाली में स्थापित किया जऎगा."
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:152001
 msgid "Error configuring connection to Active Directory"
-msgstr ""
+msgstr "ऐक्टिव डायरेक्टरी से कनेक्शन कॉन्फ़िगर करने में त्रुटि"
 
 #. Type: error
 #. Description
@@ -1133,6 +1142,9 @@ msgid ""
 "Sorry, Active Directory can't be set up at the moment. Once your system is "
 "up and running, visit help.ubuntu.com/activedirectory for help."
 msgstr ""
+"क्षमा करें, ऐक्टिव डायरेक्टरी को इस समय सेट नहीं किया जा सकता है. एक बार जब "
+"आपका सिस्टम प्रारंभ हो जाए, तो सहायता के लिए help.ubuntu.com/activedirectory "
+"पर जाएं."
 
 #. Type: error
 #. Description
@@ -1143,18 +1155,11 @@ msgstr ""
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"नेटवर्क विन्यास की प्रतिलिपि के दौरान त्रुटि पाई गई. संस्थापन चालू रहेगा लेकिन नेटवर्क "
-"विन्यास संस्थापित तंत्र में पुनः किया जा सकता है."
 
 #. Type: error
 #. Description
@@ -1193,8 +1198,8 @@ msgid ""
 "The installer needs to commit changes to partition tables, but cannot do so "
 "because partitions on the following mount points could not be unmounted:"
 msgstr ""
-"संस्थापक को यह बदलाव विभाजन तालिका में डालने की जरुरत है, पर वह ऐसा करने मे अक्षम है "
-"क्योंकि विभाजन निम्न माउंट बिन्दू अनमाउंट नही कर सका।"
+"संस्थापक को यह बदलाव विभाजन तालिका में डालने की जरुरत है, पर वह ऐसा करने मे "
+"अक्षम है क्योंकि विभाजन निम्न माउंट बिन्दू अनमाउंट नही कर सका।"
 
 #. Type: boolean
 #. Description
@@ -1205,8 +1210,10 @@ msgstr "कृपया माउन्ट बिन्दू का उपय�
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
-msgstr "क्या आप चाहेंगे कि संस्थापक पुनः इस विभाजन को अनमाउन्ट करने की चेष्टा करे?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
+msgstr ""
+"क्या आप चाहेंगे कि संस्थापक पुनः इस विभाजन को अनमाउन्ट करने की चेष्टा करे?"
 
 #. Type: boolean
 #. Description
@@ -1221,8 +1228,8 @@ msgid ""
 "Some of the partitions you created are too small.  Please make the following "
 "partitions at least this large:"
 msgstr ""
-"आपके द्वारा सृष्टि किया गया कुछ विभाजन काफी छोटा है. कृपया निम्न विभाजन को कम से कम "
-"इतना बड़ा करेंः"
+"आपके द्वारा सृष्टि किया गया कुछ विभाजन काफी छोटा है. कृपया निम्न विभाजन को "
+"कम से कम इतना बड़ा करेंः"
 
 #. Type: boolean
 #. Description
@@ -1231,8 +1238,8 @@ msgid ""
 "If you do not go back to the partitioner and increase the size of these "
 "partitions, the installation may fail."
 msgstr ""
-"आप इस विभाजन के आकार को बढ़ाने के लिए वापस विभाजक में नहीं जाते तो संस्थापना विफल हो "
-"जाएगा."
+"आप इस विभाजन के आकार को बढ़ाने के लिए वापस विभाजक में नहीं जाते तो संस्थापना "
+"विफल हो जाएगा."
 
 #. Type: text
 #. Description
@@ -1373,7 +1380,8 @@ msgid ""
 "Please choose the language to use for the install process. This language "
 "will be the default language for this computer."
 msgstr ""
-"कृपया स्थापना प्रक्रिया के किये भाषा चुनें.यह भाषा इस कंप्यूटर के लिए डिफ़ॉल्ट भाषा होगी"
+"कृपया स्थापना प्रक्रिया के किये भाषा चुनें.यह भाषा इस कंप्यूटर के लिए "
+"डिफ़ॉल्ट भाषा होगी"
 
 #. Type: text
 #. Description
@@ -1382,8 +1390,8 @@ msgid ""
 "Please choose the language used for the configuration process. This language "
 "will be the default language for this computer."
 msgstr ""
-"विन्यास प्रक्रिया में उपयोग होने वाले भाषा का चुनाव करें. यह भाषा इस कम्प्यूटर के लिए "
-"डिफाँल्ट रहेगा."
+"विन्यास प्रक्रिया में उपयोग होने वाले भाषा का चुनाव करें. यह भाषा इस "
+"कम्प्यूटर के लिए डिफाँल्ट रहेगा."
 
 #. Type: text
 #. Description
@@ -1400,14 +1408,15 @@ msgid ""
 "The installer encountered an unrecoverable error.  A desktop session will "
 "now be run so that you may investigate the problem or try installing again."
 msgstr ""
-"संस्थापन के दौरान अनसुलझी  हई त्रुटि हुई है. एक डेक्सटॉप सत्र अब चलेगा ताकि आप समस्या की "
-"खोज कर सके या पुनः संस्थापना चलाएं."
+"संस्थापन के दौरान अनसुलझी  हई त्रुटि हुई है. एक डेक्सटॉप सत्र अब चलेगा ताकि "
+"आप समस्या की खोज कर सके या पुनः संस्थापना चलाएं."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:201001
 msgid "The installer encountered an unrecoverable error and will now reboot."
-msgstr "संस्थापन के दौरान अनसुलझी  हई त्रुटि हुई है तथा यह अब पुनःबूट कर रहा है."
+msgstr ""
+"संस्थापन के दौरान अनसुलझी  हई त्रुटि हुई है तथा यह अब पुनःबूट कर रहा है."
 
 #. Type: text
 #. Description
@@ -1418,19 +1427,11 @@ msgstr "अद्यतन और दूसरे सॉफ्टवेयर"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"वाई - फाई नेटवर्क से इस कंप्यूटर को जोड़ने पर आप तीसरे पक्ष के सॉफ़्टवेयर संसथापित कर सकते "
-"हैं, अद्यतन डाउनलोड करने, स्वचालित रूप से आपके समयक्षेत्र पता लगाने, और अपनी भाषा के लिए "
-"पूर्ण समर्थन स्थापित कर सकते हैं."
 
 #. Type: text
 #. Description
@@ -1449,10 +1450,8 @@ msgstr "पासवर्ड दिखाएँ"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "मैं वाई - फाई नेटवर्क के लिए अभी से कनेक्ट नहीं होना चाहता."
+msgstr ""
 
 #. Type: text
 #. Description
@@ -1486,8 +1485,8 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%d छोटे विभाजन छिपे हुए हैं, अधिक नियंत्रण के लिए <a href=\"\"> का उपयोग उन्नत "
-"विभाजन उपकरण </a> हेतु करें </small>"
+"<small>%d छोटे विभाजन छिपे हुए हैं, अधिक नियंत्रण के लिए <a href=\"\"> का "
+"उपयोग उन्नत विभाजन उपकरण </a> हेतु करें </small>"
 
 #. Type: text
 #. Description
@@ -1496,8 +1495,8 @@ msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small> 1 छोटे विभाजन छिपा हुआ है, अधिक नियंत्रण के लिए <a href=\"\"> का उपयोग "
-"उन्नत विभाजन उपकरण </a> हेतु करें </small>"
+"<small> 1 छोटे विभाजन छिपा हुआ है, अधिक नियंत्रण के लिए <a href=\"\"> का "
+"उपयोग उन्नत विभाजन उपकरण </a> हेतु करें </small>"
 
 #. Type: text
 #. Description
@@ -1551,9 +1550,13 @@ msgstr "RST बंद करें."
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
+"यह कंप्यूटर Intel RST (रैपिड स्टोरेज टेक्नोलॉजी) का उपयोग करता है. Ubuntu "
+"स्थापित करने से पहले आपको RST को बंद करना होगा. निर्देशों के लिए, इस पृष्ठ "
+"को फ़ोन या अन्य डिवाइस पर खोलें : <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1567,9 +1570,13 @@ msgstr "BitLocker बंद करें |"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
+"यह कंप्यूटर Windows BitLocker  एन्क्रिप्शन का उपयोग करता है. Ubuntu को "
+"स्थापित करने से पहले आपको Windows में BitLocker को बंद करना होगा. निर्देशों "
+"के लिए, इस पृष्ठ को फ़ोन या अन्य डिवाइस पर खोलें : <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -1605,8 +1612,8 @@ msgid ""
 "This software is subject to license terms included with its documentation. "
 "Some is proprietary."
 msgstr ""
-"यह सॉफ्टवेयर इसके प्रलेखन में उपलब्ध अनुज्ञापत्र की शर्तों के अधीन है। कुछ स्वामित्व की शर्तों के "
-"अधीन भी हैं।"
+"यह सॉफ्टवेयर इसके प्रलेखन में उपलब्ध अनुज्ञापत्र की शर्तों के अधीन है। कुछ "
+"स्वामित्व की शर्तों के अधीन भी हैं।"
 
 #. Type: text
 #. Description
@@ -1615,8 +1622,8 @@ msgid ""
 "Install third-party software for graphics and Wi-Fi hardware and additional "
 "media formats"
 msgstr ""
-"चित्रसंबंधी हार्डवेयर, वाई-फाई के हार्डवेयर और दूसरे मीडिया प्रारूपों के लिए अन्य-पक्षों के "
-"सॉफ्टवेयर संस्थापित करें"
+"चित्रसंबंधी हार्डवेयर, वाई-फाई के हार्डवेयर और दूसरे मीडिया प्रारूपों के लिए "
+"अन्य-पक्षों के सॉफ्टवेयर संस्थापित करें"
 
 #. Type: text
 #. Description
@@ -1685,8 +1692,8 @@ msgid ""
 "Web browser, utilities, office software, plus additional internet "
 "applications and media players."
 msgstr ""
-"जाल विचरक, सेवायें, कार्यालय से जुड़े सॉफ्टवेयर, केडीई पीआईएम समूह के साथ वादन सेवायें और "
-"अंतर्जाल के अतिरिक्त अनुप्रयोग।"
+"जाल विचरक, सेवायें, कार्यालय से जुड़े सॉफ्टवेयर, केडीई पीआईएम समूह के साथ "
+"वादन सेवायें और अंतर्जाल के अतिरिक्त अनुप्रयोग।"
 
 #. Type: text
 #. Description
@@ -1701,9 +1708,9 @@ msgid ""
 "Installing third-party drivers requires configuring Secure Boot. To do this, "
 "you need to choose a security key now, and enter it when the system restarts."
 msgstr ""
-"तृतीय-पक्ष ड्राइवरों को स्थापित करने से सुरक्षित बूट को कॉन्फ़िगर करने की आवश्यकता होती है। "
-"ऐसा करने के लिए, आपको अब एक सुरक्षा कुंजी चुनने की आवश्यकता है, और सिस्टम के पुनरारंभ होने "
-"पर इसे दर्ज करें।"
+"तृतीय-पक्ष ड्राइवरों को स्थापित करने से सुरक्षित बूट को कॉन्फ़िगर करने की "
+"आवश्यकता होती है। ऐसा करने के लिए, आपको अब एक सुरक्षा कुंजी चुनने की "
+"आवश्यकता है, और सिस्टम के पुनरारंभ होने पर इसे दर्ज करें।"
 
 #. Type: text
 #. Description
@@ -1731,9 +1738,9 @@ msgid ""
 "conventions for your country, fetch updates from sites close to you, and set "
 "the clock to the correct local time."
 msgstr ""
-"अपना स्थाननिर्धारण चुनें ताकि यह तंत्र आपके देश का परम्परानुसार उचित प्रदर्शन का इस्तेमाल "
-"कर सके, आपके निकट से साइट से अद्यतन को आकर्षित कर सके, तथा आपके स्थानीय समयानुसार घड़ी "
-"को नियत कर सके."
+"अपना स्थाननिर्धारण चुनें ताकि यह तंत्र आपके देश का परम्परानुसार उचित "
+"प्रदर्शन का इस्तेमाल कर सके, आपके निकट से साइट से अद्यतन को आकर्षित कर सके, "
+"तथा आपके स्थानीय समयानुसार घड़ी को नियत कर सके."
 
 #. Type: text
 #. Description
@@ -1794,8 +1801,8 @@ msgid ""
 "Documents, music, and other personal files will be kept. You can choose "
 "which operating system you want each time the computer starts up."
 msgstr ""
-"दस्तावेज़, संगीत, और अन्य व्यक्तिगत फाइलें रखी जाएंगी। आप हर बार कंप्यूटर को शुरू करने पर "
-"वांछित ऑपरेटिंग सिस्टम चुन सकते हैं ।"
+"दस्तावेज़, संगीत, और अन्य व्यक्तिगत फाइलें रखी जाएंगी। आप हर बार कंप्यूटर को "
+"शुरू करने पर वांछित ऑपरेटिंग सिस्टम चुन सकते हैं ।"
 
 #. Type: text
 #. Description
@@ -1819,8 +1826,8 @@ msgid ""
 "You can create or resize partitions yourself, or choose multiple partitions "
 "for ${DISTRO}."
 msgstr ""
-"आप विभाजित क्षेत्र स्वयं बना या जोड़-घटा सकते हैं या फिर ${DISTRO} के लिए एकाधिक "
-"विभाजित क्षेत्र चुन सकते हैं"
+"आप विभाजित क्षेत्र स्वयं बना या जोड़-घटा सकते हैं या फिर ${DISTRO} के लिए "
+"एकाधिक विभाजित क्षेत्र चुन सकते हैं"
 
 #. Type: text
 #. Description
@@ -1885,8 +1892,9 @@ msgid ""
 "programs, documents, photos, music, and other files in both ${OS} and "
 "${CURDISTRO}."
 msgstr ""
-"<span foreground=\"darkred\">चेतावनी:</span> यह ${OS} व ${CURDISTRO} में आपके "
-"सभी प्रोग्रामो, दस्तावेजो, तस्वीरोँ, संगीत तथा अन्य फाइलो को नष्ट कर देगा."
+"<span foreground=\"darkred\">चेतावनी:</span> यह ${OS} व ${CURDISTRO} में "
+"आपके सभी प्रोग्रामो, दस्तावेजो, तस्वीरोँ, संगीत तथा अन्य फाइलो को नष्ट कर "
+"देगा."
 
 #. Type: text
 #. Description
@@ -1902,8 +1910,8 @@ msgid ""
 "Documents, music, and other personal files will be kept. Installed software "
 "and system-wide settings will be cleared."
 msgstr ""
-"दस्तावेज़, संगीत और अन्य व्यक्तिगत फ़ाइलें रखी जाएंगी। स्थापित सॉफ़्टवेयर और सिस्टम-वाइड "
-"सेटिंग्स साफ़ हो जाएंगे।"
+"दस्तावेज़, संगीत और अन्य व्यक्तिगत फ़ाइलें रखी जाएंगी। स्थापित सॉफ़्टवेयर और "
+"सिस्टम-वाइड सेटिंग्स साफ़ हो जाएंगे।"
 
 #. Type: text
 #. Description
@@ -1913,8 +1921,9 @@ msgid ""
 "programs, documents, photos, music, and any other files in all operating "
 "systems."
 msgstr ""
-"<span foreground=\"darkred\">चेतावनी:</span> यह सभी ऑपरेटिंग सिस्टमो में आपके सभी "
-"प्रोग्रामो, दस्तावेजो, तस्वीरोँ, संगीत तथा अन्य फाइलो को नष्ट कर देगा."
+"<span foreground=\"darkred\">चेतावनी:</span> यह सभी ऑपरेटिंग सिस्टमो में "
+"आपके सभी प्रोग्रामो, दस्तावेजो, तस्वीरोँ, संगीत तथा अन्य फाइलो को नष्ट कर "
+"देगा."
 
 #. Type: text
 #. Description
@@ -1938,7 +1947,8 @@ msgstr "इस समय इस कंप्यूटर पर ${OS} है; �
 msgid ""
 "This computer currently has ${OS1} and ${OS2} on it. What would you like to "
 "do?"
-msgstr "इस समय इस समय इस कंप्यूटर पर  ${OS1} और ${OS2} है; आप क्या करना चाहेंगे ?"
+msgstr ""
+"इस समय इस समय इस कंप्यूटर पर  ${OS1} और ${OS2} है; आप क्या करना चाहेंगे ?"
 
 #. Type: text
 #. Description
@@ -1946,7 +1956,8 @@ msgstr "इस समय इस समय इस कंप्यूटर पर
 msgid ""
 "This computer currently has multiple operating systems on it. What would you "
 "like to do?"
-msgstr "इस समय इस कंप्यूटर पर एकाधिक ऑपरेटिंग तंत्र हैं; आप क्या करना चाहेंगे?"
+msgstr ""
+"इस समय इस कंप्यूटर पर एकाधिक ऑपरेटिंग तंत्र हैं; आप क्या करना चाहेंगे?"
 
 #. Type: text
 #. Description
@@ -1955,7 +1966,8 @@ msgid ""
 "This computer currently has no detected operating systems. What would you "
 "like to do?"
 msgstr ""
-"इस समय इस कंप्यूटर पर कोई भी पता लगाये गए ऑपरेटिंग तंत्र नहीं हैं; आप क्या करना चाहेंगे?"
+"इस समय इस कंप्यूटर पर कोई भी पता लगाये गए ऑपरेटिंग तंत्र नहीं हैं; आप क्या "
+"करना चाहेंगे?"
 
 #. Type: text
 #. Description
@@ -1994,8 +2006,8 @@ msgid ""
 "This will set up Logical Volume Management. It allows taking snapshots and "
 "easier partition resizing."
 msgstr ""
-"यह लोगिकल वोलयुम मानागमेनट को स्थापित कर देगा । यह सनेपसौट लेने देता है  तथा विभाजनों "
-"के आसानी से आकार बदलनें में मदद करता है ।"
+"यह लोगिकल वोलयुम मानागमेनट को स्थापित कर देगा । यह सनेपसौट लेने देता है  तथा "
+"विभाजनों के आसानी से आकार बदलनें में मदद करता है ।"
 
 #. Type: text
 #. Description
@@ -2031,13 +2043,13 @@ msgstr "कुछ नहीं"
 #. Description
 #: ../ubiquity.templates:287001 ../ubiquity.templates:289001
 msgid "None selected"
-msgstr ""
+msgstr "कोई चयनित नहीं है"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:288001
 msgid "Advanced features..."
-msgstr ""
+msgstr "उन्नत सुविधाएं..."
 
 #. Type: text
 #. Description
@@ -2082,9 +2094,9 @@ msgid ""
 "Disk encryption protects your files in case you lose your computer. It "
 "requires you to enter a security key each time the computer starts up."
 msgstr ""
-"अगर आप अपना कम्पयुटर खो देते हैं तो डिस्क  एनक्रिपस्न आपकी फाईलों की रक्षा करता है ।   "
-"डिस्क  एनक्रिपस्न (disk encryption) करने के बाद हर बार  कम्पयुटर के आरम्भ होने पर आपको "
-"सुरक्षा कुंजी डालने की आवश्यकता होगी ।"
+"अगर आप अपना कम्पयुटर खो देते हैं तो डिस्क  एनक्रिपस्न आपकी फाईलों की रक्षा "
+"करता है ।   डिस्क  एनक्रिपस्न (disk encryption) करने के बाद हर बार  कम्पयुटर "
+"के आरम्भ होने पर आपको सुरक्षा कुंजी डालने की आवश्यकता होगी ।"
 
 #. Type: text
 #. Description
@@ -2100,9 +2112,9 @@ msgid ""
 "all data will be lost. If you need to, write down your key and keep it in a "
 "safe place elsewhere."
 msgstr ""
-"<span foreground=\"darkred\">चेतावनी:</span> अगर आप सुरक्षा कुंजी खो देते हैं तोे आपका "
-"सारा डेटा गायब हो जायेगा।  अगर आपको आवश्यकता हो तो अपनी सुरक्षा कुंजी को लिख लें तथा "
-"किसी अन्य सुरक्षित स्थान पर संभाल कर रख लें ।"
+"<span foreground=\"darkred\">चेतावनी:</span> अगर आप सुरक्षा कुंजी खो देते "
+"हैं तोे आपका सारा डेटा गायब हो जायेगा।  अगर आपको आवश्यकता हो तो अपनी सुरक्षा "
+"कुंजी को लिख लें तथा किसी अन्य सुरक्षित स्थान पर संभाल कर रख लें ।"
 
 #. Type: text
 #. Description
@@ -2165,8 +2177,8 @@ msgid ""
 "Logical Volume Management (LVM) lets ${RELEASE} treat multiple physical "
 "volumes as a single volume."
 msgstr ""
-"तार्किक आयतन प्रबंधन (एलवीएम) ${RELEASE} को विभिन्न भौतिक खंडों को एक खंड मानने देता "
-"है।"
+"तार्किक आयतन प्रबंधन (एलवीएम) ${RELEASE} को विभिन्न भौतिक खंडों को एक खंड "
+"मानने देता है।"
 
 #. Type: text
 #. Description
@@ -2205,6 +2217,11 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
+"स्थापना पूर्ण होने के बाद, Ubuntu UEFI सुरक्षित बूट को कॉन्फ़िगर करने में "
+"आपकी सहायता करेगा. यह सुनिश्चित करने के लिए कि यह परिवर्तन आपके द्वारा एक "
+"अधिकृत उपयोगकर्ता के रूप में किया जा रहा है, न कि किसी आक्रमणकर्ता द्वारा, "
+"आपको अभी एक पासवर्ड चुनना होगा और फिर परिवर्तन की पुष्टि के लिए रीबूट के बाद "
+"उसी पासवर्ड का उपयोग करना होगा."
 
 #. Type: text
 #. Description
@@ -2216,9 +2233,9 @@ msgid ""
 "party drivers will not be available for your hardware."
 msgstr ""
 "<span foreground=\"darkred\">चेतावनी</span>: अगर आपने इन चालकों का संस्थापन "
-"अस्वीकार किया या अभी स्वीकार करने पर भी यंत्र के पुनः आरम्भ होने पर कूटशब्द की पुष्टि नहीं "
-"की, तो उबंटू आपका यंत्र तो शुरू कर देगा परन्तु ये अन्य-पक्ष के चालक आपके हार्डवेयर के लिए "
-"अनुपलब्ध होंगे।"
+"अस्वीकार किया या अभी स्वीकार करने पर भी यंत्र के पुनः आरम्भ होने पर कूटशब्द "
+"की पुष्टि नहीं की, तो उबंटू आपका यंत्र तो शुरू कर देगा परन्तु ये अन्य-पक्ष "
+"के चालक आपके हार्डवेयर के लिए अनुपलब्ध होंगे।"
 
 #. Type: password
 #. Description
@@ -2231,97 +2248,97 @@ msgstr "मोकपीव के लिए कूटशब्द"
 #: ../ubiquity.templates:315001
 #, no-c-format
 msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
-msgstr ""
+msgstr "partition #%(partid)s as %(parttype)s used for %(partusage)s"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:316001
 msgid "Key to secure the keystore on ZFS installations"
-msgstr ""
+msgstr "ZFS इंस्टालेशन पर कीस्टोर को सुरक्षित करने की कुंजी"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:317001
 msgid "Authenticate against a directory"
-msgstr ""
+msgstr "एक डायरेक्टरी के माध्यम से प्रमाणित करें"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:318001
 msgid "Active Directory domain name"
-msgstr ""
+msgstr "ऐक्टिव डायरेक्टरी डोमेन नाम"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:319001
 msgid "Administrator to join the domain"
-msgstr ""
+msgstr "डोमेन में शामिल होने के लिए व्यवस्थापक"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:320001
 msgid "Administrator password to join the domain"
-msgstr ""
+msgstr "डोमेन में शामिल होने के लिए व्यवस्थापक पासवर्ड"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:321001
 msgid "Use Active Directory"
-msgstr ""
+msgstr "ऐक्टिव डायरेक्टरी का प्रयोग करें"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:322001
 msgid " You'll enter domain and other details in the next step."
-msgstr ""
+msgstr " आप अगले चरण में डोमेन और अन्य विवरण डालेंगे."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:323001
 msgid "Domain:"
-msgstr ""
+msgstr "डोमेन :"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:324001
 msgid "You must enter a domain name"
-msgstr ""
+msgstr "आपको एक डोमेन नाम डालना ही होगा"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:325001
 msgid "Test Connection"
-msgstr ""
+msgstr "टेस्ट कनेक्शन"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:326001
 msgid "Domain Administrator:"
-msgstr ""
+msgstr "डोमेन व्यवस्थापक :"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:327001
 msgid "You must enter a user name"
-msgstr ""
+msgstr "आपको एक उपयोगकर्ता नाम डालना ही होगा"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:329001
 msgid "Configure Active Directory"
-msgstr ""
+msgstr "ऐक्टिव डायरेक्टरी कॉन्फ़िगर करें"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:330001
 msgid "That name already exists on the network."
-msgstr ""
+msgstr "वो नाम पहले से ही नेटवर्क पर मौजूद है."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:331001
 msgid "Failed to connect to domain."
-msgstr ""
+msgstr "डोमेन से जुड़ने में विफल."
 
 #. Type: text
 #. Description
@@ -2338,10 +2355,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "सुरक्षा कुंजी की पुष्टि करें:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2385,10 +2400,8 @@ msgstr ""
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "सुरक्षा कुंजी की पुष्टि करें:"
+msgstr ""
 
 #. Type: text
 #. Description
@@ -2442,9 +2455,10 @@ msgid ""
 "administrative privileges using 'sudo'. You will then be able to make any "
 "additional modifications you require to the system."
 msgstr ""
-"जब आप नए तंत्र में बूट करते हैं, आप 'oem' प्रयोक्ता के रुप में पुर्व में चुने गए कूटशब्द की सहायता "
-"से लॉगइन कर सकते हैं; यह प्रयोक्ता को प्रशासनिक सुविधा भी 'sudo' का उपयोग कर प्राप्त "
-"कर सकता है. आप इसके पश्चात अन्य अतिरिक्त आशोधन अपने तंत्र के आवश्यकतानुसार कर सकते हैं."
+"जब आप नए तंत्र में बूट करते हैं, आप 'oem' प्रयोक्ता के रुप में पुर्व में "
+"चुने गए कूटशब्द की सहायता से लॉगइन कर सकते हैं; यह प्रयोक्ता को प्रशासनिक "
+"सुविधा भी 'sudo' का उपयोग कर प्राप्त कर सकता है. आप इसके पश्चात अन्य "
+"अतिरिक्त आशोधन अपने तंत्र के आवश्यकतानुसार कर सकते हैं."
 
 #. Type: text
 #. Description
@@ -2454,9 +2468,9 @@ msgid ""
 "prepare'. This will cause the system to delete the temporary 'oem' user and "
 "ask the end user various configuration questions the next time it boots."
 msgstr ""
-"जब एक बार तंत्र का विन्यास आपके संतोषप्रद दंग से कर लिया है तो 'oem-config-prepare' "
-"को चलाएं. यह आपके तंत्र में अस्थायी 'oem' प्रयोक्ता को मिटा देगा तथा अगले बूट के समय "
-"अन्तिम प्रयोक्ता से विभिन्न विन्यास संबंधित प्रश्न करेगा."
+"जब एक बार तंत्र का विन्यास आपके संतोषप्रद दंग से कर लिया है तो 'oem-config-"
+"prepare' को चलाएं. यह आपके तंत्र में अस्थायी 'oem' प्रयोक्ता को मिटा देगा "
+"तथा अगले बूट के समय अन्तिम प्रयोक्ता से विभिन्न विन्यास संबंधित प्रश्न करेगा."
 
 #. Type: text
 #. Description
@@ -2466,3 +2480,27 @@ msgstr "पैकेज हटा रहा है"
 
 #~ msgid "Software selection"
 #~ msgstr "साँफ्टवेयर चुनाव"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "वाई - फाई नेटवर्क से इस कंप्यूटर को जोड़ने पर आप तीसरे पक्ष के सॉफ़्टवेयर "
+#~ "संसथापित कर सकते हैं, अद्यतन डाउनलोड करने, स्वचालित रूप से आपके समयक्षेत्र "
+#~ "पता लगाने, और अपनी भाषा के लिए पूर्ण समर्थन स्थापित कर सकते हैं."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "मैं वाई - फाई नेटवर्क के लिए अभी से कनेक्ट नहीं होना चाहता."
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "आपने अपनी स्थापना के लिए तृतीय-पक्ष सॉफ़्टवेयर को सक्षम करना चुना है, जिसमें "
+#~ "इस सिस्टम के लिए ग्राफिक्स और/या वाई-फाई हार्डवेयर के लिए हार्डवेयर ड्राइवर "
+#~ "शामिल हैं. आपके सिस्टम में UEFI सुरक्षित बूट भी सक्षम है. UEFI सुरक्षित बूट "
+#~ "को इन तृतीय-पक्ष ड्राइवरों के उपयोग की अनुमति देने के लिए कॉन्फ़िगर करने की "
+#~ "आवश्यकता है."

@@ -7,23 +7,21 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
 "POT-Creation-Date: 2022-03-28 22:31+0200\n"
-"PO-Revision-Date: 2021-01-06 11:26+0000\n"
+"PO-Revision-Date: 2022-04-04 15:38+0000\n"
 "Last-Translator: Marek Adamski <Unknown>\n"
 "Language-Team: Polish <debian-l10n-polish@lists.debian.org>\n"
-"Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2021-10-05 15:36+0000\n"
-"X-Generator: Launchpad (build d41d323cd49b34518b2141c77ec7b2f852e5f261)\n"
+"X-Launchpad-Export-Date: 2022-04-13 12:28+0000\n"
+"X-Generator: Launchpad (build 560baff2f814495c0c140fb3d6c66875f2312c96)\n"
+"Language: pl\n"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:3001
-#, fuzzy
-#| msgid "Creating user..."
 msgid "Preparing ubuntu-drivers..."
-msgstr "Dodawanie użytkownika..."
+msgstr "Przygotowywanie sterowników Ubuntu..."
 
 #. Type: text
 #. Description
@@ -223,7 +221,8 @@ msgstr "Musi rozpoczynać się małą literą."
 #. Type: text
 #. Description
 #: ../ubiquity.templates:30001
-msgid "May only contain lower-case letters, digits, hyphens, and underscores."
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
 msgstr ""
 "Może zawierać jedynie znaki małych liter, cyfr, łączników i podkreśleń."
 
@@ -846,7 +845,8 @@ msgstr "Instalacja nieudana"
 #: ../ubiquity.templates:119001 ../ubiquity.templates:120001
 #: ../ubiquity.templates:121001 ../ubiquity.templates:122001
 msgid "The installer encountered an error copying files to the hard disk:"
-msgstr "Instalator natrafił na błąd podczas kopiowania plików na dysk twardy:"
+msgstr ""
+"Instalator natrafił na błąd podczas kopiowania plików na dysk twardy:"
 
 #. Type: error
 #. Description
@@ -910,8 +910,8 @@ msgstr ""
 #: ../ubiquity.templates:123001
 msgid "The following file did not match its source copy on the CD/DVD:"
 msgstr ""
-"Następujący plik nie jest zgodny z plikiem źródłowym, pochodzącym z płyty CD/"
-"DVD:"
+"Następujący plik nie jest zgodny z plikiem źródłowym, pochodzącym z płyty "
+"CD/DVD:"
 
 #. Type: text
 #. Description
@@ -1078,12 +1078,12 @@ msgstr "Poniższe pakiety są uszkodzone:"
 #: ../ubiquity.templates:148001 ../ubiquity.templates:149001
 msgid ""
 "This may be due to using an old installer image, or it may be due to a bug "
-"in some of the packages listed above. More details may be found in /var/log/"
-"syslog. The installer will try to continue anyway, but may fail at a later "
-"point, and will not be able to install or remove other packages (possibly "
-"including itself) from the installed system. You should first look for newer "
-"versions of your installer image, or failing that report the problem to your "
-"distributor."
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
 msgstr ""
 "Powodem tego może być używanie starego obrazu instalatora lub błąd w jednym "
 "z powyżej wymienionych pakietów. Więcej szczegółów można znaleźć w pliku "
@@ -1161,30 +1161,25 @@ msgstr ""
 #. Description
 #: ../ubiquity.templates:153001
 msgid "Error setting LUKS recovery key"
-msgstr ""
+msgstr "Błąd podczas ustawiania klucza odzyskiwania LUKS"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
-#, fuzzy
-#| msgid ""
-#| "An error occurred while copying the network settings.  The installation "
-#| "will continue, but the network configuration will have to be set up again "
-#| "in the installed system."
 msgid ""
 "An error occurred while setting the recovery key.  The installation will "
 "continue, but you may have to manually add the recovery key in the installed "
 "system with the command:"
 msgstr ""
-"Wystąpił błąd podczas kopiowania ustawień sieciowych. Instalacja będzie "
-"kontynuowana, jednak konieczne będzie ponowne skonfigurowanie sieci w "
-"zainstalowanym systemie."
+"Wystąpił błąd podczas ustawiania klucza odzyskiwania. Instalacja będzie "
+"kontynuowana, ale może być konieczne ręczne dodanie klucza odzyskiwania w "
+"zainstalowanym systemie za pomocą polecenia:"
 
 #. Type: error
 #. Description
 #: ../ubiquity.templates:153001
 msgid "cryptsetup luksAddKey device_name"
-msgstr ""
+msgstr "cryptsetup luksAddKey device_name"
 
 #. Type: text
 #. Description
@@ -1231,7 +1226,8 @@ msgstr ""
 #. Type: boolean
 #. Description
 #: ../ubiquity.templates:168001
-msgid "Would you like the installer to try to unmount these partitions again?"
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
 msgstr "Spróbować odmontować te partycje ponownie?"
 
 #. Type: boolean
@@ -1256,7 +1252,8 @@ msgstr ""
 msgid ""
 "If you do not go back to the partitioner and increase the size of these "
 "partitions, the installation may fail."
-msgstr "Jeśli partycje nie zostaną powiększone, instalacja może się nie udać."
+msgstr ""
+"Jeśli partycje nie zostaną powiększone, instalacja może się nie udać."
 
 #. Type: text
 #. Description
@@ -1444,19 +1441,14 @@ msgstr "Aktualizacje i inne programy"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:205001
-#, fuzzy
-#| msgid ""
-#| "Connecting this computer to a wi-fi network allows you to install third-"
-#| "party software, download updates, automatically detect your timezone, and "
-#| "install full support for your language."
 msgid ""
 "Connecting this computer to a Wi-Fi network allows you to install third-"
 "party software, download updates, automatically detect your timezone, and "
 "install full support for your language."
 msgstr ""
-"Połączenie tego komputera z siecią bezprzewodową, umożliwi zainstalowanie "
-"dodatkowego oprogramowania, pobranie uaktualnień, wykrycie strefy czasowej "
-"oraz zainstalowanie pełnej obsługi rodzimego języka."
+"Podłączenie tego komputera do sieci Wi-Fi umożliwia zainstalowanie "
+"oprogramowania innych dostawców, pobieranie aktualizacji, automatyczne "
+"wykrywanie strefy czasowej i zainstalowanie pełnej obsługi Twojego języka."
 
 #. Type: text
 #. Description
@@ -1475,10 +1467,8 @@ msgstr "Wyświetl hasło"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:208001
-#, fuzzy
-#| msgid "I don't want to connect to a wi-fi network right now"
 msgid "I don't want to connect to a Wi-Fi network right now"
-msgstr "Nie łącz teraz z siecią wi-fi"
+msgstr "Nie chcę teraz łączyć się z siecią Wi-Fi"
 
 #. Type: text
 #. Description
@@ -1512,8 +1502,9 @@ msgid ""
 "<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>%d mniejszych partycji jest ukrytych, skorzystaj z <a href="
-"\"\">zaawansowanego partycjonowania</a> aby uzyskać większą kontrolę</small>"
+"<small>%d mniejszych partycji jest ukrytych, skorzystaj z <a "
+"href=\"\">zaawansowanego partycjonowania</a> aby uzyskać większą "
+"kontrolę</small>"
 
 #. Type: text
 #. Description
@@ -1522,8 +1513,9 @@ msgid ""
 "<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
 "partitioning tool</a> for more control</small>"
 msgstr ""
-"<small>Jedna mniejsza partycja jest ukryta, skorzystaj z <a href="
-"\"\">zaawansowanego partycjonowania</a> aby uzyskać większą kontrolę</small>"
+"<small>Jedna mniejsza partycja jest ukryta, skorzystaj z <a "
+"href=\"\">zaawansowanego partycjonowania</a> aby uzyskać większą "
+"kontrolę</small>"
 
 #. Type: text
 #. Description
@@ -1533,8 +1525,8 @@ msgid ""
 "%d partitions will be deleted, use the <a href=\"\">advanced partitioning "
 "tool</a> for more control"
 msgstr ""
-"Ilość partycji przeznaczonych do usunięcia: %d. Proszę użyć <a href="
-"\"\">narzędzia do zaawansowanego partycjonowania dysków</a>,\r\n"
+"Ilość partycji przeznaczonych do usunięcia: %d. Proszę użyć <a "
+"href=\"\">narzędzia do zaawansowanego partycjonowania dysków</a>,\r\n"
 "aby uzyskać więcej możliwości konfiguracji."
 
 #. Type: text
@@ -1579,13 +1571,13 @@ msgstr "Wyłącz RST"
 msgid ""
 "This computer uses Intel RST (Rapid Storage Technology). You need to turn "
 "off RST before installing Ubuntu. For instructions, open this page on a "
-"phone or other device: <a href=\"https://help.ubuntu.com/rst\">help.ubuntu."
-"com/rst</a>"
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 msgstr ""
 "Ten komputer używa Intel RST (Rapid Storage Technology). Przed "
 "zainstalowaniem Ubuntu należy wyłączyć RST. Aby uzyskać instrukcje, otwórz "
-"tę stronę na telefonie lub innym urządzeniu: <a href=\"https://help.ubuntu."
-"com/rst\">help.ubuntu.com/rst</a>"
+"tę stronę na telefonie lub innym urządzeniu: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
 
 #. Type: text
 #. Description
@@ -1599,13 +1591,13 @@ msgstr "Wyłącz BitLocker"
 msgid ""
 "This computer uses Windows BitLocker encryption. You need to turn off "
 "BitLocker in Windows before installing Ubuntu. For instructions, open this "
-"page on a phone or other device: <a href=\"https://help.ubuntu.com/bitlocker"
-"\">help.ubuntu.com/bitlocker</a>"
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 msgstr ""
 "Ten komputer używa szyfrowania Windows BitLocker. Przed zainstalowaniem "
 "Ubuntu należy wyłączyć funkcję BitLocker w systemie Windows. Aby uzyskać "
-"instrukcje, otwórz tę stronę na telefonie lub innym urządzeniu: <a href="
-"\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+"instrukcje, otwórz tę stronę na telefonie lub innym urządzeniu: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
 
 #. Type: text
 #. Description
@@ -1969,7 +1961,8 @@ msgstr "Instalacja ${DISTRO} obok innych"
 #. OS is a variable substituted into this string, and may be 'Windows 7'
 #: ../ubiquity.templates:272001
 msgid "This computer currently has ${OS} on it. What would you like to do?"
-msgstr "Ten komputer posiada zainstalowany system operacyjny ${OS}. Co zrobić?"
+msgstr ""
+"Ten komputer posiada zainstalowany system operacyjny ${OS}. Co zrobić?"
 
 #. Type: text
 #. Description
@@ -2017,7 +2010,8 @@ msgstr "Po:"
 #. Description
 #: ../ubiquity.templates:278001
 msgid "Encrypt the new ${RELEASE} installation for security"
-msgstr "Szyfrowanie nowej instalacji ${RELEASE} dla zwiększenia bezpieczeństwa"
+msgstr ""
+"Szyfrowanie nowej instalacji ${RELEASE} dla zwiększenia bezpieczeństwa"
 
 #. Type: text
 #. Description
@@ -2232,22 +2226,17 @@ msgstr "Bezpieczny rozruch UEFI"
 #. Type: text
 #. Description
 #: ../ubiquity.templates:313001
-#, fuzzy
-#| msgid ""
-#| "You have chosen to enable third-party software as part of your install, "
-#| "which for this system includes hardware drivers for graphics and/or wi-fi "
-#| "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
-#| "needs to be configured to allow the use of these third-party drivers."
 msgid ""
 "You have chosen to enable third-party software as part of your install, "
 "which for this system includes hardware drivers for graphics and/or Wi-Fi "
 "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
 "needs to be configured to allow the use of these third-party drivers."
 msgstr ""
-"Jako część instalacji włączono oprogramowanie innych firm, które dla tego "
-"systemu obejmuje sterowniki sprzętowe dla sprzętu graficznego i/lub Wi-Fi. "
-"System ma również włączony UEFI Secure Boot. Należy skonfigurować UEFI "
-"Secure Boot, aby umożliwić korzystanie z tych sterowników innych firm."
+"Wybrano włączenie oprogramowania innych dostawców w ramach instalacji, które "
+"w przypadku tego systemu obejmuje sterowniki sprzętowe karty graficznej "
+"i/lub sprzętu Wi-Fi. Twój system ma również włączoną funkcję bezpiecznego "
+"rozruchu UEFI. Bezpieczny rozruch UEFI musi być skonfigurowany, aby "
+"umożliwić korzystanie z tych sterowników innych dostawców."
 
 #. Type: text
 #. Description
@@ -2258,10 +2247,11 @@ msgid ""
 "authorized user, and not by an attacker, you must choose a password now and "
 "then use the same password after reboot to confirm the change."
 msgstr ""
-"Po zakończeniu instalacji Ubuntu pomoże w konfiguracji UEFI Secure Boot. Aby "
-"mieć pewność, że zmiana jest dokonywana przez autoryzowanego użytkownika, a "
-"nie przez osobę nieupoważnioną, należy teraz wybrać hasło, a następnie użyć "
-"tego samego hasła po ponownym uruchomieniu w celu potwierdzenia zmiany."
+"Po zakończeniu instalacji Ubuntu pomoże w konfiguracji bezpiecznego rozruchu "
+"UEFI. Aby mieć pewność, że zmiana jest dokonywana przez autoryzowanego "
+"użytkownika, a nie przez osobę nieupoważnioną, należy teraz wybrać hasło, a "
+"następnie użyć tego samego hasła po ponownym uruchomieniu w celu "
+"potwierdzenia zmiany."
 
 #. Type: text
 #. Description
@@ -2384,27 +2374,25 @@ msgstr "Nie udało się połączyć z domeną."
 #. Description
 #: ../ubiquity.templates:332001
 msgid "Enable recovery key:"
-msgstr ""
+msgstr "Włącz klucz odzyskiwania:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:333001
 msgid "Recovery key:"
-msgstr ""
+msgstr "Klucz odzyskiwania:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:334001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Confirm recovery key:"
-msgstr "Potwierdzenie hasła:"
+msgstr "Potwierdź klucz odzyskiwania:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:335001
 msgid "Display recovery key:"
-msgstr ""
+msgstr "Wyświetl klucz odzyskiwania:"
 
 #. Type: text
 #. Description
@@ -2414,50 +2402,51 @@ msgid ""
 "system. You can select an alternate location. Save this file and keep it in "
 "a safe place elsewhere before rebooting."
 msgstr ""
+"Generowany jest klucz odzyskiwania, który zostanie tymczasowo zapisany w "
+"systemie live. Możesz wybrać alternatywne położenie. Zapisz ten plik i "
+"przechowuj go w bezpiecznym miejscu przed ponownym uruchomieniem systemu."
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:337001
 msgid "Location:"
-msgstr ""
+msgstr "Położenie:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:338001
 msgid "It is not recommended to store the key on a non removable device."
-msgstr ""
+msgstr "Nie zaleca się przechowywania klucza na urządzeniu niewymiennym."
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:339001
 msgid "Crypto key for LUKS + LVM"
-msgstr ""
+msgstr "Klucz krypto dla LUKS + LVM"
 
 #. Type: password
 #. Description
 #: ../ubiquity.templates:340001
 msgid "Recovery key for LUKS + LVM"
-msgstr ""
+msgstr "Klucz odzyskiwania dla LUKS + LVM"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
-#, fuzzy
-#| msgid "Confirm the security key:"
 msgid "Count not save recovery key:"
-msgstr "Potwierdzenie hasła:"
+msgstr "Nie udało się zapisać klucza odzyskiwania:"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:341001
 msgid "${ERRORMSG}"
-msgstr ""
+msgstr "${ERRORMSG}"
 
 #. Type: text
 #. Description
 #: ../ubiquity.templates:342001
 msgid "Enter recovery key filename"
-msgstr ""
+msgstr "Wpisz nazwę pliku klucza odzyskiwania"
 
 #. Type: title
 #. Description
@@ -2513,8 +2502,8 @@ msgid ""
 "ask the end user various configuration questions the next time it boots."
 msgstr ""
 "Kiedy system zostanie skonfigurowany zgodnie z potrzebami, należy uruchomić "
-"\"oem-config-prepare\". Spowoduje to usunięcie tymczasowego użytkownika \"oem"
-"\" i zada końcowemu użytkownikowi różne pytania konfiguracyjne przy "
+"\"oem-config-prepare\". Spowoduje to usunięcie tymczasowego użytkownika "
+"\"oem\" i zada końcowemu użytkownikowi różne pytania konfiguracyjne przy "
 "następnym rozruchu."
 
 #. Type: text
@@ -2525,3 +2514,26 @@ msgstr "Usuwanie pakietów"
 
 #~ msgid "Software selection"
 #~ msgstr "Wybór oprogramowania"
+
+#~ msgid ""
+#~ "Connecting this computer to a wi-fi network allows you to install third-"
+#~ "party software, download updates, automatically detect your timezone, and "
+#~ "install full support for your language."
+#~ msgstr ""
+#~ "Połączenie tego komputera z siecią bezprzewodową, umożliwi zainstalowanie "
+#~ "dodatkowego oprogramowania, pobranie uaktualnień, wykrycie strefy czasowej "
+#~ "oraz zainstalowanie pełnej obsługi rodzimego języka."
+
+#~ msgid "I don't want to connect to a wi-fi network right now"
+#~ msgstr "Nie łącz teraz z siecią wi-fi"
+
+#~ msgid ""
+#~ "You have chosen to enable third-party software as part of your install, "
+#~ "which for this system includes hardware drivers for graphics and/or wi-fi "
+#~ "hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+#~ "needs to be configured to allow the use of these third-party drivers."
+#~ msgstr ""
+#~ "Jako część instalacji włączono oprogramowanie innych firm, które dla tego "
+#~ "systemu obejmuje sterowniki sprzętowe dla sprzętu graficznego i/lub Wi-Fi. "
+#~ "System ma również włączony UEFI Secure Boot. Należy skonfigurować UEFI "
+#~ "Secure Boot, aby umożliwić korzystanie z tych sterowników innych firm."
