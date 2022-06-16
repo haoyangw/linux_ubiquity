@@ -130,9 +130,10 @@ def chroot_setup(target, x11=False):
 exit 101""", file=f)
     os.chmod(policy_rc_d, 0o755)
 
+    chrex(target, 'dpkg-divert',
+          '--divert', '/sbin/start-stop-daemon.REAL',
+          '--rename', '/sbin/start-stop-daemon')
     start_stop_daemon = os.path.join(target, 'sbin/start-stop-daemon')
-    if os.path.exists(start_stop_daemon):
-        os.rename(start_stop_daemon, '%s.REAL' % start_stop_daemon)
     with open(start_stop_daemon, 'w') as f:
         print("""\
 #!/bin/sh
@@ -200,10 +201,9 @@ def chroot_cleanup(target, x11=False):
         os.rename('%s.REAL' % initctl, initctl)
 
     start_stop_daemon = os.path.join(target, 'sbin/start-stop-daemon')
-    if os.path.exists('%s.REAL' % start_stop_daemon):
-        os.rename('%s.REAL' % start_stop_daemon, start_stop_daemon)
-    else:
-        osextras.unlink_force(start_stop_daemon)
+    osextras.unlink_force(start_stop_daemon)
+    chrex(target, 'dpkg-divert',
+          '--rename', '--remove', '/sbin/start-stop-daemon')
 
     policy_rc_d = os.path.join(target, 'usr/sbin/policy-rc.d')
     osextras.unlink_force(policy_rc_d)
