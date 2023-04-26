@@ -4,6 +4,8 @@ ubiquity (22.04.20) UNRELEASED; urgency=medium
     apt-get purge so that no-longer-used dependencies are removed together
     with the package in question, and we do not leave behind any packages
     that will be reported as autoremovable later.  LP: #1925265.
+  * bin/oem-config-remove-gtk uses aptdaemon to remove packages, not
+    apt-get.  Set the flag to autoremove dependencies here as well.
 
  -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 14 Apr 2023 11:34:25 -0700
 
