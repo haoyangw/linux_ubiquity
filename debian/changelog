@@ -1,4 +1,4 @@
-ubiquity (22.04.20) UNRELEASED; urgency=medium
+ubiquity (22.04.20) jammy; urgency=medium
 
   [ Steve Langasek ]
   * Whenever removing packages, use apt-get autoremove --purge instead of
@@ -15,7 +15,7 @@ ubiquity (22.04.20) UNRELEASED; urgency=medium
   * Use dpkg-divert /sbin/start-stop-daemon unconditionally instead of just
     renaming it conditionally.  (LP: #1978931)
 
- -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 14 Apr 2023 11:34:25 -0700
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Mon, 05 Jun 2023 14:36:01 -0700
 
 ubiquity (22.04.19) jammy; urgency=medium
 
