@@ -11,6 +11,10 @@ ubiquity (22.04.20) UNRELEASED; urgency=medium
   [ Nick Rosbrook ]
   * tests: modify test_city_entry to adapt to tzdata update (LP: #2022965)
 
+  [ Shih-Yuan Lee (FourDollars) ]
+  * Use dpkg-divert /sbin/start-stop-daemon unconditionally instead of just
+    renaming it conditionally.  (LP: #1978931)
+
  -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 14 Apr 2023 11:34:25 -0700
 
 ubiquity (22.04.19) jammy; urgency=medium
