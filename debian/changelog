@@ -1,3 +1,12 @@
+ubiquity (22.04.21-1) jammy; urgency=medium
+
+  * Add patch to disable removing 'cryptsetup' package after 'oem-config-gtk'
+    has completed installation.
+  * Change Debian package format from 'native' to 'quilt' to support applying
+    downstream patches.
+
+ -- Wang Haoyang <haoyangw@gmail.com>  Thu, 10 Jul 2025 14:40:39 +0800
+
 ubiquity (22.04.21) jammy; urgency=medium
 
   * Fix offline installation failure on some Ubuntu Certified devices.
