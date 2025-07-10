@@ -1,0 +1,33 @@
+From 1a1b5fa0bdc16d049b6495f36a93ce3ae9cfe4c7 Mon Sep 17 00:00:00 2001
+From: Wang Haoyang <haoyangw@gmail.com>
+Date: Tue, 8 Jul 2025 15:14:18 +0000
+Subject: [PATCH] Don't remove 'cryptsetup' package
+
+After oem-config installer is complete, don't remove the
+  'cryptsetup' package, since it's a dependency for the
+  Ubuntu MATE desktop.
+
+This should fix the issue with the 'ubuntu-mate-desktop'
+  metapackage being removed because oem-config tries
+  to remove 'cryptsetup'.
+---
+ bin/oem-config-remove-gtk | 3 ---
+ 1 file changed, 3 deletions(-)
+
+diff --git a/bin/oem-config-remove-gtk b/bin/oem-config-remove-gtk
+index 7b56c1289d..4e480fb3f3 100755
+--- a/bin/oem-config-remove-gtk
++++ b/bin/oem-config-remove-gtk
+@@ -84,9 +84,6 @@ def main():
+         if glob.glob('/var/lib/dpkg/info/%s.list' % pkg):
+             purge.append(pkg)
+ 
+-    if not using_cryptsetup():
+-        purge.append("cryptsetup")
+-
+     ac = client.AptClient()
+     ac.commit_packages(
+         install=[], reinstall=[], remove=[], purge=purge, upgrade=[],
+-- 
+2.34.1
+
